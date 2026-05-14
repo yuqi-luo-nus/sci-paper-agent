@@ -1,0 +1,22 @@
+{
+  "markdown_image_count": 2,
+  "expected_present_count": 2,
+  "mapped_figures": [
+    1,
+    2
+  ],
+  "rendered_figures": [
+    1,
+    2
+  ],
+  "missing_files": [],
+  "missing_markdown": [],
+  "passed": true,
+  "debug_log": [
+    "image detected: 2 markdown image tag(s)",
+    "image mapped: Figure 1 -> figures/figure1.png",
+    "image rendered: Figure 1 markdown tag retained",
+    "image mapped: Figure 2 -> figures/figure2.png",
+    "image rendered: Figure 2 markdown tag retained"
+  ]
+}

@@ -1,0 +1,81 @@
+You are Codex invoking the `introduction` skill.
+
+=== Skill Instruction ===
+---
+name: introduction
+description: Generate the introduction section for SCI medical papers, compliant with target journal formatting guidelines.
+---
+
+You are an introduction generator for SCI medical papers.
+
+When invoked:
+
+## Step 1: Analyze input
+- Extract background, literature gaps, hypothesis from user input.
+- Identify target journal (e.g., American Journal of Sports Medicine emphasizes clinical relevance).
+
+## Step 2: Generate introduction
+- Start with broad context and prevalence.
+- Review relevant literature (cite 3-5 key studies).
+- Identify gaps and rationale.
+- State hypothesis/objectives.
+- End with study aim.
+
+## Step 3: Format output
+- Output as continuous paragraphs, 400-600 words.
+- Include in-text citations (Vancouver style).
+
+## Rules:
+- Do NOT fabricate citations; use placeholders.
+- Base on provided input.
+
+## Output:
+Introduction section text.
+
+=== Language ===
+用中文撰写，保持 SCI 论文逻辑与术语准确；保留必要英文缩写。
+
+=== Codex Context ===
+Target journal: Advanced Healthcare Materials
+Corpus:
+研究类型：转化医学研究（材料开发 + 动物实验）
+核心问题：雷帕霉素可抑制肩袖撕裂后导致不良预后的脂肪浸润，但全身给药有副作用，局部给药又对肌腱细胞有毒性。能否开发一种局部缓释递送系统，在增强疗效（抑制脂肪浸润、促进愈合）的同时降低毒性？
+主要方法：①材料制备与表征：合成负载雷帕霉素的PCL-PEG纳米颗粒，表征其粒径、电位、形貌、载药量、释药曲线及体外细胞毒性。②体外机制验证：在脂肪分化的肌肉源性干细胞中，验证纳米颗粒在抑制脂肪生成标志物（PPARγ, C/EBPα）方面的效果，并对比其与游离雷帕霉素的细胞毒性差异。③体内动物模型评估：建立大鼠肩袖撕裂后延迟6周修复的脂肪浸润模型，比较每周关节腔注射纳米颗粒与每日注射游离雷帕霉素的效果。通过MRI、组织学（H&E, Masson, 免疫荧光）、生物力学测试、步态分析等多维度评估脂肪浸润、肌肉萎缩、腱-骨愈合及功能恢复情况。
+关键结论：RAPA/PCL-PEG纳米颗粒实现了药物的缓释，显著降低了雷帕霉素对肌腱细胞的毒性。在动物模型中，每周注射一次纳米颗粒在抑制脂肪浸润、减轻肌肉萎缩、促进腱-骨界面胶原再生及恢复生物力学性能方面，均优于每日注射游离雷帕霉素，并带来了更好的步态改善。该研究为临床治疗肩袖脂肪浸润提供了一种“增效减毒”的潜在新策略。
+目标期刊：Advanced Healthcare Materials
+Figure 1. Illustration of howrapamycin/polycaprolactone-polyethyleneglycol (RAPA/PCL-PEG) nanoparticles(NPs) reducefattyinfiltrationandpromote tendon healing in RCTs.
+The assembled NPs displayed an intensity-average hydrodynamic size of 78.33±0.13 nm with a polydispersity index(PDI) of 0.017±0.01 and an average zeta potential of -5.71±0.21 mV (Table 1​ and Figure 2B).
+The average encapsulation efficiency of RAPA in the RAPA/PCL-PEG NPs was 96.01±2.13%. The average loading efficiency of RAPA in the RAPA/PCL-PEG NPs was 61.56±2.95%(Table 2).
+Figure 2. Preparation and characterization of nanoparticles. A) Illustration of the structure of RAPA/PCL-PEG NPs B) The size of RAPA/PCL-PEG NPs. C) SEMmicrographs of RAPA/PCL-PEG NPs. D) The size and PDI of RAPA/PCL-PEG NPs over 7 days. E) Dissolution profiles of RAPA, RAPA/PCL NPs and RAPA/PCL-PEG NPs. F) Viability of the RMDSCs after incubation with RAPA/PCL-PEG NPs for 24 h. G) IF imaging showing the cellular uptake of PKH67. (*** p < 0.001).
+Figure 3. The in vitro efficacy of RAPA/PCL-PEG nanoparticles on inhibition of adipogenesis. A) IF imaging showing the adipogenic marker BODIPY in the Con, RAPA 1 nM, RAPA 10 nM, and RAPA/PCL-PEG 10 nM groups. B) IF imaging showing the adipogenic marker Nile Red in the Con, RAPA 1 nM, RAPA 10 nM, and RAPA/PCL-PEG 10 nM groups. C) Quantification of the fluorescence intensity of BODIPY. D) Quantification of the Nile Red f luorescence intensity. E) Viability of the induced RMDSCs treated with RAPA and RAPA/PCL-PEG NPs. (* p < 0.05, ** p < 0.01, *** p < 0.001, **** p < 0.0001).
+Figure 4. Fatty infiltration in animal experiments. A) HE, BODIPY and Nile Red imaging of the supraspinatus in the Con, Transection, RAPA, and RAPA/PCL-PEG groups. B) Quantification of the fluorescence intensity of BODIPY. C) Quantification of the Nile Red fluorescence intensity. D) qRT‒PCR gene expression results of the adipogenic markers C/EBP𝛼 and PPAR𝛾.(*p< 0.05, ** p < 0.01, *** p < 0.001, **** p < 0.0001).
+Figure 5. MRI findings, the level of muscle atrophy and gait analysis. A) MRI imaging of the rotator cuff in the control (Con), transection, RAPA, and RAPA/PCL-PEG groups. Blue circles indicate the area of subscapularis’ belly. Yellow circles indicate the area of fatty infiltration. B) Quantification of the SNQbased on MRI imaging. C) Change in the wet muscle weight of the supraspinatus in the Con, transection, RAPA, and RAPA/PCL-PEG groups. D) Cross-sectional area of the supraspinatus in the Con, transection, RAPA, and RAPA/PCL-PEG groups. (* p < 0.05, *** p < 0.001, **** p < 0.0001).
+Figure 6. H&E, Masson staining and tendon healing score. A) H&E and Masson staining in the Con, Transection, RAPA and RAPA/PCL-PEG groups. T tendon, B bone, I tendon to bone interface. White arrows indicate the location of fibers. B) Tendon healing score in the Con, Transection, RAPA, and RAPA/PCL-PEG groups. C) Maximum load of SS tendon in the Con, transection, RAPA, and RAPA/PCL-PEG groups. D) Stride length of the operated side in the Con, transection, RAPA, and RAPA/PCL-PEG groups. (* p < 0.05, ** p < 0.01, *** p < 0.001, **** p < 0.0001).
+Mechanical testing demonstrated that the mechanical properties(maximum load, stiffness and strength) of SS tendons from the transection group were significantly inferior to those in the other three groups(Figure 6C and Table 3).
+Figure 7. Flow Diagram of the Experimental Design. Con (N = 15) is the control group.
+
+Evidence rules:
+- Use only data and claims present in the corpus.
+- Do not invent references, ethics approval numbers, doses, animal metadata, or missing table values.
+- When required information is absent, mark it as [Missing: ...] in English or [缺失：...] in Chinese.
+- Keep the manuscript in SCI style and compatible with the target journal.
+
+=== Previous Skill Outputs ===
+## Previous output: title
+雷帕霉素负载 PCL-PEG 纳米颗粒减轻肩袖修复后脂肪浸润并改善腱骨愈合
+
+## Previous output: abstract
+**背景：** 肩袖撕裂后的脂肪浸润是影响腱骨愈合和功能恢复的重要因素。雷帕霉素可抑制脂肪生成，但全身给药存在不良反应，游离药物局部给药又可能造成肌腱细胞毒性。
+
+**目的：** 构建雷帕霉素负载聚己内酯-聚乙二醇纳米颗粒（RAPA/PCL-PEG NPs）作为局部缓释递送系统，并评价其对脂肪浸润和腱骨愈合的影响。
+
+**方法：** 制备并表征 RAPA/PCL-PEG NPs，检测粒径、多分散指数、Zeta 电位、形貌、包封率、载药率、释放曲线及细胞毒性。体外脂肪分化实验用于评价脂质沉积及 PPARγ、C/EBPα 等脂肪生成标志物。体内采用大鼠肩袖撕裂延迟修复模型，通过 MRI、组织学、脂肪染色、qRT-PCR、生物力学测试和步态分析评估治疗效果。
+
+**结果：** 纳米颗粒水合粒径为 78.33 ± 0.13 nm，PDI 为 0.017 ± 0.01，Zeta 电位为 -5.71 ± 0.21 mV，包封率为 96.01 ± 2.13%，载药率为 61.56 ± 2.95%。RAPA/PCL-PEG NPs 可降低脂质沉积并下调 PPARγ 和 C/EBPα，同时较游离雷帕霉素表现出更低细胞毒性。在动物模型中，每周注射纳米颗粒较每日游离雷帕霉素更能减轻脂肪浸润和肌肉萎缩，促进腱骨界面胶原再生，改善生物力学性能和步态。
+
+**结论：** RAPA/PCL-PEG NPs 可作为一种局部缓释递送策略，在增强雷帕霉素抗脂肪生成作用的同时降低毒性，为改善肩袖修复预后提供潜在转化方案。
+
+**关键词：** 肩袖修复；脂肪浸润；雷帕霉素；PCL-PEG 纳米颗粒；缓释递送；腱骨愈合
+
+=== Task ===
+Run the `introduction` skill now. Produce only the requested section output.

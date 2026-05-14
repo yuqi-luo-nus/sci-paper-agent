@@ -1,0 +1,33 @@
+{
+  "scores": {
+    "Topic Consistency": 100,
+    "Human Writing Score": 94,
+    "Scientific Narrative Score": 100,
+    "Literature Reasoning Score": 100,
+    "IMRaD completeness": 100,
+    "AJSM style": 100,
+    "AI repetition risk": 85,
+    "Methods completeness": 100,
+    "Results data support": 100,
+    "Discussion depth": 100,
+    "References completeness": 20
+  },
+  "overall": 91,
+  "passed": true,
+  "issues": [
+    "References are missing or not fully verified."
+  ],
+  "suggestions": [
+    "Provide selected, verified references; keep DOI/PMID/citation details out of the final manuscript unless verified.",
+    "Resolve each [TO VERIFY] marker before journal submission; do not replace markers with guessed details."
+  ],
+  "ai_style_detector": {
+    "AI Style Score": 6,
+    "Human Writing Score": 94,
+    "repetitive_openings": {},
+    "figure_restatement_count": 0,
+    "figure_mention_count": 4,
+    "generic_phrase_hits": [],
+    "template_transition_count": 1
+  }
+}

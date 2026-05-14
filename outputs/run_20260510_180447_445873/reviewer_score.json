@@ -1,0 +1,112 @@
+{
+  "scores": {
+    "Topic Consistency": 30,
+    "Human Writing Score": 95,
+    "Scientific Narrative Score": 100,
+    "Literature Reasoning Score": 100,
+    "IMRaD completeness": 100,
+    "AJSM style": 100,
+    "AI repetition risk": 100,
+    "Methods completeness": 100,
+    "Results data support": 100,
+    "Figure Completeness Score": 0,
+    "Figure Mapping Validation": 0,
+    "Markdown Image Integrity Check": 70,
+    "Renderer Validation": 70,
+    "Prompt Leakage Detection": 100,
+    "Discussion depth": 100,
+    "References completeness": 100,
+    "Reference Completeness Check": 100,
+    "Reference Candidate Count": 0
+  },
+  "overall": 76,
+  "passed": false,
+  "issues": [
+    "Figure Completeness Score is below 90 (0/100); missing image files: Figure 1, Figure 2, Figure 3, Figure 4, Figure 5, Figure 6, Figure 7, Figure 8.",
+    "Figure captions exist without matching figure files: Figure 1, Figure 2, Figure 3, Figure 4, Figure 5, Figure 6, Figure 7, Figure 8",
+    "Markdown Image Integrity Check failed; missing markdown image tags: path mismatch",
+    "Reference Candidate Count is below 10 (0 detected).",
+    "References contain DOI/PMID-like identifiers that are not marked [TO VERIFY].",
+    "Topic Consistency is below 90 (30/100).",
+    "Figure Completeness Score is below 90 (0/100); final_paper generation is blocked.",
+    "Markdown Image Integrity Check or Renderer Validation is below 90; final_paper generation is blocked.",
+    "Reference Candidate Count is below 10 (0/100); final_paper generation is blocked."
+  ],
+  "suggestions": [
+    "Upload each referenced figure image so every Figure legend has a matching Markdown image and embedded PDF asset.",
+    "Resolve caption-image mismatches before final output; caption-only figures are penalized automatically.",
+    "Run render_fix pipeline so every present figure keeps a ![Figure X](figures/figureX.ext) markdown tag.",
+    "Add at least 10 topic-matched [TO VERIFY] reference candidates for demonstration drafts.",
+    "Remove unverified DOI/PMID values or replace them with DOI/PMID: [TO VERIFY].",
+    "Remove off-topic content and ensure the manuscript remains locked to HLDR vs KSBR in a rabbit acute rotator cuff tear model.",
+    "Regenerate after supplying complete quantitative Results evidence, Figure 1-8 image files, and verified references.",
+    "References require manual verification or PubMed integration."
+  ],
+  "ai_style_detector": {
+    "AI Style Score": 5,
+    "Human Writing Score": 95,
+    "repetitive_openings": {},
+    "figure_restatement_count": 0,
+    "figure_mention_count": 9,
+    "generic_phrase_hits": [],
+    "template_transition_count": 0
+  },
+  "figure_completeness": {
+    "score": 0,
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "with_images": [],
+    "missing": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "caption_without_figure": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "mapping_validation": 0
+  },
+  "markdown_image_integrity": {
+    "score": 70,
+    "markdown_image_count": 0,
+    "expected_present": [],
+    "tag_numbers": [],
+    "missing_markdown": [],
+    "path_mismatches": [],
+    "passed": false
+  },
+  "prompt_leakage": {
+    "score": 100,
+    "hits": [],
+    "passed": true
+  },
+  "reference_completeness": {
+    "score": 100,
+    "empty": false,
+    "pending": false,
+    "verified": true,
+    "candidate_count": 0,
+    "unverified_identifier_count": 10,
+    "message": "Verified references are present."
+  }
+}

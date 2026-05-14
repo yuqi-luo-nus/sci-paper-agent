@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "section": "Title",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "rat",
+        "tendon",
+        "healing"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Structured Abstract",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "macrophage",
+        "model",
+        "preclinical",
+        "rat",
+        "tendon",
+        "tendon repair",
+        "repair",
+        "healing",
+        "inflammation",
+        "rabbit",
+        "rotator cuff"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Materials and Methods",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "collagen",
+        "immunomodulation",
+        "macrophage",
+        "model",
+        "rat",
+        "stiffness",
+        "tendon",
+        "tenogenesis",
+        "repair",
+        "healing"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Results",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "macrophage",
+        "model",
+        "rat",
+        "scaffold",
+        "tendon",
+        "tendon repair",
+        "repair",
+        "healing",
+        "inflammation"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Figure Legends",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "macrophage",
+        "model",
+        "rat",
+        "scaffold",
+        "tendon",
+        "tendon repair",
+        "repair",
+        "healing",
+        "inflammation"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    }
+  ],
+  "issues": [
+    "Evidence guard passed for title, abstract, methods, results, and figure legends."
+  ]
+}

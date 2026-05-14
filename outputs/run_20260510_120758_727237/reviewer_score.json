@@ -1,0 +1,20 @@
+{
+  "scores": {
+    "IMRaD completeness": 100,
+    "AJSM style": 100,
+    "AI repetition risk": 55,
+    "Methods completeness": 100,
+    "Results data support": 48,
+    "Discussion depth": 100,
+    "References completeness": 20
+  },
+  "overall": 75,
+  "passed": false,
+  "issues": [
+    "References are missing or not fully verified."
+  ],
+  "suggestions": [
+    "Provide selected, verified references; keep DOI/PMID/citation details out of the final manuscript unless verified.",
+    "Resolve each [TO VERIFY] marker before journal submission; do not replace markers with guessed details."
+  ]
+}

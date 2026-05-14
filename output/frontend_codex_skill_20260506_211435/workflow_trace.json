@@ -1,0 +1,176 @@
+{
+  "runs": [
+    {
+      "skill": "title",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\en\\title_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\en\\title.md"
+    },
+    {
+      "skill": "abstract",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\en\\abstract_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\en\\abstract.md"
+    },
+    {
+      "skill": "introduction",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\en\\introduction_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\en\\introduction.md"
+    },
+    {
+      "skill": "methods",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\en\\methods_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\en\\methods.md"
+    },
+    {
+      "skill": "results",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\en\\results_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\en\\results.md"
+    },
+    {
+      "skill": "discussion",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\en\\discussion_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\en\\discussion.md"
+    },
+    {
+      "skill": "paper-draft",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\en\\paper-draft_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\en\\paper-draft.md"
+    },
+    {
+      "skill": "figure-legend",
+      "language": "en",
+      "source": "local-audit-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\en\\figure-legend_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\audits\\en\\figure-legend.md"
+    },
+    {
+      "skill": "gap-analysis",
+      "language": "en",
+      "source": "local-audit-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\en\\gap-analysis_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\audits\\en\\gap-analysis.md"
+    },
+    {
+      "skill": "ethics-review",
+      "language": "en",
+      "source": "local-audit-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\en\\ethics-review_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\audits\\en\\ethics-review.md"
+    },
+    {
+      "skill": "peer-review",
+      "language": "en",
+      "source": "local-audit-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\en\\peer-review_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\audits\\en\\peer-review.md"
+    },
+    {
+      "skill": "plagiarism-check",
+      "language": "en",
+      "source": "local-audit-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\en\\plagiarism-check_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\audits\\en\\plagiarism-check.md"
+    },
+    {
+      "skill": "title",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\zh\\title_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\zh\\title.md"
+    },
+    {
+      "skill": "abstract",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\zh\\abstract_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\zh\\abstract.md"
+    },
+    {
+      "skill": "introduction",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\zh\\introduction_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\zh\\introduction.md"
+    },
+    {
+      "skill": "methods",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\zh\\methods_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\zh\\methods.md"
+    },
+    {
+      "skill": "results",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\zh\\results_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\zh\\results.md"
+    },
+    {
+      "skill": "discussion",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\zh\\discussion_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\zh\\discussion.md"
+    },
+    {
+      "skill": "paper-draft",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\zh\\paper-draft_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\sections\\zh\\paper-draft.md"
+    },
+    {
+      "skill": "figure-legend",
+      "language": "zh",
+      "source": "local-audit-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\zh\\figure-legend_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\audits\\zh\\figure-legend.md"
+    },
+    {
+      "skill": "gap-analysis",
+      "language": "zh",
+      "source": "local-audit-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\zh\\gap-analysis_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\audits\\zh\\gap-analysis.md"
+    },
+    {
+      "skill": "ethics-review",
+      "language": "zh",
+      "source": "local-audit-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\zh\\ethics-review_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\audits\\zh\\ethics-review.md"
+    },
+    {
+      "skill": "peer-review",
+      "language": "zh",
+      "source": "local-audit-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\zh\\peer-review_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\audits\\zh\\peer-review.md"
+    },
+    {
+      "skill": "plagiarism-check",
+      "language": "zh",
+      "source": "local-audit-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\prompts\\zh\\plagiarism-check_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\audits\\zh\\plagiarism-check.md"
+    }
+  ],
+  "generated_at": "2026-05-06T21:14:35",
+  "corpus_path": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435\\uploaded_corpus.txt",
+  "output_dir": "D:\\learning\\sci\\output\\frontend_codex_skill_20260506_211435",
+  "mode": "local"
+}

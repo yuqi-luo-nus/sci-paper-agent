@@ -1,0 +1,8 @@
+{
+  "corpus_path": "temp_demo_input.txt",
+  "target_journal": "American Journal of Sports Medicine",
+  "uploaded_corpus_read": true,
+  "image_context_read": false,
+  "table_results_read": false,
+  "journal_context_read": false
+}

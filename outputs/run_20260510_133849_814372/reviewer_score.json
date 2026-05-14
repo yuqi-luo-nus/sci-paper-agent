@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "Topic Consistency": 100,
+    "Human Writing Score": 72,
+    "Scientific Narrative Score": 100,
+    "Literature Reasoning Score": 100,
+    "IMRaD completeness": 100,
+    "AJSM style": 100,
+    "AI repetition risk": 82,
+    "Methods completeness": 100,
+    "Results data support": 0,
+    "Figure Completeness Score": 30,
+    "Discussion depth": 100,
+    "References completeness": 20
+  },
+  "overall": 75,
+  "passed": false,
+  "issues": [
+    "Results contain limited table/figure/statistical anchors.",
+    "Figure Completeness Score is below 90 (30/100); missing image files: Figure 2.",
+    "Figure captions exist without matching figure files: Figure 2",
+    "References are missing or not fully verified."
+  ],
+  "suggestions": [
+    "Add continuous Results narrative grounded in raw tables, figure panels, exact metrics, variance, and P values.",
+    "Upload each referenced figure image so every Figure legend has a matching Markdown image and embedded PDF asset.",
+    "Resolve caption-image mismatches before final output; caption-only figures are penalized automatically.",
+    "Provide selected, verified references; keep DOI/PMID/citation details out of the final manuscript unless verified.",
+    "Resolve each [TO VERIFY] marker before journal submission; do not replace markers with guessed details."
+  ],
+  "ai_style_detector": {
+    "AI Style Score": 28,
+    "Human Writing Score": 72,
+    "repetitive_openings": {},
+    "figure_restatement_count": 1,
+    "figure_mention_count": 1,
+    "generic_phrase_hits": [
+      "measurable differences"
+    ],
+    "template_transition_count": 0
+  },
+  "figure_completeness": {
+    "score": 30,
+    "expected": [
+      1,
+      2
+    ],
+    "with_images": [
+      1
+    ],
+    "missing": [
+      2
+    ],
+    "caption_without_figure": [
+      2
+    ]
+  }
+}

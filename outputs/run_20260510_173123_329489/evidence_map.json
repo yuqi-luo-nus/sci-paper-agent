@@ -1,0 +1,83 @@
+{
+  "study_type": "Animal preclinical study",
+  "reporting_guideline": "ARRIVE",
+  "target_journal": "American Journal of Sports Medicine",
+  "core_entities": {
+    "population_model": "rabbit acute rotator cuff tear model",
+    "intervention": "H-loop knotless double-row repair (HLDR)",
+    "comparator": "knotted suture bridge repair (KSBR)",
+    "outcomes": "ultimate load to failure, stiffness, MRI SNQ, modified Watkins score, Safranin O fibrocartilage area, Masson staining, picrosirius red type I collagen, CD31 vascularity",
+    "timepoints": "0 weeks, 2 weeks, 4 weeks, 8 weeks",
+    "topic": "HLDR vs KSBR in rabbit acute rotator cuff tear model"
+  },
+  "groups": {
+    "intervention": "H-loop knotless double-row repair (HLDR)",
+    "comparator": "knotted suture bridge repair (KSBR)"
+  },
+  "model": "rabbit acute rotator cuff tear model",
+  "outcomes": [
+    "ultimate load to failure",
+    "stiffness",
+    "MRI SNQ",
+    "modified Watkins score",
+    "Safranin O fibrocartilage area",
+    "Masson staining",
+    "picrosirius red type I collagen",
+    "CD31 vascularity"
+  ],
+  "time_points": [
+    "0 weeks",
+    "2 weeks",
+    "4 weeks",
+    "8 weeks"
+  ],
+  "numeric_evidence": [
+    "P < .05",
+    "8 weeks"
+  ],
+  "mean_sd": [],
+  "p_values": [
+    "P < .05"
+  ],
+  "figures": [
+    "Figure 1. Surgical repair overview for HLDR and KSBR. At 8 weeks HLDR improved tendon-to-bone healing compared with KSBR (P < .05). Figure 2. MRI and histology outcomes at 8 weeks showed lower SNQ and greater fibrocartilage formation (P < .05). ## Target journal American Journal of Sports Medicine"
+  ],
+  "figure_numbers": [
+    "Figure 1"
+  ],
+  "topic_lock": {
+    "expected_topic": "HLDR vs KSBR in rabbit acute rotator cuff tear model",
+    "expected_intervention": "H-loop knotless double-row repair (HLDR)",
+    "expected_comparator": "knotted suture bridge repair (KSBR)",
+    "expected_model": "rabbit acute rotator cuff tear model",
+    "expected_timepoints": [
+      "0 weeks",
+      "2 weeks",
+      "4 weeks",
+      "8 weeks"
+    ],
+    "expected_outcomes": [
+      "ultimate load to failure",
+      "stiffness",
+      "MRI SNQ",
+      "modified Watkins score",
+      "Safranin O fibrocartilage area",
+      "Masson staining",
+      "picrosirius red type I collagen",
+      "CD31 vascularity"
+    ],
+    "forbidden_terms": [
+      "rapamycin",
+      "pcl-peg",
+      "rapa",
+      "nanoparticle",
+      "nanoparticles",
+      "rat model",
+      "rats",
+      "fatty infiltration",
+      "adipogenesis",
+      "ppar",
+      "c/ebp"
+    ]
+  }
+}

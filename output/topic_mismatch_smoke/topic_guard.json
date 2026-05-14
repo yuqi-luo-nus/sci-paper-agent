@@ -1,0 +1,30 @@
+{
+  "expected_topic": "HLDR vs KSBR in rabbit acute rotator cuff tear model",
+  "input_ok": false,
+  "manuscript_ok": true,
+  "passed": false,
+  "topic_hits": {
+    "HLDR": false,
+    "KSBR": false,
+    "rabbit": false,
+    "rotator cuff": true
+  },
+  "expected_entities_ok": false,
+  "forbidden_in_source": [
+    "adipogenesis",
+    "c/ebp",
+    "fatty infiltration",
+    "nanoparticle",
+    "nanoparticles",
+    "pcl-peg",
+    "ppar",
+    "rapa",
+    "rapamycin"
+  ],
+  "forbidden_in_manuscript": [],
+  "issues": [
+    "Input corpus does not contain the required HLDR/KSBR rabbit rotator cuff topic markers.",
+    "Extracted intervention/comparator/model do not match the locked project topic.",
+    "Input corpus contains off-topic terms for this locked project: adipogenesis, c/ebp, fatty infiltration, nanoparticle, nanoparticles, pcl-peg, ppar, rapa, rapamycin"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "figure_count": 4,
+  "quantitative_sentence_count": 4,
+  "metadata_path": "outputs\\run_corpus2_80plus_v2\\figures\\figure_metadata.json",
+  "interpretation_path": "outputs\\run_corpus2_80plus_v2\\figures\\figure_interpretation.md",
+  "legends_path": "outputs\\run_corpus2_80plus_v2\\figures\\figure_legends.md",
+  "consistency_report_path": "outputs\\run_corpus2_80plus_v2\\figures\\figure_consistency_report.md"
+}

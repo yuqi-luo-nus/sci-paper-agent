@@ -1,0 +1,350 @@
+{
+  "pubmed_query": "((\"rotator cuff\"[Title/Abstract]) AND (\"fatty infiltration\"[Title/Abstract]) AND (rapamycin[Title/Abstract] OR mTOR[Title/Abstract])) OR ((rapamycin[Title/Abstract]) AND (nanoparticle[Title/Abstract] OR nanoparticles[Title/Abstract] OR delivery[Title/Abstract]) AND tendon[Title/Abstract]) OR ((\"rotator cuff tear\"[Title/Abstract]) AND (\"fatty infiltration\"[Title/Abstract] OR \"muscle atrophy\"[Title/Abstract])) OR ((\"rotator cuff\"[Title/Abstract]) AND (PCL[Title/Abstract] OR PEG[Title/Abstract] OR polycaprolactone[Title/Abstract])) OR ((\"tendon-to-bone\"[Title/Abstract] OR \"tendon to bone\"[Title/Abstract]) AND (rapamycin[Title/Abstract] OR nanoparticle[Title/Abstract])) OR ((\"rotator cuff\"[Title/Abstract]) AND (MRI[Title/Abstract] OR \"signal-to-noise quotient\"[Title/Abstract] OR SNQ[Title/Abstract])) OR ((\"rotator cuff\"[Title/Abstract]) AND (biomechanical[Title/Abstract] OR stiffness[Title/Abstract] OR \"maximum load\"[Title/Abstract])) OR ((adipogenesis[Title/Abstract] OR PPAR[Title/Abstract] OR \"C/EBP\"[Title/Abstract]) AND (rapamycin[Title/Abstract] OR mTOR[Title/Abstract])) OR ((supraspinatus[Title/Abstract]) AND (\"fatty infiltration\"[Title/Abstract] OR atrophy[Title/Abstract])) OR ((rapamycin[Title/Abstract]) AND (\"controlled release\"[Title/Abstract] OR sustained-release[Title/Abstract]) AND nanoparticle[Title/Abstract])",
+  "queries": [
+    {
+      "query": "(\"rotator cuff\"[Title/Abstract]) AND (\"fatty infiltration\"[Title/Abstract]) AND (rapamycin[Title/Abstract] OR mTOR[Title/Abstract])",
+      "retrieved_count": 8
+    },
+    {
+      "query": "(rapamycin[Title/Abstract]) AND (nanoparticle[Title/Abstract] OR nanoparticles[Title/Abstract] OR delivery[Title/Abstract]) AND tendon[Title/Abstract]",
+      "retrieved_count": 4
+    },
+    {
+      "query": "(\"rotator cuff tear\"[Title/Abstract]) AND (\"fatty infiltration\"[Title/Abstract] OR \"muscle atrophy\"[Title/Abstract])",
+      "retrieved_count": 25
+    },
+    {
+      "query": "(\"rotator cuff\"[Title/Abstract]) AND (PCL[Title/Abstract] OR PEG[Title/Abstract] OR polycaprolactone[Title/Abstract])",
+      "retrieved_count": 25
+    },
+    {
+      "query": "(\"tendon-to-bone\"[Title/Abstract] OR \"tendon to bone\"[Title/Abstract]) AND (rapamycin[Title/Abstract] OR nanoparticle[Title/Abstract])",
+      "retrieved_count": 6
+    },
+    {
+      "query": "(\"rotator cuff\"[Title/Abstract]) AND (MRI[Title/Abstract] OR \"signal-to-noise quotient\"[Title/Abstract] OR SNQ[Title/Abstract])",
+      "retrieved_count": 25
+    },
+    {
+      "query": "(\"rotator cuff\"[Title/Abstract]) AND (biomechanical[Title/Abstract] OR stiffness[Title/Abstract] OR \"maximum load\"[Title/Abstract])",
+      "retrieved_count": 25
+    },
+    {
+      "query": "(adipogenesis[Title/Abstract] OR PPAR[Title/Abstract] OR \"C/EBP\"[Title/Abstract]) AND (rapamycin[Title/Abstract] OR mTOR[Title/Abstract])",
+      "retrieved_count": 25
+    },
+    {
+      "query": "(supraspinatus[Title/Abstract]) AND (\"fatty infiltration\"[Title/Abstract] OR atrophy[Title/Abstract])",
+      "retrieved_count": 25
+    },
+    {
+      "query": "(rapamycin[Title/Abstract]) AND (\"controlled release\"[Title/Abstract] OR sustained-release[Title/Abstract]) AND nanoparticle[Title/Abstract]",
+      "retrieved_count": 16
+    }
+  ],
+  "retrieved_count": 175,
+  "accepted_references": [
+    {
+      "authors": "Yoon JP, Park SJ, Kim DH, Choi YS, Lee HJ, Chung SW",
+      "title": "Metformin inhibits muscle atrophy through the PI3K/AKT/mTOR pathway in a rat model of acute rotator cuff tears",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2025",
+      "pmid": "39732387",
+      "relevance_score": 61
+    },
+    {
+      "authors": "Joshi SK, Liu X, Samagh SP, Lovett DH, Bodine SC, Kim HT, et al",
+      "title": "mTOR regulates fatty infiltration through SREBP-1 and PPARγ after a combined massive rotator cuff tear and suprascapular nerve injury in rats",
+      "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+      "year": "2013",
+      "pmid": "23239524",
+      "relevance_score": 53
+    },
+    {
+      "authors": "Davies MR, Ravishankar B, Laron D, Kim HT, Liu X, Feeley BT",
+      "title": "Rat rotator cuff muscle responds differently from hindlimb muscle to a combined tendon-nerve injury",
+      "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+      "year": "2015",
+      "pmid": "25974842",
+      "relevance_score": 51
+    },
+    {
+      "authors": "Li J, Peng Y, Zhen D, Guo C, Peng W",
+      "title": "NEDD4 enhances bone‑tendon healing in rotator cuff tears by reducing fatty infiltration",
+      "journal": "Molecular medicine reports",
+      "year": "2025",
+      "pmid": "39704218",
+      "relevance_score": 51
+    },
+    {
+      "authors": "Vasquez-Bolanos LS, Gibbons MC, Ruoss S, Wu IT, Vargas-Vila M, Hyman SA, et al",
+      "title": "Transcriptional Time Course After Rotator Cuff Tear",
+      "journal": "Frontiers in physiology",
+      "year": "2021",
+      "pmid": "34421646",
+      "relevance_score": 51
+    },
+    {
+      "authors": "Ye J, Wang Y, Zeng W, Li Y, Yao B, Wang S, et al",
+      "title": "Local Injection of Rapamycin-Loaded Pcl-Peg Nanoparticles for Enhanced Tendon Healing in Rotator Cuff Tears via Simultaneously Reducing Fatty Infiltration and Drug Toxicity",
+      "journal": "Advanced healthcare materials",
+      "year": "2024",
+      "pmid": "37931903",
+      "relevance_score": 46
+    },
+    {
+      "authors": "Shao H, Zhang S, Chen J, Wen A, Wu Z, Huang M, et al",
+      "title": "Radial extracorporeal shockwave therapy reduces pain and promotes proximal tendon healing after rotator cuff repair: Randomized clinical trial",
+      "journal": "Annals of physical and rehabilitation medicine",
+      "year": "2023",
+      "pmid": "37027927",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Wilson A, MacLean SB",
+      "title": "Fatty infiltration in the intact supraspinatus tendon; a normal physiological response with increasing age and female gender",
+      "journal": "Shoulder & elbow",
+      "year": "2022",
+      "pmid": "36199502",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Trasolini NA, Waterman BR",
+      "title": "Editorial Commentary: Rotator Cuff Repairs Fail at an Alarmingly High Rate During Long-Term Follow-Up: Graft Augmentation and Biologics May Improve Future Outcomes",
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "year": "2022",
+      "pmid": "35940739",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Liu X, Joshi SK, Ravishankar B, Laron D, Kim HT, Feeley BT",
+      "title": "Upregulation of transforming growth factor-β signaling in a rat model of rotator cuff tears",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2014",
+      "pmid": "24875732",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Matsumura N, Kiyota Y, Suzuki T, Iwamoto T, Nozaki T, Jinzaki M, et al",
+      "title": "Quantitative evaluation of natural progression of fatty infiltration and muscle atrophy in chronic rotator cuff tears without tear extension using magnetic resonance imaging",
+      "journal": "JSES international",
+      "year": "2024",
+      "pmid": "38707576",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Ki SY, Lee YS, Kim JY, Lho T, Chung SW",
+      "title": "Relationship between fatty infiltration and gene expression in patients with medium rotator cuff tear",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2021",
+      "pmid": "32603896",
+      "relevance_score": 41
+    }
+  ],
+  "accepted_count": 12,
+  "rejected_references": [
+    {
+      "pmid": "27160936",
+      "title": "Immunobiological factors aggravating the fatty infiltration on tendons and muscles in rotator cuff lesions",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "38586878",
+      "title": "Metformin mitigates adipogenesis of fibro-adipogenic progenitors after rotator cuff tears via activating mTOR/ULK1-mediated autophagy",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "30485753",
+      "title": "The Rotator Cuff Healing Index: A New Scoring System to Predict Rotator Cuff Healing After Surgical Repair",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "23040548",
+      "title": "Epidemiology, natural history, and indications for treatment of rotator cuff tears",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "32241656",
+      "title": "MR Imaging of the Rotator Cuff",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "24433628",
+      "title": "Relationship between massive chronic rotator cuff tear pattern and loss of active shoulder range of motion",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "37621014",
+      "title": "Parathyroid Hormone Inhibits Fatty Infiltration and Muscle Atrophy After Rotator Cuff Tear by Browning of Fibroadipogenic Progenitors in a Rodent Model",
+      "reason": "off-topic keyword: hormone, parathyroid"
+    },
+    {
+      "pmid": "32747057",
+      "title": "Editorial Commentary: Rotator Cuff Tear: Know When Not to Operate So You Don't Make It Worse",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "27916191",
+      "title": "The Rotator Cuff and the Superior Capsule: Why We Need Both",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "20926731",
+      "title": "Suprascapular neuropathy",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "35638644",
+      "title": "Tendon transfers for massive rotator cuff tears",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "32681307",
+      "title": "Factors Influencing the Reparability and Healing Rates of Rotator Cuff Tears",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "28461921",
+      "title": "Classification of full-thickness rotator cuff lesions: a review",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "33428447",
+      "title": "Retinoic Acid Receptor Agonists Suppress Muscle Fatty Infiltration in Mice",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "38219093",
+      "title": "Editorial Commentary: Biocomposite Implant Combined With Local Human Recombinant Parathyroid Hormone Enhances the Histological Quality and Biomechanical Strength of Rotator Cuff Repairs",
+      "reason": "off-topic keyword: hormone, parathyroid"
+    },
+    {
+      "pmid": "31441908",
+      "title": "Bioactive LbL-assembled multilayer nanofilms upregulate tenogenesis and angiogenesis enabling robust healing of degenerative rotator cuff tendons in vivo",
+      "reason": "off-topic keyword: film, films"
+    },
+    {
+      "pmid": "40809349",
+      "title": "SHED-derived exosome-mimetics promotes rotator cuff tendon-bone healing via macrophage immunomodulation through NF-κB suppression and autophagy activation",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "36645050",
+      "title": "Evaluation of the Potential of Umbilical Cord Mesenchymal Stromal Cell-Derived Small Extracellular Vesicles to Improve Rotator Cuff Healing: A Pilot Ovine Study",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "38529236",
+      "title": "Partial rotator cuff tears: algorithmic approach to treatment",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "36874651",
+      "title": "Re-Tear Rates Following Rotator Cuff Repair Surgery",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "32296030",
+      "title": "Targeting cancer stem cell pathways for cancer therapy",
+      "reason": "off-topic keyword: exosome, hedgehog"
+    },
+    {
+      "pmid": "35903083",
+      "title": "Pathobiology of the Klotho Antiaging Protein and Therapeutic Considerations",
+      "reason": "off-topic keyword: hormone"
+    },
+    {
+      "pmid": "30420624",
+      "title": "Metabolic reprogramming of natural killer cells in obesity limits antitumor responses",
+      "reason": "off-topic keyword: hormone"
+    },
+    {
+      "pmid": "38091839",
+      "title": "The current and emerging Klotho-enhancement strategies",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "28585197",
+      "title": "Human Protein Kinases and Obesity",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "41462496",
+      "title": "The downregulation of RIZ1 activates the AKT/mTOR in pregnant women with obesity",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "27974395",
+      "title": "Lamins and metabolism",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "26700098",
+      "title": "Recent Advances in Adipose mTOR Signaling and Function: Therapeutic Prospects",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "26241026",
+      "title": "The role of mTOR in lipid homeostasis and diabetes progression",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "26185979",
+      "title": "The Roles of mTOR Complexes in Lipid Metabolism",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "39287853",
+      "title": "Protein Kinases in Obesity, and the Kinase-Targeted Therapy",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "25109278",
+      "title": "Influence of mTOR in energy and metabolic homeostasis",
+      "reason": "off-topic keyword: hormone"
+    },
+    {
+      "pmid": "37793000",
+      "title": "Senescence-associated inflammation and inhibition of adipogenesis in subcutaneous fat in Werner syndrome",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "37438882",
+      "title": "AMPK/mTOR pathway significance in healthy liver and non-alcoholic fatty liver disease and its progression",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "39189009",
+      "title": "Exosomes derived from bone marrow mesenchymal stem cell preconditioned by low-intensity pulsed ultrasound stimulation promote bone-tendon interface fibrocartilage regeneration and ameliorate rotator cuff fatty infiltration",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "39697518",
+      "title": "Supraspinous Fossa: Anatomy and Pathology",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "18451386",
+      "title": "Humeral insertion of the supraspinatus and infraspinatus. New anatomical findings regarding the footprint of the rotator cuff",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "41243437",
+      "title": "The Independent Effect of Nerve Injury and Tendon Injury on Rotator Cuff Fatty Infiltration",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "39711606",
+      "title": "Factors Associated With Supraspinatus Atrophy in Patients 50 Years and Older With Atraumatic Shoulder Pain",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    },
+    {
+      "pmid": "8677829",
+      "title": "Rotator cuff disorders",
+      "reason": "insufficient rapamycin/nanoparticle rotator cuff relevance"
+    }
+  ],
+  "rejected_count": 40,
+  "minimum_required": 10,
+  "passed": true
+}

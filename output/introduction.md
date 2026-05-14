@@ -1,0 +1,11 @@
+## Introduction
+
+Rotator cuff tears (RCTs) represent one of the most common musculoskeletal injuries, affecting millions of individuals worldwide with significant morbidity and functional disability. Despite advances in surgical repair techniques, the high re-tear rate (10-40%) remains a substantial clinical challenge, particularly in massive tears. Fatty infiltration of the rotator cuff muscles is a critical predictor of poor surgical outcomes, correlating with inferior repair strength, persistent weakness, and accelerated osteoarthritic changes.
+
+The pathophysiology of fatty infiltration following RCT involves complex molecular and cellular mechanisms. Following muscle denervation and disuse, satellite cells preferentially differentiate along the adipogenic rather than myogenic pathway, leading to ectopic lipid accumulation and irreversible muscle degeneration. Peroxisome proliferator-activated receptor-gamma (PPARγ) and CCAAT/enhancer-binding protein alpha (C/EBPα) are key transcription factors driving this process. Several studies have demonstrated that rapamycin, an mTOR inhibitor, effectively suppresses adipogenesis through PPARγ pathway inhibition and promotes myogenic differentiation.
+
+However, systemic rapamycin administration causes significant adverse effects including immunosuppression, altered lipid metabolism, and increased infection risk—unacceptable consequences for surgical patients. Conversely, direct intra-articular injection of free rapamycin achieves higher local concentrations but exhibits substantial cytotoxicity to tenocytes and surrounding tissues, limiting clinical applicability.
+
+To overcome these limitations, we hypothesized that encapsulation of rapamycin in biocompatible polycaprolactone-polyethylene glycol (PCL-PEG) nanoparticles would provide sustained local drug delivery, reduce cytotoxicity, and enhance therapeutic efficacy in suppressing fatty infiltration while promoting tendon healing.
+
+The aim of this study was to characterize RAPA/PCL-PEG nanoparticles and evaluate their efficacy in reducing fatty infiltration, promoting myogenic differentiation, and improving functional outcomes in a rat rotator cuff repair model.

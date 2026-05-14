@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "Topic Consistency": 100,
+    "Narrative Review Structure": 100,
+    "Concept-Centered Synthesis": 100,
+    "Cross-Figure Mechanism Chain": 100,
+    "Original Article Module Exclusion": 100,
+    "Human Writing Score": 100,
+    "Figure Completeness Score": 100,
+    "DOCX Figure Extraction Score": 100,
+    "Figure Mapping Validation": 100,
+    "Markdown Image Integrity Check": 100,
+    "Figure Rendering Score": 100,
+    "Renderer Validation": 100,
+    "Prompt Leakage Detection": 100,
+    "References completeness": 80,
+    "Reference Completeness Check": 80,
+    "Reference Candidate Count": 0,
+    "Reference Relevance Check": 0,
+    "Fake Citation Detection": 100,
+    "Forbidden Keyword Check": 100
+  },
+  "overall": 87,
+  "passed": false,
+  "issues": [
+    "Reference PubMed Count is below 10 (0 detected).",
+    "Structured Abstract failed evidence guard; no input-derived evidence anchor found",
+    "Materials and Methods failed evidence guard; no input-derived evidence anchor found",
+    "Results failed evidence guard; no input-derived evidence anchor found",
+    "Reference Candidate Count is below 10 (0/100); final_paper generation is blocked.",
+    "Reference Relevance Check, Fake Citation Detection, or Forbidden Keyword Check failed; final_paper generation is blocked."
+  ],
+  "suggestions": [
+    "Retrieve at least 10 topic-matched real PubMed references before marking the manuscript final-ready.",
+    "Revise title, abstract, Methods, Results, and Figure Legends so every claim is grounded in the source corpus or evidence_map.",
+    "Regenerate after supplying complete review figures and verified tendon biomaterials references.",
+    "References require manual verification or PubMed integration."
+  ],
+  "ai_style_detector": {
+    "AI Style Score": 0,
+    "Human Writing Score": 100,
+    "repetitive_openings": {},
+    "figure_restatement_count": 0,
+    "figure_mention_count": 0,
+    "generic_phrase_hits": [],
+    "template_transition_count": 0
+  },
+  "figure_completeness": {
+    "score": 100,
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "with_images": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing": [],
+    "caption_without_figure": [],
+    "mapping_validation": 100,
+    "docx_extraction_score": 100
+  },
+  "markdown_image_integrity": {
+    "score": 100,
+    "markdown_image_count": 5,
+    "expected_present": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "tag_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing_markdown": [],
+    "path_mismatches": [],
+    "passed": true
+  },
+  "prompt_leakage": {
+    "score": 100,
+    "hits": [],
+    "passed": true
+  },
+  "reference_completeness": {
+    "score": 80,
+    "empty": false,
+    "pending": true,
+    "verified": false,
+    "candidate_count": 10,
+    "real_pubmed_count": 0,
+    "unverified_identifier_count": 0,
+    "fake_citation_hits": [],
+    "forbidden_keywords": [],
+    "message": "References contain at least 10 unverified candidates; PubMed/manual verification remains required."
+  }
+}

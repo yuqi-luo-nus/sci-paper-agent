@@ -1,0 +1,83 @@
+[
+  {
+    "step": "title",
+    "skill_used": "title_skill",
+    "status": "local_section_skill",
+    "output_file": "02_title.md",
+    "notes": [
+      "Generated with explicit local section skill; no API call was used."
+    ]
+  },
+  {
+    "step": "abstract",
+    "skill_used": "abstract_skill",
+    "status": "local_section_skill",
+    "output_file": "03_abstract.md",
+    "notes": [
+      "Generated with explicit local section skill; no API call was used."
+    ]
+  },
+  {
+    "step": "introduction",
+    "skill_used": "introduction_skill",
+    "status": "local_section_skill",
+    "output_file": "04_introduction.md",
+    "notes": [
+      "Generated with explicit local section skill; no API call was used."
+    ]
+  },
+  {
+    "step": "methods",
+    "skill_used": "methods_skill",
+    "status": "local_section_skill",
+    "output_file": "05_methods.md",
+    "notes": [
+      "Generated with explicit local section skill; no API call was used."
+    ]
+  },
+  {
+    "step": "results",
+    "skill_used": "results_skill",
+    "status": "local_section_skill",
+    "output_file": "06_results.md",
+    "notes": [
+      "Generated with explicit local section skill; no API call was used."
+    ]
+  },
+  {
+    "step": "discussion",
+    "skill_used": "discussion_skill",
+    "status": "local_section_skill",
+    "output_file": "07_discussion.md",
+    "notes": [
+      "Generated with explicit local section skill; no API call was used."
+    ]
+  },
+  {
+    "step": "conclusion",
+    "skill_used": "conclusion_skill",
+    "status": "local_section_skill",
+    "output_file": "08_conclusion.md",
+    "notes": [
+      "Generated with explicit local section skill; no API call was used."
+    ]
+  },
+  {
+    "step": "figure_legends",
+    "skill_used": "figure_legends_skill",
+    "status": "local_section_skill",
+    "output_file": "09_figure_legends.md",
+    "notes": [
+      "Generated with explicit local section skill; no API call was used."
+    ]
+  },
+  {
+    "step": "references",
+    "skill_used": "references_skill",
+    "status": "local_section_skill",
+    "output_file": "10_references.md",
+    "notes": [
+      "Generated with explicit local section skill; no API call was used."
+    ]
+  }
+]

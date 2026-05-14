@@ -1,0 +1,1 @@
+Literature review regenerated with scripts/literature_synthesis.py SCI-style PubMed evidence synthesis and injected after full pipeline run.

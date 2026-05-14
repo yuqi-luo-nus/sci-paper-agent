@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "IMRaD completeness": 100,
+    "AJSM style": 100,
+    "AI repetition risk": 40,
+    "Methods completeness": 100,
+    "Results data support": 0,
+    "Discussion depth": 100,
+    "References completeness": 20
+  },
+  "overall": 66,
+  "passed": false,
+  "issues": [
+    "Results contain limited table/figure/statistical anchors.",
+    "References are missing or not fully verified."
+  ],
+  "suggestions": [
+    "Add continuous Results narrative grounded in raw tables, figure panels, exact metrics, variance, and P values.",
+    "Provide selected, verified references; keep DOI/PMID/citation details out of the final manuscript unless verified.",
+    "Resolve each [TO VERIFY] marker before journal submission; do not replace markers with guessed details."
+  ]
+}

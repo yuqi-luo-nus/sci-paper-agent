@@ -1,0 +1,32 @@
+{
+  "figure_index": [
+    {
+      "figure_number": "Figure 1",
+      "number": 1,
+      "filename": "figure1.png",
+      "markdown_path": "figures/figure1.png",
+      "caption": "Surgical repair photographs. Surgical repair overview for HLDR and KSBR",
+      "source_path": "outputs\\run_20260508_151353\\figures\\publication_ready_figures\\source_figure_01.png",
+      "status": "present"
+    },
+    {
+      "figure_number": "Figure 2",
+      "number": 2,
+      "filename": "",
+      "markdown_path": "",
+      "caption": "",
+      "source_path": "",
+      "status": "missing"
+    }
+  ],
+  "figure_filename_mapping": {
+    "Figure 1": "figure1.png"
+  },
+  "caption_mapping": {
+    "Figure 1": "Surgical repair photographs. Surgical repair overview for HLDR and KSBR"
+  },
+  "missing_figures": [
+    "Figure 2"
+  ],
+  "figures_dir": "D:\\AI_engineer\\ai_prompt\\sci5 (4)\\sci5\\outputs\\run_20260510_134537_393463\\figures"
+}

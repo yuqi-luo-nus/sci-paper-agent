@@ -1,0 +1,15 @@
+{
+  "scores": {
+    "Topic Consistency": 0
+  },
+  "overall": 0,
+  "passed": false,
+  "issues": [
+    "Input corpus does not contain the required HLDR/KSBR rabbit rotator cuff topic markers.",
+    "Extracted intervention/comparator/model do not match the locked project topic.",
+    "Input corpus contains off-topic terms for this locked project: adipogenesis, c/ebp, fatty infiltration, nanoparticles, pcl-peg, ppar, rapa"
+  ],
+  "suggestions": [
+    "Use the HLDR/KSBR rabbit acute rotator cuff tear corpus for this locked project."
+  ]
+}

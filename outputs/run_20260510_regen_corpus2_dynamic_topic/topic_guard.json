@@ -1,0 +1,57 @@
+{
+  "expected_topic": "Tendon repair biomaterials and immunomodulation review",
+  "topic_profile": {
+    "name": "Tendon repair biomaterials and immunomodulation review",
+    "anchors": [
+      "biomaterial",
+      "collagen",
+      "growth factor",
+      "immunomodulation",
+      "macrophage",
+      "model",
+      "nanoparticle",
+      "preclinical",
+      "rat",
+      "scaffold",
+      "stiffness",
+      "tendon",
+      "tendon repair",
+      "tenogenesis",
+      "待医生补充"
+    ],
+    "key": "tendon_biomaterial_review"
+  },
+  "input_ok": true,
+  "manuscript_ok": false,
+  "passed": false,
+  "topic_hits": {
+    "biomaterial": true,
+    "collagen": true,
+    "growth factor": true,
+    "immunomodulation": true,
+    "macrophage": true,
+    "model": false,
+    "nanoparticle": false,
+    "preclinical": false,
+    "rat": false,
+    "scaffold": false,
+    "stiffness": true,
+    "tendon": true,
+    "tendon repair": true,
+    "tenogenesis": true,
+    "待医生补充": false
+  },
+  "source_anchor_count": 9,
+  "manuscript_anchor_count": 12,
+  "expected_entities_ok": true,
+  "forbidden_in_source": [],
+  "forbidden_in_manuscript": [
+    "h-loop",
+    "hldr",
+    "ksbr",
+    "scaffold"
+  ],
+  "issues": [
+    "Manuscript contains high-risk topic terms not supported by the input corpus: h-loop, hldr, ksbr, scaffold"
+  ]
+}

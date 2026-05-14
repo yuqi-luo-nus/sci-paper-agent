@@ -1,0 +1,93 @@
+[
+  {
+    "source": "PubMed",
+    "uid": "25475598",
+    "title": "Rotator cuff biology and biomechanics: a review of normal and pathological conditions.",
+    "authors": "Julianne Huegel, Alexis A Williams, Louis J Soslowsky",
+    "journal": "Current rheumatology reports",
+    "year": "2015",
+    "abstract": "The glenohumeral joint is a complex anatomic structure commonly affected by injury such as tendinopathy and rotator cuff tears. This review presents an up-to-date overview of research on tendon biology and structure, shoulder joint motion and stability, tendon healing, and current and potential future repair strategies. Recent studies have provided information demonstrating the serious impact on uninjured tissues after a rotator cuff tear or other cause of altered shoulder joint mechanics. Another major focus of recent research is biological augmentation of rotator cuff repair with the goal of successfully reinstating normal tendon-to-bone structure. To effectively treat shoulder pathologies, clinicians need to understand normal tendon biology, the healing process and environment, and whole shoulder stability and function.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25475598/",
+    "journal_abbrev": "Curr Rheumatol Rep",
+    "doi": "10.1007/s11926-014-0476-x",
+    "selected": false
+  },
+  {
+    "source": "PubMed",
+    "uid": "40081255",
+    "title": "Evaluation of the management of rotator cuff injuries utilising superparamagnetic iron oxide tracking stem cells.",
+    "authors": "Ziang Cheng, Dianwei Liu, Jin-Young Park, Xiangji Meng, Yuxia Yang, Mengbo Dang, et al.",
+    "journal": "Tissue & cell",
+    "year": "2025",
+    "abstract": "BACKGROUND: The ultrastructure of the tendon-bone interface (TBI) is inherently complex. After arthroscopic reconstruction, it is often replaced by disorganized scar tissue, which increases the risk of re-tearing.Stem cell therapies offer a promising approach to regenerate the original tissue structure and enhance the healing environment. The effectiveness of these therapies depends on understanding the localization, proliferation, and overall behavior of the implanted stem cells. This study aimed to track the distribution of stem cells in a rat model of rotator cuff injury using Magnetic Resonance Imaging (MRI) and superparamagnetic iron oxide nanoparticles (SPIO) and to evaluate the mechanisms and therapeutic effects of stem cell therapy. METHODS: Adipose-derived mesenchymal stem cells (ADSCs) were isolated and expanded, then labeled with SPIO at an optimized concentration. The visibility of these labeled cells was assessed via MRI, along with evaluations of their viability, potential toxicity, and migration capacity in vitro.For the in vivo study, rats with rotator cuff tears were divided into two groups: a control group that received a PBS injection, and a treatment group that received SPIO-labeled ADSCs (designated as S-A). MRI scans were conducted at 1, 2, and 4 weeks post-surgery, followed by histological analysis after the rats were euthanized. At 8 weeks post-surgery, rats were sacrificed, and their shoulder joints were analyzed biomechanically and histologically to assess the overall treatment efficacy. RESULTS: SPIO nanoparticles were successfully incorporated into ADSCs, and MRI imaging demonstrated that these SPIO-labeled cells significantly enhanced MRI contrast without affecting cell viability, proliferation, or migration ability. Both MRI and histological analyses confirmed that the implanted stem cells survived and remained localized for at least two weeks. Further histological and biomechanical evaluations indicated that the stem cells facilitated the repair of the TBI. This repair process appeared to be mediated by an increase in M2 macrophage activity within the injured tissue, promoting improved local healing conditions. CONCLUSION: This study confirms that labeling ADSCs with SPIO nanoparticles is an effective method for tracking these cells in vivo using MRI, providing a non-invasive approach to monitor the repair of injured TBI. Moreover, the localized survival of transplanted stem cells supports their role in enhancing TBI repair by modulating the local inflammatory response.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40081255/",
+    "journal_abbrev": "Tissue Cell",
+    "doi": "10.1016/j.tice.2025.102836",
+    "selected": false
+  },
+  {
+    "source": "PubMed",
+    "uid": "37984013",
+    "title": "Platelet-rich plasma-derived exosomes promote rotator cuff tendon-bone healing.",
+    "authors": "Lei Han, Ningrui Hu, Canfeng Wang, Zhengcong Ye, Tuo Wang, Fang Lan",
+    "journal": "Injury",
+    "year": "2024",
+    "abstract": "BACKGROUND: Rotator cuff tear (RCT) is the most common type of shoulder joint injury, platelet-rich plasma-derived exosomes (PRP-exos) are highly promising in tissue repair and regeneration. The purpose of this study was to determine the function of PRP-exos in rotator cuff tendon-bone healing. METHODS: PRP-exos were isolated from the rabbit whole blood by differential ultracentrifugation and characterized through transmission electron microscopy assay, nanoparticle tracking analysis, and western blotting. Alkaline phosphatase and Von Kossa staining were used to show tendon-derived stem cell (TDSC) differentiation. RT-qPCR and western blotting were performed to detect COL II, SOX-9, and TIMP-1. To determine the therapeutic effects of PRP-exos in vivo. Thirty New Zealand white rabbits were divided into control, model, and PRP-exos groups. The RCT animal model was constructed. The changes in tendon-bone tissue were determined by HE staining. Contents of COL-II, SOX-9, and TIMP-1 were determined by immunohistochemistry staining. RESULTS: PRP-exos were successfully isolated from rabbit blood. PRP-exos promoted TDSC proliferation and differentiation and also induced tendon-specific markers COL II, SOX-9, and TIMP-1 production. In vivo study revealed that PRP-exos promoted early healing of injured tendons. Rabbits treated with PRP-exos had better tissue arrangement in the tear site. Additionally, the contents of COL II, SOX-9, and TIMP-1 were also increased in the RCT rabbit model after PRP-exos treatment. CONCLUSIONS: PRP-exos enhanced tendon-bone healing by promoting TDSC proliferation and differentiation. This finding indicates that PRP-exos can serve as a promising strategy to treat rotator cuff tendon-bone healing.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37984013/",
+    "journal_abbrev": "Injury",
+    "doi": "10.1016/j.injury.2023.111212",
+    "selected": false
+  },
+  {
+    "source": "PubMed",
+    "uid": "39574962",
+    "title": "Rotator Cuff Injury: Pathogenesis, Biomechanics, and Repair.",
+    "authors": "Pallavi Sripathi, Devendra K Agrawal",
+    "journal": "Journal of orthopaedics and sports medicine",
+    "year": "2024",
+    "abstract": "Anterior Rotator cuff tears are one of the most common surgically addressed disorders, as the tears in the tendon can affect anyone regardless of risk factors or activity level. The rotator cuff is responsible for most of the shoulder motion, hence the tendon-bone interface experiences immense stress making it incredibly prone to failure. Rotator cuff tendon tears can either occur due to trauma or natural degeneration of the rotator cuff. To help mitigate effects of high stress on the rotator cuff tendon-bone interface, the rotator cuff is intrinsically designed to redistribute stress through protective mechanisms, such as the rotator crescent or coronal-transverse force. But when the tear goes through the intrinsic protective mechanisms, the glenohumeral joint is left unstable and thus is no longer capable of its normal range of motion. Location, size, and type of rotator cuff tendon tears are the strongest indicators for interventional therapy. Surgical therapies demonstrate low success rates, as seen by the significantly high recurrence rate of rotator cuff reinjury following initial repair. This is due to extrinsically healing of rotator cuff tendons, instead of the more intrinsic healing, which causes rotator cuff tendons to not undergo the necessary biomechanical remodeling to prevent reinjury leading to a mechanically and functionally inferior healed tendon. In this article, we thoroughly discussed the underlying pathophysiology of rotator cuff tears from onset to repair to healing, demonstrating that rotator cuff tendon healing is an intrinsically flawed process, irrespective of the risk factors, occurrence of rotator cuff tears, or surgical treatment. Rotator cuff healing can only be successful if rotator cuff tendon repair surgery is augmented with biologics to promote a successful intrinsic healing environment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39574962/",
+    "journal_abbrev": "J Orthop Sports Med",
+    "doi": "10.26502/josm.511500167",
+    "selected": false
+  },
+  {
+    "source": "PubMed",
+    "uid": "27916191",
+    "title": "The Rotator Cuff and the Superior Capsule: Why We Need Both.",
+    "authors": "Christopher R Adams, Angelica M DeMartino, George Rego, Patrick J Denard, Stephen S Burkhart",
+    "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+    "year": "2016",
+    "abstract": "Tears of the rotator cuff are frequent. An estimated 250,000 to 500,000 repairs are performed annually in the United States. Rotator cuff repairs have been successful despite fatty infiltration and atrophy of the rotator cuff muscles. Although the emphasis in rotator cuff repair has historically focused on re-establishing the tendon attachment, there is growing interest in and understanding of the role of the superior capsule. The superior capsule is attached to the undersurface of the supraspinatus and infraspinatus muscle-tendon units, and it resists superior translation of the humeral head. Herein, we propose that it is the defect in the superior capsule that is the \"essential lesion\" in a superior rotator cuff tear, as opposed to the defect in the rotator cuff itself. We propose that rotator cuff repair must restore the normal capsular anatomy to provide normal biomechanics of the joint and thus a positive clinical outcome.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27916191/",
+    "journal_abbrev": "Arthroscopy",
+    "doi": "10.1016/j.arthro.2016.08.011",
+    "selected": false
+  },
+  {
+    "source": "PubMed",
+    "uid": "37017497",
+    "title": "M2 Macrophage Membrane-Mediated Biomimetic-Nanoparticle Carrying COX-siRNA Targeted Delivery for Prevention of Tendon Adhesions by Inhibiting Inflammation.",
+    "authors": "Jie Sun, Fei Ju, Jing Jin, Hao Liang Wang, Zhi Jie Li, Yu Cheng Sun, et al.",
+    "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+    "year": "2023",
+    "abstract": "Tendon adhesion is the most common outcome of tendon or tendon-to-bone healing after injury. Our group developed a hydrogel-nanoparticle sustained-release system previously to inhibit cyclooxygenases (COXs) expression and consequently prevent tendon adhesion and achieved satisfactory results. However, effective treatment of multiple tendon adhesions is always a challenge in research on the prevention of tendon adhesion. In the present study, an M2M@PLGA/COX-siRNA delivery system is successfully constructed using the cell membranes of M2 macrophages and poly (lactic-co-glycolic acid) (PLGA) nanoparticles. Targeting properties and therapeutic effects are observed in mice or rat models of flexor digitorum longus (FDL) tendon injury combined with rotator cuff injury. The results showed that the M2M@PLGA/COX-siRNA delivery system has low toxicity and remarkable targeting properties to the injured areas. Treatment with the M2M@PLGA/COX-siRNA delivery system reduced the inflammatory reaction and significantly improved tendon adhesion in both the FDL tendon and rotator cuff tissues. These findings indicate that the M2M@PLGA delivery system can provide an effective biological strategy for preventing multiple tendon adhesions.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37017497/",
+    "journal_abbrev": "Small",
+    "doi": "10.1002/smll.202300326",
+    "selected": false
+  },
+  {
+    "source": "PubMed",
+    "uid": "40845626",
+    "title": "Scapular kinematics variability in individuals with and without rotator cuff-related shoulder pain: A systematic review with multilevel meta-regression.",
+    "authors": "Rubén Fernández-Matías, Jorge Ballesteros-Frutos, Pablo Gallardo-Zamora, Néstor Requejo-Salinas, Iván Caballero-Pozo, Paula Ludewig, et al.",
+    "journal": "Brazilian journal of physical therapy",
+    "year": "2025",
+    "abstract": "BACKGROUND: Traditionally, great importance has been placed on abnormal scapula kinematics in the approach to treatment of patients with rotator cuff related shoulder pain (RCRSP). OBJECTIVE: To review the literature regarding the variability of scapular position and movement in individuals with and without RCRSP. METHODS: A systematic search was performed on 18th April 2024 on nine databases. Studies evaluating scapular kinematics during arm elevation in healthy individuals and those with RCRSP were included, with a focus on 3D non-surface tracking systems. RESULTS: Twenty studies were included. In asymptomatic individuals, the estimated scapular position at rest was 1.00° to 11.58° of upward rotation (UR), 4.82° to 11.24° of anterior tilt, and 26.84° to 39.05° of internal rotation. During arm elevation, the scapula moves from the very beginning (no setting phase) towards UR (final position, 47.88° to 61.00° at 150° of elevation) and posterior tilt (final position, 10.78° to 11.96° at 150° of elevation), and there is a trend towards external rotation. The estimated scapulohumeral rhythm for humerothoracic elevation and scapular UR ranged from 2.86:1 to 3.13:1. There was very low certainty of evidence for differences in individuals with RCRSP in scapula resting position for UR (mean difference, -6.11°; 95 % CI: -7.36°, -4.86°), and internal rotation (mean difference, 4.21°; 95 % CI: 0.68°, 7.74°), that were below the width of the 95 % prediction intervals. CONCLUSION: This meta-analysis has debunked the myth of the setting phase and the constant 3:1 scapulohumeral rhythm. There is great variability in scapular kinematics, making it difficult to detect abnormal patterns. PROSPERO REGISTRATION NUMBER: CRD42021259479.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40845626/",
+    "journal_abbrev": "Braz J Phys Ther",
+    "doi": "10.1016/j.bjpt.2025.101261",
+    "selected": false
+  }
+]

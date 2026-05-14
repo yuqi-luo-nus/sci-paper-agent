@@ -1,0 +1,29 @@
+{
+  "figure_index": [
+    {
+      "figure_number": "Figure 1",
+      "number": 1,
+      "filename": "figure1.png",
+      "markdown_path": "figures/figure1.png",
+      "caption": "",
+      "source_path": "outputs\\figure_embed_smoke\\figures\\figure1.png",
+      "status": "present"
+    },
+    {
+      "figure_number": "Figure 2",
+      "number": 2,
+      "filename": "figure2.png",
+      "markdown_path": "figures/figure2.png",
+      "caption": "",
+      "source_path": "output\\docx_media\\image2.png",
+      "status": "present"
+    }
+  ],
+  "figure_filename_mapping": {
+    "Figure 1": "figure1.png",
+    "Figure 2": "figure2.png"
+  },
+  "caption_mapping": {},
+  "missing_figures": [],
+  "figures_dir": "D:\\AI_engineer\\ai_prompt\\sci5 (4)\\sci5\\outputs\\run_20260510_173006_609022\\figures"
+}

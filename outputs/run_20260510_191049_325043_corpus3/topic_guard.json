@@ -1,0 +1,13 @@
+{
+  "expected_topic": "unlocked user-requested corpus rerun",
+  "input_ok": true,
+  "manuscript_ok": true,
+  "passed": true,
+  "topic_hits": {},
+  "expected_entities_ok": true,
+  "forbidden_in_source": [],
+  "forbidden_in_manuscript": [],
+  "issues": [
+    "Topic guard bypassed only for user-requested corpus 1/2/3 full-folder rerun."
+  ]
+}

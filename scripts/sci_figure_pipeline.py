@@ -1,0 +1,391 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""End-to-end SCI Figure Pipeline."""
+
+from __future__ import annotations
+
+import json
+import re
+import shutil
+from pathlib import Path
+from typing import Any, Dict, Iterable, List, Optional
+
+from figure_consistency_checker import generate_consistency_report, write_consistency_report
+from figure_extractor import extract_figure_metadata, write_figure_metadata
+from figure_interpreter import build_figure_claims, generate_figure_interpretation, write_figure_interpretation
+from figure_legend_generator import generate_figure_legends, write_figure_legends
+from quantitative_figure_writer import quantitative_sentences, write_quantitative_figure_results
+
+IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp"}
+
+
+def _figure_number(value: Any, fallback: int) -> int:
+    text = str(value or "")
+    match = re.search(r"\d+", text)
+    return int(match.group(0)) if match else fallback
+
+
+def _copy_image(src: Path, dst: Path) -> str:
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    if src.exists() and src.resolve() != dst.resolve():
+        shutil.copy2(src, dst)
+    return dst.name
+
+
+def _explicit_figure_number(path: Path, fallback: int) -> int:
+    match = re.search(r"(?:figure|fig)[_\-\s]*(\d+)|\b(\d+)\b", path.stem, flags=re.I)
+    if not match:
+        return fallback
+    return int(match.group(1) or match.group(2))
+
+
+def _caption_from_legends(legends: str) -> Dict[int, str]:
+    captions: Dict[int, str] = {}
+    pattern = re.compile(
+        r"(?:^|\n)\s*(?:\*\*)?Figure\s+(\d+)\.?(?:\*\*)?\s*(.*?)(?=\n\s*(?:\*\*)?Figure\s+\d+\.?(?:\*\*)?\s|\Z)",
+        flags=re.I | re.S,
+    )
+    for match in pattern.finditer("\n" + (legends or "").strip() + "\n"):
+        num = int(match.group(1))
+        caption = " ".join(match.group(2).split())
+        if caption:
+            captions[num] = clean_caption_text(caption)
+    return captions
+
+
+def clean_caption_text(caption: str) -> str:
+    text = str(caption or "")
+    text = re.sub(r"^#+\s*", "", text)
+    text = re.sub(r"\*\*", "", text)
+    text = re.sub(r"^Figure\s*\d+\.?\s*", "", text, flags=re.I)
+    text = re.sub(r"\s*##\s*.*$", "", text)
+    text = re.sub(r"\s*\bAbbreviations?\s*:.*$", "", text, flags=re.I)
+    text = re.sub(r"\bTarget journal\b.*", "", text, flags=re.I)
+    text = re.sub(r"\[?TO VERIFY[^\]\n]*\]?", "", text, flags=re.I)
+    text = re.sub(r"\b(?:prompt|template|instruction|generation note|uploaded corpus|source corpus)\b.*", "", text, flags=re.I)
+    text = " ".join(text.split())
+    return text.strip(" -:;.")
+
+
+def _scan_figure_dirs(out: Path) -> List[Path]:
+    candidates = [out, out / "publication_ready_figures"]
+    if out.parent.name.lower().startswith("run_") and out.parent.parent.exists():
+        candidates.append(out.parent.parent / "figures")
+    elif out.parent.exists():
+        candidates.append(out.parent / "figures")
+    found: List[Path] = []
+    for folder in candidates:
+        if folder.exists():
+            found.extend(p for p in folder.iterdir() if p.is_file() and p.suffix.lower() in IMAGE_EXTENSIONS)
+    unique: Dict[str, Path] = {}
+    for path in found:
+        unique[str(path.resolve()).lower()] = path
+    return list(unique.values())
+
+
+def build_figure_index(
+    metadata: List[Dict[str, Any]],
+    legends: str,
+    output_dir: str | Path,
+    corpus_text: str = "",
+    figure_files: Optional[Iterable[str | Path]] = None,
+) -> Dict[str, Any]:
+    """Create the run-scoped figure index and normalized figure filenames."""
+    out = Path(output_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    explicit_files = [Path(p) for p in (figure_files or []) if Path(p).suffix.lower() in IMAGE_EXTENSIONS]
+    explicit_files.extend(_scan_figure_dirs(out))
+    allowed_numbers = {
+        int(n)
+        for n in re.findall(r"\b(?:Figure|Fig\.?)\s*(\d+)\b", corpus_text or "", flags=re.I)
+    }
+    allowed_numbers.update(_figure_number(m.get("number") or m.get("figure_number"), i) for i, m in enumerate(metadata, 1))
+    allowed_numbers = {n for n in allowed_numbers if n > 0}
+
+    filename_mapping: Dict[str, str] = {}
+    source_mapping: Dict[str, str] = {}
+
+    for idx, path in enumerate(explicit_files, 1):
+        if not path.exists():
+            continue
+        number = _explicit_figure_number(path, idx)
+        if allowed_numbers and number not in allowed_numbers:
+            continue
+        target_name = f"figure{number}{path.suffix.lower()}"
+        filename_mapping[str(number)] = _copy_image(path, out / target_name)
+        source_mapping[str(number)] = str(path)
+
+    for idx, item in enumerate(metadata, 1):
+        number = _figure_number(item.get("number") or item.get("figure_number"), idx)
+        if allowed_numbers and number not in allowed_numbers:
+            continue
+        key = str(number)
+        if key in filename_mapping:
+            continue
+        source = (item.get("source_media") or {}).get("extracted_path")
+        if not source:
+            continue
+        src = Path(source)
+        if src.exists() and src.suffix.lower() in IMAGE_EXTENSIONS:
+            target_name = f"figure{number}{src.suffix.lower()}"
+            filename_mapping[key] = _copy_image(src, out / target_name)
+            source_mapping[key] = str(src)
+
+    caption_mapping = _caption_from_legends(legends)
+    for idx, item in enumerate(metadata, 1):
+        number = _figure_number(item.get("number") or item.get("figure_number"), idx)
+        caption = str(item.get("caption") or "").strip()
+        if caption and number not in caption_mapping:
+            caption_mapping[number] = clean_caption_text(caption)
+
+    referenced_numbers = {
+        int(n)
+        for n in re.findall(r"\b(?:Figure|Fig\.?)\s*(\d+)\b", corpus_text or "", flags=re.I)
+    }
+    referenced_numbers.update(caption_mapping)
+    if not referenced_numbers:
+        referenced_numbers.update(int(k) for k in filename_mapping)
+    if not referenced_numbers and metadata:
+        referenced_numbers.update(_figure_number(m.get("number") or m.get("figure_number"), i) for i, m in enumerate(metadata, 1))
+
+    figure_index = []
+    for number in sorted(referenced_numbers):
+        key = str(number)
+        figure_index.append({
+            "figure_number": f"Figure {number}",
+            "number": number,
+            "filename": filename_mapping.get(key, ""),
+            "markdown_path": f"figures/{filename_mapping[key]}" if key in filename_mapping else "",
+            "caption": caption_mapping.get(number, ""),
+            "source_path": source_mapping.get(key, ""),
+            "status": "present" if key in filename_mapping else "missing",
+        })
+
+    index = {
+        "figure_index": figure_index,
+        "figure_filename_mapping": {
+            f"Figure {k}": v
+            for k, v in sorted(filename_mapping.items(), key=lambda kv: int(kv[0]))
+            if int(k) in set(referenced_numbers)
+        },
+        "caption_mapping": {f"Figure {k}": v for k, v in sorted(caption_mapping.items())},
+        "missing_figures": [item["figure_number"] for item in figure_index if item["status"] == "missing"],
+        "figures_dir": str(out),
+    }
+    (out / "figure_index.json").write_text(json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8")
+    return index
+
+
+def figure_blocks_markdown(figure_index: Dict[str, Any]) -> str:
+    blocks = []
+    for item in figure_index.get("figure_index", []):
+        if item.get("status") != "present" or not item.get("markdown_path"):
+            continue
+        label = item.get("figure_number", "Figure")
+        caption = clean_caption_text(item.get("caption") or "")
+        if caption:
+            blocks.append(f"![{label}]({item['markdown_path']})\n\n{label}. {caption}")
+        else:
+            blocks.append(f"![{label}]({item['markdown_path']})")
+    return "\n\n".join(blocks).strip()
+
+
+def markdown_image_numbers(manuscript: str) -> set[int]:
+    numbers: set[int] = set()
+    for _alt, _num, path in re.findall(r"!\[([^\]]*?)(?:Figure|图)?\s*(\d+)?[^\]]*\]\((figures/[^)]+)\)", manuscript or "", flags=re.I):
+        path_match = re.search(r"figure\s*(\d+)", path, flags=re.I)
+        if path_match:
+            numbers.add(int(path_match.group(1)))
+    for match in re.finditer(r"!\[(?:Figure|图)\s*(\d+)[^\]]*\]\((figures/[^)]+)\)", manuscript or "", flags=re.I):
+        numbers.add(int(match.group(1)))
+    return numbers
+
+
+def image_path_validation(manuscript: str, figure_index: Dict[str, Any], base_dir: str | Path) -> Dict[str, Any]:
+    """Validate markdown image tags and run-local figure files before rendering."""
+    base = Path(base_dir)
+    debug: List[str] = []
+    markdown_tags = re.findall(r"!\[[^\]]+\]\((figures/[^)]+)\)", manuscript or "", flags=re.I)
+    tag_paths = {path for path in markdown_tags}
+    if markdown_tags:
+        debug.append(f"image detected: {len(markdown_tags)} markdown image tag(s)")
+    else:
+        debug.append("image detected: 0 markdown image tags")
+
+    items = figure_index.get("figure_index", []) if isinstance(figure_index, dict) else []
+    expected_present = [item for item in items if item.get("status") == "present" and item.get("markdown_path")]
+    missing_files = []
+    missing_markdown = []
+    mapped = []
+    rendered = []
+    for item in expected_present:
+        path = item["markdown_path"]
+        number = item.get("number")
+        full_path = base / path
+        if full_path.exists() and full_path.suffix.lower() in IMAGE_EXTENSIONS:
+            mapped.append(number)
+            debug.append(f"image mapped: Figure {number} -> {path}")
+        else:
+            missing_files.append(f"Figure {number}")
+            debug.append(f"image mapped: Figure {number} missing file at {path}")
+        if path in tag_paths:
+            rendered.append(number)
+            debug.append(f"image rendered: Figure {number} markdown tag retained")
+        else:
+            missing_markdown.append(f"Figure {number}")
+            debug.append(f"image rendered: Figure {number} markdown tag missing")
+
+    validation = {
+        "markdown_image_count": len(markdown_tags),
+        "expected_present_count": len(expected_present),
+        "mapped_figures": mapped,
+        "rendered_figures": rendered,
+        "missing_files": missing_files,
+        "missing_markdown": missing_markdown,
+        "passed": not missing_files and not missing_markdown,
+        "debug_log": debug,
+    }
+    return validation
+
+
+def render_fix_pipeline(manuscript: str, figure_index: Dict[str, Any], base_dir: str | Path) -> tuple[str, Dict[str, Any]]:
+    """Reinsert markdown image tags when files exist but sanitizer/cleaner removed them."""
+    before = image_path_validation(manuscript, figure_index, base_dir)
+    if not before.get("missing_markdown"):
+        return manuscript, before
+    fixed = embed_figures_in_manuscript(manuscript, figure_index)
+    after = image_path_validation(fixed, figure_index, base_dir)
+    after["debug_log"] = before.get("debug_log", []) + ["render_fix pipeline: reinserted figure markdown block"] + after.get("debug_log", [])
+    return fixed, after
+
+
+def embed_figures_in_manuscript(manuscript: str, figure_index: Dict[str, Any]) -> str:
+    figure_block = figure_blocks_markdown(figure_index)
+    if not figure_block:
+        return manuscript
+    section = f"## Figure Legends\n\n{figure_block}"
+    pattern = r"^##\s+Figure Legends\s*$"
+    match = re.search(pattern, manuscript, flags=re.I | re.M)
+    if not match:
+        return manuscript.rstrip() + "\n\n" + section + "\n"
+    body_start = match.end()
+    next_heading = re.search(r"^##\s+", manuscript[body_start:], flags=re.M)
+    body_end = body_start + next_heading.start() if next_heading else len(manuscript)
+    existing_body = manuscript[body_start:body_end].strip()
+    if existing_body and "![" not in existing_body:
+        section = section.rstrip() + "\n\n" + existing_body
+    return manuscript[:match.start()].rstrip() + "\n\n" + section + "\n\n" + manuscript[body_end:].lstrip()
+
+
+def run_figure_pipeline(
+    corpus_path: str | Path,
+    corpus_text: str,
+    evidence: Dict[str, Any],
+    output_dir: str | Path,
+    target_journal: str = "American Journal of Sports Medicine",
+    manuscript_text: str = "",
+    figure_files: Optional[Iterable[str | Path]] = None,
+) -> Dict[str, Any]:
+    out = Path(output_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "publication_ready_figures").mkdir(parents=True, exist_ok=True)
+
+    metadata = extract_figure_metadata(corpus_path, corpus_text, out)
+    for item in metadata:
+        item["caption"] = clean_caption_text(item.get("caption", ""))
+    write_figure_metadata(metadata, out)
+
+    interpretation = generate_figure_interpretation(metadata, evidence)
+    write_figure_interpretation(metadata, evidence, out)
+
+    legends = generate_figure_legends(metadata, target_journal)
+    write_figure_legends(metadata, out, target_journal)
+    figure_index = build_figure_index(metadata, legends, out, corpus_text, figure_files)
+    if Path(corpus_path).suffix.lower() == ".docx":
+        figure_index["docx_extracted_count"] = len(list(out.glob("figure*.png")))
+        figure_index["docx_extraction_used"] = figure_index["docx_extracted_count"] > 0
+        (out / "figure_index.json").write_text(json.dumps(figure_index, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    result_sentences, result_audit = quantitative_sentences(metadata, evidence, corpus_text)
+    write_quantitative_figure_results(metadata, evidence, out, corpus_text)
+
+    consistency = generate_consistency_report(metadata, manuscript_text, legends)
+    write_consistency_report(metadata, out, manuscript_text, legends)
+
+    claims = build_figure_claims(metadata, evidence)
+    summary = {
+        "figure_count": len(metadata),
+        "quantitative_sentence_count": len(result_sentences),
+        "metadata_path": str(out / "figure_metadata.json"),
+        "interpretation_path": str(out / "figure_interpretation.md"),
+        "legends_path": str(out / "figure_legends.md"),
+        "consistency_report_path": str(out / "figure_consistency_report.md"),
+        "figure_index_path": str(out / "figure_index.json"),
+    }
+    (out / "figure_pipeline_summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    return {
+        "metadata": metadata,
+        "claims": claims,
+        "interpretation": interpretation,
+        "legends": legends,
+        "result_sentences": result_sentences,
+        "result_audit": result_audit,
+        "consistency_report": consistency,
+        "summary": summary,
+        "figure_index": figure_index,
+    }
+
+
+def figure_audit_addendum(figure_package: Dict[str, Any]) -> str:
+    lines = ["## Figure Module Audit", ""]
+    metadata = figure_package.get("metadata") or []
+    figure_index = figure_package.get("figure_index") or {}
+    if not metadata:
+        if figure_index.get("figure_index"):
+            lines.append(f"- Uploaded figure files indexed: {len(figure_index.get('figure_index', []))}")
+            missing = figure_index.get("missing_figures") or []
+            lines.append(f"- Missing figure files: {', '.join(missing) if missing else 'None detected'}")
+            return "\n".join(lines) + "\n"
+        lines.append("- No figures were extracted from the uploaded corpus.")
+        return "\n".join(lines) + "\n"
+    missing_scale = [f.get("figure_number", "Figure") for f in metadata if f.get("scale_bar") == "not detected" and f.get("modality") in {"histology", "immunohistochemistry"}]
+    missing_legends = [f.get("figure_number", "Figure") for f in metadata if not f.get("caption")]
+    inconsistent_p = "P value notation was normalized" in figure_package.get("consistency_report", "")
+    unresolved_abbr = []
+    for line in figure_package.get("consistency_report", "").splitlines():
+        if "Unresolved abbreviations" in line:
+            unresolved_abbr.append(line.lstrip("- "))
+    lines.append(f"- Extracted figures: {len(metadata)}")
+    lines.append(f"- Results-ready quantitative figure sentences: {len(figure_package.get('result_sentences') or [])}")
+    lines.append(f"- Missing scale bars: {', '.join(missing_scale) if missing_scale else 'None detected'}")
+    lines.append(f"- Missing legends: {', '.join(missing_legends) if missing_legends else 'None detected'}")
+    missing_files = figure_index.get("missing_figures") or []
+    lines.append(f"- Missing figure files: {', '.join(missing_files) if missing_files else 'None detected'}")
+    lines.append(f"- Inconsistent P value style: {'normalized by formatter' if inconsistent_p else 'None detected'}")
+    lines.append(f"- Unresolved abbreviations: {'; '.join(unresolved_abbr) if unresolved_abbr else 'None detected'}")
+    if figure_package.get("result_audit"):
+        lines.append("- Quantitative claims not written into manuscript:")
+        lines.extend(f"  - {item}" for item in figure_package["result_audit"])
+    return "\n".join(lines) + "\n"
+
+
+def main() -> int:
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Run SCI Figure Pipeline.")
+    parser.add_argument("--corpus", required=True)
+    parser.add_argument("--evidence-json", required=True)
+    parser.add_argument("--out-dir", default="outputs/figures")
+    parser.add_argument("--journal", default="American Journal of Sports Medicine")
+    args = parser.parse_args()
+    path = Path(args.corpus)
+    corpus_text = path.read_text(encoding="utf-8", errors="ignore") if path.suffix.lower() in {".txt", ".md"} else ""
+    evidence = json.loads(Path(args.evidence_json).read_text(encoding="utf-8"))
+    package = run_figure_pipeline(path, corpus_text, evidence, args.out_dir, args.journal)
+    print(package["summary"])
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

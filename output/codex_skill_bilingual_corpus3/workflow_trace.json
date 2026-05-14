@@ -1,0 +1,106 @@
+{
+  "runs": [
+    {
+      "skill": "title",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\en\\title_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\en\\title.md"
+    },
+    {
+      "skill": "abstract",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\en\\abstract_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\en\\abstract.md"
+    },
+    {
+      "skill": "introduction",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\en\\introduction_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\en\\introduction.md"
+    },
+    {
+      "skill": "methods",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\en\\methods_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\en\\methods.md"
+    },
+    {
+      "skill": "results",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\en\\results_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\en\\results.md"
+    },
+    {
+      "skill": "discussion",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\en\\discussion_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\en\\discussion.md"
+    },
+    {
+      "skill": "paper-draft",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\en\\paper-draft_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\en\\paper-draft.md"
+    },
+    {
+      "skill": "title",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\zh\\title_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\zh\\title.md"
+    },
+    {
+      "skill": "abstract",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\zh\\abstract_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\zh\\abstract.md"
+    },
+    {
+      "skill": "introduction",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\zh\\introduction_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\zh\\introduction.md"
+    },
+    {
+      "skill": "methods",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\zh\\methods_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\zh\\methods.md"
+    },
+    {
+      "skill": "results",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\zh\\results_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\zh\\results.md"
+    },
+    {
+      "skill": "discussion",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\zh\\discussion_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\zh\\discussion.md"
+    },
+    {
+      "skill": "paper-draft",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\prompts\\zh\\paper-draft_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3\\sections\\zh\\paper-draft.md"
+    }
+  ],
+  "generated_at": "2026-05-06T20:57:20",
+  "corpus_path": "D:\\learning\\sci\\corpus_3_data.txt",
+  "output_dir": "D:\\learning\\sci\\output\\codex_skill_bilingual_corpus3",
+  "mode": "local"
+}

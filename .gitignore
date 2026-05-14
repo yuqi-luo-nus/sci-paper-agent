@@ -1,0 +1,5 @@
+config/openai_config.json
+*.log
+__pycache__/
+*.pyc
+output/**/*.zip

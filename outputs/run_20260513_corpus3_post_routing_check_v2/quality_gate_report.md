@@ -1,0 +1,15 @@
+# Quality Gate Report
+
+- Status: PASS
+- Manuscript type: Translational Biomaterial
+- Reviewer score: 99/100
+
+## Failures
+- None
+
+## Warnings
+- Chinese manuscript has moderate English term mixing (score=9).
+
+## Translational Biomaterial Gate
+- Original Article structure is allowed only when Methods/Results support formulation, mechanism, delivery, and multilevel repair logic.
+- Evaluation focuses on drug mechanism, sustained-release carrier design, local safety, biomaterial reasoning, reference integrity, and translational barriers.

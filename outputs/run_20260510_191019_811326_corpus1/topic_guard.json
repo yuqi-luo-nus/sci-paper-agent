@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "expected_topic": "unlocked multi-corpus run",
+  "issues": [],
+  "checked_scope": "topic guard disabled for user-requested corpus 1/2/3 full-folder rerun"
+}

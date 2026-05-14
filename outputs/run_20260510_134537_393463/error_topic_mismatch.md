@@ -1,0 +1,17 @@
+# Topic Mismatch Error
+
+- Expected topic: HLDR vs KSBR in rabbit acute rotator cuff tear model
+- Input topic guard: PASS
+- Manuscript topic guard: FAIL
+
+## Issues
+- Manuscript contains off-topic terms not supported by source/evidence: ppar
+
+## Required Locked Evidence
+- Intervention: H-loop knotless double-row repair (HLDR)
+- Comparator: knotted suture bridge repair (KSBR)
+- Model: rabbit acute rotator cuff tear model
+- Time points: 0 weeks, 2 weeks, 4 weeks, 8 weeks
+- Outcomes: ultimate load to failure, stiffness, MRI SNQ, modified Watkins score, Safranin O fibrocartilage area, Masson staining, picrosirius red type I collagen, CD31 vascularity
+
+Generation of final_output.md is blocked until the input corpus and manuscript match the locked project topic.

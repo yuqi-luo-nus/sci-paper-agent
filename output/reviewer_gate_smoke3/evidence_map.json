@@ -1,0 +1,28 @@
+{
+  "study_type": "Animal preclinical study",
+  "reporting_guideline": "ARRIVE",
+  "target_journal": "American Journal of Sports Medicine",
+  "core_entities": {
+    "population_model": "rat preclinical model",
+    "intervention": "rapamycin-loaded PCL-PEG nanoparticles",
+    "comparator": "[待医生补充]",
+    "outcomes": "[待医生补充]",
+    "timepoints": "[待医生补充]"
+  },
+  "groups": {
+    "intervention": "rapamycin-loaded PCL-PEG nanoparticles",
+    "comparator": "[待医生补充]"
+  },
+  "model": "rat preclinical model",
+  "outcomes": [
+    "[待医生补充]"
+  ],
+  "time_points": [
+    "[待医生补充]"
+  ],
+  "numeric_evidence": [],
+  "mean_sd": [],
+  "p_values": [],
+  "figures": [],
+  "figure_numbers": []
+}

@@ -1,0 +1,66 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "section": "Title",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "biomaterial",
+        "rat",
+        "tendon",
+        "repair",
+        "healing"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Structured Abstract",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    },
+    {
+      "section": "Materials and Methods",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    },
+    {
+      "section": "Results",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    },
+    {
+      "section": "Figure Legends",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "biomaterial",
+        "collagen",
+        "immunomodulation",
+        "macrophage",
+        "model",
+        "rat",
+        "scaffold",
+        "tendon",
+        "tendon repair",
+        "tenogenesis",
+        "repair",
+        "healing",
+        "regeneration",
+        "inflammation"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    }
+  ],
+  "issues": [
+    "Structured Abstract failed evidence guard; no input-derived evidence anchor found",
+    "Materials and Methods failed evidence guard; no input-derived evidence anchor found",
+    "Results failed evidence guard; no input-derived evidence anchor found"
+  ]
+}

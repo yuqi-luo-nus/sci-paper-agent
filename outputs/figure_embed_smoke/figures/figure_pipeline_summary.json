@@ -1,0 +1,9 @@
+{
+  "figure_count": 1,
+  "quantitative_sentence_count": 1,
+  "metadata_path": "outputs\\figure_embed_smoke\\figures\\figure_metadata.json",
+  "interpretation_path": "outputs\\figure_embed_smoke\\figures\\figure_interpretation.md",
+  "legends_path": "outputs\\figure_embed_smoke\\figures\\figure_legends.md",
+  "consistency_report_path": "outputs\\figure_embed_smoke\\figures\\figure_consistency_report.md",
+  "figure_index_path": "outputs\\figure_embed_smoke\\figures\\figure_index.json"
+}

@@ -1,0 +1,1 @@
+Novel Approach to Medical Research: A Translational Study

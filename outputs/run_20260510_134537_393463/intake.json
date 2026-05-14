@@ -1,0 +1,54 @@
+{
+  "study_type": "Animal preclinical study",
+  "reporting_guideline": "ARRIVE",
+  "target_journal": "American Journal of Sports Medicine",
+  "readiness_level": "Level 3: full draft with audit flags",
+  "readiness_score": 90,
+  "critical_missing": [
+    "缺少伦理批准/IACUC/IRB 信息。",
+    "缺少已核验参考文献列表。",
+    "Protocol detail missing: rabbit number.",
+    "Protocol detail missing: rabbit strain.",
+    "Protocol detail missing: randomization method.",
+    "Protocol detail missing: anesthesia.",
+    "Protocol detail missing: suture material.",
+    "Protocol detail missing: loading speed.",
+    "Protocol detail missing: MRI parameters.",
+    "Protocol detail missing: microscope magnification.",
+    "Protocol detail missing: statistical software.",
+    "Protocol detail missing: statistical tests."
+  ],
+  "draftable_sections": [
+    "title",
+    "abstract",
+    "introduction",
+    "methods",
+    "results",
+    "discussion",
+    "conclusion",
+    "figure_legends",
+    "references",
+    "audit"
+  ],
+  "evidence_facts": {
+    "entities": [
+      "population_model: rabbit acute rotator cuff tear model",
+      "intervention: H-loop knotless double-row repair (HLDR)",
+      "comparator: knotted suture bridge repair (KSBR)",
+      "outcomes: ultimate load to failure, stiffness, MRI SNQ, modified Watkins score, Safranin O fibrocartilage area, Masson staining, picrosirius red type I collagen, CD31 vascularity",
+      "timepoints: 0 weeks, 2 weeks, 4 weeks, 8 weeks",
+      "topic: HLDR vs KSBR in rabbit acute rotator cuff tear model"
+    ],
+    "numbers": [
+      "P < .05",
+      "8 weeks"
+    ],
+    "figures": [
+      "Figure 1. Surgical repair overview for HLDR and KSBR."
+    ]
+  },
+  "risks": [
+    "Do not write literature-supported background as verified fact without references.",
+    "Do not claim ethics approval or animal-care compliance number."
+  ]
+}

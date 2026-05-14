@@ -1,0 +1,9 @@
+{
+  "figure_count": 4,
+  "quantitative_sentence_count": 4,
+  "metadata_path": "outputs\\run_20260510_regen_corpus2_dynamic_topic_v3\\figures\\figure_metadata.json",
+  "interpretation_path": "outputs\\run_20260510_regen_corpus2_dynamic_topic_v3\\figures\\figure_interpretation.md",
+  "legends_path": "outputs\\run_20260510_regen_corpus2_dynamic_topic_v3\\figures\\figure_legends.md",
+  "consistency_report_path": "outputs\\run_20260510_regen_corpus2_dynamic_topic_v3\\figures\\figure_consistency_report.md",
+  "figure_index_path": "outputs\\run_20260510_regen_corpus2_dynamic_topic_v3\\figures\\figure_index.json"
+}

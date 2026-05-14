@@ -1,0 +1,5 @@
+[
+  "(\"rotator cuff\"[Title/Abstract]) AND (\"biomechanics\"[Title/Abstract])",
+  "(\"rapamycin\"[Title/Abstract]) AND (\"biomechanics\"[Title/Abstract])",
+  "(\"rotator cuff\"[Title/Abstract]) AND (\"rapamycin\"[Title/Abstract] OR nanoparticle[Title/Abstract])"
+]

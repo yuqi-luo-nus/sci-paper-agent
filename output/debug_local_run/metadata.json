@@ -1,0 +1,13 @@
+{
+  "mode": "local",
+  "corpus_size": 4041,
+  "sections_generated": [
+    "title",
+    "abstract",
+    "introduction",
+    "methods",
+    "results",
+    "discussion",
+    "full_paper"
+  ]
+}

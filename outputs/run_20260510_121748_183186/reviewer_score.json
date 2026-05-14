@@ -1,0 +1,23 @@
+{
+  "scores": {
+    "Topic Consistency": 100,
+    "IMRaD completeness": 100,
+    "AJSM style": 100,
+    "AI repetition risk": 85,
+    "Methods completeness": 100,
+    "Results data support": 100,
+    "Discussion depth": 100,
+    "References completeness": 20
+  },
+  "overall": 88,
+  "passed": false,
+  "issues": [
+    "References are missing or not fully verified.",
+    "Title failed evidence guard; no locked-topic evidence anchor found"
+  ],
+  "suggestions": [
+    "Provide selected, verified references; keep DOI/PMID/citation details out of the final manuscript unless verified.",
+    "Resolve each [TO VERIFY] marker before journal submission; do not replace markers with guessed details.",
+    "Revise title, abstract, Methods, Results, and Figure Legends so every claim is grounded in the source corpus or evidence_map."
+  ]
+}

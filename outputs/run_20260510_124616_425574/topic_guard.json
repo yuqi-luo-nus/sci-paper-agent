@@ -1,0 +1,20 @@
+{
+  "expected_topic": "HLDR vs KSBR in rabbit acute rotator cuff tear model",
+  "input_ok": true,
+  "manuscript_ok": false,
+  "passed": false,
+  "topic_hits": {
+    "HLDR": true,
+    "KSBR": true,
+    "rabbit": true,
+    "rotator cuff": true
+  },
+  "expected_entities_ok": true,
+  "forbidden_in_source": [],
+  "forbidden_in_manuscript": [
+    "ppar"
+  ],
+  "issues": [
+    "Manuscript contains off-topic terms not supported by source/evidence: ppar"
+  ]
+}

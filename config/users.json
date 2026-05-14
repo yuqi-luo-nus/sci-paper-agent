@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "username": "demo_admin",
+      "role": "admin",
+      "salt": "10ef62b227903af52e2bd182c748612e",
+      "password_hash": "e2e6e1deae0049960d055ed4de36e39b9f629d657c5beab552a16f5bc908be90",
+      "iterations": 310000
+    },
+    {
+      "username": "doctor_demo",
+      "role": "user",
+      "salt": "6f47fdda1a0d29d15f35e8c834f198f2",
+      "password_hash": "bb9a726aedc5f449cf17047f3e0ff6fcde3023eb9ec45911d5abbc973355b593",
+      "iterations": 310000
+    }
+  ]
+}

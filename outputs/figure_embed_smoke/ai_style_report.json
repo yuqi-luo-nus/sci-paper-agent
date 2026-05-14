@@ -1,0 +1,12 @@
+{
+  "ai_style_score": 28,
+  "threshold": 35,
+  "requires_rewrite": false,
+  "repetitive_sentence_openings": {},
+  "figure_restatement_count": 1,
+  "figure_mention_count": 1,
+  "generic_phrase_hits": [
+    "measurable differences"
+  ],
+  "template_transition_count": 0
+}

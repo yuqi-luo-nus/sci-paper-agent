@@ -1,0 +1,68 @@
+{
+  "scores": {
+    "Topic Consistency": 100,
+    "Human Writing Score": 95,
+    "Scientific Narrative Score": 100,
+    "Literature Reasoning Score": 100,
+    "IMRaD completeness": 88,
+    "AJSM style": 100,
+    "AI repetition risk": 100,
+    "Methods completeness": 100,
+    "Results data support": 100,
+    "Figure Completeness Score": 100,
+    "Figure Mapping Validation": 100,
+    "Prompt Leakage Detection": 100,
+    "Discussion depth": 100,
+    "References completeness": 20
+  },
+  "overall": 93,
+  "passed": true,
+  "issues": [
+    "Missing required manuscript sections: References",
+    "References are missing or not fully verified."
+  ],
+  "suggestions": [
+    "Regenerate or manually add the missing required sections before final output.",
+    "Provide selected, verified references; keep DOI/PMID/citation details out of the final manuscript unless verified."
+  ],
+  "ai_style_detector": {
+    "AI Style Score": 5,
+    "Human Writing Score": 95,
+    "repetitive_openings": {},
+    "figure_restatement_count": 0,
+    "figure_mention_count": 9,
+    "generic_phrase_hits": [],
+    "template_transition_count": 0
+  },
+  "figure_completeness": {
+    "score": 100,
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "with_images": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "missing": [],
+    "caption_without_figure": [],
+    "mapping_validation": 100
+  },
+  "prompt_leakage": {
+    "score": 100,
+    "hits": [],
+    "passed": true
+  }
+}

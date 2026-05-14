@@ -1,0 +1,59 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "section": "Title",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    },
+    {
+      "section": "Structured Abstract",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "rotator cuff",
+        "stiffness",
+        "SNQ"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Materials and Methods",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "stiffness",
+        "SNQ",
+        "Masson"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Results",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "stiffness",
+        "SNQ"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Figure Legends",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "rotator cuff",
+        "stiffness",
+        "SNQ",
+        "Masson"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    }
+  ],
+  "issues": [
+    "Title failed evidence guard; no locked-topic evidence anchor found"
+  ]
+}

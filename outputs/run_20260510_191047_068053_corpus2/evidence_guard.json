@@ -1,0 +1,50 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "section": "Title",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    },
+    {
+      "section": "Structured Abstract",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "rabbit",
+        "rotator cuff"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Materials and Methods",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "stiffness"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Results",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    },
+    {
+      "section": "Figure Legends",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    }
+  ],
+  "issues": [
+    "Title failed evidence guard; no locked-topic evidence anchor found",
+    "Results failed evidence guard; no locked-topic evidence anchor found",
+    "Figure Legends failed evidence guard; no locked-topic evidence anchor found"
+  ]
+}

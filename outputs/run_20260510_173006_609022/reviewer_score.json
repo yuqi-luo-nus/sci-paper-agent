@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "Topic Consistency": 100,
+    "Human Writing Score": 92,
+    "Scientific Narrative Score": 100,
+    "Literature Reasoning Score": 100,
+    "IMRaD completeness": 100,
+    "AJSM style": 100,
+    "AI repetition risk": 0,
+    "Methods completeness": 100,
+    "Results data support": 100,
+    "Figure Completeness Score": 100,
+    "Figure Mapping Validation": 100,
+    "Markdown Image Integrity Check": 100,
+    "Renderer Validation": 100,
+    "Prompt Leakage Detection": 100,
+    "Discussion depth": 100,
+    "References completeness": 60,
+    "Reference Completeness Check": 60,
+    "Reference Candidate Count": 100
+  },
+  "overall": 90,
+  "passed": false,
+  "issues": [
+    "Reference Completeness Check failed: References pending verification; 10 candidate(s) detected.",
+    "References contain DOI/PMID-like identifiers that are not marked [TO VERIFY].",
+    "Figure Legends failed evidence guard; no locked-topic evidence anchor found",
+    "Reference Completeness Check is below 80 (60/100); final_paper generation is blocked."
+  ],
+  "suggestions": [
+    "References require manual verification or PubMed integration.",
+    "Provide selected, verified references; keep DOI/PMID/citation details out of the final manuscript unless verified.",
+    "Remove unverified DOI/PMID values or replace them with DOI/PMID: [TO VERIFY].",
+    "Resolve each [TO VERIFY] marker before journal submission; do not replace markers with guessed details.",
+    "Revise title, abstract, Methods, Results, and Figure Legends so every claim is grounded in the source corpus or evidence_map.",
+    "Regenerate after supplying complete quantitative Results evidence, Figure 1-8 image files, and verified references.",
+    "References require manual verification or PubMed integration."
+  ],
+  "ai_style_detector": {
+    "AI Style Score": 8,
+    "Human Writing Score": 92,
+    "repetitive_openings": {},
+    "figure_restatement_count": 0,
+    "figure_mention_count": 5,
+    "generic_phrase_hits": [
+      "measurable differences"
+    ],
+    "template_transition_count": 0
+  },
+  "figure_completeness": {
+    "score": 100,
+    "expected": [
+      1,
+      2
+    ],
+    "with_images": [
+      1,
+      2
+    ],
+    "missing": [],
+    "caption_without_figure": [],
+    "mapping_validation": 100
+  },
+  "markdown_image_integrity": {
+    "score": 100,
+    "markdown_image_count": 2,
+    "expected_present": [
+      1,
+      2
+    ],
+    "tag_numbers": [
+      1,
+      2
+    ],
+    "missing_markdown": [],
+    "path_mismatches": [],
+    "passed": true
+  },
+  "prompt_leakage": {
+    "score": 100,
+    "hits": [],
+    "passed": true
+  },
+  "reference_completeness": {
+    "score": 60,
+    "empty": false,
+    "pending": true,
+    "verified": false,
+    "candidate_count": 10,
+    "unverified_identifier_count": 10,
+    "message": "References pending verification; 10 candidate(s) detected."
+  }
+}

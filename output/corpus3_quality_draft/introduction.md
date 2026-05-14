@@ -1,0 +1,11 @@
+## Introduction
+
+Rotator cuff tear is a common cause of shoulder pain, weakness, and functional impairment. Although surgical repair techniques continue to improve, structural healing remains inconsistent, especially in chronic tears accompanied by muscle degeneration. Fatty infiltration of the rotator cuff musculature is one of the most important negative prognostic factors because it is associated with poor tendon quality, impaired tendon-to-bone healing, reduced biomechanical strength, and inferior postoperative function.
+
+The biological basis of fatty infiltration involves a shift in local muscle progenitor cells toward adipogenic differentiation. Key transcription factors such as peroxisome proliferator-activated receptor gamma (PPARγ) and CCAAT/enhancer-binding protein alpha (C/EBPα) promote lipid accumulation and ectopic adipogenesis after tendon injury. Suppressing these pathways may therefore be a rational strategy to preserve muscle quality and improve the healing environment after rotator cuff repair.
+
+Rapamycin is an mTOR pathway inhibitor with known anti-adipogenic activity and has the potential to reduce pathological fatty infiltration. However, its clinical translation in the setting of rotator cuff repair is constrained by delivery-related problems. Systemic treatment may cause undesirable adverse effects, whereas direct local administration of free rapamycin can expose tendon and muscle cells to high local concentrations and cytotoxicity. A controlled local delivery system could address these limitations by maintaining therapeutic exposure while reducing peak-concentration toxicity.
+
+Polycaprolactone-polyethylene glycol (PCL-PEG) nanoparticles are attractive carriers for hydrophobic drugs because they can improve dispersion, support sustained release, and enhance biocompatibility. We therefore developed rapamycin-loaded PCL-PEG nanoparticles (RAPA/PCL-PEG NPs) and evaluated their physicochemical properties, in vitro anti-adipogenic activity, cytotoxicity profile, and in vivo therapeutic effect in a rat delayed rotator cuff repair model.
+
+We hypothesized that RAPA/PCL-PEG NPs would suppress fatty infiltration more effectively and safely than free rapamycin by providing sustained local release, thereby improving muscle preservation, tendon-bone interface healing, biomechanical recovery, and gait function.

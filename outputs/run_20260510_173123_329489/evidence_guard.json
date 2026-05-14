@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "section": "Title",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "H-loop",
+        "rabbit"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Structured Abstract",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "HLDR",
+        "KSBR",
+        "H-loop",
+        "knotted suture bridge",
+        "rabbit",
+        "rotator cuff",
+        "0 weeks",
+        "2 weeks",
+        "4 weeks",
+        "8 weeks",
+        "ultimate load",
+        "stiffness",
+        "SNQ",
+        "Watkins",
+        "Safranin",
+        "Masson",
+        "picrosirius",
+        "type I collagen",
+        "CD31"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Materials and Methods",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "HLDR",
+        "KSBR",
+        "H-loop",
+        "knotted suture bridge",
+        "rabbit",
+        "rotator cuff",
+        "0 weeks",
+        "2 weeks",
+        "4 weeks",
+        "8 weeks",
+        "ultimate load",
+        "stiffness",
+        "SNQ",
+        "Watkins",
+        "Safranin",
+        "Masson",
+        "picrosirius",
+        "type I collagen",
+        "CD31"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Results",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "HLDR",
+        "KSBR",
+        "0 weeks",
+        "2 weeks",
+        "4 weeks",
+        "8 weeks",
+        "ultimate load",
+        "stiffness",
+        "Watkins",
+        "Safranin",
+        "Masson",
+        "picrosirius",
+        "type I collagen",
+        "CD31"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Figure Legends",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "HLDR",
+        "KSBR",
+        "8 weeks",
+        "SNQ"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    }
+  ],
+  "issues": [
+    "Evidence guard passed for title, abstract, methods, results, and figure legends."
+  ]
+}

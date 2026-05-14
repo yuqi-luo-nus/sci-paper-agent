@@ -1,0 +1,29 @@
+{
+  "figure_index": [
+    {
+      "figure_number": "Figure 1",
+      "number": 1,
+      "filename": "",
+      "markdown_path": "",
+      "caption": "",
+      "source_path": "",
+      "status": "missing"
+    },
+    {
+      "figure_number": "Figure 2",
+      "number": 2,
+      "filename": "",
+      "markdown_path": "",
+      "caption": "",
+      "source_path": "",
+      "status": "missing"
+    }
+  ],
+  "figure_filename_mapping": {},
+  "caption_mapping": {},
+  "missing_figures": [
+    "Figure 1",
+    "Figure 2"
+  ],
+  "figures_dir": "D:\\AI_engineer\\ai_prompt\\sci5 (4)\\sci5\\outputs\\run_20260510_172343_217984\\figures"
+}

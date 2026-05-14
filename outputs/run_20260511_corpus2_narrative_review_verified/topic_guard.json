@@ -1,0 +1,52 @@
+{
+  "expected_topic": "Tendon repair biomaterials and immunomodulation review",
+  "topic_profile": {
+    "name": "Tendon repair biomaterials and immunomodulation review",
+    "anchors": [
+      "biomaterial",
+      "collagen",
+      "growth factor",
+      "immunomodulation",
+      "macrophage",
+      "model",
+      "nanoparticle",
+      "preclinical",
+      "rat",
+      "scaffold",
+      "stiffness",
+      "tendon",
+      "tendon repair",
+      "tenogenesis",
+      "待医生补充"
+    ],
+    "key": "tendon_biomaterial_review"
+  },
+  "input_ok": true,
+  "manuscript_ok": true,
+  "passed": true,
+  "topic_hits": {
+    "biomaterial": true,
+    "collagen": true,
+    "growth factor": true,
+    "immunomodulation": true,
+    "macrophage": true,
+    "model": true,
+    "nanoparticle": true,
+    "preclinical": false,
+    "rat": false,
+    "scaffold": true,
+    "stiffness": true,
+    "tendon": true,
+    "tendon repair": true,
+    "tenogenesis": true,
+    "待医生补充": false
+  },
+  "source_anchor_count": 12,
+  "manuscript_anchor_count": 13,
+  "expected_entities_ok": true,
+  "forbidden_in_source": [],
+  "forbidden_in_manuscript": [],
+  "issues": [
+    "Topic guard passed."
+  ]
+}

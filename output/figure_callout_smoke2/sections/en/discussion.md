@@ -1,0 +1,13 @@
+## Discussion
+
+This study supports RAPA/PCL-PEG NPs as a sustained local delivery strategy for reducing fatty infiltration and improving tendon healing after rotator cuff repair. The central finding is that nanoparticle encapsulation retained the anti-adipogenic effect of rapamycin while reducing cytotoxicity and treatment burden. Weekly nanoparticle injection improved in vitro adipogenesis outcomes and in vivo fatty infiltration, muscle preservation, tendon-bone interface healing, biomechanical properties, and gait function compared with daily free rapamycin.
+
+The physicochemical properties of the nanoparticles are favorable for local drug delivery. Their small hydrodynamic size, low PDI, and high encapsulation efficiency indicate a uniform carrier system with efficient rapamycin loading. Sustained release is biologically important because fatty infiltration after rotator cuff tear is a chronic process rather than a single acute event. Stable local exposure may inhibit adipogenic signaling while avoiding peak-concentration toxicity.
+
+The in vitro findings provide mechanistic support for the in vivo results. RAPA/PCL-PEG NPs reduced BODIPY and Nile Red staining and inhibited PPARγ and C/EBPα, indicating suppression of lipid accumulation and adipogenic differentiation. At the same time, nanoparticle delivery reduced cytotoxicity relative to free rapamycin. This distinction is clinically meaningful because a local rotator cuff therapy must protect tendon and muscle cells while modifying the pathological healing environment.
+
+The in vivo findings are strengthened by convergence across imaging, histology, molecular markers, biomechanics, and gait analysis. RAPA/PCL-PEG NP treatment reduced fatty infiltration and muscle atrophy, improved collagen organization at the tendon-bone interface, and enhanced functional recovery. The weekly dosing schedule may also be more practical than daily free-drug injection.
+
+Several limitations should be addressed before submission. The corpus does not include complete animal metadata, exact dose, ethics approval number, randomization and blinding methods, or the full statistical plan. Several outcomes are described by significance symbols rather than complete numerical values with variance. Long-term durability and repeated-injection safety also require further evaluation.
+
+In conclusion, rapamycin-loaded PCL-PEG nanoparticles offer an efficacy-enhancing and toxicity-reducing strategy for managing fatty infiltration after rotator cuff tear. Completion of missing methodological, statistical, and reference details will be necessary for a submission-ready manuscript.

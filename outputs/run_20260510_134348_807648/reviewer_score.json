@@ -1,0 +1,67 @@
+{
+  "scores": {
+    "Topic Consistency": 100,
+    "Human Writing Score": 72,
+    "Scientific Narrative Score": 100,
+    "Literature Reasoning Score": 100,
+    "IMRaD completeness": 88,
+    "AJSM style": 100,
+    "AI repetition risk": 100,
+    "Methods completeness": 100,
+    "Results data support": 0,
+    "Figure Completeness Score": 42,
+    "Figure Mapping Validation": 45,
+    "Prompt Leakage Detection": 75,
+    "Discussion depth": 100,
+    "References completeness": 20
+  },
+  "overall": 74,
+  "passed": false,
+  "issues": [
+    "Missing required manuscript sections: References",
+    "Results contain limited table/figure/statistical anchors.",
+    "Figure Completeness Score is below 90 (42/100); missing image files: Figure 2.",
+    "Prompt Leakage Detection failed; manuscript contains prompt/template artifacts.",
+    "References are missing or not fully verified."
+  ],
+  "suggestions": [
+    "Regenerate or manually add the missing required sections before final output.",
+    "Add continuous Results narrative grounded in raw tables, figure panels, exact metrics, variance, and P values.",
+    "Upload each referenced figure image so every Figure legend has a matching Markdown image and embedded PDF asset.",
+    "Automatically rewrite or clean affected sections so final manuscript contains only journal-facing prose.",
+    "Provide selected, verified references; keep DOI/PMID/citation details out of the final manuscript unless verified."
+  ],
+  "ai_style_detector": {
+    "AI Style Score": 28,
+    "Human Writing Score": 72,
+    "repetitive_openings": {},
+    "figure_restatement_count": 1,
+    "figure_mention_count": 1,
+    "generic_phrase_hits": [
+      "measurable differences"
+    ],
+    "template_transition_count": 0
+  },
+  "figure_completeness": {
+    "score": 42,
+    "expected": [
+      1,
+      2
+    ],
+    "with_images": [
+      1
+    ],
+    "missing": [
+      2
+    ],
+    "caption_without_figure": [],
+    "mapping_validation": 45
+  },
+  "prompt_leakage": {
+    "score": 75,
+    "hits": [
+      "##\\s*Target journal"
+    ],
+    "passed": false
+  }
+}

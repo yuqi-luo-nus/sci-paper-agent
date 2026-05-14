@@ -1,0 +1,106 @@
+{
+  "runs": [
+    {
+      "skill": "title",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\en\\title_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\en\\title.md"
+    },
+    {
+      "skill": "abstract",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\en\\abstract_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\en\\abstract.md"
+    },
+    {
+      "skill": "introduction",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\en\\introduction_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\en\\introduction.md"
+    },
+    {
+      "skill": "methods",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\en\\methods_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\en\\methods.md"
+    },
+    {
+      "skill": "results",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\en\\results_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\en\\results.md"
+    },
+    {
+      "skill": "discussion",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\en\\discussion_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\en\\discussion.md"
+    },
+    {
+      "skill": "paper-draft",
+      "language": "en",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\en\\paper-draft_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\en\\paper-draft.md"
+    },
+    {
+      "skill": "title",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\zh\\title_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\zh\\title.md"
+    },
+    {
+      "skill": "abstract",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\zh\\abstract_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\zh\\abstract.md"
+    },
+    {
+      "skill": "introduction",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\zh\\introduction_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\zh\\introduction.md"
+    },
+    {
+      "skill": "methods",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\zh\\methods_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\zh\\methods.md"
+    },
+    {
+      "skill": "results",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\zh\\results_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\zh\\results.md"
+    },
+    {
+      "skill": "discussion",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\zh\\discussion_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\zh\\discussion.md"
+    },
+    {
+      "skill": "paper-draft",
+      "language": "zh",
+      "source": "local-corpus3-skill-template",
+      "prompt_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\prompts\\zh\\paper-draft_prompt.md",
+      "output_path": "D:\\learning\\sci\\output\\frontend_integration_smoke\\sections\\zh\\paper-draft.md"
+    }
+  ],
+  "generated_at": "2026-05-06T20:58:55",
+  "corpus_path": "D:\\learning\\sci\\corpus_3_data.txt",
+  "output_dir": "D:\\learning\\sci\\output\\frontend_integration_smoke",
+  "mode": "local"
+}

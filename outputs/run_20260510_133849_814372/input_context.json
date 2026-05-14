@@ -1,0 +1,9 @@
+{
+  "corpus_path": "outputs\\figure_embed_smoke_input.txt",
+  "target_journal": "American Journal of Sports Medicine",
+  "uploaded_corpus_read": true,
+  "image_context_read": true,
+  "uploaded_figure_count": 1,
+  "table_results_read": false,
+  "journal_context_read": false
+}

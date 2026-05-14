@@ -1,0 +1,28 @@
+[
+  {
+    "source": "PubMed",
+    "uid": "37017497",
+    "title": "M2 Macrophage Membrane-Mediated Biomimetic-Nanoparticle Carrying COX-siRNA Targeted Delivery for Prevention of Tendon Adhesions by Inhibiting Inflammation.",
+    "authors": "Jie Sun, Fei Ju, Jing Jin, Hao Liang Wang, Zhi Jie Li, Yu Cheng Sun, et al.",
+    "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+    "year": "2023",
+    "abstract": "Tendon adhesion is the most common outcome of tendon or tendon-to-bone healing after injury. Our group developed a hydrogel-nanoparticle sustained-release system previously to inhibit cyclooxygenases (COXs) expression and consequently prevent tendon adhesion and achieved satisfactory results. However, effective treatment of multiple tendon adhesions is always a challenge in research on the prevention of tendon adhesion. In the present study, an M2M@PLGA/COX-siRNA delivery system is successfully constructed using the cell membranes of M2 macrophages and poly (lactic-co-glycolic acid) (PLGA) nanoparticles. Targeting properties and therapeutic effects are observed in mice or rat models of flexor digitorum longus (FDL) tendon injury combined with rotator cuff injury. The results showed that the M2M@PLGA/COX-siRNA delivery system has low toxicity and remarkable targeting properties to the injured areas. Treatment with the M2M@PLGA/COX-siRNA delivery system reduced the inflammatory reaction and significantly improved tendon adhesion in both the FDL tendon and rotator cuff tissues. These findings indicate that the M2M@PLGA delivery system can provide an effective biological strategy for preventing multiple tendon adhesions.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37017497/",
+    "journal_abbrev": "Small",
+    "doi": "10.1002/smll.202300326",
+    "selected": true
+  },
+  {
+    "source": "PubMed",
+    "uid": "40845626",
+    "title": "Scapular kinematics variability in individuals with and without rotator cuff-related shoulder pain: A systematic review with multilevel meta-regression.",
+    "authors": "Rubén Fernández-Matías, Jorge Ballesteros-Frutos, Pablo Gallardo-Zamora, Néstor Requejo-Salinas, Iván Caballero-Pozo, Paula Ludewig, et al.",
+    "journal": "Brazilian journal of physical therapy",
+    "year": "2025",
+    "abstract": "BACKGROUND: Traditionally, great importance has been placed on abnormal scapula kinematics in the approach to treatment of patients with rotator cuff related shoulder pain (RCRSP). OBJECTIVE: To review the literature regarding the variability of scapular position and movement in individuals with and without RCRSP. METHODS: A systematic search was performed on 18th April 2024 on nine databases. Studies evaluating scapular kinematics during arm elevation in healthy individuals and those with RCRSP were included, with a focus on 3D non-surface tracking systems. RESULTS: Twenty studies were included. In asymptomatic individuals, the estimated scapular position at rest was 1.00° to 11.58° of upward rotation (UR), 4.82° to 11.24° of anterior tilt, and 26.84° to 39.05° of internal rotation. During arm elevation, the scapula moves from the very beginning (no setting phase) towards UR (final position, 47.88° to 61.00° at 150° of elevation) and posterior tilt (final position, 10.78° to 11.96° at 150° of elevation), and there is a trend towards external rotation. The estimated scapulohumeral rhythm for humerothoracic elevation and scapular UR ranged from 2.86:1 to 3.13:1. There was very low certainty of evidence for differences in individuals with RCRSP in scapula resting position for UR (mean difference, -6.11°; 95 % CI: -7.36°, -4.86°), and internal rotation (mean difference, 4.21°; 95 % CI: 0.68°, 7.74°), that were below the width of the 95 % prediction intervals. CONCLUSION: This meta-analysis has debunked the myth of the setting phase and the constant 3:1 scapulohumeral rhythm. There is great variability in scapular kinematics, making it difficult to detect abnormal patterns. PROSPERO REGISTRATION NUMBER: CRD42021259479.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40845626/",
+    "journal_abbrev": "Braz J Phys Ther",
+    "doi": "10.1016/j.bjpt.2025.101261",
+    "selected": true
+  }
+]

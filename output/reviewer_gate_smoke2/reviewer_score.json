@@ -1,0 +1,26 @@
+{
+  "scores": {
+    "IMRaD completeness": 88,
+    "AJSM style": 100,
+    "AI repetition risk": 70,
+    "Methods completeness": 100,
+    "Results data support": 0,
+    "Discussion depth": 100,
+    "References completeness": 20
+  },
+  "overall": 68,
+  "passed": false,
+  "issues": [
+    "Missing required manuscript sections: Conclusion",
+    "Results contain limited table/figure/statistical anchors.",
+    "References are missing or not fully verified.",
+    "Draft still contains generic/meta drafting language."
+  ],
+  "suggestions": [
+    "Regenerate or manually add the missing required sections before final output.",
+    "Add continuous Results narrative grounded in raw tables, figure panels, exact metrics, variance, and P values.",
+    "Provide selected, verified references; keep DOI/PMID/citation details out of the final manuscript unless verified.",
+    "Rewrite meta-language into manuscript prose or move it to audit files.",
+    "Resolve each [TO VERIFY] marker before journal submission; do not replace markers with guessed details."
+  ]
+}

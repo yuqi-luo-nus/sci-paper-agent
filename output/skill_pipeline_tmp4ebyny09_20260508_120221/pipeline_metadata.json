@@ -1,0 +1,68 @@
+{
+  "corpus_path": "C:\\Users\\41539\\AppData\\Local\\Temp\\tmp4ebyny09.txt",
+  "target_journal": "American Journal of Sports Medicine",
+  "mode_requested": "local",
+  "used_model": false,
+  "model": null,
+  "intake": {
+    "study_type": "Animal preclinical study",
+    "reporting_guideline": "ARRIVE",
+    "target_journal": "American Journal of Sports Medicine",
+    "readiness_level": "Level 3: full draft with audit flags",
+    "readiness_score": 90,
+    "critical_missing": [
+      "缺少伦理批准/IACUC/IRB 信息。",
+      "缺少已核验参考文献列表。"
+    ],
+    "draftable_sections": [
+      "title",
+      "abstract",
+      "introduction",
+      "methods",
+      "results",
+      "discussion",
+      "conclusion",
+      "figure_legends",
+      "references",
+      "audit"
+    ],
+    "evidence_facts": {
+      "entities": [
+        "population_model: rabbit rotator cuff / supraspinatus tendon injury model",
+        "intervention: H-loop knotless double-row repair (HLDR)",
+        "comparator: knotted suture bridge repair (KSBR)",
+        "outcomes: ultimate load, load to failure, stiffness, Watkins, Safranin, Masson, CD31, MRI, SNQ, collagen",
+        "timepoints: 8周, 8 weeks, 4 weeks"
+      ],
+      "numbers": [
+        "P <.0001",
+        "P = .007",
+        "P < .001",
+        "P = .025",
+        "P > .05",
+        "P <.01",
+        "P<.001",
+        "P<.0001",
+        "P < .0001",
+        "8周",
+        "8 weeks",
+        "4 weeks"
+      ],
+      "figures": [
+        "Figure 1. Surgical repair photographs for the torn supraspinatus tendon (SSP) to the greater tuberosity (GT) using the H-loop knotless double-row repair and knotted suture bridge repair in rabbits. (A) Observation of the intact tendon-to-bone insertion. (B) The crescent-shaped torn supraspinatus model. (C) The H-loop knotless double-row repair performed at the left shoulder. (D) The knotted suture bridge repair performed at the right shoulder.",
+        "Figure 2. Illustrations of the (A) H-loop knotless double repair and (B) knotted suture bridge repair.",
+        "Figure 3. (A) Magnetic resonance imaging scans of the H-loop knotless double repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) Quantitative analysis of signal-to-noise quotient (SNQ). ****P <.0001. The tendon-to-bone interface is marked by a bright arrow. W, weeks.",
+        "Figure 4. (A) Representative hematoxylin and eosin staining (*40 magnification) of the tendon-to-bone interface formation in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) The healing of the repaired tendon-to-bone insertion was quantified by the modified Watkins Tendon Maturity Scoring System. **P <.01, ***P<.001. B, bone; I, tendon-to-bone interface; T, tendon; W, weeks.",
+        "Figure 5. (A) Representative Safranin O/fast green staining (*40 magnification) of the tendon-to-bone healing in the H-loop knot less double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) The meta chromasia was stained red and represented the newly formed fibrocartilage. ****P<.0001. B, bone; I, tendon-to bone-interface; T, tendon; W, weeks.",
+        "Figure 6. Representative Masson trichrome staining (*40 magnification) of the tendon-to-bone healing in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. B, bone; I, tendon-to bone-interface; T, tendon; W, weeks.",
+        "Figure 7. (A) Representative picrosirius red staining (*100 magnification) of the tendon-to-bone healing in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) Semiquan titative analysis of the collagen type 1 composition across the tendon-to-bone interface based on the brightness. ****P<.0001. B, bone; I, tendon-to bone-interface; T, tendon; W, weeks.",
+        "Figure 8. (A) Representative CD31 immunohistochemical staining (*200 magnification) of repaired site near the suture in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) Quantitative analysis of CD31+ cell counts. ****P < .0001. Dark arrows identify the CD31+ vessels. W, weeks."
+      ]
+    },
+    "risks": [
+      "Do not write literature-supported background as verified fact without references.",
+      "Do not claim ethics approval or animal-care compliance number.",
+      "Keep mechanistic explanations tentative where corpus uses speculative language."
+    ]
+  }
+}
