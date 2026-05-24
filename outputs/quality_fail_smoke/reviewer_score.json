@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "Topic Consistency": 100,
+    "Translational Biomaterial Structure": 88,
+    "Biomaterial Mechanism Reasoning": 100,
+    "Drug Delivery Logic": 100,
+    "Methods completeness": 100,
+    "Discussion depth": 100,
+    "Results data support": 100,
+    "Human Writing Score": 100,
+    "AI repetition risk": 100,
+    "Figure Completeness Score": 70,
+    "DOCX Figure Extraction Score": 70,
+    "Figure Mapping Validation": 70,
+    "Markdown Image Integrity Check": 70,
+    "Figure Rendering Score": 70,
+    "Renderer Validation": 70,
+    "Prompt Leakage Detection": 100,
+    "References completeness": 80,
+    "Reference Completeness Check": 80,
+    "Reference Candidate Count": 0,
+    "Reference Relevance Check": 0,
+    "Fake Citation Detection": 100,
+    "Forbidden Keyword Check": 100
+  },
+  "overall": 80,
+  "passed": false,
+  "issues": [
+    "Missing translational biomaterial sections: Figure Legends",
+    "Reference PubMed Count is below 10 (0 detected).",
+    "Markdown Image Integrity Check failed; figure files may exist without retained markdown image tags.",
+    "Discussion failed evidence guard; forbidden terms: adipogenesis",
+    "Figure Legends failed evidence guard; no input-derived evidence anchor found",
+    "Figure Completeness Score is below 90 (70/100); final_paper generation is blocked.",
+    "Markdown Image Integrity Check or Renderer Validation is below 90; final_paper generation is blocked.",
+    "Reference Candidate Count is below 10 (0/100); final_paper generation is blocked.",
+    "Reference Relevance Check, Fake Citation Detection, or Forbidden Keyword Check failed; final_paper generation is blocked.",
+    "Citation density outside configured range.",
+    "In-text citations do not all have matching references.",
+    "Main Body too short.",
+    "Reference count insufficient.",
+    "Review article has too few major subsections.",
+    "Review subsection too short: Future Directions.",
+    "Review subsection too short: Materials and Methods.",
+    "Review subsection too short: Results.",
+    "Total word count is below requirement."
+  ],
+  "suggestions": [
+    "Regenerate using the translational_biomaterial_workflow section map.",
+    "Retrieve at least 10 topic-matched real PubMed references before marking the manuscript final-ready.",
+    "Revise title, abstract, Methods, Results, and Figure Legends so every claim is grounded in the source corpus or evidence_map.",
+    "Regenerate after supplying complete quantitative Results evidence, Figure 1-8 image files, and verified references.",
+    "References require manual verification or PubMed integration.",
+    "Regenerate or repair only the failed sections listed in quality_report.md before final output is released."
+  ],
+  "ai_style_detector": {
+    "AI Style Score": 0,
+    "Human Writing Score": 100,
+    "repetitive_openings": {},
+    "figure_restatement_count": 0,
+    "figure_mention_count": 0,
+    "generic_phrase_hits": [],
+    "template_transition_count": 0
+  },
+  "figure_completeness": {
+    "score": 70,
+    "expected": [],
+    "with_images": [],
+    "missing": [],
+    "caption_without_figure": [],
+    "mapping_validation": 70,
+    "docx_extraction_score": 70
+  },
+  "markdown_image_integrity": {
+    "score": 70,
+    "markdown_image_count": 0,
+    "expected_present": [],
+    "tag_numbers": [],
+    "missing_markdown": [],
+    "path_mismatches": [],
+    "passed": false
+  },
+  "prompt_leakage": {
+    "score": 100,
+    "hits": [],
+    "passed": true
+  },
+  "reference_completeness": {
+    "score": 80,
+    "empty": false,
+    "pending": true,
+    "verified": false,
+    "candidate_count": 10,
+    "real_pubmed_count": 0,
+    "unverified_identifier_count": 0,
+    "fake_citation_hits": [],
+    "forbidden_keywords": [],
+    "message": "References contain at least 10 unverified candidates; PubMed/manual verification remains required."
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "disclaimer": "This report is a local originality and similarity risk screen. It does not prove plagiarism or academic misconduct. Formal checks should still be performed with iThenticate, Turnitin, or Crossref Similarity Check when required.",
+  "summary": {
+    "manuscript_source": "session manuscript",
+    "paragraphs_checked": 1,
+    "high_risk": 0,
+    "moderate_risk": 0,
+    "low_risk": 1,
+    "pubmed_status": "Failed",
+    "external_pubmed_search": "Failed",
+    "embedding_status": "Failed",
+    "external_similarity_mode": "Local-only estimate",
+    "report_mode": "Local-only estimate",
+    "uploaded_report_entries": 0,
+    "embedding_mode": "local-token-cosine"
+  },
+  "section_summary": [
+    {
+      "section": "Front matter",
+      "paragraphs": 1,
+      "average_final_score": 0.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    }
+  ],
+  "metadata": {
+    "pubmed_status": "Failed",
+    "embedding_status": "Failed",
+    "external_similarity_mode": "Local-only estimate",
+    "report_mode": "Local-only estimate",
+    "embedding_mode": "local-token-cosine",
+    "embedding_note": "embedding model loading disabled; using local token cosine.",
+    "embedding_errors": [
+      "embedding model loading disabled; using local token cosine."
+    ],
+    "pubmed_successful_paragraphs": 0,
+    "pubmed_partial_paragraphs": 0,
+    "pubmed_failures": [
+      "Paragraph 1: ESearch returned an empty PMID list after simplified queries."
+    ],
+    "retrieval_logs": [
+      {
+        "queries": [
+          "rotator cuff repair tendon-to-bone healing rat model fibrocartilage regeneration biomechanical strength",
+          "rotator cuff repair tendon-to-bone healing rat model fibrocartilage regeneration biomechanical",
+          "rotator cuff repair tendon-to-bone healing rat model fibrocartilage",
+          "rotator cuff repair tendon-to-bone healing rat model"
+        ],
+        "records": [],
+        "pmid_count": 0,
+        "status": "Failed",
+        "fallback_reason": "ESearch returned an empty PMID list after simplified queries.",
+        "error": "",
+        "request_logs": [
+          {
+            "query": "rotator cuff repair tendon-to-bone healing rat model fibrocartilage regeneration biomechanical strength",
+            "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=rotator+cuff+repair+tendon-to-bone+healing+rat+model+fibrocartilage+regeneration+biomechanical+strength&retmode=json&retmax=5&sort=relevance",
+            "status": "ERROR",
+            "attempt": 1,
+            "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+          },
+          {
+            "query": "rotator cuff repair tendon-to-bone healing rat model fibrocartilage regeneration biomechanical strength",
+            "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=rotator+cuff+repair+tendon-to-bone+healing+rat+model+fibrocartilage+regeneration+biomechanical+strength&retmode=json&retmax=5&sort=relevance",
+            "status": "ERROR",
+            "attempt": 2,
+            "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+          },
+          {
+            "query": "rotator cuff repair tendon-to-bone healing rat model fibrocartilage regeneration biomechanical strength",
+            "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=rotator+cuff+repair+tendon-to-bone+healing+rat+model+fibrocartilage+regeneration+biomechanical+strength&retmode=json&retmax=5&sort=relevance",
+            "status": "ERROR",
+            "attempt": 3,
+            "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+          }
+        ],
+        "paragraph_index": 1,
+        "section": "Front matter"
+      }
+    ]
+  },
+  "risks": [
+    {
+      "index": 1,
+      "section": "Front matter",
+      "text": "Tendon-to-bone healing after rotator cuff repair depends on fibrocartilage regeneration and biomechanical strength in a rat model.",
+      "final_score": 0,
+      "level": "Low",
+      "internal_repetition_score": 0,
+      "external_similarity_score": 0,
+      "sentence_order_score": 0,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "no obvious local lexical/internal risk signal"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 0
+    }
+  ]
+}

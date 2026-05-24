@@ -1,0 +1,69 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Introduction below minimum word count: 819 < 1000"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Materials and Methods below minimum word count: 1734 < 1800"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Results below minimum word count: 241 < 1400"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Discussion below minimum word count: 1212 < 1800"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 4531 < 7500"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: the provided materials (4)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: not detected in the source caption (10)"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results below required range for biomechanical_study: 241 < 1400"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results contain unsupported findings/statistics/outcomes: P < .01; collagen organization; biomechanical testing"
+    },
+    {
+      "gate": "discussion_quality",
+      "reason": "Discussion below required range for biomechanical_study: 1212 < 1800"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction below required range: 819 < 1000"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction contains source-unsupported content: percentage: 20%, percentage: 40%, device parameter: matrix deposition"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction citation support insufficient: 0 citation marker(s) < 6 expected."
+    },
+    {
+      "gate": "methods_quality",
+      "reason": "Methods below required range for biomechanical_study: 1734 < 1800"
+    },
+    {
+      "gate": "methods_quality",
+      "reason": "Methods contain unsupported experimental detail(s): 10%; 5 μm; μm; matrix size; dilution"
+    },
+    {
+      "gate": "introduction_rewrite_protection",
+      "reason": "Introduction rewrite attempted to modify protected assets."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "review_article": {
+    "total_words": [8000, 15000],
+    "abstract_words": [300, 500],
+    "introduction_words": [1000, 1500],
+    "main_body_words": [5000, 10000],
+    "discussion_words": [1200, 2500],
+    "future_directions_words": [500, 1000],
+    "conclusion_words": [300, 600],
+    "references": [60, 120],
+    "min_major_subsections": 6,
+    "min_words_per_subsection": 600,
+    "citation_density_words_per_citation": [120, 180]
+  },
+  "original_research": {
+    "total_words": [5000, 9000],
+    "abstract_words": [250, 400],
+    "introduction_words": [800, 1500],
+    "methods_words": [1200, 2500],
+    "results_words": [1200, 2500],
+    "discussion_words": [1500, 3000],
+    "conclusion_words": [300, 600],
+    "references": [40, 80],
+    "citation_density_words_per_citation": [150, 220]
+  }
+}

@@ -1,0 +1,707 @@
+# Reviewer Audit
+
+- Study type: Animal preclinical study
+- Reporting guideline: ARRIVE
+- Readiness: Level 3: full draft with audit flags
+- Score: 90/100
+
+## Missing or Unverified Items
+- 缺少伦理批准/IACUC/IRB 信息。
+- 缺少已核验参考文献列表。
+- Protocol detail missing: rabbit number.
+- Protocol detail missing: rabbit strain.
+- Protocol detail missing: randomization method.
+- Protocol detail missing: anesthesia.
+- Protocol detail missing: suture material.
+- Protocol detail missing: loading speed.
+- Protocol detail missing: MRI parameters.
+- Protocol detail missing: statistical software.
+- Protocol detail missing: statistical tests.
+
+## Cleaner Actions
+- Rewrote Results and Discussion because AI-style score was 80 > 35.
+
+## Literature review audit
+- Literature relevance score: see appended literature audit when selected references are provided.
+- Citation coverage: limited unless the frontend literature module has generated and passed a review.
+- Unsupported claims: broad literature claims should be checked against selected references.
+- Off-topic references: reranking is used in the literature module to flag non-shoulder/non-tendon papers.
+- References require manual verification or PubMed integration.
+
+## Reviewer-Facing Revision Priorities
+- Verify ethics approval, animal-care details, randomization, blinding, sample size, statistical tests, and software.
+- Cross-check all Results statements against raw tables and figure panels.
+- Add a verified reference list before journal submission.
+- Keep clinical implications proportional to the preclinical animal model.
+
+## Image Path Validation
+- image detected: 8 markdown image tag(s)
+- image mapped: Figure 1 -> figures/figure1.png
+- image rendered: Figure 1 markdown tag retained
+- image mapped: Figure 2 -> figures/figure2.png
+- image rendered: Figure 2 markdown tag retained
+- image mapped: Figure 3 -> figures/figure3.png
+- image rendered: Figure 3 markdown tag retained
+- image mapped: Figure 4 -> figures/figure4.png
+- image rendered: Figure 4 markdown tag retained
+- image mapped: Figure 5 -> figures/figure5.png
+- image rendered: Figure 5 markdown tag retained
+- image mapped: Figure 6 -> figures/figure6.png
+- image rendered: Figure 6 markdown tag retained
+- image mapped: Figure 7 -> figures/figure7.png
+- image rendered: Figure 7 markdown tag retained
+- image mapped: Figure 8 -> figures/figure8.png
+- image rendered: Figure 8 markdown tag retained
+
+## Results uncertainty transferred from manuscript
+- LLM provider: deepseek
+- Execution mode: real_api
+- Citation grounding: No verified references were selected; citation grounding was skipped.
+- AI-style post-clean rewrite: Rewrote Results and Discussion because AI-style score was 80 > 35.
+
+# Reference Validation Report
+
+- Status: PASS
+- Article type: biomechanical_study
+- Retrieved count: 1740
+- Accepted references: 90
+- Required minimum: 40
+- Target count: 55
+- Cache used: yes
+- PubMed retrieval count: 0
+- Cache path: D:\AI_engineer\ai_prompt\sci5 (4)\sci5\outputs\reference_cache\reference_pool_biomechanical_study_e8a41b0138e8e770f059.json
+- Rejected references: 524
+
+## PubMed Query
+
+(("rotator cuff repair"[Title/Abstract]) AND ("tendon-to-bone"[Title/Abstract] OR "tendon to bone"[Title/Abstract])) OR (("rotator cuff repair"[Title/Abstract]) AND (biomechanical[Title/Abstract] OR biomechanics[Title/Abstract] OR "load to failure"[Title/Abstract])) OR (("suture bridge"[Title/Abstract]) AND ("rotator cuff repair"[Title/Abstract] OR supraspinatus[Title/Abstract])) OR (("double-row"[Title/Abstract] OR "double row"[Title/Abstract]) AND ("rotator cuff repair"[Title/Abstract])) OR ((knotless[Title/Abstract]) AND ("rotator cuff repair"[Title/Abstract] OR supraspinatus[Title/Abstract])) OR ((rabbit[Title/Abstract]) AND ("rotator cuff"[Title/Abstract] OR supraspinatus[Title/Abstract]) AND repair[Title/Abstract]) OR (("supraspinatus tendon"[Title/Abstract]) AND (repair[Title/Abstract] OR healing[Title/Abstract])) OR ((fibrocartilage[Title/Abstract]) AND ("rotator cuff"[Title/Abstract] OR "tendon-to-bone"[Title/Abstract])) OR ((CD31[Title/Abstract] OR vascularity[Title/Abstract]) AND ("rotator cuff"[Title/Abstract] OR "tendon-to-bone"[Title/Abstract])) OR ((MRI[Title/Abstract] OR "signal-to-noise quotient"[Title/Abstract] OR SNQ[Title/Abstract]) AND ("rotator cuff repair"[Title/Abstract]))
+
+## Accepted References
+- PMID 32700497: [Progress on improving tendon-to-bone healing for the enthesis of rotator cuff]
+- PMID 40078593: Arthroscopic Repair With Side-to-Side Sutures for Full-Thickness Transtendinous Supraspinatus Tears Versus Traditional Tendon to Bone Fixation: Outcomes and Retear Rates at 4-Year Follow-up
+- PMID 23070709: Cell-based tissue engineering augments tendon-to-bone healing in a rat supraspinatus model
+- PMID 41947489: Knotless Versus Knotted Suture Bridge for Rotator Cuff Tears: A Biomechanical and Histological Study in an Animal Model
+- PMID 35536125: H-loop Knotless Double-Row Repair Versus Knotted Suture Bridge for Rotator Cuff Tears: A Biomechanical and Histological Study in an Animal Model
+- PMID 34277130: Two Techniques for Treating Medium-Sized Supraspinatus Tears: The Medially Based Single-Row Technique and the Suture Bridge Technique
+- PMID 24485111: Does footprint preparation influence tendon-to-bone healing after rotator cuff repair in an animal model?
+- PMID 25911389: Local Application of Gelatin Hydrogel Sheets Impregnated With Platelet-Derived Growth Factor BB Promotes Tendon-to-Bone Healing After Rotator Cuff Repair in Rats
+- PMID 21705172: Evaluation of tumor necrosis factor α blockade on early tendon-to-bone healing in a rat rotator cuff repair model
+- PMID 25349036: rhPDGF-BB promotes early healing in a rat rotator cuff repair model
+- PMID 31928410: Small Subchondral Drill Holes Improve Marrow Stimulation of Rotator Cuff Repair in a Rabbit Model of Chronic Rotator Cuff Tear
+- PMID 24047553: Effect of platelet-rich plasma and porcine dermal collagen graft augmentation for rotator cuff healing in a rabbit model
+- PMID 24853168: Effect of the Interposition of Calcium Phosphate Materials on Tendon-Bone Healing During Repair of Chronic Rotator Cuff Tear
+- PMID 20303293: Diabetes mellitus impairs tendon-bone healing after rotator cuff repair
+- PMID 34968652: Allogeneic Dermal Fibroblasts Improve Tendon-to-Bone Healing in a Rabbit Model of Chronic Rotator Cuff Tear Compared With Platelet-Rich Plasma
+- PMID 37345646: Bioactive Scaffold With Spatially Embedded Growth Factors Promotes Bone-to-Tendon Interface Healing of Chronic Rotator Cuff Tear in Rabbit Model
+- PMID 19800260: The effect of matrix metalloproteinase inhibition on tendon-to-bone healing in a rotator cuff repair model
+- PMID 41482071: Localized vitamin D delivery via 3D-printed nanofiber sheets combined with systemic supplementation enhances tendon-to-bone healing in a rabbit rotator cuff tear model: a preclinical study
+- PMID 21327764: Enhancement of rotator cuff tendon-bone healing with injectable periosteum progenitor cells-BMP-2 hydrogel in vivo
+- PMID 28606577: Effect of Footprint Preparation on Tendon-to-Bone Healing: A Histologic and Biomechanical Study in a Rat Rotator Cuff Repair Model
+- PMID 39299643: Non-thermal atmospheric pressure gas discharge plasma enhances tendon-to-bone junction repair in a rabbit model
+- PMID 16951120: Nicotine delays tendon-to-bone healing in a rat shoulder model
+- PMID 36121787: Effects of a graphene oxide-alginate sheet scaffold on rotator cuff tendon healing in a rat model
+- PMID 39173688: Comparison of Biological Augmentation in Rotator Cuff Repair Using Inflamed Versus Noninflamed Bursal Tissue in Rats
+- PMID 39638113: Aging negatively affects postoperative recovery of biomechanical strength through decreased recruitment of scleraxis+/SRY-box-containing gene 9+ enthesis-related progenitors after rotator cuff repair in rats
+- PMID 28586622: Atelocollagen Enhances the Healing of Rotator Cuff Tendon in Rabbit Model
+- PMID 37470279: Enhancement of Tendon-to-Bone Healing: Choose a Monophasic or Hierarchical Scaffold?
+- PMID 29746144: Effects of Allogenic Dermal Fibroblasts on Rotator Cuff Healing in a Rabbit Model of Chronic Tear
+- PMID 29543511: Sustained Delivery of Transforming Growth Factor β1 by Use of Absorbable Alginate Scaffold Enhances Rotator Cuff Healing in a Rabbit Model
+- PMID 16600252: The role of repair tension on tendon to bone healing in an animal model of chronic rotator cuff tears
+- PMID 21246611: Sustained delivery of transforming growth factor beta three enhances tendon-to-bone healing in a rat model
+- PMID 33507808: Enhanced Tendon-to-Bone Healing via IKKβ Inhibition in a Rat Rotator Cuff Model
+- PMID 34094012: Does Demineralized Bone Matrix Enhance Tendon-to-Bone Healing after Rotator Cuff Repair in a Rabbit Model?
+- PMID 37551676: Microfracture Lateral to the Greater Tuberosity of the Humerus Enhances Tendon-to-Bone Healing in a Rat Rotator Cuff Model
+- PMID 33740995: The effect of the platelet-rich plasma and ozone therapy on tendon-to-bone healing in the rabbit rotator cuff repair model
+- PMID 31401128: A prospective study comparing tendon-to-bone interface healing using an interposition bioresorbable scaffold with a vented anchor for primary rotator cuff repair in sheep
+- PMID 24500915: Advanced age diminishes tendon-to-bone healing in a rat model of rotator cuff repair
+- PMID 24409812: Tissue characteristics in tendon-to-bone healing change after rotator cuff repair using botulinumneurotoxin A for temporary paralysis of the supraspinatus muscle in rats
+- PMID 32299772: The effect of autologous Achilles bursal tissue implants in tendon-to-bone healing of rotator cuff tears in rats
+- PMID 41072716: Enthesis-related progenitors recruited from the subacromial bursa contribute to rotator cuff healing in rats
+- PMID 36947666: Effect of CCR2 Knockout on Tendon Biomechanical Properties in a Mouse Model of Delayed Rotator Cuff Repair
+- PMID 37681499: The Effect of Combining Hyaluronic Acid and Human Dermal Fibroblasts on Tendon Healing
+- PMID 26297522: Chronic Degeneration Leads to Poor Healing of Repaired Massive Rotator Cuff Tears in Rats
+- PMID 39396611: The effect of ethanol on rotator cuff repairs in a rodent model
+- PMID 19826139: Doxycycline-mediated inhibition of matrix metalloproteinases improves healing after rotator cuff repair
+- PMID 22822177: The biomechanical and histologic effects of platelet-rich plasma on rat rotator cuff repairs
+- PMID 41194618: In Vitro and In Vivo Evaluation of a Bovine Collagen Matrix for Acute Rotator Cuff Tear Repair
+- PMID 21194973: The effect of muscle paralysis using Botox on the healing of tendon to bone in a rat model
+- PMID 29564054: Enhanced Tendon-to-Bone Healing of Chronic Rotator Cuff Tears by Bone Marrow Aspirate Concentrate in a Rabbit Model
+- PMID 30880983: Promoting tendon to bone integration using graphene oxide-doped electrospun poly(lactic-co-glycolic acid) nanofibrous membrane
+- PMID 40595372: Superior fulcrum reconstruction improve tendon-to-bone healing in irreparable massive rotator cuff tears compared with superior capsule reconstruction
+- PMID 29929403: Biomechanical properties of the repaired and non-repaired rat supraspinatus tendon in the acute postoperative period
+- PMID 32936496: Treadmill running initiation times and bone-tendon interface repair in a murine rotator cuff repair model
+- PMID 40676668: Quantitative computed tomography analysis of bone microarchitecture is associated with rotator cuff healing
+- PMID 20727196: Biology and augmentation of tendon-bone insertion repair
+- PMID 34778485: Safety and Efficacy of Autologous Dermal Fibroblast Injection to Enhance Healing After Full-Thickness Rotator Cuff Repair: First-in-Human Pilot Study
+- PMID 41868235: Acellular dermal matrix alone or in combination with subacromial bursa and humeral bone marrow concentrate for augmentation of massive rotator cuff tear repair: a double-blind randomized controlled trial protocol (MODA)
+- PMID 16456829: Characteristics of the rat supraspinatus tendon during tendon-to-bone healing after acute injury
+- PMID 32239544: Treadmill exercise facilitated rotator cuff healing is coupled with regulating periphery neuropeptides expression in a murine model
+- PMID 34288794: Effect of a Porous Suture Containing Transforming Growth Factor Beta 1 on Healing After Rotator Cuff Repair in a Rat Model
+- PMID 33587512: In Vivo Imaging of Fibroblast Activity Using a 68Ga-Labeled Fibroblast Activation Protein Alpha (FAP-α) Inhibitor: Study in a Mouse Rotator Cuff Repair Model
+- PMID 25825137: The role of an octacalcium phosphate in the re-formation of infraspinatus tendon insertion
+- PMID 33223258: Enhancement of in vivo supraspinatus tendon-to-bone healing with an alginate-chitin scaffold and rhBMP-2
+- PMID 17903711: Temporal expression of 8 growth factors in tendon-to-bone healing in a rat supraspinatus model
+- PMID 12661203: Tendon to bone healing: differences in biomechanical, structural, and compositional properties due to a range of activity levels
+- PMID 41531477: Comparative effects of bone marrow stimulation and shockwave therapy on rotator cuff healing in chronic massive rotator cuff tears: A rat model study
+- PMID 30977544: Postoperative Tendon Loading With Treadmill Running Delays Tendon-to-Bone Healing: Immunohistochemical Evaluation in a Murine Rotator Cuff Repair Model
+- PMID 40697287: Preoperative serum vitamin D deficiency is associated with increased rotator cuff fatty degeneration but is unlikely to influence post repair outcomes: a systematic review and meta-analysis of correlation coefficients
+- PMID 27500782: Autologous tendon-derived cell-seeded nanofibrous scaffolds improve rotator cuff repair in an age-dependent fashion
+- PMID 39157255: Ultrasound and patient-reported outcomes of rotator cuff repair with new acellular human allograft at 6 months and 1 year post surgery
+- PMID 25819324: Stimulation of Rotator Cuff Repair by Sustained Release of Bone Morphogenetic Protein-7 Using a Gelatin Hydrogel Sheet
+- PMID 31561236: In situ tissue engineering of the tendon-to-bone interface by endogenous stem/progenitor cells
+- PMID 19393930: The effect of a local application of fibroblast growth factor-2 on tendon-to-bone remodeling in rats with acute injury and repair of the supraspinatus tendon
+- PMID 19417121: The effect of abduction and rotation on footprint contact for single-row, double-row, and modified double-row rotator cuff repair techniques
+- PMID 21600793: Does arthroscopic rotator cuff repair actually heal? Anatomic evaluation with magnetic resonance arthrography at minimum 2 years follow-up
+- PMID 41526482: Histological and genetic changes induced by extracorporeal shockwave therapy after rotator cuff repair in a rat model with tears
+- PMID 37587547: Partial Articular Supraspinatus Tendon Avulsion Repair and Patch: A Technical Note for Augmenting the Supraspinatus Reinsertion with the Long Head of the Biceps Tendon
+- PMID 27751717: P2 porous titanium implants improve tendon healing in an acute rat supraspinatus repair model
+- PMID 18418574: Transosseous arthroscopic repair of partial articular-surface supraspinatus tendon tears
+- PMID 15930531: Arthroscopic repair of full-thickness tears of the supraspinatus: does the tendon really heal?
+- PMID 23152788: Mineral distributions at the developing tendon enthesis
+- PMID 15346083: The tension required at repair to reappose the supraspinatus tendon to bone rapidly increases after injury
+- PMID 38523475: Semi-Bone Tunnel Technique Using Double-Row Suture Bridge Combined With Platelet-Rich Plasma Hydrogel for Rotator Cuff Repair in a Rabbit Model
+- PMID 34986173: Improved biomechanics in experimental chronic rotator cuff repair after shockwaves is not reflected by bone microarchitecture
+- PMID 40123098: SCOI Row Technique Versus Double-Row Suture Bridge Technique for Repairing Rotator Cuff Tears: A Biomechanical and Histological Study in Rabbits
+- PMID 32523297: Is it necessary to tie the medial row in rotator cuff repair double-row constructs when using suture tape?
+- PMID 30074817: Effect of Suture Absorbability on Rotator Cuff Healing in a Rabbit Rotator Cuff Repair Model
+- PMID 37270113: Losartan in Combination With Bone Marrow Stimulation Showed Synergistic Effects on Load to Failure and Tendon Matrix Organization in a Rabbit Model
+- PMID 24131579: Effect of diet-induced vitamin D deficiency on rotator cuff healing in a rat model
+- PMID 37866869: Rip-Stop Fixation Constructs for Rotator Cuff Repair
+
+## Rejected References and Reasons
+- PMID 39040569: off-topic keyword: stem cell, exosome (Exosomes derived from tendon stem/progenitor cells enhance tendon-bone interface healing after rotator cuff repair in a rat model)
+- PMID 39120049: off-topic keyword: stem cell, extracellular vesicle (Circadian Rhythm-Regulated ADSC-Derived sEVs and a Triphasic Microneedle Delivery System to Enhance Tendon-to-Bone Healing)
+- PMID 29427745: off-topic keyword: film, films (Enhanced tendon-to-bone repair through adhesive films)
+- PMID 30477699: off-topic keyword: stem cell (Technologies to Augment Rotator Cuff Repair)
+- PMID 40325895: off-topic keyword: stem cell (Remodeling the Senescent Microenvironment for Promoting Osteoporotic Tendon-to-Bone Healing via Synergizing Senolytic Quercetin and Aligned Nanowire-Structured Hydrogels)
+- PMID 30583662: off-topic keyword: stem cell ([Progress on tendon-to-bone healing after rotator cuff repair])
+- PMID 37897335: off-topic keyword: hedgehog (Hedgehog Activation for Enhanced Rotator Cuff Tendon-to-Bone Healing)
+- PMID 28872895: off-topic keyword: stem cell (Hyaluronic Acid Accelerates Tendon-to-Bone Healing After Rotator Cuff Repair)
+- PMID 40549875: off-topic keyword: stem cell (An Injectable BMP-2-Releasing Porous Hydrogel Regulating the Paracrine Effects of ADSCs Promotes Tendon-to-Bone Healing in Rotator Cuff Repair)
+- PMID 31395164: insufficient rotator cuff/tendon-to-bone relevance (Editorial Commentary: Aging and Rotator Cuff Tears)
+- PMID 38767289: off-topic keyword: chiral, silicate, film, films (Hierarchical Chiral Calcium Silicate Hydrate Films Promote Vascularization for Tendon-to-Bone Healing)
+- PMID 30954100: off-topic keyword: hormone, parathyroid (Editorial Commentary: Teriparatide and Rotator Cuff Healing-Maybe Hormones Can Help Tendons to Heal)
+- PMID 35386329: off-topic keyword: stem cell, fatty infiltration (Crimped nanofiber scaffold mimicking tendon-to-bone interface for fatty-infiltrated massive rotator cuff repair)
+- PMID 25573661: off-topic keyword: stem cell (Advances in biology and mechanics of rotator cuff repair)
+- PMID 32139045: off-topic keyword: stem cell (Editorial Commentary: Rotator Cuff Tendon Healing May Be Enhanced With a Blanket)
+- PMID 18264850: off-topic keyword: stem cell (Biological augmentation of rotator cuff tendon repair)
+- PMID 40766973: off-topic keyword: stem cell (ZIF-8-loaded decellularized porcine annulus fibrosus bioadhesive enhances rotator cuff tendon-to-bone healing in a rat model)
+- PMID 41209066: off-topic keyword: hormone (The impact of osteoporosis on arthroscopic rotator cuff repair and postoperative tendon-to-bone healing)
+- PMID 22244065: off-topic keyword: stem cell (Cytokines in rotator cuff degeneration and repair)
+- PMID 40977708: off-topic keyword: stem cell (The interplay between mesenchymal stem cells and the immune microenvironment in rotator cuff tendon-to-bone healing: current progress and future directions)
+- PMID 38295015: off-topic keyword: fatty infiltration (Aging-Related Rotator Cuff Tears: Molecular Mechanisms and Implications for Clinical Management)
+- PMID 35324992: off-topic keyword: stem cell (Stem cell sheet interpositioned between the tendon and bone would be better for healing than stem cell sheet overlaid above the tendon-to-bone junction in rotator cuff repair of rats)
+- PMID 27750374: off-topic keyword: stem cell (Advances in biologic augmentation for rotator cuff repair)
+- PMID 35196571: off-topic keyword: stem cell (The recombinant human fibroblast growth factor-18 (sprifermin) improves tendon-to-bone healing by promoting chondrogenesis in a rat rotator cuff repair model)
+- PMID 31588948: off-topic keyword: stem cell (Pro-chondrogenic and immunomodulatory melatonin-loaded electrospun membranes for tendon-to-bone healing)
+- PMID 21980023: off-topic keyword: fatty infiltration (Biologic and pharmacologic augmentation of rotator cuff repairs)
+- PMID 40021067: off-topic keyword: fatty infiltration (Editorial Commentary: Tension of the Repair During Rotator Cuff Surgery Appears to Matter More Than Medial-Lateral Footprint Coverage)
+- PMID 32682057: off-topic keyword: stem cell (Regeneration of the rotator cuff tendon-to-bone interface using umbilical cord-derived mesenchymal stem cells and gradient extracellular matrix scaffolds from adipose tissue in a rat model)
+- PMID 16958439: missing metadata: doi (Arthroscopic approach to massive rotator cuff tears)
+- PMID 31038985: off-topic keyword: stem cell (Fibroblast Growth Factor 2 Enhances Tendon-to-Bone Healing in a Rat Rotator Cuff Repair of Chronic Tears)
+- PMID 38219093: off-topic keyword: drug delivery, fatty infiltration, hormone, parathyroid (Editorial Commentary: Biocomposite Implant Combined With Local Human Recombinant Parathyroid Hormone Enhances the Histological Quality and Biomechanical Strength of Rotator Cuff Repairs)
+- PMID 31441073: off-topic keyword: hormone, parathyroid (Is a Local Administration of Parathyroid Hormone Effective to Tendon-to-Bone Healing in a Rat Rotator Cuff Repair Model?)
+- PMID 38225847: off-topic keyword: stem cell ([Study on injectable chitosan hydrogel with tendon-derived stem cells for enhancing rotator cuff tendon-to-bone healing])
+- PMID 16000662: off-topic keyword: film (Tendon-to-bone pressure distributions at a repaired rotator cuff footprint using transosseous suture and suture anchor fixation techniques)
+- PMID 32574070: off-topic keyword: estrogen (A Combination Treatment of Raloxifene and Vitamin D Enhances Bone-to-Tendon Healing of the Rotator Cuff in a Rat Model)
+- PMID 27768610: off-topic keyword: stem cell (Biologic and Synthetic Grafts in the Reconstruction of Large to Massive Rotator Cuff Tears)
+- PMID 31966965: off-topic keyword: film (Double-row repair of rotator cuff tears: Comparing tendon contact area between techniques)
+- PMID 22244071: off-topic keyword: stem cell (Cell- and gene-based approaches to tendon regeneration)
+- PMID 41664889: off-topic keyword: hormone, parathyroid (Antiosteoporotic treatment promotes tendon-to-bone healing after rotator cuff repair : a systematic review of animal studies)
+- PMID 37545569: off-topic keyword: stem cell, nanoparticle, nanoparticles (Bi-lineage inducible and immunoregulatory electrospun fibers scaffolds for synchronous regeneration of tendon-to-bone interface)
+- PMID 37867219: off-topic keyword: stem cell, extracellular vesicle (Macroporous Granular Hydrogels Functionalized with Aligned Architecture and Small Extracellular Vesicles Stimulate Osteoporotic Tendon-To-Bone Healing)
+- PMID 26912283: off-topic keyword: fatty infiltration (Effect of Hypercholesterolemia on Fatty Infiltration and Quality of Tendon-to-Bone Healing in a Rabbit Model of a Chronic Rotator Cuff Tear: Electrophysiological, Biomechanical, and Histological Analyses)
+- PMID 41660541: off-topic keyword: stem cell (Optimizing tendon-to-bone healing: a comparative study of intratunnel and anatomical repairs in rotator cuff tears)
+- PMID 31536372: off-topic keyword: fatty infiltration (Changes of Supraspinatus Muscle Volume and Fat Fraction After Successful or Failed Arthroscopic Rotator Cuff Repair)
+- PMID 30453215: off-topic keyword: stem cell (Engineered tendon-fibrocartilage-bone composite and bone marrow-derived mesenchymal stem cell sheet augmentation promotes rotator cuff healing in a non-weight-bearing canine model)
+- PMID 11694920: insufficient rotator cuff/tendon-to-bone relevance (Arthroscopic rotator cuff repair: Analysis of results by tear size and by repair technique-margin convergence versus direct tendon-to-bone repair)
+- PMID 17210431: insufficient rotator cuff/tendon-to-bone relevance (Arthroscopic rotator cuff repair with and without subacromial decompression: a prospective randomized study)
+- PMID 38538703: off-topic keyword: stem cell (Acellular porcine Achilles tendon patch encapsulating tendon-derived stem cells for rotator cuff repair in a rabbit model)
+- PMID 24279017: missing metadata: doi ([Rotator cuff repair with decellularized tendon slices for enhancing tendon-bone healing in rabbits])
+- PMID 26851271: insufficient rotator cuff/tendon-to-bone relevance (Outcomes of Combined Bone Marrow Stimulation and Patch Augmentation for Massive Rotator Cuff Tears)
+- PMID 21146445: insufficient rotator cuff/tendon-to-bone relevance (Current evidence for effectiveness of interventions to treat rotator cuff tears)
+- PMID 34116193: off-topic keyword: fatty infiltration (Does statin-treated hyperlipidemia affect rotator cuff healing or muscle fatty infiltration after rotator cuff repair?)
+- PMID 31413684: missing metadata: doi (The Effect of Non-Steroidal Anti-Inflammatory Drugs on Tendon-to-Bone Healing: A Systematic Review with Subgroup Meta-Analysis)
+- PMID 33897889: off-topic keyword: stem cell, drug delivery (Synergistic enhancement of tendon-to-bone healing via anti-inflammatory and pro-differentiation effects caused by sustained release of Mg2+/curcumin from injectable self-healing hydrogels)
+- PMID 37499368: insufficient rotator cuff/tendon-to-bone relevance (Potential function of Scx+/Sox9+ cells as progenitor cells in rotator cuff tear repair in rats)
+- PMID 41785459: off-topic keyword: stem cell (Mechanically Preconditioned Biomimetic Gradient Scaffold for Tendon-to-Bone Regeneration in a Rabbit Rotator Cuff Tear Model)
+- PMID 15650666: insufficient rotator cuff/tendon-to-bone relevance (Arthroscopic rotator cuff repair in patients older than 60 years)
+- PMID 30625277: off-topic keyword: estrogen (Effects of Estrogen-Deficient State on Rotator Cuff Healing)
+- PMID 31485401: off-topic keyword: stem cell (Biological Augmentation With Subacromial Bursa in Arthroscopic Rotator Cuff Repair)
+- PMID 35835300: off-topic keyword: stem cell (Electrospun hydroxyapatite loaded L-polylactic acid aligned nanofibrous membrane patch for rotator cuff repair)
+- PMID 41720247: off-topic keyword: fatty infiltration (Isotretinoin improves tendon-bone interface healing and inhibits muscle-fatty infiltration through GATA6 activation in a rat model of rotator cuff repair)
+- PMID 9571405: missing metadata: doi (The treatment of failed rotator cuff repairs)
+- PMID 24913770: off-topic keyword: stem cell (Biologic augmentation of rotator cuff repair with mesenchymal stem cells during arthroscopy improves healing and prevents further tears: a case-controlled study)
+- PMID 19684297: off-topic keyword: stem cell (Application of bone marrow-derived mesenchymal stem cells in a rotator cuff repair model)
+- PMID 30234999: insufficient rotator cuff/tendon-to-bone relevance (Clinical and Structural Evaluations of Rotator Cuff Repair With and Without Added Platelet-Rich Plasma at 5-Year Follow-up: A Prospective Randomized Study)
+- PMID 25622985: off-topic keyword: fatty infiltration (The influence of diabetes mellitus on clinical and structural outcomes after arthroscopic rotator cuff repair)
+- PMID 12070491: insufficient rotator cuff/tendon-to-bone relevance (Structural factors affecting the outcome of rotator cuff repair)
+- PMID 28778532: off-topic keyword: nanoparticle (Flexible bipolar nanofibrous membranes for improving gradient microstructure in tendon-to-bone healing)
+- PMID 24578118: off-topic keyword: fatty infiltration ([Therapy of degenerative and posttraumatic rotator cuff lesions])
+- PMID 23972267: off-topic keyword: stem cell (The future role of mesenchymal stem cells in the management of shoulder disorders)
+- PMID 35253991: insufficient rotator cuff/tendon-to-bone relevance (Pegylated insulin-like growth factor-1 biotherapeutic delivery promotes rotator cuff regeneration in a rat model)
+- PMID 33136454: off-topic keyword: stem cell (Engineered Cell Sheets for the Effective Delivery of Adipose-Derived Stem Cells for Tendon-to-Bone Healing)
+- PMID 32650072: off-topic keyword: stem cell (Effect of kartogenin-loaded gelatin methacryloyl hydrogel scaffold with bone marrow stimulation for enthesis healing in rotator cuff repair)
+- PMID 40321851: off-topic keyword: stem cell (The role of injections of mesenchymal stem cells as an augmentation tool in rotator cuff repair: a systematic review)
+- PMID 30857903: off-topic keyword: hormone, parathyroid (Effect of Recombinant Human Parathyroid Hormone on Rotator Cuff Healing After Arthroscopic Repair)
+- PMID 36917828: off-topic keyword: stem cell, exosome (Exosomes Derived From Kartogenin-Preconditioned Mesenchymal Stem Cells Promote Cartilage Formation and Collagen Maturation for Enthesis Regeneration in a Rat Model of Chronic Rotator Cuff Tear)
+- PMID 39150417: off-topic keyword: stem cell (Paracrine signals influence patterns of fibrocartilage differentiation in a lyophilized gelatin hydrogel for applications in rotator cuff repair)
+- PMID 26697304: off-topic keyword: fatty infiltration (Modified Margin Convergence: Over-Under Lacing Suture Technique)
+- PMID 36272687: off-topic keyword: stem cell, drug delivery (Growth and differentiation factor-7 immobilized, mechanically strong quadrol-hexamethylene diisocyanate-methacrylic anhydride polyurethane polymer for tendon repair and regeneration)
+- PMID 32226738: insufficient rotator cuff/tendon-to-bone relevance (The Chinese Knot Stitch Technique Using a Footprint Ultrasuture Anchor for Rotator Cuff Repair)
+- PMID 12016083: insufficient rotator cuff/tendon-to-bone relevance (Supplementation of rotator cuff repair with a bioresorbable scaffold)
+- PMID 27887870: off-topic keyword: stem cell, hedgehog (Involvement of Indian hedgehog signaling in mesenchymal stem cell-augmented rotator cuff tendon repair in an athymic rat model)
+- PMID 41660538: off-topic keyword: fatty infiltration (Risk factors for retear of arthroscopic rotator cuff repair using triple-row technique)
+- PMID 20434655: off-topic keyword: film (Biomechanical evaluation of arthroscopic rotator cuff repairs over time)
+- PMID 22959250: insufficient rotator cuff/tendon-to-bone relevance (Reoperation for failed rotator cuff repair: Analysis of fifty cases)
+- PMID 38433822: off-topic keyword: drug delivery (Novel bisphosphonate-based cathepsin K-triggered compound targets the enthesis without impairing soft tissue-to-bone healing)
+- PMID 33715366: off-topic keyword: stem cell (Macroporous 3D Scaffold with Self-Fitting Capability for Effectively Repairing Massive Rotator Cuff Tear)
+- PMID 41588846: off-topic keyword: fatty infiltration (Electrical Stimulation and Its Role in Offsetting the Detrimental Effects of Immobilization After Rotator Cuff Repair in a Rat Model)
+- PMID 25384471: off-topic keyword: stem cell (Application of adipose tissue-derived stem cells in a rat rotator cuff repair model)
+- PMID 40712973: off-topic keyword: stem cell (Decrease in cystathionine-β-synthase in tendon tissue is an independent risk factor for rotator cuff retear following arthroscopic repair)
+- PMID 22068696: off-topic keyword: hormone, parathyroid (The effect of rhPTH on the healing of tendon to bone in a rat model)
+- PMID 41451438: off-topic keyword: stem cell (Advanced Hydrogel/Electrospun Nanofiber Composite Scaffold With Sequential Bioactive Factor Release for Rotator Cuff Repair)
+- PMID 8175836: missing metadata: doi (Mechanical strength of repairs of the rotator cuff)
+- PMID 41675681: off-topic keyword: stem cell, extracellular vesicle, nanoparticle, nanoparticles (Orchestrating the immuno-chondrogenic microenvironment via a bio-inorganic hybrid microsphere system for tendon-to-bone healing)
+- PMID 19213574: insufficient rotator cuff/tendon-to-bone relevance (Long-term functional and structural outcome in patients with intact repairs 1 year after open transosseous rotator cuff repair)
+- PMID 27036202: off-topic keyword: stem cell (Characterization of progenitor cells derived from torn human rotator cuff tendons by gene expression patterns of chondrogenesis, osteogenesis, and adipogenesis)
+- PMID 28586631: off-topic keyword: stem cell (TGF-β1 Improves Biomechanical Strength by Extracellular Matrix Accumulation Without Increasing the Number of Tenogenic Lineage Cells in a Rat Rotator Cuff Repair Model)
+- PMID 26866316: missing metadata: doi (Subpectoral Biceps Tenodesis)
+- PMID 29435813: off-topic keyword: fatty infiltration (Expectations Following Rotator Cuff Surgery)
+- PMID 24806015: off-topic keyword: fatty infiltration (Factors affecting rotator cuff healing)
+- PMID 27916191: off-topic keyword: fatty infiltration (The Rotator Cuff and the Superior Capsule: Why We Need Both)
+- PMID 39323815: off-topic keyword: stem cell (Rotator cuff repair with all-suture anchor enhances biomechanical properties and tendon-bone integration in a rabbit model)
+- PMID 35809976: off-topic keyword: stem cell, exosome, extracellular vesicle, fatty infiltration (Editorial Commentary: Stem Cell Exosomes Can Promote Healing and Muscle Function After Rotator Cuff Repair)
+- PMID 29264234: off-topic keyword: stem cell (Rotator cuff tear: A detailed update)
+- PMID 31324512: insufficient rotator cuff/tendon-to-bone relevance (Shoulder complex kinematics pre- and post- rotator cuff repair)
+- PMID 35694228: off-topic keyword: stem cell, extracellular vesicle, fatty infiltration (Advances in Stem Cell Therapies for Rotator Cuff Injuries)
+- PMID 40925854: missing metadata: doi (Repair of rotator cuff injuries using transosseous tunnels. Introduction to the technique, devices and other relevant points)
+- PMID 40639566: off-topic keyword: film (A biomechanical evaluation of rotator cuff footprint contact mechanics after rotator cuff repair with and without the augmentation of a subacromial balloon)
+- PMID 37756152: off-topic keyword: estrogen, testosterone, hormone (Estrogen and testosterone supplementation improves tendon healing and functional recovery after rotator cuff repair)
+- PMID 29059116: off-topic keyword: stem cell (Management of Failed Rotator Cuff Repair in Young Patients)
+- PMID 29099894: missing metadata: doi (Effects of Platelet-Rich Plasma and Indomethacin on Biomechanics of Rotator Cuff Repair)
+- PMID 31411408: missing metadata: doi (Management of Failed Rotator Cuff Repair in Young Patients)
+- PMID 19440695: off-topic keyword: stem cell (Rotator cuff repair with periosteum for enhancing tendon-bone healing: a biomechanical and histological study in rabbits)
+- PMID 35188803: off-topic keyword: hormone, parathyroid (Novel Growth Factor Combination for Improving Rotator Cuff Repair: A Rat In Vivo Study)
+- PMID 39232106: off-topic keyword: fatty infiltration (Effect of polydeoxyribonucleotide and polynucleotide on rotator cuff healing and fatty infiltration in a diabetic rat model)
+- PMID 39314362: off-topic keyword: hormone (Tenascin C Deletion Impairs Tendon Healing and Functional Recovery After Rotator Cuff Repair)
+- PMID 41476411: off-topic keyword: exosome (Purified Exosome Product Enhances Tendon-Bone Healing in a Rat Rotator Cuff Repair Model)
+- PMID 39580676: off-topic keyword: stem cell (Electrohydrodynamic-Printed Dual-Triphase Microfibrous Scaffolds Reshaping the Lipidomic Profile for Enthesis Healing in a Rat Rotator Cuff Repair Model)
+- PMID 19826786: off-topic keyword: film (Tendon-bone contact pressure and biomechanical evaluation of a modified suture-bridge technique for rotator cuff repair)
+- PMID 9571401: missing metadata: doi (Biomechanics of rotator cuff repair: converting the ritual to a science)
+- PMID 18657744: off-topic keyword: film (Single-row modified mason-allen versus double-row arthroscopic rotator cuff repair: a biomechanical and surface area comparison)
+- PMID 33244907: missing metadata: doi (Biomechanical comparison of conventional double-row repair versus double row repair with the parachute configuration)
+- PMID 36756167: off-topic keyword: stem cell (Evidence for Utilization of Injectable Biologic Augmentation in Primary Rotator Cuff Repair: A Systematic Review of Data From 2010 to 2022)
+- PMID 16558644: missing metadata: doi (Management of rotator cuff and impingement injuries in the athlete)
+- PMID 40939906: off-topic keyword: fatty infiltration (High-Dose Statins Preserve Tendon-Bone Interface Healing Without Adversely Affecting Fatty Infiltration in a Rotator Cuff Repair Rat Model)
+- PMID 29271383: off-topic keyword: stem cell (Magnetic Resonance Imaging and Biomechanical Analysis of Adipose-derived Stromal Vascular Fraction Applied on Rotator Cuff Repair in Rabbits)
+- PMID 23730471: off-topic keyword: fatty infiltration (Current biomechanical concepts for rotator cuff repair)
+- PMID 37171123: off-topic keyword: hormone, parathyroid (Combined Growth Factor Hydrogel Enhances Rotator Cuff Enthesis Healing in Rat But Not Sheep Model)
+- PMID 39601211: off-topic keyword: hormone (Tenascin C deletion impairs tendon healing and functional recovery after rotator cuff repair)
+- PMID 40136829: insufficient rotator cuff/tendon-to-bone relevance (Comparing Biomechanical Properties of Bioabsorbable Suture Anchors: A Comprehensive Review)
+- PMID 38702986: off-topic keyword: stem cell (Magnetic Seeding of SPIO-BMSCs Into a Biphasic Scaffold Can Promote Tendon-Bone Healing After Rotator Cuff Repair)
+- PMID 35688652: insufficient rotator cuff/tendon-to-bone relevance (Clinical outcome and repair integrity after arthroscopic full-thickness rotator cuff repair: Triple-row versus suture-bridge techniques)
+- PMID 37236874: insufficient rotator cuff/tendon-to-bone relevance (Comparison of clinical outcome and repair integrity after arthroscopic suture-bridge and triple-row rotator cuff repairs of Fosbury flop tears)
+- PMID 40486799: insufficient rotator cuff/tendon-to-bone relevance (Clinical outcomes of arthroscopic suture-bridge repair for rotator cuff with subscapularis tendon tear)
+- PMID 40361184: off-topic keyword: fatty infiltration (Suture tape anchors for enhancing healing in rotator cuff tears: a retrospective cohort study)
+- PMID 31147110: off-topic keyword: fatty infiltration (Arthroscopic Rotator Cuff Repair With a Knotless Suture Bridge Technique: Functional and Radiological Outcomes After a Minimum Follow-Up of 5 Years)
+- PMID 21468618: off-topic keyword: film (Contact area and pressure in suture bridge rotator cuff repair using knotless lateral anchors)
+- PMID 24792075: off-topic keyword: fatty infiltration (Arthroscopic knotless-anchor rotator cuff repair: a clinical and radiological evaluation)
+- PMID 33581302: off-topic keyword: fatty infiltration (Greater Tuberosity Bone Mineral Density and Rotator Cuff Tear Size Are Independent Factors Associated With Cutting-Through in Arthroscopic Suture-Bridge Rotator Cuff Repair)
+- PMID 30879458: missing metadata: doi (Clinical and radiologic outcomes after arthroscopic rotator cuff repair: Single-row versus Speed-Bridge technique)
+- PMID 30224178: off-topic keyword: film (The use of suture-tape and suture-wire in arthroscopic rotator cuff repair: A comparative biomechanics study)
+- PMID 18058114: insufficient rotator cuff/tendon-to-bone relevance (Arthroscopic double-pulley suture-bridge technique for rotator cuff repair)
+- PMID 30908350: off-topic keyword: film (Biocomposite Suture Anchors Remain Visible Two Years After Rotator Cuff Repair)
+- PMID 26646515: insufficient rotator cuff/tendon-to-bone relevance (Surgical Results of Delaminated Rotator Cuff Repair Using Suture-Bridge Technique With All-Layers or Bursal Layer-Only Repair)
+- PMID 31062044: off-topic keyword: fatty infiltration (The knotless cinch-bridge technique for delaminated rotator cuff tears leads to a high healing rate and a more favorable short-term clinical outcome than suture-bridge repair)
+- PMID 17478294: insufficient rotator cuff/tendon-to-bone relevance (A modified suture-bridge technique for a marginal dog-ear deformity caused during rotator cuff repair)
+- PMID 22307079: off-topic keyword: fatty infiltration (Clinical and radiographic outcomes after arthroscopic repair of massive rotator cuff tears using a suture bridge technique: assessment of repair integrity on magnetic resonance imaging)
+- PMID 22305920: off-topic keyword: film (Evaluation of footprint contact area and pressure using a triple-row modification of the suture-bridge technique for rotator cuff repair)
+- PMID 39764214: insufficient rotator cuff/tendon-to-bone relevance (Rethinking rotator cuff repair: a critical opinion on the "double pulley-triple row" technique)
+- PMID 28101634: off-topic keyword: fatty infiltration (Is the arthroscopic suture bridge technique suitable for full-thickness rotator cuff tears of any size?)
+- PMID 37625694: insufficient rotator cuff/tendon-to-bone relevance (Re-tear after arthroscopic rotator cuff tear surgery: risk analysis using machine learning)
+- PMID 37402494: missing metadata: doi ([Clinical results in arthroscopic rotator cuff repair with the modified Mason-Allen technique])
+- PMID 26727791: missing metadata: doi ([Arthroscopic rotator cuff repair using a suture-bridge technique in late middle-aged adults])
+- PMID 28073283: missing metadata: authors (Corrigendum)
+- PMID 26837222: off-topic keyword: fatty infiltration (Serial MRI evaluation following arthroscopic rotator cuff repair in double-row technique)
+- PMID 36911774: insufficient rotator cuff/tendon-to-bone relevance (Effect of arthroscopic subacromial decompression during arthroscopic repair of small to medium-sized rotator cuff tears)
+- PMID 19681543: insufficient rotator cuff/tendon-to-bone relevance (Arthroscopic triple-row rotator cuff repair: a modified suture-bridge technique)
+- PMID 32799556: insufficient rotator cuff/tendon-to-bone relevance (Ultrasound evaluation of postsurgical shoulder after rotator cuff repair: comparison of clinical results)
+- PMID 20675153: off-topic keyword: fatty infiltration (Repair results of 2-tendon rotator cuff tears utilizing the transosseous equivalent technique)
+- PMID 30450360: off-topic keyword: fatty infiltration (Healing Rates and Functional Outcomes After Triple-Loaded Single-Row Versus Transosseous-Equivalent Double-Row Rotator Cuff Tendon Repair)
+- PMID 40309388: insufficient rotator cuff/tendon-to-bone relevance (Arthroscopic Repair of the Bankart Lesion Using Dual-Row Labral Repair)
+- PMID 38441199: off-topic keyword: fatty infiltration (Anatomic restoration of the articular deep layer is a definitive factor for repair status in delaminated rotator cuff tear)
+- PMID 35247512: off-topic keyword: fatty infiltration (Injection of Leukocyte-Poor Platelet-Rich Plasma for Moderate-to-Large Rotator Cuff Tears Does Not Improve Clinical Outcomes but Reduces Retear Rates and Fatty Infiltration: A Prospective, Single-Blinded Randomized Study)
+- PMID 20345359: missing metadata: doi (A novel method to determine suture anchor loading after rotator cuff repair--a study of two double-row techniques)
+- PMID 27403515: missing metadata: doi ([Comparative study of the repair of full thickness tear of the supraspinatus by means of "single row" or "suture bridge" techniques])
+- PMID 26516996: missing metadata: doi (The Importance of Tear Edge Fixation in Modified Transosseous-Equivalent Rotator Cuff Repair: A Biomechanical Study)
+- PMID 18657746: insufficient rotator cuff/tendon-to-bone relevance (Arthroscopic reduction and fixation with suture-bridge technique for displaced or comminuted greater tuberosity fractures)
+- PMID 23104608: off-topic keyword: fatty infiltration (Arthroscopic single-row modified mason-allen repair versus double-row suture bridge reconstruction for supraspinatus tendon tears: a matched-pair analysis)
+- PMID 31899699: off-topic keyword: fatty infiltration (Rotator Cuff Retears)
+- PMID 27049183: missing metadata: doi (Arthroscopic Rotator Cuff Repair: Indication and Technique)
+- PMID 24753240: off-topic keyword: fatty infiltration (Rotator cuff repair: published evidence on factors associated with repair integrity and clinical outcome)
+- PMID 34488293: off-topic keyword: fatty infiltration (Rotator cuff retear after repair surgery: comparison between experienced and inexperienced surgeons)
+- PMID 31019557: off-topic keyword: stem cell (Evaluating strategies and outcomes following rotator cuff tears)
+- PMID 34628088: off-topic keyword: fatty infiltration (Arthroscopic rotator cuff repair: Is healing enough?)
+- PMID 39280155: off-topic keyword: fatty infiltration (Patient, imaging, and surgical factors associated with supraspinatus re-tear pattern after rotator cuff repair)
+- PMID 26055023: missing metadata: doi (Efficacy of Different Rotator Cuff Repair Techniques)
+- PMID 25793161: off-topic keyword: stem cell (Factors affecting healing after arthroscopic rotator cuff repair)
+- PMID 42130859: off-topic keyword: fatty infiltration (Subacromial bursa augmentation in arthroscopic rotator cuff repair: Clinical and doppler ultrasound assessment-A preliminary study)
+- PMID 23604175: off-topic keyword: fatty infiltration (Arthroscopic double-row repair of the rotator cuff: a comparison of bio-absorbable and non-resorbable anchors regarding osseous reaction)
+- PMID 32017750: missing metadata: doi (Arthroscopic Rotator Cuff Repair: A General Instructional Course Lecture)
+- PMID 28400878: insufficient rotator cuff/tendon-to-bone relevance (The Impact of Re-tear on the Clinical Outcome after Rotator Cuff Repair Using Open or Arthroscopic Techniques - A Systematic Review)
+- PMID 25600261: off-topic keyword: fatty infiltration (Ultrasonic evaluation of the repair integrity can predict functional outcomes after arthroscopic double-row rotator cuff repair)
+- PMID 37719828: off-topic keyword: stem cell (Clinical outcomes of rotator cuff repair with subacromial bursa reimplantation: a retrospective cohort study)
+- PMID 26382638: off-topic keyword: film (Footprint Contact Area and Interface Pressure Comparison Between the Knotless and Knot-Tying Transosseous-Equivalent Technique for Rotator Cuff Repair)
+- PMID 35037092: insufficient rotator cuff/tendon-to-bone relevance ([Arthroscopic augmentation techniques for superior capsule reconstruction])
+- PMID 30167358: insufficient rotator cuff/tendon-to-bone relevance (All Knot-less Arthroscopic Superior Capsular Reconstruction)
+- PMID 41646147: off-topic keyword: fatty infiltration (Biceps Anterior Cable Reconstruction for Massive Rotator Cuff Tears)
+- PMID 40081318: off-topic keyword: fatty infiltration (Arthroscopic Upper Third Subscapularis Tendon Repair Using H-Loop Technique: A Case Series)
+- PMID 40320220: off-topic keyword: exosome, extracellular vesicle (Editorial Commentary: Rotator Cuff Repairs Augmented With Exosomes in a Rabbit Model Are Stronger and Histologically Superior to Repairs Performed in Isolation)
+- PMID 40979147: insufficient rotator cuff/tendon-to-bone relevance (Animal models for study on rotator cuff healing)
+- PMID 40470504: off-topic keyword: stem cell (Bioinspired piezoelectric patch design for sonodynamic therapy: a preclinical mechanistic evaluation of rotator cuff repair and functional regeneration)
+- PMID 25592085: off-topic keyword: stem cell (EGR1 induces tenogenic differentiation of tendon stem cells and promotes rabbit rotator cuff repair)
+- PMID 41162979: off-topic keyword: stem cell, fatty infiltration (The effects of N-acetylcysteine and adipose-derived stem cells on tendon healing in chronic rotator cuff tears: a rabbit model study)
+- PMID 37898418: off-topic keyword: stem cell (The effect of platelet-rich fibrin, platelet-rich plasma, and concentrated growth factor in the repair of full thickness rotator cuff tears)
+- PMID 41243437: off-topic keyword: fatty infiltration (The Independent Effect of Nerve Injury and Tendon Injury on Rotator Cuff Fatty Infiltration)
+- PMID 22836785: off-topic keyword: fatty infiltration (Rabbit supraspinatus motor endplates are unaffected by a rotator cuff tear)
+- PMID 38698918: off-topic keyword: stem cell (Facile and rapid fabrication of a novel 3D-printable, visible light-crosslinkable and bioactive polythiourethane for large-to-massive rotator cuff tendon repair)
+- PMID 21625052: missing metadata: doi (Rotator cuff tears: what have we learned from animal models?)
+- PMID 41431730: off-topic keyword: extracellular vesicle (Turmeric-derived extracellular vesicles loaded microneedle system attenuates rotator cuff degeneration by orchestrating energetic metabolism)
+- PMID 37984013: off-topic keyword: stem cell, exosome, nanoparticle (Platelet-rich plasma-derived exosomes promote rotator cuff tendon-bone healing)
+- PMID 35726973: off-topic keyword: stem cell, exosome (In Situ-Forming Fibrin Gel Encapsulation of MSC-Exosomes for Partial-Thickness Rotator Cuff Tears in a Rabbit Model: Effectiveness Shown in Preventing Tear Progression and Promoting Healing)
+- PMID 18657743: off-topic keyword: fatty infiltration (Fatty infiltration does not progress after rotator cuff repair in a rabbit model)
+- PMID 38000485: off-topic keyword: hormone, parathyroid (Recombinant Human Parathyroid Hormone Biocomposite Promotes Bone-to-Tendon Interface Healing by Enhancing Tenogenesis, Chondrogenesis, and Osteogenesis in a Rabbit Model of Chronic Rotator Cuff Tears)
+- PMID 32272021: off-topic keyword: stem cell, exosome, fatty infiltration (Adipose Stem Cell-Derived Exosomes Decrease Fatty Infiltration and Enhance Rotator Cuff Healing in a Rabbit Model of Chronic Tears)
+- PMID 34421646: off-topic keyword: fatty infiltration (Transcriptional Time Course After Rotator Cuff Tear)
+- PMID 28705694: off-topic keyword: stem cell (Rotator cuff bridging repair using acellular dermal matrix in large to massive rotator cuff tears: histologic and clinical analysis)
+- PMID 25626677: off-topic keyword: fatty infiltration (Botulinum toxin is detrimental to repair of a chronic rotator cuff tear in a rabbit model)
+- PMID 31295489: off-topic keyword: stem cell (The application of BMP-12-overexpressing mesenchymal stem cells loaded 3D-printed PLGA scaffolds in rabbit rotator cuff repair)
+- PMID 41239461: off-topic keyword: stem cell (RNA-sequencing-based elucidation of the mechanism underlying aFGF mediated regulation of BMSCs via the PI3K-AKT pathway and its implications for rotator cuff injury repair)
+- PMID 36864250: off-topic keyword: fatty infiltration (Nicotinamide Phosphoribosyltransferase-elevated NAD+ biosynthesis prevents muscle disuse atrophy by reversing mitochondrial dysfunction)
+- PMID 35633872: off-topic keyword: stem cell, nanoparticle, nanoparticles, silicate (Nano-calcium silicate mineralized fish scale scaffolds for enhancing tendon-bone healing)
+- PMID 36684112: off-topic keyword: stem cell (Tissue-engineered tendon nano-constructs for repair of chronic rotator cuff tears in large animal models)
+- PMID 24129058: off-topic keyword: stem cell, fatty infiltration (2013 Neer Award: Effect of the adipose-derived stem cell for the improvement of fatty degeneration and rotator cuff healing in rabbit model)
+- PMID 26969960: off-topic keyword: film (Role of anti-adhesive barriers following rotator cuff repair surgery: an experimental study)
+- PMID 37184028: off-topic keyword: stem cell (Menstrual Blood-Derived Mesenchymal Stem Cells Encapsulated in Autologous Platelet-Rich Gel Facilitate Rotator Cuff Healing in a Rabbit Model of Chronic Tears)
+- PMID 26586911: off-topic keyword: fatty infiltration (A method to test contractility of the supraspinatus muscle in mouse, rat, and rabbit)
+- PMID 37227145: off-topic keyword: stem cell (Cryopreserved Adipose-Derived Stem Cell Sheets: An Off-the-Shelf Scaffold for Augmenting Tendon-to-Bone Healing in a Rabbit Model of Chronic Rotator Cuff Tear)
+- PMID 35736557: off-topic keyword: stem cell, exosome, fatty infiltration (Loading Mesenchymal Stem Cell-Derived Exosomes Into a Traditionally Designed Rotator Cuff Patch: A Potential Strategy to Enhance the Repair of Chronic Rotator Cuff Tear Associated With Degenerative Changes)
+- PMID 23736255: off-topic keyword: stem cell (Expression of insulin-like growth factor type 1 receptor and myosin heavy chain in rabbit's rotator cuff muscle after injection of adipose-derived stem cell)
+- PMID 35647785: off-topic keyword: stem cell (Mesenchymal Stem Cell Delivery via Topographically Tenoinductive Collagen Biotextile Enhances Regeneration of Segmental Tendon Defects)
+- PMID 40226422: off-topic keyword: stem cell (Engineered Decellularized Tendon Matrix Putty Preserves Native Tendon Bioactivity to Promote Cell Proliferation and Enthesis Repair)
+- PMID 39914613: off-topic keyword: exosome (Dermal Fibroblast-Derived Exosomes Promotes Bone-to-Tendon Interface Healing of Chronic Rotator Cuff Tear in Rabbit Model)
+- PMID 33165033: off-topic keyword: fatty infiltration (Volumetric MicroCT Intensity Histograms of Fatty Infiltration Correlate with the Mechanical Strength of Rotator Cuff Repairs: An Ex Vivo Rabbit Model)
+- PMID 38481565: off-topic keyword: stem cell (Engineering an extracellular matrix-functionalized, load-bearing tendon substitute for effective repair of large-to-massive tendon defects)
+- PMID 34484806: off-topic keyword: stem cell (Combination of graphene oxide and platelet-rich plasma improves tendon-bone healing in a rabbit model of supraspinatus tendon reconstruction)
+- PMID 32167836: off-topic keyword: stem cell (A 3-Dimensional Bioprinted Scaffold With Human Umbilical Cord Blood-Mesenchymal Stem Cells Improves Regeneration of Chronic Full-Thickness Rotator Cuff Tear in a Rabbit Model)
+- PMID 33300392: off-topic keyword: stem cell (The 3D-Printed PLGA Scaffolds Loaded with Bone Marrow-Derived Mesenchymal Stem Cells Augment the Healing of Rotator Cuff Repair in the Rabbits)
+- PMID 38904220: off-topic keyword: stem cell, exosome (3-Dimensional Bioprinting of a Tendon Stem Cell-Derived Exosomes Loaded Scaffold to Bridge the Unrepairable Massive Rotator Cuff Tear)
+- PMID 41974952: off-topic keyword: stem cell, nanoparticle, nanoparticles (Photosensitive and extracellular matrix-mimicking hydrogels promote the tendon-bone healing in rotator cuff injury)
+- PMID 39077836: off-topic keyword: stem cell (The addition of mesenchymal stem cells in a bioabsorbable scaffold does not enhance tendon healing after a repair of rotator cuff tear)
+- PMID 14689169: insufficient rotator cuff/tendon-to-bone relevance (Boundary conditions at the tendon-bone interface)
+- PMID 30622234: off-topic keyword: stem cell (A Collagen and Silk Scaffold for Improved Healing of the Tendon and Bone Interface in a Rabbit Model)
+- PMID 36328126: off-topic keyword: stem cell (Bioprinted living tissue constructs with layer-specific, growth factor-loaded microspheres for improved enthesis healing of a rotator cuff)
+- PMID 33667131: off-topic keyword: stem cell (Hierarchically Demineralized Cortical Bone Combined With Stem Cell-Derived Extracellular Matrix for Regeneration of the Tendon-Bone Interface)
+- PMID 36674753: insufficient rotator cuff/tendon-to-bone relevance (Effect of Octacalcium Phosphate Crystals on the Osteogenic Differentiation of Tendon Stem/Progenitor Cells In Vitro)
+- PMID 31090359: off-topic keyword: stem cell ([Electrospun polycaprolactone/collagen type Ⅰnanofibers oriented patch for rotator cuff repairing])
+- PMID 33854552: off-topic keyword: stem cell (Fibrin Glue-Kartogenin Complex Promotes the Regeneration of the Tendon-Bone Interface in Rotator Cuff Injury)
+- PMID 26371340: off-topic keyword: stem cell (Regeneration of Full-Thickness Rotator Cuff Tendon Tear After Ultrasound-Guided Injection With Umbilical Cord Blood-Derived Mesenchymal Stem Cells in a Rabbit Model)
+- PMID 22405331: off-topic keyword: stem cell (Allogenous tendon stem/progenitor cells in silk scaffold for functional shoulder repair)
+- PMID 41827980: off-topic keyword: fatty infiltration (Validation of Three-Dimensional Magnetic Resonance Imaging-Based Volumetric Quantification for Fatty Infiltration in a Rabbit Model of Chronic Rotator Cuff Tears)
+- PMID 41838567: off-topic keyword: stem cell (Low-Intensity Pulsed Ultrasound Combined With Mild Hyperthermia Can Promote the Healing of Rotator Cuff Injuries in a Rabbit Model)
+- PMID 37027927: off-topic keyword: fatty infiltration (Radial extracorporeal shockwave therapy reduces pain and promotes proximal tendon healing after rotator cuff repair: Randomized clinical trial)
+- PMID 16148361: insufficient rotator cuff/tendon-to-bone relevance (Subscapularis tendon tears)
+- PMID 38657023: off-topic keyword: drug delivery (The subacromial bursa modulates tendon healing after rotator cuff injury in rats)
+- PMID 28910993: insufficient rotator cuff/tendon-to-bone relevance (Transtendon repair in partial articular supraspinatus tendon tear)
+- PMID 30269221: insufficient rotator cuff/tendon-to-bone relevance (Functional outcomes and repair integrity after arthroscopic repair of partial articular supraspinatus tendon avulsion)
+- PMID 22926748: off-topic keyword: fatty infiltration (Retraction of supraspinatus muscle and tendon as predictors of success of rotator cuff repair)
+- PMID 37596153: off-topic keyword: fatty infiltration (Contrast-Enhanced Ultrasound-Assessed Supraspinatus Muscle Perfusion Indicates Better Tissue Vitality and Outcome After Supraspinatus Tendon Repair and Subacromial Decompression)
+- PMID 38521207: off-topic keyword: fatty infiltration (Fascia Lata Autografts Achieve Interface Healing With the Supraspinatus Muscle Histologically and Mechanically in a Rat Supraspinatus Tendon Reconstruction Model for Massive Irreparable Rotator Cuff Tears)
+- PMID 30322753: off-topic keyword: fatty infiltration (Clinical and structural outcome twenty years after repair of isolated supraspinatus tendon tears)
+- PMID 39189009: off-topic keyword: stem cell, exosome, fatty infiltration (Exosomes derived from bone marrow mesenchymal stem cell preconditioned by low-intensity pulsed ultrasound stimulation promote bone-tendon interface fibrocartilage regeneration and ameliorate rotator cuff fatty infiltration)
+- PMID 35638644: off-topic keyword: fatty infiltration (Tendon transfers for massive rotator cuff tears)
+- PMID 19499278: off-topic keyword: fatty infiltration (Long-term clinical and MRI results of open repair of the supraspinatus tendon)
+- PMID 35931330: insufficient rotator cuff/tendon-to-bone relevance (Review of human supraspinatus tendon mechanics. Part I: fatigue damage accumulation and failure)
+- PMID 36105656: insufficient rotator cuff/tendon-to-bone relevance (Comparison of Open Versus Arthroscopic Repair for Subscapularis Tendon Tears With or Without Concomitant Supraspinatus Tendon Tears)
+- PMID 38641016: off-topic keyword: stem cell, fatty infiltration (Editorial Commentary: Collagen Bridging of Massive Rotator Cuff Tears Using Fascia Lata Autograft Could Provide a Lasting Solution)
+- PMID 39007033: off-topic keyword: stem cell (Comparative effect of skeletal stem cells versus bone marrow mesenchymal stem cells on rotator cuff tendon-bone healing)
+- PMID 26796791: insufficient rotator cuff/tendon-to-bone relevance ([PASTA-lesions--debridement versus repair])
+- PMID 36111482: off-topic keyword: film, films ([Evaluation methods of postoperative healing of supraspinatus tendon tear])
+- PMID 21277807: insufficient rotator cuff/tendon-to-bone relevance (Partial repair of irreparable supraspinatus tendon tears: clinical and radiographic evaluations at long-term follow-up)
+- PMID 30534473: missing metadata: doi (SUPRASPINATUS TENDON PATHOMECHANICS: A CURRENT CONCEPTS REVIEW)
+- PMID 36113007: insufficient rotator cuff/tendon-to-bone relevance (Compound betamethasone in the treatment of pain after supraspinatus tendon repair)
+- PMID 7590588: missing metadata: doi ([Arthroscopic shoulder surgery])
+- PMID 20458629: insufficient rotator cuff/tendon-to-bone relevance (Infraspinatus and supraspinatus tendon strain explained using multiple regression models)
+- PMID 39137415: off-topic keyword: fatty infiltration (Supraspinatus Tendon Reconstruction Versus the Bridging Technique in a Rat Model: Histological, Biomechanical, and Functional Outcomes)
+- PMID 35948188: insufficient rotator cuff/tendon-to-bone relevance (All-inside technique versus in situ transtendon repair for Ellman Ⅲ partial articular supraspinatus tendon avulsion)
+- PMID 16691385: insufficient rotator cuff/tendon-to-bone relevance (Repair of large supraspinatus rotator-cuff defects by infraspinatus and subscapularis tendon transfers in a cadaver model)
+- PMID 15525937: insufficient rotator cuff/tendon-to-bone relevance (Arthroscopic supraspinatus tendon repair using suture anchors and a modified Mason-Allen technique: an intra-articular approach)
+- PMID 37323778: insufficient rotator cuff/tendon-to-bone relevance (Arthroscopic Repair of a High-Grade Partial Articular-Sided Subscapularis Tendon Tear Without Bursal-Sided Tendon Overtension)
+- PMID 32324303: insufficient rotator cuff/tendon-to-bone relevance (Ultrasound Findings Aid Decisions to Repair Partial Articular Supraspinatus Tendon Avulsion)
+- PMID 27106924: insufficient rotator cuff/tendon-to-bone relevance (Arthroscopic transtendon repair of partial articular-sided supraspinatus tendon avulsion)
+- PMID 17478283: insufficient rotator cuff/tendon-to-bone relevance (Clinical outcome and tendon integrity of arthroscopic versus mini-open supraspinatus tendon repair: a magnetic resonance imaging-controlled matched-pair analysis)
+- PMID 41730690: insufficient rotator cuff/tendon-to-bone relevance (Developmental, but not Homeostatic, Collagen V Expression Regulates Mature Murine Supraspinatus Tendon Structure, Function, and Gene Expression)
+- PMID 36048528: insufficient rotator cuff/tendon-to-bone relevance (Manufacture of Soft-Hard Implants from Electrospun Filaments Embedded in 3D Printed Structures)
+- PMID 37178969: off-topic keyword: fatty infiltration (Factors associated with healing failure after early repair of acute, trauma-related rotator cuff tears)
+- PMID 20851817: off-topic keyword: stem cell (Tissue engineered biological augmentation for tendon healing: a systematic review)
+- PMID 15098375: missing metadata: doi ([Rotator cuff rupture])
+- PMID 35880149: insufficient rotator cuff/tendon-to-bone relevance (Growth Factor Expression During Healing in 3 Distinct Tendons)
+- PMID 25950535: missing metadata: doi (Enhancement of acute tendon repair using chitosan matrix)
+- PMID 17671017: off-topic keyword: fatty infiltration (Magnetic resonance imaging of arthroscopic supraspinatus tendon repair)
+- PMID 26268217: off-topic keyword: stem cell (Efficacy of supraspinatus tendon repair using mesenchymal stem cells along with a collagen I scaffold)
+- PMID 36812065: insufficient rotator cuff/tendon-to-bone relevance (CORR Insights®: High Acromial Slope and Low Acromiohumeral Distance Increase the Risk of Retear of the Supraspinatus Tendon After Repair)
+- PMID 29354473: insufficient rotator cuff/tendon-to-bone relevance (Aquarium Portal Technique for PASTA Lesion Repair)
+- PMID 12382955: insufficient rotator cuff/tendon-to-bone relevance (Expression and enzymatic activity of MMP-2 during healing process of the acute supraspinatus tendon tear in rabbits)
+- PMID 37864720: insufficient rotator cuff/tendon-to-bone relevance (The effect of medial shift of supraspinatus tendon on the glenohumeral joint motion-a cadaveric study)
+- PMID 34325337: off-topic keyword: exosome (Effects of purified exosome product on rotator cuff tendon-bone healing in vitro and in vivo)
+- PMID 15726090: insufficient rotator cuff/tendon-to-bone relevance (Supraspinatus tendon composition remains altered long after tendon detachment)
+- PMID 25784979: missing metadata: doi (Arthroscopic transtendinous repair of articular-sided pasta (partial articular supraspinatus tendon avulsion) injury)
+- PMID 38527620: off-topic keyword: rapamycin (Rapamycin facilitates healing of the tendon-bone interface in an aging rat model of chronic rotator cuff injury)
+- PMID 38357866: off-topic keyword: stem cell (A Combined Treatment of BMP2 and Soluble VEGFR1 for the Enhancement of Tendon-Bone Healing by Regulating Injury-Activated Skeletal Stem Cell Lineage)
+- PMID 34141560: insufficient rotator cuff/tendon-to-bone relevance (Arthroscopic Repair of a PASTA of the Shoulder Using a Bursal Split)
+- PMID 29552474: insufficient rotator cuff/tendon-to-bone relevance (All-Extra-articular Repair of Anterosuperior Rotator Cuff Tears)
+- PMID 41456954: off-topic keyword: stem cell (Temporal Gene Expression Changes in Rotator Cuff Tendon Injury and Repair)
+- PMID 25733010: off-topic keyword: stem cell (The effect of granulocyte-colony stimulating factor on rotator cuff healing after injury and repair)
+- PMID 38969983: insufficient rotator cuff/tendon-to-bone relevance (Comparison of the clinical efficacy and prognosis of the two techniques for treating partial articular-sided supraspinatus tendon tears under arthroscopy)
+- PMID 23052118: insufficient rotator cuff/tendon-to-bone relevance (Increased levels of apoptosis and p53 in partial-thickness supraspinatus tendon tears)
+- PMID 33546788: insufficient rotator cuff/tendon-to-bone relevance (Editorial Commentary: Shoulder Superior Capsular Reconstruction With Dermal Allograft Is Useful for Active Patients With Massive Irreparable Rotator Cuff Tear)
+- PMID 21704473: insufficient rotator cuff/tendon-to-bone relevance (Why repair the subscapularis? A logical rationale)
+- PMID 35438571: off-topic keyword: stem cell, nanoparticle, nanoparticles (Mesenchymal Stem Cells From a Hypoxic Culture Can Improve Rotator Cuff Tear Repair)
+- PMID 17721701: insufficient rotator cuff/tendon-to-bone relevance (Light microscopic histology of supraspinatus tendon ruptures)
+- PMID 23561483: insufficient rotator cuff/tendon-to-bone relevance (Long-term outcome for arthroscopic repair of partial articular-sided supraspinatus tendon avulsion)
+- PMID 35387360: insufficient rotator cuff/tendon-to-bone relevance (In Vivo Static Retraction and Dynamic Elongation of Rotator Cuff Repair Tissue After Surgical Repair: A Preliminary Analysis at 3 Months)
+- PMID 31042318: insufficient rotator cuff/tendon-to-bone relevance (Ultrasound-Guided Dry Needling of the Healthy Rat Supraspinatus Tendon Elicits Early Healing Without Causing Permanent Damage)
+- PMID 38196879: insufficient rotator cuff/tendon-to-bone relevance (Arthroscopic "Mini-Incision" Transtendon Repair of Shoulder Partial Articular-Sided Supraspinatus Tendon Avulsion)
+- PMID 30084210: off-topic keyword: stem cell (Genetic lineage tracing of targeted cell populations during enthesis healing)
+- PMID 35860441: insufficient rotator cuff/tendon-to-bone relevance (Comparison of two arthroscopic repair techniques for small-medium supraspinatus tendon tear: 1 triple-loaded vs 2 double-loaded metallic sutures anchors)
+- PMID 19280209: off-topic keyword: stem cell (Perivascular cells of the supraspinatus tendon express both tendon- and stem cell-related markers)
+- PMID 32818281: insufficient rotator cuff/tendon-to-bone relevance (Clinical Outcome of Transtendon Repair of Partial Articular Supraspinatus Tendon Avulsion Tear)
+- PMID 37353825: off-topic keyword: fatty infiltration (Intact revision rotator cuff repair stabilizes muscle atrophy and fatty infiltration after minimum follow up of two years)
+- PMID 33738311: insufficient rotator cuff/tendon-to-bone relevance (Outcomes and Tendon Integrity After Arthroscopic Treatment for Articular-Sided Partial-Thickness Tears of the Supraspinatus Tendon: Results at Minimum 2-Year Follow-Up)
+- PMID 32642826: off-topic keyword: stem cell (Autologous microfragmented adipose tissue reduces inflammatory and catabolic markers in supraspinatus tendon cells derived from patients affected by rotator cuff tears)
+- PMID 16157853: off-topic keyword: film (Contact area, contact pressure, and pressure patterns of the tendon-bone interface after rotator cuff repair)
+- PMID 36481456: insufficient rotator cuff/tendon-to-bone relevance (Fibrillar matrix, Echogenicity, Contour, Thickness, and Suture (FECTS) vs. Global: A comparison of 2 scales developed to assess ultrasound images post rotator cuff repair)
+- PMID 37592455: off-topic keyword: stem cell (Assessment of a Synergistic Effect of Platelet-Rich Plasma and Stem Cell-Seeded Hydrogel for Healing of Rat Chronic Rotator Cuff Injuries)
+- PMID 37698466: insufficient rotator cuff/tendon-to-bone relevance (Single-cell RNA sequencing reveals cellular and molecular heterogeneity in fibrocartilaginous enthesis formation)
+- PMID 37981385: off-topic keyword: stem cell (Editorial Commentary: Bone Marrow Stimulation and Losartan Augmentation of Shoulder Rotator Cuff Repair)
+- PMID 39565093: off-topic keyword: stem cell, exosome (Kartogenin-Loaded Exosomes Derived From Bone Marrow Mesenchymal Stem Cells Enhance Chondrogenesis and Expedite Tendon Enthesis Healing in a Rat Model of Rotator Cuff Injury)
+- PMID 39741471: off-topic keyword: stem cell (Injectable Fibrocartilage-Forming Cores Enhance Bone-Tendon Healing in a Rat Rotator Cuff Model)
+- PMID 39526494: off-topic keyword: stem cell, drug delivery (Inflammation-Responsive Functional Core-Shell Micro-Hydrogels Promote Rotator Cuff Tendon-To-Bone Healing by Recruiting MSCs and Immuno-Modulating Macrophages in Rats)
+- PMID 40901255: off-topic keyword: stem cell, exosome (Research advances in mesenchymal stem cells and related therapies for rotator cuff tendon-to-bone healing)
+- PMID 29763517: off-topic keyword: stem cell (Novel engineered tendon-fibrocartilage-bone composite with cyclic tension for rotator cuff repair)
+- PMID 36777256: off-topic keyword: stem cell, exosome (Strategies for promoting tendon-bone healing: Current status and prospects)
+- PMID 40847364: off-topic keyword: stem cell (Leptin receptor signaling mediates the distinct tendon-bone interface reconstruction in rotator cuff tears and osteoporosis-comorbid rotator cuff tears)
+- PMID 34954379: off-topic keyword: hedgehog (Hedgehog signaling underlying tendon and enthesis development and pathology)
+- PMID 39370691: off-topic keyword: stem cell (Engineered Tendon-Fibrocartilage-Bone Composite With Mechanical Stimulation for Augmentation of Rotator Cuff Repair: A Study Using an In Vivo Canine Model With a 6-Month Follow-up)
+- PMID 18971048: insufficient rotator cuff/tendon-to-bone relevance (Keeping up with the literature: knee ligament, wrist triangular fibrocartilage tear, and suture bridge rotator cuff technique questions)
+- PMID 35514830: off-topic keyword: stem cell (Enhancement of rotator cuff tendon-bone healing using combined aligned electrospun fibrous membranes and kartogenin)
+- PMID 29195923: off-topic keyword: stem cell (Calcific tendonitis of the rotator cuff: From formation to resorption)
+- PMID 37088163: insufficient rotator cuff/tendon-to-bone relevance (Structural and functional heterogeneity of mineralized fibrocartilage at the Achilles tendon-bone insertion)
+- PMID 40548746: insufficient rotator cuff/tendon-to-bone relevance (Compressive Graft Fit Promotes Tendon-to-Bone Integration After Anterior Cruciate Ligament Reconstruction)
+- PMID 40259663: off-topic keyword: stem cell, nanoparticle, nanoparticles (Porous Se@SiO2 nanoparticle composite hydrogels loaded with adipose stem cells improves the local microenvironment to promote rotator cuff tendon-bone healing in rats)
+- PMID 41281634: off-topic keyword: stem cell (Multidimensional biomimetic strategy integrating structural, functional and biological cues for enhanced tendon-to-bone interface regeneration)
+- PMID 37146960: off-topic keyword: hedgehog (Targeting the hedgehog signaling pathway to improve tendon-to-bone integration)
+- PMID 20190378: missing metadata: doi (The development and morphogenesis of the tendon-to-bone insertion - what development can teach us about healing -)
+- PMID 37979948: off-topic keyword: stem cell, exosome (Age-different BMSCs-derived exosomes accelerate tendon-bone interface healing in rotator cuff tears model)
+- PMID 34400706: insufficient rotator cuff/tendon-to-bone relevance (Local anisotropy in mineralized fibrocartilage and subchondral bone beneath the tendon-bone interface)
+- PMID 39326562: off-topic keyword: stem cell, exosome (M2 Macrophage-Derived Exosomes Promote Tendon-to-Bone Healing by Alleviating Cellular Senescence in Aged Rats)
+- PMID 33888287: insufficient rotator cuff/tendon-to-bone relevance (Negative impact of disuse and unloading on tendon enthesis structure and function)
+- PMID 37330074: off-topic keyword: stem cell, fatty infiltration (Cocktail-like gradient gelatin/hyaluronic acid bioimplant for enhancing tendon-bone healing in fatty-infiltrated rotator cuff injury models)
+- PMID 40115882: off-topic keyword: stem cell (3D bioprinted multi-layered cell constructs with gradient core-shell interface for tendon-to-bone tissue regeneration)
+- PMID 35859385: off-topic keyword: stem cell, exosome ([Research progress of graft application in promoting rotator cuff tendon-bone healing])
+- PMID 12235350: insufficient rotator cuff/tendon-to-bone relevance (Special focus session. MR arthrography)
+- PMID 37343332: off-topic keyword: stem cell (Fibrocartilage extracellular matrix augmented demineralized bone matrix graft repairs tendon-to-bone interface in a rabbit tendon reconstruction model)
+- PMID 41913328: off-topic keyword: hedgehog (Localized Delivery of a Small Molecule Hedgehog Agonist via Poly(ε-caprolactone) Scaffolds Enhances Tendon-to-Bone Integration)
+- PMID 40703334: off-topic keyword: stem cell (Mesenchymal stem cell activity across a graded scaffold-hydrogel composite biomaterial for tendon-to-bone enthesis repair)
+- PMID 35355444: off-topic keyword: stem cell, silicate (Multiscale Hierarchical Architecture-Based Bioactive Scaffolds for Versatile Tissue Engineering)
+- PMID 36474592: off-topic keyword: stem cell (Mesenchymal stem cells and their application to rotator cuff pathology: A meta-analysis of pre-clinical studies)
+- PMID 31464099: off-topic keyword: stem cell (Preparation of Decellularized Triphasic Hierarchical Bone-Fibrocartilage-Tendon Composite Extracellular Matrix for Enthesis Regeneration)
+- PMID 38370180: off-topic keyword: stem cell (Tendon stem cells seeded on dynamic chondroitin sulfate and chitosan hydrogel scaffold with BMP2 enhance tendon-to-bone healing)
+- PMID 38364326: off-topic keyword: stem cell (Dual cross-linked COL1/HAp bionic gradient scaffolds containing human amniotic mesenchymal stem cells promote rotator cuff tendon-bone interface healing)
+- PMID 36121701: insufficient rotator cuff/tendon-to-bone relevance (Effects of hindlimb unloading and subsequent reloading on the structure and mechanical properties of Achilles tendon-to-bone attachment)
+- PMID 3693113: missing metadata: doi (The histology of tendon attachments to bone in man)
+- PMID 28502669: off-topic keyword: stem cell (Biomimetic tendon extracellular matrix composite gradient scaffold enhances ligament-to-bone junction reconstruction)
+- PMID 42108374: off-topic keyword: stem cell, extracellular vesicle (Priming of Mesenchymal Stem Cells for Tendon Regeneration: Mechanisms and Clinical Translation)
+- PMID 38456645: off-topic keyword: fatty infiltration (Effects of adipose-derived cell supplementation on tendon-bone healing in a rat model of chronic rotator cuff tear with suprascapular nerve injury)
+- PMID 37068637: insufficient rotator cuff/tendon-to-bone relevance (Activating Mitochondrial Sirtuin 3 in Chondrocytes Alleviates Aging-Induced Fibrocartilage Layer Degeneration and Promotes Healing of Degenerative Rotator Cuff Injury)
+- PMID 41773418: off-topic keyword: stem cell (ROS-Responsive Spatiotemporal Delivery System Targeting Tendon-Bone Interface for Rotator Cuff Repair)
+- PMID 25611186: insufficient rotator cuff/tendon-to-bone relevance (Effects of trypsinization and mineralization on intrasynovial tendon allograft healing to bone)
+- PMID 7617385: missing metadata: doi ([Calcific tendinitis of the shoulder])
+- PMID 10966151: insufficient rotator cuff/tendon-to-bone relevance (Upper extremity injuries in the paediatric athlete)
+- PMID 33533088: off-topic keyword: estrogen (The effect of estrogen-like compound on rotator cuff tendon healing in a murine model)
+- PMID 24327550: insufficient rotator cuff/tendon-to-bone relevance (Human collagen-based multilayer scaffolds for tendon-to-bone interface tissue engineering)
+- PMID 38522021: off-topic keyword: stem cell, hedgehog (A role for TGFβ signaling in Gli1+ tendon and enthesis cells)
+- PMID 39833191: off-topic keyword: hedgehog (Hedgehog signaling directs cell differentiation and plays a critical role in tendon enthesis healing)
+- PMID 30747435: off-topic keyword: stem cell (Augmentation of chronic rotator cuff healing using adipose-derived stem cell-seeded human tendon-derived hydrogel)
+- PMID 26029341: off-topic keyword: stem cell (Stem cell therapy in the management of shoulder rotator cuff disorders)
+- PMID 36563131: insufficient rotator cuff/tendon-to-bone relevance (Are the Pathologic Features of Enthesopathy, Tendinopathy, and Labral and Articular Disc Disease Related to Mucoid Degeneration? A Systematic Review)
+- PMID 28736687: off-topic keyword: stem cell (Tissue-Engineered Tendon for Enthesis Regeneration in a Rat Rotator Cuff Model)
+- PMID 32227614: off-topic keyword: hedgehog (Connexin 43 Is Necessary for Murine Tendon Enthesis Formation and Response to Loading)
+- PMID 21094406: insufficient rotator cuff/tendon-to-bone relevance (Imaging pediatric sports injuries: upper extremity)
+- PMID 30979627: off-topic keyword: stem cell (Effect of Autologous Platelet-Rich Plasma and Gelatin Sponge for Tendon-to-Bone Healing After Rabbit Anterior Cruciate Ligament Reconstruction)
+- PMID 18941736: insufficient rotator cuff/tendon-to-bone relevance (The effects of bone marrow or periosteum on tendon-to-bone tunnel healing in a rabbit model)
+- PMID 27606597: off-topic keyword: stem cell (Tendon Reattachment to Bone in an Ovine Tendon Defect Model of Retraction Using Allogenic and Xenogenic Demineralised Bone Matrix Incorporated with Mesenchymal Stem Cells)
+- PMID 28758368: insufficient rotator cuff/tendon-to-bone relevance (Composition and structure of porcine digital flexor tendon-bone insertion tissues)
+- PMID 32369458: off-topic keyword: stem cell, exosome (Exosomes Derived from Bone Marrow Stromal Cells (BMSCs) Enhance Tendon-Bone Healing by Regulating Macrophage Polarization)
+- PMID 40993702: off-topic keyword: stem cell (Optimal timing of bone marrow aspiration concentrate injection for tendon-bone healing in a chronic rat rotator cuff tear model)
+- PMID 36969698: insufficient rotator cuff/tendon-to-bone relevance (Development of three-layer collagen scaffolds to spatially direct tissue-specific cell differentiation for enthesis repair)
+- PMID 34336835: insufficient rotator cuff/tendon-to-bone relevance (Type II Collagen Sponges Facilitate Tendon Stem/Progenitor Cells to Adopt More Chondrogenic Phenotypes and Promote the Regeneration of Fibrocartilage-Like Tissues in a Rabbit Partial Patellectomy Model)
+- PMID 35757032: off-topic keyword: stem cell, exosome, nanoparticle, nanoparticles (Exosomes derived from magnetically actuated bone mesenchymal stem cells promote tendon-bone healing through the miR-21-5p/SMAD7 pathway)
+- PMID 36943262: off-topic keyword: fatty infiltration (Dynamic Superior Capsular Reconstruction for Irreparable Massive Rotator Cuff Tears: Histologic Analysis in a Rat Model and Short-term Clinical Evaluation)
+- PMID 33715375: off-topic keyword: stem cell (Gradient Biomineralized Silk Fibroin Nanofibrous Scaffold with Osteochondral Inductivity for Integration of Tendon to Bone)
+- PMID 36879794: off-topic keyword: stem cell, exosome (Exosomes from CD133+ human urine-derived stem cells combined adhesive hydrogel facilitate rotator cuff healing by mediating bone marrow mesenchymal stem cells)
+- PMID 2323148: missing metadata: doi (Acromial enthesopathy and rotator cuff tear. A radiologic and histologic postmortem investigation of the coracoacromial arch)
+- PMID 27282111: off-topic keyword: stem cell (The Effect of Purified Human Bone Marrow-Derived Mesenchymal Stem Cells on Rotator Cuff Tendon Healing in an Athymic Rat)
+- PMID 35386315: off-topic keyword: stem cell (Engineering an enthesis-like graft for rotator cuff repair: An approach to fabricate highly biomimetic scaffold capable of zone-specifically releasing stem cell differentiation inducers)
+- PMID 26824451: off-topic keyword: stem cell (TOB1 Deficiency Enhances the Effect of Bone Marrow-Derived Mesenchymal Stem Cells on Tendon-Bone Healing in a Rat Rotator Cuff Repair Model)
+- PMID 25245131: off-topic keyword: fatty infiltration (Inhibition of 5-LOX, COX-1, and COX-2 increases tendon healing and reduces muscle fibrosis and lipid accumulation after rotator cuff repair)
+- PMID 32514393: off-topic keyword: stem cell (Three-dimensional printed multiphasic scaffolds with stratified cell-laden gelatin methacrylate hydrogels for biomimetic tendon-to-bone interface engineering)
+- PMID 39589737: off-topic keyword: drug delivery, hedgehog (The 2024 Kappa Delta Young Investigator Award: Leveraging Insights From Development to Improve Adult Repair: Hedgehog Signaling as a Master Regulator of Enthesis Fibrocartilage Formation)
+- PMID 22491821: off-topic keyword: stem cell (Rotator cuff regeneration using a bioabsorbable material with bone marrow-derived mesenchymal stem cells in a rabbit model)
+- PMID 26599628: off-topic keyword: stem cell (TGIF1 Gene Silencing in Tendon-Derived Stem Cells Improves the Tendon-to-Bone Insertion Site Regeneration)
+- PMID 15111904: insufficient rotator cuff/tendon-to-bone relevance (Fibrous cartilage in the rotator cuff: A pathogenetic mechanism of tendon tear?)
+- PMID 35960057: insufficient rotator cuff/tendon-to-bone relevance (Expression and distribution pattern of aggrecanases and miR-140s in the thickened synovia of shoulder joints in rotator cuff tears: A retrospective observational study)
+- PMID 16464555: insufficient rotator cuff/tendon-to-bone relevance (An overview of MR arthrography with emphasis on the current technique and applicational hints and tips)
+- PMID 26141957: off-topic keyword: hedgehog (Gdf5 progenitors give rise to fibrocartilage cells that mineralize via hedgehog signaling to form the zonal enthesis)
+- PMID 41761976: off-topic keyword: stem cell, exosome (Insulin-Like Growth Factor 1 in Exosomes Derived from Adipose-Derived Stem Cells Promotes Tendon-Bone Healing in Rotator Cuff Injuries)
+- PMID 19772670: off-topic keyword: stem cell (Graft healing in anterior cruciate ligament reconstruction)
+- PMID 8997905: missing metadata: doi (Structure and ultrastructure of the bone/ligament junction)
+- PMID 33437635: off-topic keyword: stem cell (Effect of book-shaped acellular tendon scaffold with bone marrow mesenchymal stem cells sheets on bone-tendon interface healing)
+- PMID 21335341: off-topic keyword: stem cell (Bone marrow-derived mesenchymal stem cells transduced with scleraxis improve rotator cuff healing in a rat model)
+- PMID 26443819: insufficient rotator cuff/tendon-to-bone relevance (Scleraxis is required for the development of a functional tendon enthesis)
+- PMID 18449120: missing metadata: doi (Crystal-associated synovitis- ultrasonographic feature and clinical correlation)
+- PMID 20882636: off-topic keyword: stem cell (Mesenchymal stem cell-dependent formation of heterotopic tendon-bone insertions (osteotendinous junctions))
+- PMID 40728262: insufficient rotator cuff/tendon-to-bone relevance (Histological Study of the Normal Proximal Third Interosseus Muscle Enthesis in the Equine Pelvic Limb)
+- PMID 33801860: insufficient rotator cuff/tendon-to-bone relevance (Effect of Freshly Isolated Bone Marrow Mononuclear Cells and Cultured Bone Marrow Stromal Cells in Graft Cell Repopulation and Tendon-Bone Healing after Allograft Anterior Cruciate Ligament Reconstruction)
+- PMID 32334201: off-topic keyword: stem cell (Functional decellularized fibrocartilaginous matrix graft for rotator cuff enthesis regeneration: A novel technique to avoid in-vitro loading of cells)
+- PMID 33136424: off-topic keyword: stem cell (Application of Autogenous Urine-Derived Stem Cell Sheet Enhances Rotator Cuff Healing in a Canine Model)
+- PMID 36802867: insufficient rotator cuff/tendon-to-bone relevance (A Knitted PET Patch Enhances the Maturation of Regenerated Tendons in Bridging Reconstruction of Massive Rotator Cuff Tears in a Rabbit Model)
+- PMID 41695772: off-topic keyword: nanoparticle, nanoparticles (ROS-triggered smart hydrogel adhesives for modulating the inflammatory microenvironment and promoting tendon-bone interface regeneration)
+- PMID 26636672: insufficient rotator cuff/tendon-to-bone relevance (Preparation and Characterization of a Novel Decellularized Fibrocartilage "Book" Scaffold for Use in Tissue Engineering)
+- PMID 11895112: insufficient rotator cuff/tendon-to-bone relevance (Three-dimensional reconstructions of the Achilles tendon insertion in man)
+- PMID 20400753: off-topic keyword: stem cell (Stem cells genetically modified with the developmental gene MT1-MMP improve regeneration of the supraspinatus tendon-to-bone insertion site)
+- PMID 28688825: off-topic keyword: stem cell (Three-Dimensional Bio-Printed Scaffold Sleeves With Mesenchymal Stem Cells for Enhancement of Tendon-to-Bone Healing in Anterior Cruciate Ligament Reconstruction Using Soft-Tissue Tendon Graft)
+- PMID 20846766: insufficient rotator cuff/tendon-to-bone relevance (Mechanisms of rotator cuff tendinopathy: intrinsic, extrinsic, or both?)
+- PMID 40809349: off-topic keyword: stem cell, exosome, nanoparticle (SHED-derived exosome-mimetics promotes rotator cuff tendon-bone healing via macrophage immunomodulation through NF-κB suppression and autophagy activation)
+- PMID 19293165: insufficient rotator cuff/tendon-to-bone relevance (Vascularity and tendon pathology in the rotator cuff: a review of literature and implications for rehabilitation and surgery)
+- PMID 1934098: missing metadata: doi (The vascularity of the rotator cuff)
+- PMID 27535257: insufficient rotator cuff/tendon-to-bone relevance (Tendon Homeostasis in Hypercholesterolemia)
+- PMID 31093655: insufficient rotator cuff/tendon-to-bone relevance (Immunohistochemical features of rotator cuff tendinopathy)
+- PMID 32010194: off-topic keyword: stem cell (Biology of Tendon Stem Cells and Tendon in Aging)
+- PMID 34042553: off-topic keyword: stem cell (Characterization of murine subacromial bursal-derived cells)
+- PMID 27554609: off-topic keyword: fatty infiltration (Rotator cuff repair: a review of surgical techniques, animal models, and new technologies under development)
+- PMID 40088076: off-topic keyword: stem cell, fatty infiltration (Mitochondria Isolated From Bone Mesenchymal Stem Cells Restrain Muscle Disuse Atrophy and Fatty Infiltration After Rotator Cuff Tears)
+- PMID 38599194: off-topic keyword: stem cell (Considering the Cellular Landscape in Marrow Stimulation Techniques for Cartilage Repair)
+- PMID 35815483: missing metadata: doi ([Arthroscopic Transosseous Rotator Cuff Repair: First Experience])
+- PMID 42119938: off-topic keyword: stem cell (An Icariin-Loaded PCL Electrospun Scaffold for Enhanced Tendon-Bone Healing in Rotator Cuff Repair)
+- PMID 33418763: off-topic keyword: stem cell (Regenerative Engineering of the Rotator Cuff of the Shoulder)
+- PMID 34754735: off-topic keyword: stem cell (Arthroscopic Biological Augmentation for Massive Rotator Cuff Tears: The Biceps-Cuff-Bursa Composite Repair)
+- PMID 31808573: off-topic keyword: fatty infiltration (Beige FAPs Transplantation Improves Muscle Quality and Shoulder Function After Massive Rotator Cuff Tears)
+- PMID 22091372: insufficient rotator cuff/tendon-to-bone relevance (Correlation between Rotator Cuff Tears and Systemic Atherosclerotic Disease)
+- PMID 38576016: insufficient rotator cuff/tendon-to-bone relevance (Investigation of the pressure value while performing biceps tenodesis for superior capsuler reconstruction)
+- PMID 26036250: off-topic keyword: stem cell (Characterization of bursa subacromialis-derived mesenchymal stem cells)
+- PMID 31799698: off-topic keyword: stem cell, fatty infiltration (Rotator Cuff Fibro-Adipogenic Progenitors Demonstrate Highest Concentration, Proliferative Capacity, and Adipogenic Potential Across Muscle Groups)
+- PMID 34141532: off-topic keyword: stem cell (Arthroscopic Bursa-Augmented Rotator Cuff Repair: A Vasculature-preserving Technique for Subacromial Bursal Harvest and Tendon Augmentation)
+- PMID 32305423: off-topic keyword: stem cell, fatty infiltration (Intraoperative and In Vitro Classification of Subacromial Bursal Tissue)
+- PMID 17361872: missing metadata: doi ([Shoulder arthroscopy. Partial thickness tears of the rotator cuff])
+- PMID 38180714: off-topic keyword: stem cell (Human umbilical cord mesenchymal stem cells overexpressing RUNX1 promote tendon-bone healing by inhibiting osteolysis, enhancing osteogenesis and promoting angiogenesis)
+- PMID 27872990: insufficient rotator cuff/tendon-to-bone relevance (Blood supply of the subacromial bursa and rotator cuff tendons on the bursal side)
+- PMID 26775747: insufficient rotator cuff/tendon-to-bone relevance (Association of synovial inflammation and inflammatory mediators with glenohumeral rotator cuff pathology)
+- PMID 39156865: insufficient rotator cuff/tendon-to-bone relevance (A significant difference of synovial mast cells in synovium from rotator cuff arthropathy compared to rotator cuff tears: A histological pilot study)
+- PMID 26776943: insufficient rotator cuff/tendon-to-bone relevance (Advanced glycation end products in idiopathic frozen shoulders)
+- PMID 20962189: insufficient rotator cuff/tendon-to-bone relevance (Effect of early and delayed mechanical loading on tendon-to-bone healing after anterior cruciate ligament reconstruction)
+- PMID 26670924: insufficient rotator cuff/tendon-to-bone relevance (Angiopoietin-like 4 promotes angiogenesis in the tendon and is increased in cyclically loaded tendon fibroblasts)
+- PMID 41353067: insufficient rotator cuff/tendon-to-bone relevance (The Use of Diagnostic Ultrasound for the Assessment of Rotator Cuff Tendinopathy: A Systematic Review)
+- PMID 28145949: insufficient rotator cuff/tendon-to-bone relevance (Histological Evidence of Muscle Degeneration in Advanced Human Rotator Cuff Disease)
+- PMID 31784382: off-topic keyword: fatty infiltration (Beige fibro-adipogenic progenitor transplantation reduces muscle degeneration and improves function in a mouse model of delayed repair of rotator cuff tears)
+- PMID 33080333: insufficient rotator cuff/tendon-to-bone relevance (Superior Capsular Reconstruction Using Dermal Allograft Is a Safe and Effective Treatment for Massive Irreparable Rotator Cuff Tears: 2-Year Clinical Outcomes)
+- PMID 2323147: missing metadata: doi (The microvascular pattern of the supraspinatus tendon)
+- PMID 28786534: off-topic keyword: stem cell (Muscle stem cell activation in a mouse model of rotator cuff injury)
+- PMID 15999280: insufficient rotator cuff/tendon-to-bone relevance (Adhesive capsulitis: sonographic changes in the rotator cuff interval with arthroscopic correlation)
+- PMID 2323150: missing metadata: doi (Pathology and pathogenesis of bursal-side rotator cuff tears viewed from en bloc histologic sections)
+- PMID 31129749: insufficient rotator cuff/tendon-to-bone relevance (Histological incorporation of acellular dermal matrix in the failed superior capsule reconstruction of the shoulder)
+- PMID 23396883: insufficient rotator cuff/tendon-to-bone relevance (Bedside ultrasonography of musculoskeletal complications in brain injured patients)
+- PMID 33708369: insufficient rotator cuff/tendon-to-bone relevance (Relationship between long head of the biceps tendon histopathology and long-term functional results in smokers. A time to reevaluate the Bonar score?)
+- PMID 35288845: insufficient rotator cuff/tendon-to-bone relevance (Intra-femoral tunnel graft lengths less than 20 mm do not predispose to early graft failure, inferior outcomes or poor function. A prospective clinico-radiological comparative study)
+- PMID 20829415: insufficient rotator cuff/tendon-to-bone relevance (In vivo visualization of vascular patterns of rotator cuff tears using contrast-enhanced ultrasound)
+- PMID 32939486: insufficient rotator cuff/tendon-to-bone relevance (The unstable os acromiale: a cause of pain in the young athlete)
+- PMID 21792342: insufficient rotator cuff/tendon-to-bone relevance (Effect of angiogenesis-related cytokines on rotator cuff disease: the search for sensitive biomarkers of early tendon degeneration)
+- PMID 11883540: insufficient rotator cuff/tendon-to-bone relevance (Evaluation of calcific tendonitis of the rotator cuff: role of color Doppler ultrasonography)
+- PMID 18786837: insufficient rotator cuff/tendon-to-bone relevance (Biceps tendinitis in chronic rotator cuff tears: a histologic perspective)
+- PMID 35572442: insufficient rotator cuff/tendon-to-bone relevance (Evaluation of hypervascularity in synovitis of the shoulder using ultrasound: comparison of preoperative ultrasound findings and intraoperative arthroscopic findings)
+- PMID 41007187: insufficient rotator cuff/tendon-to-bone relevance (Superior Capsule Reconstruction Graft Selection: The Influence of Biological Properties of Grafts on Healing and Re-Tearing)
+- PMID 28196035: off-topic keyword: stem cell, fatty infiltration (Perivascular Stem Cells Diminish Muscle Atrophy Following Massive Rotator Cuff Tears in a Small Animal Model)
+- PMID 37213978: off-topic keyword: testosterone (Underlying Subclavian Artery Occlusion Initially Misdiagnosed in Weightlifter Using Anabolic Steroids: A Case Report and Review of Literature)
+- PMID 20920836: insufficient rotator cuff/tendon-to-bone relevance (A biomechanical comparison of the pullout strength of No. 2 FiberWire suture and 2-mm FiberWire tape in bovine rotator cuff tendons)
+- PMID 12637434: missing metadata: doi (Microcirculation associated with degenerative rotator cuff lesions. In vivo assessment with orthogonal polarization spectral imaging during arthroscopy of the shoulder)
+- PMID 11398859: insufficient rotator cuff/tendon-to-bone relevance (Vascular endothelial growth factor (VEGF) expression in the subacromial bursa is increased in patients with impingement syndrome)
+- PMID 28002923: missing metadata: doi (Tendinopathic supraspinatus tenocytes may have a neuroendocrine-like function, secreting CGRP, SP and VEGF: a pilot immunohistochemistry study)
+- PMID 9830547: missing metadata: doi (Operative treatment of displaced proximal humeral fractures: two-year results in 99 cases)
+- PMID 29637083: insufficient rotator cuff/tendon-to-bone relevance (Osseous Vascularity of the Medial Elbow After Ulnar Collateral Ligament Reconstruction: A Comparison of the Docking and Modified Jobe Techniques)
+- PMID 12678373: insufficient rotator cuff/tendon-to-bone relevance (Involvement of the subacromial bursa in impingement syndrome of the shoulder as judged by expression of tenascin-C and histopathology)
+- PMID 15244320: missing metadata: doi (Power Doppler analysis of tendon vascularization)
+- PMID 29064550: insufficient rotator cuff/tendon-to-bone relevance (Process of neovascularisation compared with pain intensity in tendinopathy of the long head of the biceps brachii tendon associated with concomitant shoulder disorders, after arthroscopic treatment. Microscopic evaluation supported by immunohistochemical)
+- PMID 39175656: insufficient rotator cuff/tendon-to-bone relevance (Intramedullary Nailing Technique for Proximal Humeral Fractures Using a Straight Antegrade Nail with Locking Tuberosity Fixation)
+- PMID 9883421: insufficient rotator cuff/tendon-to-bone relevance (Transacromial approach to obtain fusion of unstable os acromiale)
+- PMID 9297242: insufficient rotator cuff/tendon-to-bone relevance ([4-fragment fractures of the proximal humerus. Alternative strategies for surgical treatment])
+- PMID 36874651: insufficient rotator cuff/tendon-to-bone relevance (Re-Tear Rates Following Rotator Cuff Repair Surgery)
+- PMID 36567014: insufficient rotator cuff/tendon-to-bone relevance (Clinical outcomes and tendon lengthening after arthroscopic rotator cuff repair)
+- PMID 24084435: off-topic keyword: fatty infiltration (Fatty infiltration and rotator cuff atrophy)
+- PMID 25137495: missing metadata: doi (Tears of the rotator cuff. Causes--diagnosis--treatment)
+- PMID 39420970: off-topic keyword: fatty infiltration (Arthroscopic Repair of Rotator Cuff Tears in Older Adults: A Retrospective Case-Series Study)
+- PMID 34988632: off-topic keyword: fatty infiltration (Biceps-incorporating rotator cuff repair with footprint medialization in large-to-massive rotator cuff tears)
+- PMID 40454124: off-topic keyword: fatty infiltration (Antegrade Supraspinatus Advancement Yields Promising Clinical and Structural Outcomes for Retracted Irreducible Rotator Cuff Tears)
+- PMID 39914736: off-topic keyword: fatty infiltration (Predicting rotator cuff retear after arthroscopic repair: a lipoprotein-based model)
+- PMID 28255656: off-topic keyword: fatty infiltration (Influence of patient and diagnostic parameters on reported retear rates after arthroscopic rotator cuff repair)
+- PMID 37736603: off-topic keyword: fatty infiltration (Structural Musculotendinous Parameters That Predict Failed Tendon Healing After Rotator Cuff Repair)
+- PMID 31658873: off-topic keyword: fatty infiltration (Long-term clinical and imaging outcomes after primary repair of small- to medium-sized rotator cuff tears)
+- PMID 38681467: off-topic keyword: fatty infiltration (Dermal Allograft Augmentation for Large and Massive Rotator Cuff Tears and Revisions: A Case Series)
+- PMID 31204180: off-topic keyword: fatty infiltration (Clinical and radiological outcomes of osteoarthritis twenty years after rotator cuff repair)
+- PMID 28194577: insufficient rotator cuff/tendon-to-bone relevance (What can be seen after rotator cuff repair: a brief review of diagnostic imaging findings)
+- PMID 37469501: off-topic keyword: fatty infiltration (REASSESSMENT OF FATTY INFILTRATION BY MAGNETIC RESONANCE TEN YEARS AFTER ROTATOR CUFF INJURY REPAIR)
+- PMID 39733975: off-topic keyword: fatty infiltration (Global Fatty Degeneration Index on Preoperative Magnetic Resonance Imaging Predicts Early Postoperative Shoulder Stiffness at 3 Months After Primary Rotator Cuff Repair)
+- PMID 28153683: insufficient rotator cuff/tendon-to-bone relevance (Supraspinatus muscle occupation ratio predicts rotator cuff reparability)
+- PMID 34136861: off-topic keyword: fatty infiltration (Ultrasound shear wave elastography and its association with rotator cuff tear characteristics)
+- PMID 30885179: off-topic keyword: fatty infiltration (Pre-operative factors correlated with arthroscopic reparability of large-to-massive rotator cuff tears)
+- PMID 40486797: insufficient rotator cuff/tendon-to-bone relevance (The association between tendon quality and clinical outcomes in rotator cuff repair)
+- PMID 35775586: off-topic keyword: fatty infiltration (Quantitative Magnetic Resonance Imaging measurement of muscle atrophy and fatty degeneration after arthroscopic rotator cuff repair)
+- PMID 24496508: off-topic keyword: fatty infiltration (Preoperative factors affecting footprint coverage in rotator cuff repair)
+- PMID 31012813: off-topic keyword: fatty infiltration (Preoperative MRI Shoulder Findings Associated with Clinical Outcome 1 Year after Rotator Cuff Repair)
+- PMID 39222249: off-topic keyword: fatty infiltration (Influence of statin use on progression of postoperative fatty infiltration in the arthroscopic rotator cuff repair)
+- PMID 38113300: off-topic keyword: fatty infiltration (Longitudinal Changes in Overall 3D Supraspinatus Muscle Volume and Intramuscular Fatty Infiltration After Arthroscopic Rotator Cuff Repair)
+- PMID 41938885: off-topic keyword: fatty infiltration (Type III Sugaya Classification after Rotator Cuff Repair: Preoperative Risk Factors and Progression to Retear)
+- PMID 31243524: off-topic keyword: fatty infiltration (Arthroscopic rotator cuff repair with or without suprascapular nerve decompression in posterosuperior massive rotator cuff tears)
+- PMID 39101731: off-topic keyword: fatty infiltration (Effects of Quality of Integrity on Clinical and Structural Outcomes of Rotator Cuff Repair: A Retrospective Cohort Study of 504 Cases)
+- PMID 27453346: insufficient rotator cuff/tendon-to-bone relevance (Use of grafts in rotator cuff re-rupture)
+- PMID 35399092: insufficient rotator cuff/tendon-to-bone relevance (Clinical effect of arthroscopic long head of biceps transfer and tenodesis on irreparable rotator cuff tear)
+- PMID 21773831: off-topic keyword: stem cell (Conventional rotator cuff repair complemented by the aid of mononuclear autologous stem cells)
+- PMID 36317346: off-topic keyword: fatty infiltration (Arthroscopic biceps augmentation does not improve clinical outcomes during incomplete repair of large to massive rotator cuff tears)
+- PMID 32555097: off-topic keyword: fatty infiltration (Two rotator cuff tear repair techniques for sovraspinatus tendon tear: transosseous sharc-ft vs single row repair)
+- PMID 39588316: off-topic keyword: fatty infiltration (Risk factors for healing failure after arthroscopic rotator cuff repair in small to medium-sized tears: a retrospective cohort study)
+- PMID 35007748: off-topic keyword: stem cell (Functional and radiologic results of the crimson duvet procedure in rotator cuff treatment: a randomized controlled clinical trial)
+- PMID 38323991: off-topic keyword: fatty infiltration (Is 3D Quantitative MRI the Next Tool to Evaluate Rotator Cuff Musculature and Other Muscle Pathology?: Commentary on an article by Junjie Xu, MD, PhD, et al.: "Longitudinal Changes in Overall 3D Supraspinatus Muscle Volume and Intramuscular Fatty Infiltration After Arthroscopic Rotator Cuff Repair")
+- PMID 26189808: insufficient rotator cuff/tendon-to-bone relevance (Comparing surgical repair with conservative treatment for degenerative rotator cuff tears: a randomized controlled trial)
+- PMID 33248273: off-topic keyword: fatty infiltration (Surgical rotator cuff muscle biopsies: are they representative of overall muscle quality?)
+- PMID 34636949: off-topic keyword: fatty infiltration (Preoperative rotator cuff tendon integrity, tear size, and muscle atrophy and fatty infiltration are associated with structural outcomes of arthroscopic revision rotator cuff repair)
+- PMID 32850028: off-topic keyword: fatty infiltration (Clinical and Imaging Outcomes After Revision Open Rotator Cuff Repair: A Retrospective Review of a Midterm Follow-Up Study)
+- PMID 22707747: off-topic keyword: fatty infiltration (Magnetic resonance imaging identification of rotator cuff retears after repair: interobserver and intraobserver agreement)
+- PMID 38989344: insufficient rotator cuff/tendon-to-bone relevance (Accuracy of Clinical Suspicion for Rotator Cuff Tears by Orthopedic Surgeons When MRI Was Ordered on Initial Visits: Should Physical Therapy Be Mandated by Insurance Before MRI?)
+- PMID 35141678: off-topic keyword: fatty infiltration (Presurgical tear characteristics and estimated shear modulus as predictors of repair integrity and shoulder function one year after rotator cuff repair)
+- PMID 35043666: off-topic keyword: fatty infiltration (Utility of Preoperative Shear-Wave Elastography of the Supraspinatus Muscle for Predicting Successful Rotator Cuff Repair: A Prospective Observational Study With MRI Correlation)
+- PMID 28339286: insufficient rotator cuff/tendon-to-bone relevance (Advantages of Arthroscopic Rotator Cuff Repair With a Transosseous Suture Technique: A Prospective Randomized Controlled Trial)
+- PMID 26865396: off-topic keyword: fatty infiltration (Reversibility of Supraspinatus Muscle Atrophy in Tendon-Bone Healing After Arthroscopic Rotator Cuff Repair)
+- PMID 36276423: off-topic keyword: fatty infiltration (Association of Preoperative Vitamin D Deficiency With Retear Rate and Early Pain After Arthroscopic Rotator Cuff Repair: A Retrospective Cohort Study)
+- PMID 27545050: insufficient rotator cuff/tendon-to-bone relevance (A randomized clinical trial to compare the effectiveness of rotator cuff repair with or without augmentation using porcine small intestine submucosa for patients with moderate to large rotator cuff tears: a pilot study)
+
+## Figure Module Audit
+
+- Extracted figures: 8
+- Results-ready quantitative figure sentences: 13
+- Missing scale bars: Figure 4, Figure 5, Figure 6, Figure 7, Figure 8
+- Missing legends: None detected
+- Missing figure files: None detected
+- Inconsistent P value style: None detected
+- Unresolved abbreviations: None detected
+- Quantitative claims not written into manuscript:
+  - Figure 1: descriptive figure; no quantitative Results sentence generated.

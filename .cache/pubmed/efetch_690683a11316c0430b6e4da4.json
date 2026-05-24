@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "41677689",
+    "41617061",
+    "41035257",
+    "41015372",
+    "40963718"
+  ],
+  "records": [
+    {
+      "title": "The DNA Methylation-Autophagy Axis: A Driver of MSC Fate Imbalance in Skeletal Aging and Osteoporosis.",
+      "journal": "Biology",
+      "year": "2026",
+      "pmid": "41677689",
+      "doi": "10.3390/biology15030218",
+      "abstract": "Age-related osteoporosis is driven in part by senescence-associated rewiring of bone marrow mesenchymal stem cells (MSCs) from osteogenic toward adipogenic fates. Accumulating evidence indicates that epigenetic drift and reduced autophagy are not isolated lesions but are mechanistically coupled through a bidirectional DNA methylation and autophagy axis. Here, we summarize how promoter hypermethylation of genes involved in autophagy and osteogenesis suppresses autophagic flux and osteoblast lineage transcriptional programs. Conversely, autophagy insufficiency reshapes the methylome by limiting methyl donor availability, most notably S-adenosylmethionine (SAM), and by reducing the turnover of key epigenetic regulators, including DNA methyltransferases (DNMTs), ten-eleven translocation (TET) dioxygenases, and histone deacetylases (HDACs). This self-reinforcing circuitry exacerbates mitochondrial dysfunction, oxidative stress, and inflammation driven by the senescence-associated secretory phenotype (SASP), thereby stabilizing adipogenic bias and progressively impairing marrow niche homeostasis and bone remodeling. We further discuss therapeutic strategies to restore balance within this axis, including selective modulation of epigenetic enzymes; activation of AMP-activated protein kinase (AMPK) and mechanistic target of rapamycin (mTOR) signaling with downstream engagement of Unc-51-like autophagy-activating kinase 1 (ULK1) and transcription factor EB (TFEB); targeting sirtuin pathways; mitochondria- and autophagy-supportive natural compounds; and bone-targeted delivery approaches or rational combination regimens.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Maternal dibutyl benzene-1,2-dicarboxylate exposure accelerates bone marrow mesenchymal stem cells senescence to induce skeletal retardation in male offspring mice.",
+      "journal": "Toxicology letters",
+      "year": "2026",
+      "pmid": "41617061",
+      "doi": "10.1016/j.toxlet.2026.111843",
+      "abstract": "Dibutyl benzene-1,2-dicarboxylate (DBP), a ubiquitous plasticizer, readily crosses the placenta, posing a risk to male offspring development. Previous studies have found that maternal DBP exposure leads to multiple organ development disorders in male offspring, but the effect on skeletal development in male offspring mice is unclear. In this study, pregnant mice were orally administered corn oil from day 12 of pregnancy or given different doses of DBP by gavage. Our results showed that prenatal DBP exposure induced dose-dependent deterioration in the male offspring's femoral bone microarchitecture, as revealed by micro-CT. In vitro, we found that the primary metabolite MBP disrupted the osteogenic-adipogenic balance in bone marrow mesenchymal stem cells (BMSCs) by suppressing osteogenic differentiation while promoting adipogenic differentiation. Mechanistically, MBP treatment induced a premature senescent phenotype in BMSCs, as evidenced by heightened senescence-associated β-galactosidase (SA-β-Gal) activity, upregulation of senescence markers (γH2AX, p16, p21), and increased secretion of senescence-associated inflammatory factors. Critically, treatment with rapamycin prevented MBP-induced senescence and restored the osteogenic-adipogenic balance in BMSCs. This study identifies BMSCs senescence as a pivotal mechanism underlying DBP-induced skeletal retardation, providing novel insights into the environmental bone toxicity of phthalate exposure.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Fat Mass and Obesity-Associated Protein-Mediated Adipogenic Differentiation of Bone Marrow Mesenchymal Stem Cells Promotes Chemotherapy Resistance in Acute Myeloid Leukemia.",
+      "journal": "Balkan medical journal",
+      "year": "2025",
+      "pmid": "41035257",
+      "doi": "10.4274/balkanmedj.galenos.2025.2025-7-150",
+      "abstract": "BACKGROUND: Chemotherapy resistance and relapse in acute myeloid leukemia (AML) are associated with poor prognosis. Bone marrow mesenchymal stem cells (MSCs) show enhanced adipogenic differentiation in AML, which may contribute to chemoresistance; however, the underlying mechanisms remain incompletely understood. AIMS: To investigate how adipogenic differentiation of MSCs from chemotherapy-resistant AML patients (CR-AML-MSCs) promotes chemoresistance, focusing on the roles of the fat mass and obesity-associated protein (FTO) and the mTORC1 pathway. STUDY DESIGN: Experimental study. METHODS: This study compared bone marrow MSCs from chemotherapy-sensitive (CS) and CR AML patients. Adipogenic differentiation was assessed using Oil Red O staining. RNA sequencing, Quantitative real-time PCR (qPCR), and western blotting were employed to analyze expression of FTO, Raptor, and PPARγ. Global N6-methyladenosin (m6A) levels were measured, and co-culture models with AML cell lines (U937, HL-60, THP-1) were established to evaluate chemoresistance. Gain- and loss-of-function experiments for FTO were performed using lentiviral overexpression and shRNA knockdown. mTORC1 pathway involvement was tested using rapamycin. Statistical analyses included t-tests and ANOVA, with significance set at (p < 0.05). MSCs from CS and resistant AML patients were compared. Adipogenic differentiation was induced and assessed by Oil Red O staining. RNA sequencing, qPCR, and western blotting were used to analyze the expression of FTO, Raptor, and PPARγ. Global m6A levels were measured, and co-culture models with AML cell lines (U937, HL-60, THP-1) were established to evaluate chemoresistance. Gain- and loss-of-function experiments for FTO were performed. RESULTS: CR-AML-MSCs exhibited significantly enhanced adipogenic differentiation (p < 0.01) and elevated PPARγ expression. Co-culture with adipocyte-differentiated CR-AML-MSCs markedly increased resistance to daunorubicin and cytarabine in AML cells (p < 0.01). RNA-Seq analysis revealed enrichment of the mTORC1 signaling pathway and upregulation of raptor. Inhibition of mTORC1 with rapamycin suppressed adipogenic differentiation. Total m6A levels were reduced in CR-AML-MSCs, whereas FTO expression was increased. Overexpression of FTO further promoted adipogenesis, upregulated raptor and PPARγ, and enhanced chemoresistance, whereas FTO knockdown attenuated these effects. CONCLUSION: FTO enhances adipogenic differentiation of CR-AML-MSCs through m6A demethylation of raptor, leading to mTORC1 pathway activation and subsequent chemoresistance. These findings reveal a novel mechanism underlying AML chemoresistance and suggest potential therapeutic targets.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Autophagic damage in senescent bone marrow mesenchymal stromal cells: Impact on Piezo1 expression during osteoporosis progression.",
+      "journal": "International journal of biological macromolecules",
+      "year": "2025",
+      "pmid": "41015372",
+      "doi": "10.1016/j.ijbiomac.2025.147928",
+      "abstract": "Osteoporosis is a major health challenge, particularly in postmenopausal women. Bone marrow mesenchymal stromal cells (BMSCs) are crucial for maintaining bone homeostasis by differentiating into osteoblasts and adipocytes. However, in the osteoporotic microenvironment, aging and estrogen deficiency lead to oxidative stress, impairing BMSC function and promoting senescence. Piezo1, a mechanosensitive calcium-permeable ion channel highly expressed in BMSCs, translates mechanical cues into pro-osteogenic signals. This study aimed to investigate the interplay between autophagy, Piezo1 expression, and BMSC senescence in osteoporosis, and explore the therapeutic potential of modulating the autophagy-Piezo1 axis. We observed that Piezo1 expression was downregulated in the bone tissues of patients with osteoporosis and ovariectomized (OVX) mice, accompanied by an increase in senescence-associated markers in BMSCs. Oxidative stress reduced Piezo1 expression and promoted BMSC senescence, shifting differentiation toward adipogenic rather than osteogenic lineages. Autophagic flux was impaired in senescent BMSCs, and activating autophagy via rapamycin restored Piezo1 expression, alleviated senescence, and rebalanced osteogenic/adipogenic differentiation. Mechanistically, inhibiting the mTOR/S6K pathway enhanced autophagy and Piezo1 expression. Rapamycin treatment increased bone mass and improved bone microarchitecture in OVX mice by promoting Piezo1 expression and suppressing senescence markers. Our findings highlight the critical role of autophagy in maintaining Piezo1 expression and BMSC function, suggesting that targeting the autophagy-Piezo1 axis may offer a novel therapeutic strategy for osteoporosis management.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Enhancing Pluripotency and Adipogenic Differentiation in Human Adipose Tissue-Derived Stem Cells Through miR-302/367 Cluster Overexpression.",
+      "journal": "Cellular and molecular bioengineering",
+      "year": "2025",
+      "pmid": "40963718",
+      "doi": "10.1007/s12195-025-00856-z",
+      "abstract": "PURPOSE: Human adipose tissue-derived stem cells (hADSCs) have emerged as a promising source of cells for tissue engineering and regenerative medicine. However, their differentiation potential is restricted and requires enhancements. This study explores the reprogramming of hADSCs through exogenous induction of the miR-302/367 cluster. METHODS: Human ADSCs were transfected with the mock or miR-302/367 cluster-expressing vectors. One week after transfection, expression levels of several pluripotency-related genes, epithelial-to-mesenchymal (EMT) markers, and mechanistic target of rapamycin kinase (mTOR) signaling factors were assessed by qPCR and western blot. Additionally, the influence of miR-302/367 cluster overexpression on the proliferation and adipogenic differentiation of the ADSCs was evaluated. RESULTS: One week after transfection, the expression of several pluripotency-related genes and epithelial markers was significantly upregulated, while mesenchymal markers were downregulated in the miR-302/367-transfected cells compared with the mock group. Additionally, the levels of several mTOR signaling factors were reduced in the miR-302/367-transfected ADSCs. Flow cytometry analysis showed a decrease in the abundance of ADSCs in the S phase and an increase in the population of cells in the G1 phase of the cell cycle. Moreover, the adipogenic differentiation of the miR-302/367-transfected cells was significantly enhanced. CONCLUSION: The overexpression of the miR-302/367 cluster directed the ADSCs towards a more pluripotent state and promoted their adipogenic potential. However, miR-302/367 overexpression diminished the proliferative capacity of hADSCs, which warrants a comprehensive investigation. Further evaluations are needed to fully elucidate the differentiation potential and regenerative capacity of the ADSCs reprogrammed by the miR-302/367 cluster before any clinical application. SUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s12195-025-00856-z.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "42090479",
+    "41761314",
+    "41688997",
+    "41497189",
+    "40604062"
+  ],
+  "records": [
+    {
+      "title": "Polymeric rapamycin nanoparticles encapsulating ponatinib cause regression of venous malformations in mice.",
+      "journal": "Science translational medicine",
+      "year": "2026",
+      "pmid": "42090479",
+      "doi": "10.1126/scitranslmed.aeb7597",
+      "abstract": "Venous malformations (VMs) are caused by activation of the phosphoinositide 3-kinase (PI3K)/protein kinase B (AKT)/mechanistic target of rapamycin (mTOR) and Abelson murine leukemia viral oncogene homolog 1 (c-ABL) pathways. Daily oral administration of rapamycin (RAPA), an mTOR pathway inhibitor, has limited effectiveness in promoting lesion regression in patients with TEK receptor tyrosine kinase (TIE2)-mutated VMs. This may be due to poor bioavailability, frequent dosing requirements, and off-target effects that make maintaining adherence difficult. Recent preclinical studies have shown that combination treatment with RAPA and a c-ABL inhibitor [ponatinib (PON)] resulted in regression of VMs in a murine model; however, daily oral dosing was required. Here, we describe the formulation of polymeric RAPA, which acts as both a polymeric drug and a drug delivery carrier. The polymer was synthesized by polymerization of methacryloylated RAPA and terminated with polyethylene glycol (PEG-pRAPA). PEG-pRAPA self-assembled to form 30-nanometer nanoparticles (PEG-pRAPA NPs) and enabled the encapsulation of PON (PEG-pRAPA@PON NPs). PEG-pRAPA@PON NPs provided sustained release of both PON and PEG-pRAPA in vitro, reducing AKT phosphorylation comparably to free RAPA and PON. In a murine model of VMs, a single intravenous dose of PEG-pRAPA@PON NPs caused 70% VM regression over 20 days and a 6.3-fold reduction in CD31-positive (human-derived) blood vessels. There was no evidence of systemic toxicity or organ dysfunction after treatment. These findings demonstrated that PEG-pRAPA is an effective polymeric drug and drug delivery platform and support the hypothesis that nanoparticle-based pharmacotherapy can be an effective treatment strategy for VMs.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Targeted inhibition of RGS19 alleviates renal fibrosis by restoring autophagy and modulating immune cell infiltration.",
+      "journal": "Journal of nanobiotechnology",
+      "year": "2026",
+      "pmid": "41761314",
+      "doi": "10.1186/s12951-026-04098-7",
+      "abstract": "Renal fibrosis, a progressive pathological feature of chronic kidney disease (CKD), is driven by impaired autophagic processes and persistent immune activation. The molecular mechanisms that interconnect these pathways remain inadequately understood. This study investigates the role of regulator of G-protein signaling 19 (RGS19), a novel autophagy-associated gene, in the pathogenesis of renal fibrosis. By analyzing transcriptomic data from the Gene Expression Omnibus (GEO) and applying machine learning algorithms, RGS19 was identified as a key fibrosis-related gene. In both in vitro and in vivo renal fibrosis models, we validated its functional role, focusing on autophagic flux and immune responses. We observed that RGS19 expression was elevated in fibrotic kidneys and correlated with increased CD8 + T cell infiltration. Knockdown of RGS19 using siRNA led to reduced p62 accumulation, suppressed rapamycin (p-mechanistic target of rapamycin (mTOR)) activity, and restored LC3B-II levels, reflecting enhanced autophagic flux. Additionally, the secretion of T cell chemoattractants, such as C-X-C motif chemokine ligand 9 (CXCL9) and C-X-C motif chemokine ligand 10 (CXCL10), was diminished. Notably, targeted delivery of RGS19 siRNA via RDYH58 nanoparticles effectively alleviated renal fibrosis in murine models by reducing collagen deposition and immune cell infiltration. These findings suggest that RGS19 plays a central role in linking autophagy dysfunction with immune activation in renal fibrosis and highlight its potential as a therapeutic target for CKD.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Cross-kingdom miRNA delivery by Panax notoginseng-derived extracellular-like nanoparticles vesicles restores neuronal function after ischemic injury.",
+      "journal": "Journal of nanobiotechnology",
+      "year": "2026",
+      "pmid": "41688997",
+      "doi": "10.1186/s12951-026-04103-z",
+      "abstract": "Blood-brain barrier (BBB) impermeability remains a major obstacle to the effective treatment of neurological disorders, particularly ischemic stroke. Here, we revealed that plant-derived extracellular vesicle-like nanoparticles (PEVs) offer a promising strategy to overcome this barrier. Using an optimized high-yield extraction protocol, we isolated PEVs from four medicinal plants: Panax ginseng, Panax notoginseng, Gastrodia elata, and Ligusticum chuanxiong. Among these, extracellular vesicles derived from Panax notoginseng (NotoEV, vesicle population) exhibited the strongest neuroprotective effects under hypoxic conditions in vitro and in vivo stroke models. Mechanistically, NotoEV delivered conserved plant microRNAs to recipient neurons, where they suppressed key stress granule nucleators GTPase-activating protein-binding protein 2 (G3bp2), Ubiquitin-associated protein 2 like (Ubap2l), and LSM14A mRNA processing body assembly factor (Lsm14a), activated mammalian target of rapamycin (mTOR) signaling, and promoted mitochondrial stabilization via the B-cell lymphoma 2 (Bcl-2)/ Translocase Of Outer Mitochondrial Membrane 20 (TOM20) axis. This cross-kingdom RNA delivery reprogrammed neuronal stress responses, reduced infarct volume, preserved neuronal morphology, and restored electrophysiological function. Collectively, our findings establish a scalable platform for plant-based nanotherapeutics and highlight the translational potential of NotoEV in treating ischemic stroke.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Enhanced Everolimus Delivery: Development and Evaluation of a Nanosuspension Formulation.",
+      "journal": "International journal of nanomedicine",
+      "year": "2025",
+      "pmid": "41497189",
+      "doi": "10.2147/IJN.S562002",
+      "abstract": "PURPOSE: To develop everolimus-loaded nanosuspensions (EV-sus) for the in vitro and in vivo corneal neovascularization (CNV) treatment. RESULTS: Everolimus was encapsulated into nanosuspensions using a solvent volatilization technique. The developed nanosuspensions exhibited a drug concentration of 0.96 mg·mL-1, an average particle size of 141.0 ± 1.0 nm, and a zeta potential of -12.2 ± 0.4 mV. C6-labeled EV-sus uptake by Human Corneal Epithelial Cells-Transformed (HCE-T) was time-dependent, energy-dependent, and involved multiple endocytic pathways, including caveolae- and lipid raft-mediated endocytosis, clathrin-mediated endocytosis, and caveolae-mediated endocytosis. The nanosuspensions exhibited efficacy in inhibiting VEGF-induced proliferation, migration, and tube formation in Human Umbilical Vein Endothelial Cells (HUVECs). According to RT-qPCR, the in vivo CNV model showed that EV-sus effectively reduced neovascularization, decreased vascular length and area, and diminished the expression of IL-1, IL-6, MMP-9, VEGF, and TNF-α. Additionally, the rabbit eye irritation test confirmed the safety and tolerability of the formulation. CONCLUSION: These findings indicate that EV-sus might be an effective therapy for corneal neovascularization. The formulation exhibits excellent biocompatibility, efficient cellular uptake, and robust anti-angiogenic activity, suggesting its suitability for ocular administration and the potential to mitigate CNV progression with minimal irritation.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "mTOR pathway targeted inhibition via Rapamycin-loaded PLGA nanoparticles for enhanced bladder cancer therapy.",
+      "journal": "Scientific reports",
+      "year": "2025",
+      "pmid": "40604062",
+      "doi": "10.1038/s41598-025-06965-z",
+      "abstract": "Bladder cancer remains a major clinical challenge due to high recurrence rates, metastatic potential, and the development of drug resistance driven by complex gene regulation. Targeting the PI3K/AKT/mTOR pathway is a promising strategy, as its dysregulation promotes tumor growth and survival. Rapamycin, Everolimus, Temsirolimus and Other ATP-competitive inhibitors work by binding to the mTOR protein and preventing it from activating downstream signaling pathways that control cell growth and division. However, the therapeutic potential of Rapamycin, an mTORC1 inhibitor, is limited by poor solubility, low bioavailability, and non-specific distribution. This study explores the use of poly (lactic-co-glycolic acid) nanoparticles to encapsulate Rapamycin for enhanced delivery and controlled release in bladder cancer therapy. Drug release followed the Korsmeyer-Peppas model, indicating sustained release behavior. In vitro cytotoxicity assays demonstrated that Rapa-PLGA NPs significantly reduced the IC50 compared to free Rapamycin in T24 bladder cancer cells. Wound healing assays revealed substantial inhibition of cancer cell migration. Gene expression analysis showed that Rapa-PLGA NPs effectively downregulated mTOR, HIF-α, BCL-2, and ABCC1, while upregulating FOXO1 and MAPK, promoting apoptosis and reducing drug resistance. These findings highlight the potential of Rapa-PLGA NPs to enhance Rapamycin's therapeutic efficacy by integrating nanotechnology-driven delivery with gene regulatory mechanisms. This nanoparticle-based system presents a promising strategy for improving targeted bladder cancer therapy and overcoming drug resistance, warranting further in vivo investigation.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

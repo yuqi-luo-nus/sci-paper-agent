@@ -1,0 +1,53 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Abstract above maximum word count: 1426 > 400"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Introduction below minimum word count: 0 < 1000"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Main Text below minimum word count: 0 < 5000"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Discussion or Perspective below minimum word count: 0 < 1500"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "References below minimum count: 12 < 60"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 7603 < 8000"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results discussion contamination is too high: 5 discussion-like phrase hits."
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results contain unsupported findings/statistics/outcomes: IL-1; IL-10; statistical significance language"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction below required range: 0 < 1000"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction missing a clear, specific study gap."
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction missing a clear study purpose."
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction missing a clear hypothesis."
+    }
+  ]
+}

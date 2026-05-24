@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "query": "rotator cuff fatty infiltration biology regeneration",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=rotator+cuff+fatty+infiltration+biology+regeneration&retmode=json&retmax=5",
+  "pmids": [
+    "41588846",
+    "39930980",
+    "35150831",
+    "32599287",
+    "32282238"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Abstract above maximum word count: 457 > 400"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Main Text below minimum word count: 0 < 5000"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 5924 < 8000"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results contain unsupported findings/statistics/outcomes: tensile strength; IL-1; IL-10; statistical significance language"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction missing a clear study purpose."
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction missing a clear hypothesis."
+    }
+  ]
+}

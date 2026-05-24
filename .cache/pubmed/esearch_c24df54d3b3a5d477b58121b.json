@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "query": "statistical interpretation restricted values significance markers",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=statistical+interpretation+restricted+values+significance+markers&retmode=json&retmax=5",
+  "pmids": [
+    "42002715",
+    "41893346",
+    "41732102",
+    "41619700",
+    "41488659"
+  ]
+}

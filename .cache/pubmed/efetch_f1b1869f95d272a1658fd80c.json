@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "24924347",
+    "41711373",
+    "41610514",
+    "41574819",
+    "41360715"
+  ],
+  "records": [
+    {
+      "title": "High elastic modulus nanoparticles: a novel tool for subfailure connective tissue matrix damage.",
+      "journal": "Translational research : the journal of laboratory and clinical medicine",
+      "year": "2014",
+      "pmid": "24924347",
+      "doi": "10.1016/j.trsl.2014.05.004",
+      "abstract": "Subfailure matrix injuries such as sprains and strains account for a considerable portion of ligament and tendon pathologies. In addition to the lack of a robust biological healing response, these types of injuries are often characterized by seriously diminished matrix biomechanics. Recent work has shown nanosized particles, such as nanocarbons and nanocellulose, to be effective in modulating cell and biological matrix responses for biomedical applications. In this article, we investigate the feasibility and effect of using high stiffness nanostructures of varying size and shape as nanofillers to mechanically reinforce damaged soft tissue matrices. To this end, nanoparticles (NPs) were characterized using atomic force microscopy and dynamic light scattering techniques. Next, we used a uniaxial tensile injury model to test connective tissue (porcine skin and tendon) biomechanical response to NP injections. After injection into damaged skin and tendon specimens, the NPs, more notably nanocarbons in skin, led to an increase in elastic moduli and yield strength. Furthermore, rat primary patella tendon fibroblast cell activity evaluated using the metabolic water soluble tetrazolium salt assay showed no cytotoxicity of the NPs studied, instead after 21 days nanocellulose-treated tenocytes exhibited significantly higher cell activity when compared with nontreated control tenocytes. Dispersion of nanocarbons injected by solution into tendon tissue was investigated through histologic studies, revealing effective dispersion and infiltration in the treated region. Such results suggest that these high modulus NPs could be used as a tool for damaged connective tissue repair.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "NanoScript-Enabled Nonviral Transient Repression of Phosphatase and Tensin Homolog for Axonal Regeneration and Central Nervous System Injury Repair.",
+      "journal": "ACS nano",
+      "year": "2026",
+      "pmid": "41711373",
+      "doi": "10.1021/acsnano.5c13020",
+      "abstract": "Spinal cord injury (SCI) remains a debilitating neurological disorder with limited therapeutic options, as existing treatments primarily address symptoms rather than address the complex interplay of cellular and molecular barriers to regeneration. These barriers collectively hinder functional recovery, including inhibitory glial scarring, chronic neuroinflammation, intrinsic neuronal regenerative deficits, and disruption of the blood-spinal cord barrier (BSCB). To address these limitations, we developed NanoScript-PTEN (NS-PTEN), a nonviral nanoparticle platform that delivers synthetic transcription factors to transiently suppress phosphatase and tensin homolog (PTEN) expression. PTEN negatively regulates the PI3K/AKT/mTOR signaling axis, which is a critical determinant of neuronal survival and axonal growth. By reducing PTEN levels, NS-PTEN derepresses this pro-survival pathway, promoting neuronal regeneration in the injured spinal cord. By integrating a DNA-binding domain targeting the PTEN promoter, a transcriptional repression module, and a nuclear localization signal onto a gold nanoparticle (AuNP) scaffold, NS-PTEN achieves transient control over PTEN repression, reactivating pro-regenerative signaling while minimizing the risks of tumorigenesis associated with permanent gene silencing. In a clinically relevant contusion SCI rat model, NS-PTEN induced a coordinated series of structural and microenvironmental improvements that collectively support spinal cord repair. Histologically, NS-PTEN enhanced axonal continuity and remyelination, as evidenced by denser NF-positive fibers and substantially greater MBP preservation than in both the injury and AuNP groups. Concurrently, NS-PTEN markedly attenuated astroglial and microglial reactivity, reducing GFAP+ border formation and diminishing Iba1+ inflammatory cell accumulation. At the vascular interface, NS-PTEN upregulated CD31 and occludin expression, indicating restored endothelial integrity and the reconstruction of tight junctions, which are critical for BSCB repair. In parallel, the inflammatory milieu shifted toward a regenerative phenotype, characterized by suppressed pro-inflammatory cytokine expression (IL-6, TNF-α, and iNOS) and elevated anti-inflammatory/neurotrophic factors (IL-10 and BDNF). These improvements are consistent with secondary, microenvironment-level benefits arising from acute neuronal PTEN repression rather than direct modification of non-neuronal cell types. Importantly, PTEN expression partially rebounded by DPI-28, aligning with the intended transient activity window of the nanoscript system and supporting its translational safety. Through this combination of precise, nonintegrative gene modulation and broad downstream remodeling, NS-PTEN addresses both intrinsic neuronal limitations and extrinsic inhibitory features of the SCI microenvironment.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Hydrothermal Synthesis of Light-Responsive Adhesive Protein Polymeric Dot Nanogel for Wound Healing.",
+      "journal": "ACS applied materials & interfaces",
+      "year": "2026",
+      "pmid": "41610514",
+      "doi": "10.1021/acsami.5c18059",
+      "abstract": "Most bioadhesive gels are polymeric formulations synthesized through multistep procedures and critically lack intrinsic therapeutic properties, relying on preloaded drugs or antibiotics to promote wound healing. Here, we present a novel strategy for developing next-generation smart bioadhesive gels that overcome these limitations by combining simple synthesis, built-in therapeutic functionality, and superior wound-healing performance. Our approach employs a one-step, controllable hydrothermal carbonization process, eliminating the need for photoinitiator and complex multistep methods, enhancing both cost-effectiveness and scalability. In this single-pot system, gelatin, acrylamide, and dopamine undergo hydrothermal pyrolysis in water to form a fluorescent Protein Polymer Dot (PPD) adhesive nanogel, offering a new perspective on gelatin/acrylamide-based hydrogels. Under high-pressure conditions, thermally initiated addition polymerization of gelatin and acrylamide, together with dopamine self-oxidation, balances the adhesion and cohesion strength of the nanogel. The resulting PPD nanogels mimic the multidynamic catalytic activity of natural enzymes in a completely metal-free system, while allowing precise regulation of their redox cycle. Their light-mediated nanozyme activity enables dual antioxidant and pro-oxidant functions under ambient conditions. The unique core-shell structure supports efficient free radical scavenging, protecting cells from oxidative damage and promoting scarless wound healing. Upon visible light exposure (40 W white LED), PPD exhibits photodynamic antibacterial activity, facilitating self-sterilization of wounds. By integrating intrinsic nanozyme activity with strong interfacial adhesion, PPD nanogels accelerate wound healing through early inflammation resolution, stimulation of angiogenesis, and collagen-rich extracellular matrix remodeling in rabbits. Histological, immunohistochemical, and hydroxyproline-based biochemical analyses confirmed enhanced fibroblast proliferation, organized collagen deposition, and mature vascularization. Overall, this work presents a multifunctional nanogel that outperforms traditional bioadhesives, thanks to its nanoscale design, enhanced nanozyme activity, self-sterilizing properties, and strong wound-healing efficacy.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Dihydroartemisinin-Loaded ZIF-8 Nanoparticles for Antibacterial and Osteogenic Dual Therapy in Brucella-Infected Bone Defects.",
+      "journal": "ACS applied materials & interfaces",
+      "year": "2026",
+      "pmid": "41574819",
+      "doi": "10.1021/acsami.5c21688",
+      "abstract": "Brucella infection frequently causes multijoint cartilage loss and bone destruction, posing significant challenges for clinical treatment. Conventional two-stage therapy is time-consuming and has a high relapse rate. Dihydroartemisinin (DHA) exhibits significant antibacterial activity against Brucella melitensis 16M in vitro. However, its cytotoxicity to mammalian cells and poor water solubility limit its application. In this study, DHA@ZIF-8/HA nanoparticles were synthesized for targeted delivery to infected macrophages. The nanoparticles consisted of a pH-responsive zeolitic imidazolate framework-8 (ZIF-8) modified with hyaluronic acid (HA) that encapsulated DHA. DHA and Zn2+ were coreleased within the mildly acidic infected macrophage lysosomes. DHA directly killed the intracellular and extracellular B. melitensis 16M, resulting in attenuation of the inflammatory response; meanwhile, osteogenic differentiation was promoted by Zn2+. Furthermore, DHA@ZIF-8/HA was incorporated into a methacrylate gelatin hydrogel to form an injectable composite hydrogel (GelMA/DHA@ZIF-8/HA). GDZH was noncytotoxic to the bone marrow mesenchymal stem cells (BMSCs) and significantly promoted their proliferation and osteogenic differentiation (as evidenced by upregulated alkaline phosphatase activity, mineralized nodule formation, and expression of osteogenic-related proteins) in vitro. In the in vivo rat tail vertebra bone defect model, treatment with GDZH resulted in a 92.9 ± 1.0% reduction in bacterial load compared to the control group 1 week postsurgery, and the bone defect repair was almost completed 8 weeks postsurgery. Histological analysis also confirmed that GDZH effectively reduced inflammatory infiltration and that abundant mature bone was formed. In summary, the GDZH composite hydrogel has a synergistic \"antibacterial-anti-inflammatory-osteogenic\" characteristic that comprehensively treats complicated Brucella-infected bone defects, providing a multifunctional therapeutic strategy for such refractory infectious bone injuries.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Dual-Functional Interface Engineering of Mesoporous Bioactive Glass via Polydopamine Chelation for 3D-Printed Scaffolds with Synergistic Photothermal Therapy and Enhanced Osteogenesis.",
+      "journal": "ACS applied materials & interfaces",
+      "year": "2025",
+      "pmid": "41360715",
+      "doi": "10.1021/acsami.5c19186",
+      "abstract": "Osteosarcoma resection creates critical-sized bone defects plagued by residual tumor cells and compromised regeneration due to chemo-radiotherapy toxicity. While 3D-printed scaffolds offer anatomical precision, multifunctional implants enabling concurrent tumor ablation and vascularized bone repair remain an unmet need. Here, we engineered a tritherapeutic platform by functionalizing mesoporous bioactive glass (MBG) with polydopamine (PDA) for photothermal tumor eradication under NIR irradiation (808 nm), followed by Mg2+ chelation (MBG@PM) to confer pro-angiogenic activity. The resulting MBG@PM nanoparticles were incorporated into chitosan (CS) bioinks for cryogenic 3D printing, fabricating patient-specific MBG@PM-CS scaffolds. These constructs demonstrated exceptional photothermal capacity and tumor elimination in vitro/vivo. Sustained release of Mg2+/Ca2+/Si4+ ions from MBG@PM synergistically stimulated angiogenesis and osteogenesis. In rat critical-sized femoral defects, MBG@PM-CS scaffolds accelerated coupled vascularization and bone regeneration, achieving enhanced defect healing at 8 weeks via microcomputed tomography (Micro-CT) and histological analysis. This platform introduces a tripartite strategy enabling concurrent tumor ablation, osteo-angiogenic coupling, and structural bone restoration, providing a promising approach for the treatment of osteosarcoma.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

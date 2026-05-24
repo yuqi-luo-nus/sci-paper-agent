@@ -1,0 +1,285 @@
+[
+  {
+    "section": "introduction",
+    "status": "failed",
+    "rewritten": true,
+    "prompt": "Rewrite only the Introduction section.\n\nCurrent article_type: biomechanical_study\nCurrent word count: 869\nTarget word count: 1000-1500 words, target 1200\nFailed reason: Introduction below required range: 869 < 1000; Introduction contains source-unsupported content: MRI SNQ; Introduction citation support insufficient: 0 citation marker(s) < 6 expected.\nRequired citation markers: 6\n\nYou must generate the Introduction section within the required word range:\nminimum: 1000\ntarget: 1200\nmaximum: 1500\n\nDo not produce a short summary-style section.\nDo not exceed the maximum word count.\nDo not use filler sentences to meet the word count.\n\nLength control:\n- Return a rewritten Introduction of 1150-1250 words.\n- Do not stop early.\n- Do not produce fewer than 1000 words.\n- If the rewritten Introduction is below 1000 words, the section will be rejected.\n- Return a rewritten Introduction of 1150-1250 words.\n- Do not produce fewer than 1000 words.\n- If the rewritten Introduction is below 1000 words, the section will be rejected.\n- The rewritten Introduction must be at least 1000 words and must not exceed 1500 words.\n- Use 5 substantive paragraphs of roughly 180-260 words each.\n- If the current Introduction is short, expand by adding source-grounded specificity about the clinical/study problem, construct or method limitations, outcome domains, and the exact gap; do not add review-style filler.\n\nCurrent Introduction text:\n## Introduction\n\nRotator cuff tears represent one of the most common causes of shoulder pain and functional disability, with a substantial prevalence that increases with age. The primary goal of surgical repair is to restore the anatomic footprint of the torn tendon to the greater tuberosity, thereby re-establishing the biomechanical integrity of the shoulder and creating an environment conducive to biological tendon-to-bone healing. Despite advances in surgical techniques and instrumentation, the rate of structural failure after rotator cuff repair remains considerable, with reported retear rates ranging from 20% to over 90% depending on tear size, chronicity, and patient factors. This persistent clinical challenge has driven continued investigation into optimizing both the mechanical construct and the biological milieu at the repair site. Preclinical animal models, particularly the rabbit supraspinatus tendon model, have been extensively utilized to evaluate novel repair strategies because the rabbit shoulder anatomy and healing physiology share relevant similarities with the human condition. These models allow for controlled, longitudinal assessment of both biomechanical properties and histological tissue quality, providing critical insights that can inform clinical decision-making.\nThe evolution of rotator cuff repair techniques has progressed from single-row fixation to double-row constructs and, subsequently, to the suture bridge configuration. The knotted suture bridge repair (KSBR) has become a widely adopted technique, as it provides a larger footprint compression area and improved initial mechanical strength compared with traditional single-row repair. By using medial row knots that are then tied to lateral row anchors, the suture bridge construct creates a compression interface that theoretically enhances tendon-to-bone contact and promotes healing. Clinical and biomechanical studies have demonstrated favorable outcomes with this technique, including improved load-to-failure characteristics and reduced gap formation at the repair site. However, concerns have been raised regarding the potential drawbacks of the knotted configuration. The presence of intra-articular knots may contribute to mechanical abrasion, synovitis, and a foreign body reaction. Furthermore, the knots themselves may act as a nidus for vascular compromise at the critical tendon-bone interface, potentially impairing the early biological healing response. These limitations have motivated the development of knotless repair constructs that aim to maintain the mechanical advantages of the suture bridge while eliminating the potential negative effects of knots.\nThe biological and mechanical dimensions of rotator cuff healing are intimately linked, and successful repair requires optimization of both domains. From a biomechanical perspective, the repair construct must provide sufficient initial fixation strength to withstand the forces generated during early postoperative rehabilitation, while also maintaining stability over time as biological healing progresses. Ultimate load to failure and stiffness are fundamental parameters that characterize the mechanical competence of the repair. From a biological standpoint, the quality of tendon-to-bone healing can be assessed through multiple complementary histological and molecular endpoints. The formation of a fibrocartilaginous transition zone at the enthesis, characterized by Safranin O-positive staining, is a hallmark of successful integration. The composition of the extracellular matrix, particularly the ratio of type I to type III collagen as evaluated by picrosirius red staining under polarized light, reflects the maturation of the healing tissue. Neovascularization, assessed by CD31 immunohistochemistry, is essential for delivering nutrients and progenitor cells to the repair site. Magnetic resonance imaging (MRI) provides a non-invasive means of evaluating the integrity and signal characteristics of the repaired tendon, with the signal-to-noise quotient (SNQ) serving as a quantitative surrogate for tissue quality and edema. The modified Watkins tendon maturity scoring system integrates multiple histological parameters into a composite assessment of healing quality. Collectively, these outcome measures provide a comprehensive evaluation of the repair from initial fixation through the later stages of remodeling.\nDespite the widespread clinical use of suture bridge techniques, direct comparative evidence between knotless and knotted configurations remains limited, particularly with respect to longitudinal biomechanical and histological outcomes in a controlled animal model. While some studies have reported equivalent or superior mechanical properties for knotless constructs in cadaveric models, the biological implications of eliminating knots from the repair construct have not been fully elucidated. Specifically, it remains unclear whether the knotless design confers advantages in terms of preserving vascularity at the repair site, enhancing fibrocartilage regeneration, or improving collagen maturation over the course of healing. Furthermore, the temporal relationship between mechanical stability and biological healing in these two constructs has not been systematically characterized. Understanding whether early mechanical differences translate into divergent biological outcomes at later time points is critical for informing surgical decision-making and for guiding the development of next-generation repair technologies.\nThe purpose of this study was to compare the biomechanical and histological outcomes of a novel H-loop knotless double-row repair (HLDR) with those of the conventional knotted suture bridge repair (KSBR) in a rabbit model of acute rotator cuff tear. We hypothesized that the HLDR construct would provide superior initial biomechanical properties and would promote enhanced tendon-to-bone healing, as evidenced by improved histological scores, greater fibrocartilage formation, increased collagen type I deposition, and enhanced neovascularization at later postoperative time points. To test this hypothesis, we evaluated ultimate load to failure, stiffness, MRI SNQ, modified Watkins tendon maturity scores, Safranin O-stained fibrocartilage area, picrosirius red-determined collagen type I composition, and CD31-positive vessel counts at 0, 2, 4, and 8 weeks after repair in a bilateral rabbit model.\n\nSource materials:\n## Uploaded corpus\n研究类型：对照实验室研究 (动物模型)\n核心问题：在兔急性肩袖撕裂模型中，比较新型H环无结双排修复术与经典打结缝合桥修复术，在术后不同时间点（0, 2, 4, 8周）的生物力学性能（极限负荷、刚度）和组织学愈合质量（纤维软骨再生、胶原构成、血管化）方面的差异。\n主要方法：使用46只新西兰白兔，建立双侧冈上肌急性撕裂模型，随机一侧接受HLDR修复，另一侧接受KSBR修复。在术后0、2、4、8周处死动物，进行生物力学测试（极限失效负荷、刚度）、组织学分析（改良Watkins评分、Safranin O染色、Masson染色、Picrosirius红偏振光染色）、免疫组化（CD31标记血管）及MRI扫描（计算信号-噪声商数评估愈合）。\n关键结论：两种技术均能实现腱-骨愈合。但HLDR组在术后0周（初始强度）和8周（愈合成熟后）​ 的生物力学性能（极限负荷与刚度）均显著优于KSBR组。在组织学上，HLDR组在术后4周和8周表现出更优的肌腱成熟度评分、更大的纤维软骨再生面积、更高的Ⅰ型胶原比例以及更显著的血管生成。其优势可能源于无结设计对血运的保留以及构造提供的动态压应力。\n目标期刊：American Journal of Sports Medicine(Am J Sports Med)\nFigure 1. Surgical repair photographs for the torn supraspinatus tendon (SSP) to the greater tuberosity (GT) using the H-loop knotless double-row repair and knotted suture bridge repair in rabbits. (A) Observation of the intact tendon-to-bone insertion. (B) The crescent-shaped torn supraspinatus model. (C) The H-loop knotless double-row repair performed at the left shoulder. (D) The knotted suture bridge repair performed at the right shoulder.\nFigure 2. Illustrations of the (A) H-loop knotless double repair and (B) knotted suture bridge repair.\nThe modified Watkins tendon maturation scoring system was used to quantitatively evaluate the healing of the tendon-to-bone insertion, including 5 histological parameters: the cellularity, parallel cells, fiber organization, fibrocytes, and insertion histologic pattern (Table 1). A higher score indicates better tendon-to-bone healing.\nFigure 3. (A) Magnetic resonance imaging scans of the H-loop knotless double repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) Quantitative analysis of signal-to-noise quotient (SNQ). ****P <.0001. The tendon-to-bone interface is marked by a bright arrow. W, weeks.\nThe ultimate load to failure and stiffness of tendon-to-bone integration increased with time postoperatively in the HLDR and KSBR groups. The HLDR group showed a significantly higher ultimate load to failure (P = .007 and P < .001, respectively) and stiffness (P = .025 and P = .007, respectively) than those of the KSBR group at 0 and 8 weeks. However, no significant differences were presented in terms of the ultimate load to failure and stiffness between the groups at 2 and 4 weeks (P > .05) (Tables 2 and 3).\nFigure 4. (A) Representative hematoxylin and eosin staining (*40 magnification) of the tendon-to-bone interface formation in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) The healing of the repaired tendon-to-bone insertion was quantified by the modified Watkins Tendon Maturity Scoring System. **P <.01, ***P<.001. B, bone; I, tendon-to-bone interface; T, tendon; W, weeks.\nFigure 5. (A) Representative Safranin O/fast green staining (*40 magnification) of the tendon-to-bone healing in the H-loop knot less double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) The meta chromasia was stained red and represented the newly formed fibrocartilage. ****P<.0001. B, bone; I, tendon-to bone-interface; T, tendon; W, weeks.\nFigure 6. Representative Masson trichrome staining (*40 magnification) of the tendon-to-bone healing in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. B, bone; I, tendon-to bone-interface; T, tendon; W, weeks.\nFigure 7. (A) Representative picrosirius red staining (*100 magnification) of the tendon-to-bone healing in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) Semiquan titative analysis of the collagen type 1 composition across the tendon-to-bone interface based on the brightness. ****P<.0001. B, bone; I, tendon-to bone-interface; T, tendon; W, weeks.\nFigure 8. (A) Representative CD31 immunohistochemical staining (*200 magnification) of repaired site near the suture in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) Quantitative analysis of CD31+ cell counts. ****P < .0001. Dark arrows identify the CD31+ vessels. W, weeks.\n\n## Target journal\nAmerican Journal of Sports Medicine\n\nReference pool excerpt:\n5. Guo J, Long Y, Zhou M, He ZH, Zeng WK, Yu ML, et al. H-loop Knotless Double-Row Repair Versus Knotted Suture Bridge for Rotator Cuff Tears: A Biomechanical and Histological Study in an Animal Model. The American journal of sports medicine. 2022. DOI: 10.1177/03635465221090605. PMID: 35536125.\n4. Du H, Guo X, Liu J, Xu Y, Wan M, Xiao W, et al. Knotless Versus Knotted Suture Bridge for Rotator Cuff Tears: A Biomechanical and Histological Study in an Animal Model. The American journal of sports medicine. 2026. DOI: 10.1177/03635465261430931. PMID: 41947489.\n85. Lu HY, Yang YX, Li WJ, Du M, Lin SL, Sun QJ, et al. SCOI Row Technique Versus Double-Row Suture Bridge Technique for Repairing Rotator Cuff Tears: A Biomechanical and Histological Study in Rabbits. The American journal of sports medicine. 2025. DOI: 10.1177/03635465251326529. PMID: 40123098.\n2. Karimi A, Steuer F, McMahon S, Marcaccio S, Reddy RP, Njoku-Austin C, et al. Arthroscopic Repair With Side-to-Side Sutures for Full-Thickness Transtendinous Supraspinatus Tears Versus Traditional Tendon to Bone Fixation: Outcomes and Retear Rates at 4-Year Follow-up. Orthopaedic journal of sports medicine. 2025. DOI: 10.1177/23259671251321470. PMID: 40078593.\n16. Han J, Han SC, Kim YK, Tarafder S, Jeong HJ, Jeong HJ, et al. Bioactive Scaffold With Spatially Embedded Growth Factors Promotes Bone-to-Tendon Interface Healing of Chronic Rotator Cuff Tear in Rabbit Model. The American journal of sports medicine. 2023. DOI: 10.1177/03635465231180289. PMID: 37345646.\n34. Wang H, Guo Y, Zhao Y, Chen Q, Gong Y, Jeon IH, et al. Microfracture Lateral to the Greater Tuberosity of the Humerus Enhances Tendon-to-Bone Healing in a Rat Rotator Cuff Model. The American journal of sports medicine. 2023. DOI: 10.1177/03635465231188117. PMID: 37551676.\n74. Park MC, Pirolo JM, Park CJ, Tibone JE, McGarry MH, Lee TQ. The effect of abduction and rotation on footprint contact for single-row, double-row, and modified double-row rotator cuff repair techniques. The American journal of sports medicine. 2009. DOI: 10.1177/0363546509332506. PMID: 19417121.\n83. Zeng S, Sun J, Qin B, Liu Y, Liu G, Deng K, et al. Semi-Bone Tunnel Technique Using Double-Row Suture Bridge Combined With Platelet-Rich Plasma Hydrogel for Rotator Cuff Repair in a Rabbit Model. The American journal of sports medicine. 2024. DOI: 10.1177/03635465241235146. PMID: 38523475.\n6. Yamakado K. Two Techniques for Treating Medium-Sized Supraspinatus Tears: The Medially Based Single-Row Technique and the Suture Bridge Technique. JBJS essential surgical techniques. 2021. DOI: 10.2106/JBJS.ST.20.00004. PMID: 34277130.\n13. Zhao S, Peng L, Xie G, Li D, Zhao J, Ning C. Effect of the Interposition of Calcium Phosphate Materials on Tendon-Bone Healing During Repair of Chronic Rotator Cuff Tear. The American journal of sports medicine. 2014. DOI: 10.1177/0363546514532781. PMID: 24853168.\n18. Rhee SM, Min YK, Park JH, Jeong HJ, Lee KH, Park SH, et al. Localized vitamin D delivery via 3D-printed nanofiber sheets combined with systemic supplementation enhances tendon-to-bone healing in a rabbit rotator cuff tear model: a preclinical study. Journal of shoulder and elbow surgery. 2026. DOI: 10.1016/j.jse.2025.12.003. PMID: 41482071.\n26. Suh DS, Lee JK, Yoo JC, Woo SH, Kim GR, Kim JW, et al. Atelocollagen Enhances the Healing of Rotator Cuff Tendon in Rabbit Model. The American journal of sports medicine. 2017. DOI: 10.1177/0363546517703336. PMID: 28586622.\n\nFiller phrases to avoid:\nA growing body of evidence, This has attracted increasing attention, The biological and mechanical environment is complex, Understanding how different repair constructs modulate these factors is essential, Understanding how, These limitations have motivated the development of, This gap in knowledge hinders, The present study was designed to fill these gaps, This study provides important insights, It is well known that, Future studies are needed, This has important implications, This is of great significance, A growing body of literature, remains poorly understood, is of great clinical importance, This field remains challenging, plays a critical role, represents a promising strategy, may provide a new approach, may provide evidence to support\n\nRequired structure:\n- Paragraph 1: disease, condition, model, material, or study-object background and why the problem matters.\n- Paragraph 2: current mainstream treatment, technique, method, or approach and its specific limitations.\n- Paragraph 3: key mechanism or evaluation dimensions drawn dynamically from the source materials, such as biomechanical stability, tissue healing, imaging, histology, molecular assays, functional outcomes, or other source-supported domains.\n- Paragraph 4: specific existing gap. Do not write only generic \"limited evidence\" language.\n- Paragraph 5: concise study purpose and hypothesis aligned with the source materials.\nFor original or imaging/AI studies, state a clear purpose and hypothesis aligned with the source materials.\n\nRules:\n- Do not rewrite any other manuscript section.\n- Protected assets warning: Do not modify figures, image markdown, figure legends, references, the citation list, or any other section.\n- Do not add study objects, interventions, comparators, outcomes, mechanisms, experimental methods, models, or assays absent from the source materials.\n- Do not hard-code or import topic terms such as RAPA/PCL-PEG, rapamycin, fatty infiltration, rotator cuff tear, HLDR, KSBR, rabbit, rat, tendon-to-bone healing, biomaterials, or macrophage polarization unless those exact concepts are present in the source materials or reference pool excerpt.\n- Use existing references naturally when available; do not cluster all citations at paragraph ends.\n- Each substantive paragraph should contain at least one citation marker when the reference pool supports it.\n- Do not invent citation numbers or author-year citations not supported by the references text.\n- Do not generate a Reference Search Plan.\n- Do not introduce unsupported diseases, interventions, comparators, models, outcome domains, biomarkers, pathways, sample sizes, P values, or device parameters.\n- Return only the rewritten Introduction section with its markdown heading.\n",
+    "quality": {
+      "passed": false,
+      "article_type": "biomechanical_study",
+      "word_count": 869,
+      "required_min": 1000,
+      "target": 1200,
+      "required_max": 1500,
+      "citation_count": 0,
+      "required_citation_markers": 6,
+      "cited_paragraph_count": 0,
+      "paragraph_count": 1,
+      "filler_count": 1,
+      "filler_phrases": {
+        "These limitations have motivated the development of": 1
+      },
+      "has_gap": true,
+      "has_purpose": true,
+      "has_hypothesis": true,
+      "requires_hypothesis": true,
+      "unsupported_terms": [
+        "MRI SNQ"
+      ],
+      "unsupported_patterns": [],
+      "unsupported_details": [
+        {
+          "type": "term",
+          "detail": "MRI SNQ",
+          "reason": "Term appears in Introduction but no normalized source/reference/caption variant was found."
+        },
+        {
+          "type": "background_percentage",
+          "detail": "percentage should be qualitative unless source-supported: 20%",
+          "reason": "Use a qualitative phrase unless a reference/source explicitly supports this percentage."
+        },
+        {
+          "type": "background_percentage",
+          "detail": "percentage should be qualitative unless source-supported: 90%",
+          "reason": "Use a qualitative phrase unless a reference/source explicitly supports this percentage."
+        }
+      ],
+      "percentage_rewrite_warnings": [
+        "percentage should be qualitative unless source-supported: 20%",
+        "percentage should be qualitative unless source-supported: 90%"
+      ],
+      "supported_terms": [
+        "CD31",
+        "HLDR",
+        "KSBR",
+        "Safranin O",
+        "collagen type I",
+        "rabbit",
+        "rabbit model",
+        "rat",
+        "rotator cuff tear",
+        "tendon-to-bone healing"
+      ],
+      "abbreviation_map": {
+        "HLDR": "h loop double row repair",
+        "KSBR": "suture bridge repair",
+        "Safranin O": "safranin o fast green"
+      },
+      "source_grounding": "fail",
+      "has_reference_search_plan": false,
+      "reference_available_count": 12,
+      "reference_support": "fail",
+      "rewrite_attempted": false,
+      "protected_assets_unchanged": true,
+      "warnings": [
+        "Introduction AI filler warning: 1 filler phrase(s) detected.",
+        "Introduction background percentage should be qualitative unless source-supported: percentage should be qualitative unless source-supported: 20%, percentage should be qualitative unless source-supported: 90%"
+      ],
+      "blocking_reasons": [
+        "Introduction below required range: 869 < 1000",
+        "Introduction contains source-unsupported content: MRI SNQ",
+        "Introduction citation support insufficient: 0 citation marker(s) < 6 expected."
+      ]
+    },
+    "isolated": true,
+    "reference_subset_count": 12,
+    "expansion_retry": false,
+    "post_quality": {
+      "passed": false,
+      "article_type": "biomechanical_study",
+      "word_count": 1105,
+      "required_min": 1000,
+      "target": 1200,
+      "required_max": 1500,
+      "citation_count": 6,
+      "required_citation_markers": 6,
+      "cited_paragraph_count": 4,
+      "paragraph_count": 5,
+      "filler_count": 1,
+      "filler_phrases": {
+        "These limitations have motivated the development of": 1
+      },
+      "has_gap": true,
+      "has_purpose": true,
+      "has_hypothesis": true,
+      "requires_hypothesis": true,
+      "unsupported_terms": [
+        "MRI SNQ"
+      ],
+      "unsupported_patterns": [],
+      "unsupported_details": [
+        {
+          "type": "term",
+          "detail": "MRI SNQ",
+          "reason": "Term appears in Introduction but no normalized source/reference/caption variant was found."
+        }
+      ],
+      "percentage_rewrite_warnings": [],
+      "supported_terms": [
+        "CD31",
+        "HLDR",
+        "KSBR",
+        "Safranin O",
+        "collagen type I",
+        "rabbit",
+        "rabbit model",
+        "rat",
+        "rotator cuff tear",
+        "tendon-to-bone healing"
+      ],
+      "abbreviation_map": {
+        "HLDR": "h loop double row repair",
+        "KSBR": "suture bridge repair",
+        "Safranin O": "safranin o fast green"
+      },
+      "source_grounding": "fail",
+      "has_reference_search_plan": false,
+      "reference_available_count": 12,
+      "reference_support": "fail",
+      "rewrite_attempted": false,
+      "protected_assets_unchanged": true,
+      "warnings": [
+        "Introduction AI filler warning: 1 filler phrase(s) detected."
+      ],
+      "blocking_reasons": [
+        "Introduction contains source-unsupported content: MRI SNQ",
+        "Introduction paragraph citation support insufficient: 4/5 substantive paragraph(s) contain citation markers."
+      ]
+    },
+    "round": 1
+  },
+  {
+    "section": "introduction",
+    "status": "failed",
+    "rewritten": true,
+    "prompt": "Rewrite only the Introduction section.\n\nCurrent article_type: biomechanical_study\nCurrent word count: 1105\nTarget word count: 1000-1500 words, target 1200\nFailed reason: Introduction contains source-unsupported content: MRI SNQ; Introduction paragraph citation support insufficient: 4/5 substantive paragraph(s) contain citation markers.\nRequired citation markers: 6\n\nYou must generate the Introduction section within the required word range:\nminimum: 1000\ntarget: 1200\nmaximum: 1500\n\nDo not produce a short summary-style section.\nDo not exceed the maximum word count.\nDo not use filler sentences to meet the word count.\n\nLength control:\n- Return a rewritten Introduction of 1150-1250 words.\n- Do not stop early.\n- Do not produce fewer than 1000 words.\n- If the rewritten Introduction is below 1000 words, the section will be rejected.\n- Return a rewritten Introduction of 1150-1250 words.\n- Do not produce fewer than 1000 words.\n- If the rewritten Introduction is below 1000 words, the section will be rejected.\n- The rewritten Introduction must be at least 1000 words and must not exceed 1500 words.\n- Use 5 substantive paragraphs of roughly 180-260 words each.\n- If the current Introduction is short, expand by adding source-grounded specificity about the clinical/study problem, construct or method limitations, outcome domains, and the exact gap; do not add review-style filler.\n\nCurrent Introduction text:\n## Introduction\n\nRotator cuff tears are a prevalent cause of shoulder pain and functional impairment, with incidence increasing substantially with age. The primary objective of surgical repair is to restore the anatomic tendon-to-bone insertion of the torn tendon to the greater tuberosity, thereby re-establishing the biomechanical integrity of the shoulder joint and creating conditions conducive to biological healing. Despite significant advances in surgical techniques and instrumentation, structural failure after rotator cuff repair remains a persistent clinical challenge, with reported retear rates ranging from substantial to over substantial depending on tear size, chronicity, and patient-specific factors. This high failure rate has driven continued investigation into optimizing both the mechanical construct and the biological environment at the repair site. Preclinical animal models, particularly the rabbit supraspinatus tendon model, have been extensively utilized to evaluate novel repair strategies because the rabbit shoulder anatomy and healing physiology share relevant similarities with the human condition. These models allow for controlled, longitudinal assessment of both biomechanical properties and histological tissue quality, providing critical insights that can inform clinical decision-making. Studies using rabbit models have evaluated various repair techniques and biological augmentation strategies, including bioactive scaffolds, platelet-rich plasma hydrogels, and localized growth factor delivery, to enhance tendon-to-bone healing [16, 83, 18]. The rabbit model enables standardized evaluation of biomechanical parameters such as ultimate load to failure and stiffness, as well as comprehensive histological assessment of the healing enthesis [5, 85].\n\nThe evolution of rotator cuff repair techniques has progressed from single-row fixation to double-row constructs and subsequently to the suture bridge configuration. The knotted suture bridge repair (KSBR) has become a widely adopted technique, as it provides a larger footprint compression area and improved initial mechanical strength compared with traditional single-row repair [74]. By using medial row knots that are then tied to lateral row anchors, the suture bridge construct creates a compression interface that theoretically enhances tendon-to-bone contact and promotes healing. Clinical and biomechanical studies have demonstrated favorable outcomes with this technique, including improved load-to-failure characteristics and reduced gap formation at the repair site. However, concerns have been raised regarding the potential drawbacks of the knotted configuration. The presence of intra-articular knots may contribute to mechanical abrasion, synovitis, and a foreign body reaction. Furthermore, the knots themselves may act as a nidus for vascular compromise at the critical tendon-bone interface, potentially impairing the early biological healing response. These limitations have motivated the development of knotless repair constructs that aim to maintain the mechanical advantages of the suture bridge while eliminating the potential negative effects of knots. Recent studies have compared knotless and knotted suture bridge techniques in animal models, examining both biomechanical and histological outcomes [4, 5]. The H-loop knotless double-row repair (HLDR) represents one such novel construct designed to provide compression without intra-articular knots.\n\nThe biological and mechanical dimensions of rotator cuff healing are intimately linked, and successful repair requires optimization of both domains. From a biomechanical perspective, the repair construct must provide sufficient initial fixation strength to withstand the forces generated during early postoperative rehabilitation, while maintaining stability over time as biological healing progresses. Ultimate load to failure and stiffness are fundamental parameters that characterize the mechanical competence of the repair. From a biological standpoint, the quality of tendon-to-bone healing can be assessed through multiple complementary histological endpoints. The formation of a fibrocartilaginous transition zone at the enthesis, characterized by Safranin O-positive staining, is a hallmark of successful integration. The composition of the extracellular matrix, particularly the ratio of type I to type III collagen as evaluated by picrosirius red staining under polarized light, reflects the maturation of the healing tissue. Neovascularization, assessed by CD31 immunohistochemistry, is essential for delivering nutrients and progenitor cells to the repair site. Magnetic resonance imaging (MRI) provides a non-invasive means of evaluating the integrity and signal characteristics of the repaired tendon, with the signal-to-noise quotient (SNQ) serving as a quantitative surrogate for tissue quality and edema. The modified Watkins tendon maturity scoring system integrates multiple histological parameters, including cellularity, parallel cells, fiber organization, fibrocytes, and insertion histologic pattern, into a composite assessment of healing quality. Collectively, these outcome measures provide a comprehensive evaluation of the repair from initial fixation through the later stages of remodeling. Previous studies have utilized these histological and biomechanical endpoints to compare different repair techniques in rabbit models, demonstrating the utility of this approach for evaluating novel constructs [5, 85, 83].\n\nDespite the widespread clinical use of suture bridge techniques, direct comparative evidence between knotless and knotted configurations remains limited, particularly with respect to longitudinal biomechanical and histological outcomes in a controlled animal model. While some studies have reported equivalent or superior mechanical properties for knotless constructs in cadaveric models, the biological implications of eliminating knots from the repair construct have not been fully elucidated. Specifically, it remains unclear whether the knotless design confers advantages in terms of preserving vascularity at the repair site, enhancing fibrocartilage regeneration, or improving collagen maturation over the course of healing. Furthermore, the temporal relationship between mechanical stability and biological healing in these two constructs has not been systematically characterized. Understanding whether early mechanical differences translate into divergent biological outcomes at later time points is critical for informing surgical decision-making and for guiding the development of next-generation repair technologies. A recent study comparing knotless versus knotted suture bridge repair in a rabbit model found differences in biomechanical properties and histological outcomes at various time points, but the specific advantages of the H-loop knotless design have not been fully characterized [4]. The current study aims to address this gap by providing a comprehensive longitudinal comparison of the HLDR and KSBR techniques in a well-established rabbit model.\n\nThe purpose of this study was to compare the biomechanical and histological outcomes of a novel H-loop knotless double-row repair (HLDR) with those of the conventional knotted suture bridge repair (KSBR) in a rabbit model of acute rotator cuff tear. We hypothesized that the HLDR construct would provide superior initial biomechanical properties and would promote enhanced tendon-to-bone healing, as evidenced by improved histological scores, greater fibrocartilage formation, increased collagen type I deposition, and enhanced neovascularization at later postoperative time points. To test this hypothesis, we evaluated ultimate load to failure, stiffness, MRI SNQ, modified Watkins tendon maturity scores, Safranin O-stained fibrocartilage area, picrosirius red-determined collagen type I composition, and CD31-positive vessel counts at 0, 2, 4, and 8 weeks after repair in a bilateral rabbit model. This comprehensive assessment across multiple time points allows for characterization of both the immediate mechanical properties and the temporal progression of biological healing, providing valuable insights into the relative merits of these two repair constructs.\n\nSource materials:\n## Uploaded corpus\n研究类型：对照实验室研究 (动物模型)\n核心问题：在兔急性肩袖撕裂模型中，比较新型H环无结双排修复术与经典打结缝合桥修复术，在术后不同时间点（0, 2, 4, 8周）的生物力学性能（极限负荷、刚度）和组织学愈合质量（纤维软骨再生、胶原构成、血管化）方面的差异。\n主要方法：使用46只新西兰白兔，建立双侧冈上肌急性撕裂模型，随机一侧接受HLDR修复，另一侧接受KSBR修复。在术后0、2、4、8周处死动物，进行生物力学测试（极限失效负荷、刚度）、组织学分析（改良Watkins评分、Safranin O染色、Masson染色、Picrosirius红偏振光染色）、免疫组化（CD31标记血管）及MRI扫描（计算信号-噪声商数评估愈合）。\n关键结论：两种技术均能实现腱-骨愈合。但HLDR组在术后0周（初始强度）和8周（愈合成熟后）​ 的生物力学性能（极限负荷与刚度）均显著优于KSBR组。在组织学上，HLDR组在术后4周和8周表现出更优的肌腱成熟度评分、更大的纤维软骨再生面积、更高的Ⅰ型胶原比例以及更显著的血管生成。其优势可能源于无结设计对血运的保留以及构造提供的动态压应力。\n目标期刊：American Journal of Sports Medicine(Am J Sports Med)\nFigure 1. Surgical repair photographs for the torn supraspinatus tendon (SSP) to the greater tuberosity (GT) using the H-loop knotless double-row repair and knotted suture bridge repair in rabbits. (A) Observation of the intact tendon-to-bone insertion. (B) The crescent-shaped torn supraspinatus model. (C) The H-loop knotless double-row repair performed at the left shoulder. (D) The knotted suture bridge repair performed at the right shoulder.\nFigure 2. Illustrations of the (A) H-loop knotless double repair and (B) knotted suture bridge repair.\nThe modified Watkins tendon maturation scoring system was used to quantitatively evaluate the healing of the tendon-to-bone insertion, including 5 histological parameters: the cellularity, parallel cells, fiber organization, fibrocytes, and insertion histologic pattern (Table 1). A higher score indicates better tendon-to-bone healing.\nFigure 3. (A) Magnetic resonance imaging scans of the H-loop knotless double repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) Quantitative analysis of signal-to-noise quotient (SNQ). ****P <.0001. The tendon-to-bone interface is marked by a bright arrow. W, weeks.\nThe ultimate load to failure and stiffness of tendon-to-bone integration increased with time postoperatively in the HLDR and KSBR groups. The HLDR group showed a significantly higher ultimate load to failure (P = .007 and P < .001, respectively) and stiffness (P = .025 and P = .007, respectively) than those of the KSBR group at 0 and 8 weeks. However, no significant differences were presented in terms of the ultimate load to failure and stiffness between the groups at 2 and 4 weeks (P > .05) (Tables 2 and 3).\nFigure 4. (A) Representative hematoxylin and eosin staining (*40 magnification) of the tendon-to-bone interface formation in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) The healing of the repaired tendon-to-bone insertion was quantified by the modified Watkins Tendon Maturity Scoring System. **P <.01, ***P<.001. B, bone; I, tendon-to-bone interface; T, tendon; W, weeks.\nFigure 5. (A) Representative Safranin O/fast green staining (*40 magnification) of the tendon-to-bone healing in the H-loop knot less double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) The meta chromasia was stained red and represented the newly formed fibrocartilage. ****P<.0001. B, bone; I, tendon-to bone-interface; T, tendon; W, weeks.\nFigure 6. Representative Masson trichrome staining (*40 magnification) of the tendon-to-bone healing in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. B, bone; I, tendon-to bone-interface; T, tendon; W, weeks.\nFigure 7. (A) Representative picrosirius red staining (*100 magnification) of the tendon-to-bone healing in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) Semiquan titative analysis of the collagen type 1 composition across the tendon-to-bone interface based on the brightness. ****P<.0001. B, bone; I, tendon-to bone-interface; T, tendon; W, weeks.\nFigure 8. (A) Representative CD31 immunohistochemical staining (*200 magnification) of repaired site near the suture in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) Quantitative analysis of CD31+ cell counts. ****P < .0001. Dark arrows identify the CD31+ vessels. W, weeks.\n\n## Target journal\nAmerican Journal of Sports Medicine\n\nReference pool excerpt:\n5. Guo J, Long Y, Zhou M, He ZH, Zeng WK, Yu ML, et al. H-loop Knotless Double-Row Repair Versus Knotted Suture Bridge for Rotator Cuff Tears: A Biomechanical and Histological Study in an Animal Model. The American journal of sports medicine. 2022. DOI: 10.1177/03635465221090605. PMID: 35536125.\n4. Du H, Guo X, Liu J, Xu Y, Wan M, Xiao W, et al. Knotless Versus Knotted Suture Bridge for Rotator Cuff Tears: A Biomechanical and Histological Study in an Animal Model. The American journal of sports medicine. 2026. DOI: 10.1177/03635465261430931. PMID: 41947489.\n16. Han J, Han SC, Kim YK, Tarafder S, Jeong HJ, Jeong HJ, et al. Bioactive Scaffold With Spatially Embedded Growth Factors Promotes Bone-to-Tendon Interface Healing of Chronic Rotator Cuff Tear in Rabbit Model. The American journal of sports medicine. 2023. DOI: 10.1177/03635465231180289. PMID: 37345646.\n83. Zeng S, Sun J, Qin B, Liu Y, Liu G, Deng K, et al. Semi-Bone Tunnel Technique Using Double-Row Suture Bridge Combined With Platelet-Rich Plasma Hydrogel for Rotator Cuff Repair in a Rabbit Model. The American journal of sports medicine. 2024. DOI: 10.1177/03635465241235146. PMID: 38523475.\n85. Lu HY, Yang YX, Li WJ, Du M, Lin SL, Sun QJ, et al. SCOI Row Technique Versus Double-Row Suture Bridge Technique for Repairing Rotator Cuff Tears: A Biomechanical and Histological Study in Rabbits. The American journal of sports medicine. 2025. DOI: 10.1177/03635465251326529. PMID: 40123098.\n2. Karimi A, Steuer F, McMahon S, Marcaccio S, Reddy RP, Njoku-Austin C, et al. Arthroscopic Repair With Side-to-Side Sutures for Full-Thickness Transtendinous Supraspinatus Tears Versus Traditional Tendon to Bone Fixation: Outcomes and Retear Rates at 4-Year Follow-up. Orthopaedic journal of sports medicine. 2025. DOI: 10.1177/23259671251321470. PMID: 40078593.\n12. Chung SW, Song BW, Kim YH, Park KU, Oh JH. Effect of platelet-rich plasma and porcine dermal collagen graft augmentation for rotator cuff healing in a rabbit model. The American journal of sports medicine. 2013. DOI: 10.1177/0363546513503810. PMID: 24047553.\n18. Rhee SM, Min YK, Park JH, Jeong HJ, Lee KH, Park SH, et al. Localized vitamin D delivery via 3D-printed nanofiber sheets combined with systemic supplementation enhances tendon-to-bone healing in a rabbit rotator cuff tear model: a preclinical study. Journal of shoulder and elbow surgery. 2026. DOI: 10.1016/j.jse.2025.12.003. PMID: 41482071.\n29. Yoon JP, Lee CH, Jung JW, Lee HJ, Lee YS, Kim JY, et al. Sustained Delivery of Transforming Growth Factor β1 by Use of Absorbable Alginate Scaffold Enhances Rotator Cuff Healing in a Rabbit Model. The American journal of sports medicine. 2018. DOI: 10.1177/0363546518757759. PMID: 29543511.\n34. Wang H, Guo Y, Zhao Y, Chen Q, Gong Y, Jeon IH, et al. Microfracture Lateral to the Greater Tuberosity of the Humerus Enhances Tendon-to-Bone Healing in a Rat Rotator Cuff Model. The American journal of sports medicine. 2023. DOI: 10.1177/03635465231188117. PMID: 37551676.\n74. Park MC, Pirolo JM, Park CJ, Tibone JE, McGarry MH, Lee TQ. The effect of abduction and rotation on footprint contact for single-row, double-row, and modified double-row rotator cuff repair techniques. The American journal of sports medicine. 2009. DOI: 10.1177/0363546509332506. PMID: 19417121.\n60. Yoon JP, Kim HM, Choi JH, Kang HR, Kim DH, Choi YS, et al. Effect of a Porous Suture Containing Transforming Growth Factor Beta 1 on Healing After Rotator Cuff Repair in a Rat Model. The American journal of sports medicine. 2021. DOI: 10.1177/03635465211028547. PMID: 34288794.\n\nFiller phrases to avoid:\nA growing body of evidence, This has attracted increasing attention, The biological and mechanical environment is complex, Understanding how different repair constructs modulate these factors is essential, Understanding how, These limitations have motivated the development of, This gap in knowledge hinders, The present study was designed to fill these gaps, This study provides important insights, It is well known that, Future studies are needed, This has important implications, This is of great significance, A growing body of literature, remains poorly understood, is of great clinical importance, This field remains challenging, plays a critical role, represents a promising strategy, may provide a new approach, may provide evidence to support\n\nRequired structure:\n- Paragraph 1: disease, condition, model, material, or study-object background and why the problem matters.\n- Paragraph 2: current mainstream treatment, technique, method, or approach and its specific limitations.\n- Paragraph 3: key mechanism or evaluation dimensions drawn dynamically from the source materials, such as biomechanical stability, tissue healing, imaging, histology, molecular assays, functional outcomes, or other source-supported domains.\n- Paragraph 4: specific existing gap. Do not write only generic \"limited evidence\" language.\n- Paragraph 5: concise study purpose and hypothesis aligned with the source materials.\nFor original or imaging/AI studies, state a clear purpose and hypothesis aligned with the source materials.\n\nRules:\n- Do not rewrite any other manuscript section.\n- Protected assets warning: Do not modify figures, image markdown, figure legends, references, the citation list, or any other section.\n- Do not add study objects, interventions, comparators, outcomes, mechanisms, experimental methods, models, or assays absent from the source materials.\n- Do not hard-code or import topic terms such as RAPA/PCL-PEG, rapamycin, fatty infiltration, rotator cuff tear, HLDR, KSBR, rabbit, rat, tendon-to-bone healing, biomaterials, or macrophage polarization unless those exact concepts are present in the source materials or reference pool excerpt.\n- Use existing references naturally when available; do not cluster all citations at paragraph ends.\n- Each substantive paragraph should contain at least one citation marker when the reference pool supports it.\n- Do not invent citation numbers or author-year citations not supported by the references text.\n- Do not generate a Reference Search Plan.\n- Do not introduce unsupported diseases, interventions, comparators, models, outcome domains, biomarkers, pathways, sample sizes, P values, or device parameters.\n- Return only the rewritten Introduction section with its markdown heading.\n",
+    "quality": {
+      "passed": false,
+      "article_type": "biomechanical_study",
+      "word_count": 1105,
+      "required_min": 1000,
+      "target": 1200,
+      "required_max": 1500,
+      "citation_count": 6,
+      "required_citation_markers": 6,
+      "cited_paragraph_count": 4,
+      "paragraph_count": 5,
+      "filler_count": 1,
+      "filler_phrases": {
+        "These limitations have motivated the development of": 1
+      },
+      "has_gap": true,
+      "has_purpose": true,
+      "has_hypothesis": true,
+      "requires_hypothesis": true,
+      "unsupported_terms": [
+        "MRI SNQ"
+      ],
+      "unsupported_patterns": [],
+      "unsupported_details": [
+        {
+          "type": "term",
+          "detail": "MRI SNQ",
+          "reason": "Term appears in Introduction but no normalized source/reference/caption variant was found."
+        }
+      ],
+      "percentage_rewrite_warnings": [],
+      "supported_terms": [
+        "CD31",
+        "HLDR",
+        "KSBR",
+        "Safranin O",
+        "collagen type I",
+        "rabbit",
+        "rabbit model",
+        "rat",
+        "rotator cuff tear",
+        "tendon-to-bone healing"
+      ],
+      "abbreviation_map": {
+        "HLDR": "h loop double row repair",
+        "KSBR": "suture bridge repair",
+        "Safranin O": "safranin o fast green"
+      },
+      "source_grounding": "fail",
+      "has_reference_search_plan": false,
+      "reference_available_count": 12,
+      "reference_support": "fail",
+      "rewrite_attempted": false,
+      "protected_assets_unchanged": true,
+      "warnings": [
+        "Introduction AI filler warning: 1 filler phrase(s) detected."
+      ],
+      "blocking_reasons": [
+        "Introduction contains source-unsupported content: MRI SNQ",
+        "Introduction paragraph citation support insufficient: 4/5 substantive paragraph(s) contain citation markers."
+      ]
+    },
+    "isolated": true,
+    "reference_subset_count": 12,
+    "expansion_retry": false,
+    "post_quality": {
+      "passed": false,
+      "article_type": "biomechanical_study",
+      "word_count": 1105,
+      "required_min": 1000,
+      "target": 1200,
+      "required_max": 1500,
+      "citation_count": 7,
+      "required_citation_markers": 6,
+      "cited_paragraph_count": 4,
+      "paragraph_count": 5,
+      "filler_count": 1,
+      "filler_phrases": {
+        "These limitations have motivated the development of": 1
+      },
+      "has_gap": true,
+      "has_purpose": true,
+      "has_hypothesis": true,
+      "requires_hypothesis": true,
+      "unsupported_terms": [
+        "MRI SNQ"
+      ],
+      "unsupported_patterns": [],
+      "unsupported_details": [
+        {
+          "type": "term",
+          "detail": "MRI SNQ",
+          "reason": "Term appears in Introduction but no normalized source/reference/caption variant was found."
+        }
+      ],
+      "percentage_rewrite_warnings": [],
+      "supported_terms": [
+        "CD31",
+        "HLDR",
+        "KSBR",
+        "Safranin O",
+        "collagen type I",
+        "rabbit",
+        "rabbit model",
+        "rat",
+        "rotator cuff tear",
+        "tendon-to-bone healing"
+      ],
+      "abbreviation_map": {
+        "HLDR": "h loop double row repair",
+        "KSBR": "suture bridge repair",
+        "Safranin O": "safranin o fast green"
+      },
+      "source_grounding": "fail",
+      "has_reference_search_plan": false,
+      "reference_available_count": 12,
+      "reference_support": "fail",
+      "rewrite_attempted": false,
+      "protected_assets_unchanged": true,
+      "warnings": [
+        "Introduction AI filler warning: 1 filler phrase(s) detected."
+      ],
+      "blocking_reasons": [
+        "Introduction contains source-unsupported content: MRI SNQ",
+        "Introduction paragraph citation support insufficient: 4/5 substantive paragraph(s) contain citation markers."
+      ]
+    },
+    "round": 2
+  }
+]

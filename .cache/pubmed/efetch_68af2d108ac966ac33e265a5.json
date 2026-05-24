@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "36442828",
+    "36299460",
+    "34156788",
+    "42144485",
+    "42144484"
+  ],
+  "records": [
+    {
+      "title": "Rotator cuff muscle degeneration in a mouse model of glenohumeral osteoarthritis induced by monoiodoacetic acid.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2023",
+      "pmid": "36442828",
+      "doi": "10.1016/j.jse.2022.10.026",
+      "abstract": "BACKGROUND: Osteoarthritis (OA) is a disease of joint degeneration and impaired function. Muscle atrophy, fatty infiltration, and fibrosis are degenerative features of muscle injury and predict poor outcomes in some degenerative and exercise-related injuries. Patients with glenohumeral joint OA usually have rotator cuff muscle degeneration, even though the rotator cuff is intact. However, the mechanism and correlation between OA and degeneration of muscles around joints are still unknown. METHODS: Forty-five 12-month-old C57BL/6J mice received a single injection of monoiodoacetic acid into the right glenohumeral joint. The sham group was injected with saline on the same day in the right glenohumeral joint. Three and 6 weeks after the operation, gait analysis was conducted to evaluate the function of the forelimb. Then, the shoulder joint and supraspinatus muscle were collected for histologic staining, reverse transcription quantitative polymerase chain reaction, and biomechanics test. Correlations between fat area fraction in muscle, percentage wet muscle weight change or Osteoarthritis Research Society International score, and gait analysis/muscle mechanics tests were assessed using Pearson's correlation coefficient or Spearman's correlation coefficient. RESULTS: Compared with the sham group, the monoiodoacetic acid group developed significant glenohumeral joint OA and the supraspinatus muscle developed significant fatty infiltration and muscle atrophy. Shoulder function correlated with glenohumeral joint OA/rotator cuff muscle severity, weight loss, and fatty infiltration. CONCLUSION: In mice, glenohumeral joint OA can lead to rotator cuff degeneration and inferior limb function. The small animal model could be a powerful tool to further study the potential mechanisms between glenohumeral OA and rotator cuff muscle degeneration.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Evaluating the role of type 2 diabetes mellitus in rotator cuff tendinopathy: Development and analysis of a novel rat model.",
+      "journal": "Frontiers in endocrinology",
+      "year": "2022",
+      "pmid": "36299460",
+      "doi": "10.3389/fendo.2022.1042878",
+      "abstract": "OBJECTIVE: To establish and validate an intact rotator cuff rat model for exploring the pathophysiological effects of type 2 diabetes on the rotator cuff tendon in vivo. METHODS: A total of 45 adult male rats were randomly divided into a control group (n = 9) and type 2 diabetes group (n=36). The rats were sacrificed at 2 weeks (T2DM-2w group, n=9), 4 weeks (T2DM-4w group, n=9), 8 weeks (T2DM-8w group, n=9), and 12 weeks (T2DM-12w group, n=9) after successful modeling of type 2 diabetes. Bilateral shoulder samples were collected for gross observation and measurement, protein expression(enzyme-linked immunosorbent assay,ELISA), histological evaluation, biomechanical testing, and gene expression (real-time quantitative polymerase chain reaction, qRT-PCR). RESULTS: Protein expression showed that the expression of IL-6 and Advanced glycation end products (AGEs)in serum increased in type 2 diabetic group compared with the non-diabetic group. Histologically, collagen fibers in rotator cuff tendons of type 2 diabetic rats were disorganized, ruptured, and with scar hyperplasia, neovascularization, and extracellular matrix disturbances, while Bonar score showed significant and continuously aggravated tendinopathy over 12 weeks. The biomechanical evaluation showed that the ultimate load of rotator cuff tendons in type 2 diabetic rats gradually decreased, and the ultimate load was negatively correlated with AGEs content. Gene expression analysis showed increased expression of genes associated with matrix remodeling (COL-1A1), tendon development (TNC), and fatty infiltration (FABP4) in tendon specimens from the type 2 diabetic group. CONCLUSION: Persistent type 2 diabetes is associated with the rupture of collagen fiber structure, disturbance in the extracellular matrix, and biomechanical decline of the rotator cuff tendon. The establishment of this new rat model of rotator cuff tendinopathy provides a valuable research basis for studying the cellular and molecular mechanisms of diabetes-induced rotator cuff tendinopathy.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "The Effect of Posterior Lumbar Spinal Surgery on Biomechanical Properties of Rat Paraspinal Muscles 13 Weeks After Surgery.",
+      "journal": "Spine",
+      "year": "2021",
+      "pmid": "34156788",
+      "doi": "10.1097/BRS.0000000000004036",
+      "abstract": "STUDY DESIGN: Preclinical study in rodents. OBJECTIVE: To investigate changes in biomechanical properties of paraspinal muscles following a posterior spinal surgery in an animal model. SUMMARY OF BACKGROUND DATA: Posterior spine surgery damages paraspinal musculature per histological and imaging studies. The biomechanical effects of these changes are unknown. METHODS: 12 Sprague-Dawley rats were divided equally into sham and surgical injury (SI) groups. For sham, the skin and lumbodorsal fascia were incised at midline. For SI, the paraspinal muscles were detached from the vertebrae, per normal procedure. Thirteen weeks postsurgery, multifidus and longissimus biopsies at L1, L3, and L5 levels were harvested on the right. From each biopsy, three fibers and three to six bundles of fibers (∼10-20 fibers ensheathed in their extracellular matrix) were tested mechanically to measure their passive elastic modulus. The collagen content and fatty infiltration of each biopsy were also examined histologically by immunofluorescence staining. Nonparametric statistical methods were used with a 1.25% level of significance. RESULTS: A total of 220 fibers and 279 bundles of fibers were tested. The elastic moduli of the multifidus and longissimus fibers and longissimus fiber bundles were not significantly different between the SI and sham groups. However, the elastic modulus of multifidus fiber bundles was significantly greater in the SI group compared to sham (SI median 82 kPa, range 23-284; sham median 38 kPa, range 23-50, P = 0.0004). The elastic modulus of multifidus fiber bundles in the SI group was not statistically different between spinal levels (P = 0.023). For histology, only collagen I deposition in multifidus was significantly greater in the SI group (median 20.8% vs. 5.8% for sham, P < 0.0001). CONCLUSION: The surgical injury increased the passive stiffness of the multifidus fiber bundles. Increased collagen content in the extracellular matrix is the likely reason and these changes may be important in the postoperative compensation of the spine.Level of Evidence: N/A.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Primary intraosseous meningioma in a child: an unusual case report and literature review.",
+      "journal": "Child's nervous system : ChNS : official journal of the International Society for Pediatric Neurosurgery",
+      "year": "2026",
+      "pmid": "42144485",
+      "doi": "10.1007/s00381-026-07314-9",
+      "abstract": "Primary intraosseous meningiomas (PIOMs) are rare extradural meningiomas, originating within the skull, and accounting for approximately 2% of all meningiomas. These tumors are exceptionally uncommon in children, since the majority occurs in adults between 20 and 60 years old. Few cases have been reported in the literature, focusing on clinical findings, surgery, and outcomes in younger people. We report a case of a 9-year-old female with progressive painful frontal skull bossing, without neurological symptoms. Magnetic resonance imaging (MRI) diagnosed an osteolytic lesion in the right paramedian frontal bone. Surgery achieved gross total resection of the lesion, characterized by a clear cleavage plane from the surrounding bone with no dural involvement but infiltrating the upper wall of the frontal sinus. The skull defect was repaired with a three-dimensional (3D) custom-made titanium cranioplasty that provided an excellent aesthetic outcome. Histology revealed a primary intraosseous meningioma. Surgical resection is the cornerstone of PIOM treatment, offering high rates of gross total resection with low morbidity and no reported mortality. Our approach confirms the feasibility of complete resection along with cranial reconstructive techniques to optimize functional and aesthetic outcomes. We compare our findings with the limited literature data on pediatric PIOMs, discussing surgical strategies and outcomes in terms of disease control and aesthetic results. This case highlights the unique challenges of diagnosis and management of PIOMs in children, emphasizing the importance of radical removal along with excellent cosmetic results.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "LEP Knockdown Improves Functional Recovery After Spinal Cord Injury and Potentially Regulates Microglial Polarization via JAK-STAT Signaling Pathway.",
+      "journal": "Neuromolecular medicine",
+      "year": "2026",
+      "pmid": "42144484",
+      "doi": "10.1007/s12017-026-08930-z",
+      "abstract": "Neuroinflammation following spinal cord injury (SCI) is primarily driven by abnormal microglial activation and represents a major barrier to neurological recovery. This study aimed to investigate the regulatory role of leptin (LEP) in SCI, with a particular focus on its effects on the JAK-STAT signaling pathway, microglial polarization, and neuronal injury. Transcriptome sequencing of spinal cord tissues was performed to identify differentially expressed genes (DEGs), followed by enrichment, immune cell infiltration, and protein-protein interaction (PPI) analyses to determine key pathways involved in SCI. A mouse SCI model was established, and LEP expression was silenced using shRNA. Motor function recovery and pathological changes were assessed by Basso-Beattie-Bresnahan scoring, rotarod testing, Nissl staining, and hematoxylin-eosin staining. qRT-PCR, Western blot, and immunofluorescence were used to examine inflammatory mediators, microglial polarization markers, and JAK-STAT signaling. LPS-stimulated BV2 and primary microglia were used to evaluate the effects of LEP on inflammatory activation and polarization, and interferon gamma (IFN-γ) was applied to verify the involvement of JAK-STAT signaling. A microglia-PC12 co-culture system was used to determine the effects of LEP intervention on neuronal apoptosis and oxidative stress. Transcriptomic profiling revealed a marked enhancement of inflammation- and immunity-related pathways after SCI, with the JAK-STAT pathway identified as a major regulatory axis strongly associated with upregulated LEP expression. Functional analyses showed that LEP knockdown significantly improved motor recovery after SCI. LEP silencing suppressed the phosphorylation of JAK2 and STAT3, promoted the shift of microglia from the M1 to the M2 phenotype, reduced iNOS, TNF-α, and IL-6, and increased IL-4 and IL-10 expression. IFN-γ partially reversed these effects, confirming that LEP regulates microglial polarization through the JAK-STAT pathway. LEP knockdown in microglia also attenuated neuronal apoptosis and oxidative stress, decreasing cleaved caspase-3, Bax, MDA, and ROS levels while restoring Bcl-2 and enhancing SOD activity. LEP may function as a modulator associated with JAK-STAT signaling activation during neuroinflammation after SCI. Integrating transcriptomic and mechanistic evidence, we demonstrate that LEP silencing is associated with suppressed activation of JAK-STAT pathway, promotes M2 microglial polarization, reduces neuronal apoptosis and oxidative damage, and ultimately enhances spinal cord repair and functional recovery.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

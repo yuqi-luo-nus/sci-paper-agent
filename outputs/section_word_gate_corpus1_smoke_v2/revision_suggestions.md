@@ -1,0 +1,94 @@
+# Revision Suggestions
+
+- Reviewer score: 95/100
+- Gate status: REVISION_REQUIRED
+
+## Score Breakdown
+- Topic Consistency: 100/100
+- Human Writing Score: 95/100
+- Scientific Narrative Score: 100/100
+- Literature Reasoning Score: 100/100
+- IMRaD completeness: 100/100
+- AJSM style: 100/100
+- AI repetition risk: 10/100
+- Methods completeness: 88/100
+- Results data support: 100/100
+- Figure Completeness Score: 100/100
+- DOCX Figure Extraction Score: 100/100
+- Figure Mapping Validation: 100/100
+- Markdown Image Integrity Check: 100/100
+- Figure Rendering Score: 100/100
+- Renderer Validation: 100/100
+- Prompt Leakage Detection: 100/100
+- Discussion depth: 100/100
+- References completeness: 100/100
+- Reference Completeness Check: 100/100
+- Reference Candidate Count: 100/100
+- Reference Relevance Check: 100/100
+- Fake Citation Detection: 100/100
+- Forbidden Keyword Check: 100/100
+
+## Issues
+- Methods missing required subsections: Animal Model
+- Draft still contains generic/meta drafting language.
+- Abstract below minimum word count: 207 < 300
+- Introduction below minimum word count: 273 < 1200
+- Materials and Methods below minimum word count: 345 < 2200
+- Results below minimum word count: 482 < 1800
+- Discussion below minimum word count: 669 < 2200
+- Conclusion below minimum word count: 79 < 150
+- References below minimum count: 12 < 40
+- Total body words below minimum: 2055 < 8000
+- Placeholder phrase detected: input-derived (2)
+- Placeholder phrase detected: target disease or condition (2)
+- Placeholder phrase detected: studied intervention (2)
+- Placeholder phrase detected: comparator/control group (2)
+- Placeholder phrase detected: according to the input materials (1)
+- Placeholder phrase detected: source-supported findings (1)
+- Placeholder phrase detected: evidence-supported findings (1)
+- Placeholder phrase detected: modality-specific assessment (1)
+- Placeholder phrase detected: where applicable (1)
+- Placeholder phrase detected: this input-derived medical study (1)
+- Placeholder phrase detected: the provided materials (1)
+- Placeholder phrase detected: source text (3)
+- Placeholder phrase detected: not detected in the source caption (10)
+- Methods subsection too short: study_design 61 < 80
+- Methods subsection too short: surgical_procedure 33 < 250
+- Methods subsection too short: mri_assessment 27 < 80
+- Methods subsection too short: biomechanical_testing 28 < 180
+- Methods subsection too short: histological_assessment 39 < 250
+- Methods subsection too short: immunohistochemical_assessment 27 < 80
+- Abstract below minimum word count: 207 < 300
+- Introduction below minimum word count: 273 < 1200
+- Materials and Methods below minimum word count: 345 < 2200
+- Results below minimum word count: 482 < 1800
+- Discussion below minimum word count: 669 < 2200
+- Conclusion below minimum word count: 79 < 150
+- References below minimum count: 12 < 40
+- Total body words below minimum: 2055 < 8000
+- Placeholder phrase detected: input-derived (2)
+- Placeholder phrase detected: target disease or condition (2)
+- Placeholder phrase detected: studied intervention (2)
+- Placeholder phrase detected: comparator/control group (2)
+- Placeholder phrase detected: according to the input materials (1)
+- Placeholder phrase detected: source-supported findings (1)
+- Placeholder phrase detected: evidence-supported findings (1)
+- Placeholder phrase detected: modality-specific assessment (1)
+- Placeholder phrase detected: where applicable (1)
+- Placeholder phrase detected: this input-derived medical study (1)
+- Placeholder phrase detected: the provided materials (1)
+- Placeholder phrase detected: source text (3)
+- Placeholder phrase detected: not detected in the source caption (10)
+- Methods subsection too short: study_design 61 < 80
+- Methods subsection too short: surgical_procedure 33 < 250
+- Methods subsection too short: mri_assessment 27 < 80
+- Methods subsection too short: biomechanical_testing 28 < 180
+- Methods subsection too short: histological_assessment 39 < 250
+- Methods subsection too short: immunohistochemical_assessment 27 < 80
+
+## Revision Suggestions
+- Complete the Methods subsections with protocol details, marking unknown items as [TO VERIFY].
+- Rewrite meta-language into manuscript prose or move it to audit files.
+- Revise only failed sections to meet the full_sci_original_profile word-count and completeness gates before final output.
+- Regenerate after supplying complete quantitative Results evidence, Figure 1-8 image files, and verified references.
+- References require manual verification or PubMed integration.

@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "query": "rotator cuff repair",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=rotator+cuff+repair&retmode=json&retmax=5",
+  "pmids": [
+    "42138324",
+    "42137048",
+    "42137045",
+    "42136174",
+    "42134569"
+  ]
+}

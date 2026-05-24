@@ -1,0 +1,9 @@
+{
+  "corpus_path": "data\\#U8bed#U65992.docx",
+  "target_journal": "American Journal of Sports Medicine",
+  "image_context_read": false,
+  "uploaded_figure_count": 0,
+  "original_figure_source": "data\\#U8bed#U65992.docx",
+  "extracted_image_count": 8,
+  "source_matching_rule": "corpus_path_is_original_source"
+}

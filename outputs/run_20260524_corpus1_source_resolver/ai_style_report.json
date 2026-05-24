@@ -1,0 +1,17 @@
+{
+  "ai_style_score": 100,
+  "threshold": 35,
+  "requires_rewrite": true,
+  "repetitive_sentence_openings": {
+    "at 0 weeks": 3,
+    "at 2 and": 3,
+    "at 8 weeks": 6,
+    "at 2 weeks": 3,
+    "at 4 weeks": 4,
+    "the hldr group": 2
+  },
+  "figure_restatement_count": 0,
+  "figure_mention_count": 11,
+  "generic_phrase_hits": [],
+  "template_transition_count": 0
+}

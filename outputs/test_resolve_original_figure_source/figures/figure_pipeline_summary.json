@@ -1,0 +1,9 @@
+{
+  "figure_count": 7,
+  "quantitative_sentence_count": 3,
+  "metadata_path": "D:\\AI_engineer\\ai_prompt\\sci5 (4)\\sci5\\outputs\\test_resolve_original_figure_source\\figures\\figure_metadata.json",
+  "interpretation_path": "D:\\AI_engineer\\ai_prompt\\sci5 (4)\\sci5\\outputs\\test_resolve_original_figure_source\\figures\\figure_interpretation.md",
+  "legends_path": "D:\\AI_engineer\\ai_prompt\\sci5 (4)\\sci5\\outputs\\test_resolve_original_figure_source\\figures\\figure_legends.md",
+  "consistency_report_path": "D:\\AI_engineer\\ai_prompt\\sci5 (4)\\sci5\\outputs\\test_resolve_original_figure_source\\figures\\figure_consistency_report.md",
+  "figure_index_path": "D:\\AI_engineer\\ai_prompt\\sci5 (4)\\sci5\\outputs\\test_resolve_original_figure_source\\figures\\figure_index.json"
+}

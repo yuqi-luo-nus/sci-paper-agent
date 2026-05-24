@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "query": "nanoparticle rapamycin delivery reduced vitro findings",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=nanoparticle+rapamycin+delivery+reduced+vitro+findings&retmode=json&retmax=5",
+  "pmids": [
+    "42090479",
+    "41761314",
+    "41688997",
+    "41497189",
+    "40604062"
+  ]
+}

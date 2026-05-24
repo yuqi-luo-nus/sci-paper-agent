@@ -1,0 +1,98 @@
+{
+  "markdown_image_count": 7,
+  "expected_present_count": 7,
+  "figures_expected": 7,
+  "images_found": 7,
+  "mapped_figures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "rendered_figures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "missing_files": [],
+  "missing_markdown": [],
+  "missing_images": [],
+  "caption_without_image": [],
+  "broken_paths": [],
+  "table_rows": [
+    {
+      "figure": "Figure 1",
+      "image_path": "figures/figure1.png",
+      "exists": true,
+      "caption_exists": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure 2",
+      "image_path": "figures/figure2.png",
+      "exists": true,
+      "caption_exists": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure 3",
+      "image_path": "figures/figure3.png",
+      "exists": true,
+      "caption_exists": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure 4",
+      "image_path": "figures/figure4.png",
+      "exists": true,
+      "caption_exists": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure 5",
+      "image_path": "figures/figure5.png",
+      "exists": true,
+      "caption_exists": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure 6",
+      "image_path": "figures/figure6.png",
+      "exists": true,
+      "caption_exists": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure 7",
+      "image_path": "figures/figure7.png",
+      "exists": true,
+      "caption_exists": true,
+      "status": "PASS"
+    }
+  ],
+  "passed": true,
+  "debug_log": [
+    "image detected: 7 markdown image tag(s)",
+    "image mapped: Figure 1 -> figures/figure1.png",
+    "image rendered: Figure 1 markdown tag retained",
+    "image mapped: Figure 2 -> figures/figure2.png",
+    "image rendered: Figure 2 markdown tag retained",
+    "image mapped: Figure 3 -> figures/figure3.png",
+    "image rendered: Figure 3 markdown tag retained",
+    "image mapped: Figure 4 -> figures/figure4.png",
+    "image rendered: Figure 4 markdown tag retained",
+    "image mapped: Figure 5 -> figures/figure5.png",
+    "image rendered: Figure 5 markdown tag retained",
+    "image mapped: Figure 6 -> figures/figure6.png",
+    "image rendered: Figure 6 markdown tag retained",
+    "image mapped: Figure 7 -> figures/figure7.png",
+    "image rendered: Figure 7 markdown tag retained"
+  ]
+}

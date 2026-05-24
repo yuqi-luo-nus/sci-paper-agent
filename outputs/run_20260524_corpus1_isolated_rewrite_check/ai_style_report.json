@@ -1,0 +1,17 @@
+{
+  "ai_style_score": 91,
+  "threshold": 35,
+  "requires_rewrite": true,
+  "repetitive_sentence_openings": {
+    "at 0 weeks": 3,
+    "at 2 and": 2,
+    "at 8 weeks": 6
+  },
+  "figure_restatement_count": 0,
+  "figure_mention_count": 11,
+  "generic_phrase_hits": [
+    "it is important",
+    "available evidence"
+  ],
+  "template_transition_count": 1
+}

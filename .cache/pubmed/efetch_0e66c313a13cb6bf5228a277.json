@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "42143737",
+    "42142673",
+    "42142203",
+    "42141355",
+    "42136282"
+  ],
+  "records": [
+    {
+      "title": "Covalent Gelatin-Cyclodextrin Nanocarrier Systems for Pistacia atlantica Essential Oil: Physicochemical Characterization, Antioxidant Activity, and Molecular Docking Studies.",
+      "journal": "Chemistry & biodiversity",
+      "year": "2026",
+      "pmid": "42143737",
+      "doi": "10.1002/cbdv.202503163",
+      "abstract": "Essential oil from Pistacia atlantica gum is rich in bioactive terpenes but limited by volatility and poor stability. Here, a chemically integrated nanogel system was developed by covalent conjugation of carboxymethyl-β-cyclodextrin (CM-β-CD) to gelatin (CNG), followed by supramolecular stabilization with Tween 20 (CNGT) for essential oil encapsulation (CNGTO) using O/W emulsification and freeze-drying. Two formulations with different loadings were prepared: CNGTO(1) (46.5%) and CNGTO(2) (56.5%). Dynamic light scattering revealed mean particle sizes ranging from 176.3 nm (CNG) to 693 nm (CNGTO(2)), depending on formulation and oil content. Encapsulation efficiencies reached 77.5% ± 1.4% and 81.4% ± 1.7% for CNGTO(1) and CNGTO(2), respectively. Encapsulation reduced the release rate compared to free oil, showing a biphasic release profile over 96 h. Although total antioxidant capacity of encapsulated samples (128.4-145.2 µg ascorbic acid equivalents g-1) was slightly lower than free oil (166.8 µg g-1), DPPH radical scavenging activity was enhanced. Total phenolic content reflected contributions from both oil and matrix. Four-week storage studies demonstrated improved physicochemical and antioxidant stability. Molecular docking analysis using α-pinene (33.65%, GC-MS) provided mechanistic insight into terpene-cyclodextrin interactions within the hybrid matrix and the structural role of Tween 20 in modulating inclusion behavior.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Optimizing dry powder delivery during invasive mechanical ventilation via circuit absolute humidity control.",
+      "journal": "International journal of pharmaceutics",
+      "year": "2026",
+      "pmid": "42142673",
+      "doi": "10.1016/j.ijpharm.2026.126974",
+      "abstract": "Dry powder inhalers (DPIs) are rarely used during invasive mechanical ventilation (IMV) because intubated patients cannot generate sufficient inspiratory effort, and ventilator circuits require heated humidification that may impair powder dispersion. This study evaluated whether a ventilator-actuated, enclosed DPI chamber combined with a rapidly adjustable absolute humidifier can enable efficient DPI delivery under clinically relevant IMV conditions. An in vitro IMV model was operated in volume-controlled ventilation (15 breaths/min; I:E 1:2; square waveform; peak flow 50 L/min). An enclosed delivery chamber housing a capsule DPI (Breezhaler®; indacaterol 150 µg with lactose carriers) was inserted in-line during expiration and actuated for 15 breaths. Circuit humidity was controlled using an Absolute Humidifier Prototype at 0, 11, 22, 33, and 44 mg/L absolute humidity (AH; 0-100% RH at 37 °C) and compared with a pass-over humidifier (MR850; ∼40 mg/L AH). Tidal volume (VT) was 400-800 mL, and endotracheal tube (ETT) size was 7.5 or 9.5 mm internal diameter (ID). Inhaled dose was defined as the drug mass collected on the inspiratory filter distal to the ETT, and the aerodynamic particle size distribution (APSD) of inhaled dose was measured using an NGI. Inhaled dose showed a bidirectional dependence on humidity. At VT 600 mL with a 7.5-mm ETT, the inhaled dose peaked at 39.9 ± 0.9% of the labeled dose at 22 mg/L AH, decreased slightly at 33 mg/L AH (32.0 ± 1.6%), and dropped markedly near saturation at 44 mg/L AH (10.0 ± 2.2%); MR850 produced a similarly low inhaled dose (10.8 ± 1.2%). Increasing ETT ID from 7.5 to 9.5 mm reduced ETT deposition across 0-33 mg/L AH (e.g., 10.3 ± 0.7% to 5.8 ± 0.7% at 0 mg/L, p < 0.05) and increased inhaled dose at low humidity (e.g., 28.4 ± 2.0% to 36.3 ± 2.5% at 0 mg/L, p < 0.05). VT had little influence at 0-22 mg/L AH, but at high humidity, the inhaled dose increased (44 mg/L AH, 9.5-mm ETT: 13.3 ± 1.9 µg at VT 400 vs 37.0 ± 4.2 µg at VT 800, p < 0.05). APSD was largely stable across humidity and VT. Mass median aerodynamic diameter remained 2.76 ± 0.15 to 3.07 ± 0.03 µm, and geometric standard deviation showed no significant humidity effect. Fine particle dose (<5 µm) peaked at 26.1 ± 4.6 µg at 11 mg/L AH and decreased to 8.0 ± 2.7 µg at 44 mg/L AH (p < 0.05). A ventilator-actuated, enclosed chamber, combined with real-time humidity control, enabled efficient DPI delivery during IMV. Delivery was optimized at intermediate humidity (22 mg/L AH) and reduced at both humidity extremes. These data indicated controllable humidification is critical for translating DPI therapy into mechanically ventilated care.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Development and preclinical evaluation of quiniodochlor-loaded nanostructured lipid carrier-chitosan gel for topical antifungal therapy.",
+      "journal": "Discover nano",
+      "year": "2026",
+      "pmid": "42142203",
+      "doi": "10.1186/s11671-026-04646-y",
+      "abstract": "BACKGROUND: The rising incidence of superficial fungal infections and the limitations of conventional topical therapies necessitate the development of advanced, targeted delivery systems. OBJECTIVE: This study aimed to develop and evaluate a novel quiniodochlor (QD)-loaded nanostructured lipid carrier (NLC) gel for enhanced topical antifungal therapy. METHODS: QD-loaded NLCs were prepared by hot homogenization using stearic acid (solid lipid) and cinnamon oil (liquid lipid), stabilized with Tween® 80, and incorporated into a chitosan hydrogel. Formulations were characterized for particle size, polydispersity index (PDI), zeta potential, entrapment efficiency (EE%), drug release, and physicochemical stability. The developed gel was further evaluated for spreadability, extrudability, ex vivo skin permeation/retention, in vitro antifungal activity against Candida albicans, and in vivo skin irritation. RESULTS: The optimized NLCs exhibited nanoscale particle sizes (141.86-250.79) high EE% (> 98%), and low PDI (0.28-0.43). Despite a near-neutral zeta potential, colloidal stability was maintained, attributed to steric stabilization. The NLC gel showed a sustained drug release profile, significantly higher skin retention, and about 1.6-fold larger zone of inhibition against C. albicans compared to a marketed QD cream. Ex vivo studies confirmed enhanced dermal accumulation with negligible transdermal permeation. The formulation demonstrated excellent spreadability and extrudability, and elicited no signs of erythema or edema in an in vivo skin irritation model. CONCLUSION: The developed QD-NLC-chitosan gel presents a promising, safe, and effective topical strategy with enhanced skin targeting, sustained local release, and superior antifungal activity, demonstrating strong potential as an advanced therapeutic alternative for superficial mycoses.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Quality-by-design-based fabrication of betaxolol hydrochloride-loaded nano-ocular carrier via ternary phase mapping of solid/liquid lipids and BBD modeling for enhanced transcorneal flux and IOP-lowering effect.",
+      "journal": "AAPS PharmSciTech",
+      "year": "2026",
+      "pmid": "42141355",
+      "doi": "10.1208/s12249-026-03432-4",
+      "abstract": "The anti-glaucoma drug betaxolol hydrochloride (BH) exhibits poor ocular bioavailability due to limited corneal permeability, rapid precorneal loss, short retention time, and lacrimal drainage when administered conventionally. In the present study, a solid-liquid lipid-based nano-ocular carrier (NC) of BH was developed to modulate transcorneal permeability and improve intraocular efficacy. Initially, solid and liquid lipid excipients were screened on the basis of BH solubility, followed by ternary phase behavior analysis in normal saline to identify a one-phase region (OPR). It was processed at a controlled temperature, enabling the transformation of the nano-emulsified system into lipid-based NCs. NCs were fabricated from glyceryl monostearate (X1), tocopherol acetate (X2), and a Tween20/Transcutol mixture (X3). A Box-Behnken design (BBD) was employed to evaluate the effects of formulation variables on particle size (Y1), entrapment efficiency (Y2), and polydispersity index (Y3). Optimized formulations (NC-9, NC-11, and NC-15) exhibited particle sizes in the range of 250-300 nm, high drug entrapment (90%), and sustained drug release following zero-order kinetics. Selected NCs were evaluated for transcorneal permeability using excised goat cornea and for intraocular pressure (IOP)-lowering efficacy in a rabbit model. Optimized formulation NC-9 demonstrated significantly enhanced transcorneal permeation compared to BH solution (p < 0.001) and produced a greater reduction in IOP, reflected by an increased AUCIOP. Stability studies conducted as per ICH guidelines confirmed formulation stability over six months. Moreover, NC-9 was non-hemolytic (0.8 ± 0.2%) compared with slightly hemolytic BH solution (3.33 ± 0.69%), indicating improved biocompatibility. Overall, the developed lipid-based NC system significantly improved ocular retention, permeability, and therapeutic efficacy of BH compared to conventional eye drops.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Development and Assessment of Phytoconstituents-based Nanoemulsion as a Potent Combined Therapy for Neuroprotection in Scopolamine-induced Alzheimer's Disease Rat Model.",
+      "journal": "Current neurovascular research",
+      "year": "2026",
+      "pmid": "42136282",
+      "doi": "10.2174/0115672026450795260413103307",
+      "abstract": "INTRODUCTION: Nanoemulsions are increasingly recognized as effective carriers for delivering neuroprotective agents in the management of neurodegenerative conditions like Alzheimer's disease. Alzheimer's Disease (AD) is a chronic and progressive neurological disorder marked by memory impairment, cognitive dysfunction, oxidative damage, and degeneration of neurons. This study focuses on designing and evaluating a nanoemulsion-based drug delivery system combining Resveratrol and Ginkgo biloba to investigate their potential neuroprotective effects in a scopolamine- induced Alzheimer's model in Wistar rats. METHODS: A total of nine water-in-oil nanoemulsion formulations (F1-F9) were developed using probe sonication and examined for various parameters, including droplet size, zeta potential, polydispersity index (PDI), entrapment efficiency, and in vitro drug release profiles. RESULTS: Among these, Formulation F2, containing 25 mg of Resveratrol and 25 mg of Ginkgo biloba, showed the most favourable characteristics, including a high entrapment efficiency of 90.13%, maximum drug release of 92.33%, a particle size of 92.83 nm, and a zeta potential of 30.75 mV, suggesting good stability of the formulation. For the in vivo evaluation, rats were divided into six groups: normal control, negative control (scopolamine-treated), standard treatment group (Diazepam 2 mg/kg), and three test groups with different formulations. Behavioural studies using the Y-maze demonstrated that the Test Group 1 (treated with F2 formulation) had significantly improved spontaneous alternation behaviour, indicating enhanced cognitive performance. Biochemical analysis showed reduced malondialdehyde (MDA) levels and increased glutathione (GSH) levels, suggesting potent antioxidant activity. Additionally, histopathological examination of brain tissue revealed that the F2-treated group showed reduced neuronal damage and better preservation of hippocampal structure. DISCUSSION: In rats treated with scopolamine, the optimized F2 nanoemulsion showed excellent physicochemical stability and markedly enhanced cognitive function. Strong antioxidant and neuroprotective effects of the combination formulation are indicated by decreased MDA levels, increased GSH levels, and intact hippocampus architecture. CONCLUSION: The Resveratrol-Ginkgo biloba nanoemulsion (F2) successfully reduced oxidative stress and cognitive impairment, indicating its potential as a treatment for early-stage Alzheimer's disease. Additional research is needed to confirm its therapeutic application.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

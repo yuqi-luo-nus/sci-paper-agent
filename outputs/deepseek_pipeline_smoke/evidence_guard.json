@@ -1,0 +1,117 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "section": "Title",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "healing"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Structured Abstract",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "healing",
+        "8 weeks"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Materials and Methods",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "biomaterial",
+        "4 weeks",
+        "8 weeks"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Results",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "healing",
+        "4 weeks",
+        "8 weeks"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Discussion",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "preclinical",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "healing",
+        "8 weeks"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Figure Legends",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    }
+  ],
+  "issues": [
+    "Figure Legends failed evidence guard; no input-derived evidence anchor found"
+  ]
+}

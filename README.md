@@ -87,4 +87,29 @@ output/skill_pipeline_<语料名>_<时间>/
 streamlit run scripts/sci_paper_frontend.py
 ```
 
+## Similarity Check / 论文反查重（投稿前风险自检）
+
+本项目新增独立的 `Similarity Check / 论文反查重` 模块，用于在论文初稿生成后进行投稿前相似度风险自检。该模块只做本地启发式文本匹配风险提示，并可辅助解析用户上传的 iThenticate / Turnitin / Crossref Similarity Check 导出报告中的重复百分比、来源线索和相关段落。
+
+重要边界：
+
+- Similarity Report 只能说明文本匹配风险，不等于直接判定抄袭或学术不端。
+- 正式查重仍建议使用 iThenticate、Turnitin 或 Crossref Similarity Check。
+- 本模块不覆盖原论文正文，只输出风险报告和降重建议。
+- 降重建议必须保留原意、医学结论、统计数据和真实引用，不新增虚假数据或虚假参考文献。
+
+前端使用：
+
+1. 运行 `streamlit run scripts/sci_paper_frontend.py`。
+2. 在 Step 4 生成论文初稿，或在 Step 7 上传待自检的 MD / DOCX / TXT / HTML 初稿。
+3. 可选上传 iThenticate / Turnitin / Crossref Similarity Check 导出的 TXT / HTML / DOCX / MD 报告。
+4. 点击 `论文反查重`、`查看高风险重复段落` 或 `生成降重建议`。
+
+输出文件：
+
+```text
+output/similarity_check_report.md
+output/similarity_rewrite_suggestions.md
+```
+
 上传语料后，使用页面里的“新版：真正按 Skill 流水线生成”模块。`local` 模式不需要 API；`auto/openai` 模式会按 section 分别调用模型，而不是把所有 prompt 拼成一次请求。

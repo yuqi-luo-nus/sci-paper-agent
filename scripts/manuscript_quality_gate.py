@@ -30,16 +30,23 @@ REQUIRED_MANUSCRIPT_SECTIONS = [
 ]
 
 
-REQUIRED_METHOD_SECTIONS = [
-    "Study Design",
-    "Animal Model",
-    "Surgical Procedure",
-    "MRI Assessment",
-    "Biomechanical Testing",
-    "Histological Staining",
-    "Immunohistochemistry",
-    "Statistical Analysis",
-]
+REQUIRED_METHOD_CATEGORIES = {
+    "study design / experiment design": ["study design", "experimental design", "design and setting"],
+    "study object / participants / samples / data source": [
+        "participants", "patients", "samples", "specimens", "animals", "materials",
+        "data source", "dataset", "cohort", "population", "model",
+    ],
+    "grouping / intervention / exposure / comparator": [
+        "grouping", "group allocation", "randomization", "intervention", "exposure",
+        "comparator", "control", "treatment", "allocation",
+    ],
+    "procedure / protocol / data collection": [
+        "procedure", "protocol", "data collection", "sample collection",
+        "follow-up", "image acquisition", "preprocessing",
+    ],
+    "outcome measures": ["outcome", "endpoint", "measure", "assessment", "evaluation", "metric"],
+    "statistical analysis": ["statistical analysis", "statistics", "statistical methods", "analysis plan"],
+}
 
 
 NARRATIVE_REVIEW_REQUIRED_SECTIONS = [
@@ -60,15 +67,14 @@ NARRATIVE_REVIEW_REQUIRED_SECTIONS = [
 
 
 ORIGINAL_ARTICLE_FORBIDDEN_SECTIONS = [
-    "Animal Model",
-    "Experimental Groups and Randomization",
-    "Anesthesia and Perioperative Care",
-    "Surgical Procedure",
-    "Postoperative Time Points",
-    "MRI Assessment",
-    "Biomechanical Testing",
-    "Histological Staining",
-    "Immunohistochemistry",
+    "Study Model",
+    "Experimental Groups",
+    "Perioperative Care",
+    "Intervention Procedure",
+    "Post-intervention Time Points",
+    "Modality Assessment",
+    "Functional Testing",
+    "Laboratory Assessment",
     "Statistical Analysis",
 ]
 
@@ -202,6 +208,14 @@ def _score_by_ratio(found: int, total: int) -> int:
     if total <= 0:
         return 0
     return round((found / total) * 100)
+
+
+def _method_category_hits(methods: str) -> Dict[str, bool]:
+    low = (methods or "").lower()
+    return {
+        category: any(alias in low for alias in aliases)
+        for category, aliases in REQUIRED_METHOD_CATEGORIES.items()
+    }
 
 
 def ai_style_metrics(full_en: str) -> Dict[str, object]:
@@ -646,7 +660,8 @@ def reviewer_scorecard(full_en: str, full_zh: str = "", references_available: bo
         }
 
     section_hits = sum(1 for section in REQUIRED_MANUSCRIPT_SECTIONS if _has_section(full_en, section))
-    methods_hits = sum(1 for section in REQUIRED_METHOD_SECTIONS if f"### {section}" in methods)
+    method_hits_map = _method_category_hits(methods)
+    methods_hits = sum(1 for found in method_hits_map.values() if found)
     discussion_hits = sum(1 for section in REQUIRED_DISCUSSION_SECTIONS if f"### {section}" in discussion)
 
     result_data_hits = len(re.findall(r"\b(?:Figure|Table)\s+\d+|\bP\s*[<=>]\s*\.?\d+|\b\d+(?:\.\d+)?\s*(?:±|%|mm|N|MPa|weeks?)\b", results, flags=re.I))
@@ -667,22 +682,22 @@ def reviewer_scorecard(full_en: str, full_zh: str = "", references_available: bo
     review_like_topic = any(term in full_text for term in ["biomaterial", "scaffold", "macrophage", "immunomodulation", "tenogenesis"]) and not re.search(r"\bP\s*[<=>]", results, flags=re.I)
     translational_nanoparticle_topic = any(term in full_text for term in ["rapamycin", "pcl-peg", "nanoparticle", "fatty infiltration"])
     topic_terms = [
-        "hldr", "ksbr", "rabbit", "rotator cuff", "tendon", "repair", "healing",
-        "biomaterial", "scaffold", "macrophage", "immunomodulation", "collagen",
-        "nanoparticle", "growth factor", "regeneration", "inflammation",
-        "rapamycin", "rapa", "pcl-peg", "fatty infiltration", "mri", "snq",
-        "adipogenesis", "stiffness", "maximum load",
+        "study", "participants", "patients", "samples", "animals", "dataset",
+        "intervention", "comparator", "control", "outcome", "endpoint",
+        "assessment", "analysis", "results", "mechanism", "clinical",
+        "experimental", "translational", "safety", "efficacy", "diagnostic",
+        "prognostic", "imaging", "biomarker", "follow-up",
     ]
     required_topic_hits = sum(1 for term in topic_terms if term in full_text)
     forbidden_topic_hits = sum(1 for term in FORBIDDEN_TOPIC_TERMS if term in full_text)
     topic_consistency = max(0, min(100, required_topic_hits * 12 - forbidden_topic_hits * 35))
     narrative_terms = len(re.findall(
-        r"trend|trajectory|time-dependent|mechanical|biomechanical|histolog|fibrocartilage|vascular|compression|load-sharing|collagen|interface|week-8|8 weeks",
+        r"trend|trajectory|time-dependent|mechanistic|clinical|experimental|translational|outcome|endpoint|assessment|protocol|effect|association|difference|change|follow-up",
         results + "\n" + discussion,
         flags=re.I,
     ))
     scientific_narrative = min(100, 35 + narrative_terms * 5 + (20 if len(results.split()) > 180 else 0))
-    literature_terms = len(re.findall(r"previous studies|prior|literature|consistent with|extends|comparison|rotator cuff repair studies|construct", discussion, flags=re.I))
+    literature_terms = len(re.findall(r"previous studies|prior|literature|consistent with|extends|comparison|related studies|study context", discussion, flags=re.I))
     literature_reasoning = min(100, 30 + literature_terms * 10 + (10 if references_available else 0))
 
     results_support_score = min(100, result_data_hits * 12 + (25 if result_words > 120 else 0) - result_caption_ratio * 12)
@@ -701,7 +716,7 @@ def reviewer_scorecard(full_en: str, full_zh: str = "", references_available: bo
         "IMRaD completeness": _score_by_ratio(section_hits, len(REQUIRED_MANUSCRIPT_SECTIONS)),
         "AJSM style": min(100, 45 + ajsm_terms * 9),
         "AI repetition risk": max(0, 100 - ai_bad * 18 - max(0, to_verify_count - 8) * 3),
-        "Methods completeness": _score_by_ratio(methods_hits, len(REQUIRED_METHOD_SECTIONS)),
+        "Methods completeness": _score_by_ratio(methods_hits, len(REQUIRED_METHOD_CATEGORIES)),
         "Results data support": results_support_score,
         "Figure Completeness Score": int(figure_complete["score"]),
         "DOCX Figure Extraction Score": int(figure_complete.get("docx_extraction_score", 70)),
@@ -726,10 +741,10 @@ def reviewer_scorecard(full_en: str, full_zh: str = "", references_available: bo
         missing = [s for s in REQUIRED_MANUSCRIPT_SECTIONS if not _has_section(full_en, s)]
         issues.append("Missing required manuscript sections: " + ", ".join(missing))
         suggestions.append("Regenerate or manually add the missing required sections before final output.")
-    if methods_hits < len(REQUIRED_METHOD_SECTIONS):
-        missing = [s for s in REQUIRED_METHOD_SECTIONS if f"### {s}" not in methods]
-        issues.append("Methods missing required subsections: " + ", ".join(missing))
-        suggestions.append("Complete the Methods subsections with protocol details, marking unknown items as [TO VERIFY].")
+    if methods_hits < 5 or not method_hits_map.get("statistical analysis"):
+        missing = [category for category, found in method_hits_map.items() if not found]
+        issues.append("Methods missing general structure categories: " + ", ".join(missing))
+        suggestions.append("Complete Methods with source-grounded design, study object, grouping/exposure, procedures, outcomes, and statistical analysis details; mark unknown items as [TO VERIFY].")
     if result_data_hits < 4:
         issues.append("Results contain limited table/figure/statistical anchors.")
         suggestions.append("Add continuous Results narrative grounded in raw tables, figure panels, exact metrics, variance, and P values.")
@@ -781,10 +796,10 @@ def reviewer_scorecard(full_en: str, full_zh: str = "", references_available: bo
         suggestions.append("Rewrite Results and Discussion with varied sentence openings, trend-based narration, and mechanism-linked reasoning.")
     if scientific_narrative < 75:
         issues.append(f"Scientific Narrative Score is low ({scientific_narrative}/100).")
-        suggestions.append("Strengthen histology-to-mechanics linkage, vascularity reasoning, fibrocartilage logic, and biomechanical interpretation.")
+        suggestions.append("Strengthen interpretation around the outcome domains and mechanisms actually present in the current corpus and verified literature.")
     if literature_reasoning < 70:
         issues.append(f"Literature Reasoning Score is low ({literature_reasoning}/100).")
-        suggestions.append("Compare findings with prior rotator cuff repair studies without inventing references.")
+        suggestions.append("Compare findings with relevant prior studies without inventing references or importing endpoints absent from the source corpus.")
     if to_verify_count:
         suggestions.append("Resolve each [TO VERIFY] marker before journal submission; do not replace markers with guessed details.")
 
@@ -824,7 +839,7 @@ def revision_suggestions_markdown(scorecard: Dict[str, object]) -> str:
 def _has_only_p_values(results: str) -> bool:
     words = re.findall(r"[A-Za-z][A-Za-z-]+", results)
     p_values = re.findall(r"\bP\s*[<=>]\s*\.?\d+", results, flags=re.I)
-    outcome_terms = re.findall(r"\b(SNQ|stiffness|load|Masson|MRI|healing|score|fatty|infiltration|collagen)\b", results, flags=re.I)
+    outcome_terms = re.findall(r"\b(outcome|endpoint|score|index|ratio|rate|change|difference|assessment|measurement|response|survival|accuracy|sensitivity|specificity)\b", results, flags=re.I)
     return len(p_values) >= 2 and len(words) < 35 and len(outcome_terms) < 2
 
 
@@ -833,13 +848,10 @@ def _chinese_english_mixing_score(text: str) -> int:
     text = re.split(r"^##\s*(?:References|参考文献)\s*$", text, flags=re.M)[0]
     text = re.split(r"^##\s*(?:References|参考文献)\s*$", text, flags=re.M)[0]
     allowed = {
-        "HLDR", "KSBR", "MRI", "CD31", "SNQ", "P", "HE", "Masson", "Watkins",
-        "H-loop", "H", "loop", "Figure", "Table", "Safranin", "O", "fast", "green",
-        "PMID", "DOI", "M1", "M2", "PDGF", "GDF", "ECM", "MSCs", "ASCs", "TSPCs",
-        "Acta", "Biomaterialia", "PubMed", "I", "III",
-        "RAPA", "PCL", "PEG", "PCL-PEG", "RAPA/PCL-PEG", "NP", "NPs", "mTOR",
-        "PDI", "BODIPY", "Nile", "Red", "PPARgamma", "C/EBPalpha", "qRT-PCR",
-        "zeta", "Advanced", "Healthcare", "Materials",
+        "P", "Figure", "Table", "PMID", "DOI", "M1", "M2", "PDGF", "GDF",
+        "ECM", "MSCs", "ASCs", "TSPCs", "Acta", "Biomaterialia", "PubMed",
+        "I", "III", "NP", "NPs", "mTOR", "PDI", "qRT-PCR", "Advanced",
+        "Healthcare", "Materials",
     }
     tokens = re.findall(r"\b[A-Za-z][A-Za-z0-9/-]{2,}\b", text)
     return sum(1 for t in tokens if t not in allowed and not re.match(r"Figure|Table", t))
@@ -1005,9 +1017,10 @@ def run_quality_gate(full_en: str, full_zh: str, references_available: bool, fig
         failures.append("Markdown Image Integrity Check failed; figure files may exist without retained markdown image tags.")
 
     methods = _section_text(full_en, "Materials and Methods")
-    missing_methods = [s for s in REQUIRED_METHOD_SECTIONS if f"### {s}" not in methods]
-    if missing_methods:
-        failures.append("Methods are missing ARRIVE-oriented subsections: " + ", ".join(missing_methods))
+    method_hits_map = _method_category_hits(methods)
+    missing_methods = [category for category, found in method_hits_map.items() if not found]
+    if len(method_hits_map) - len(missing_methods) < 5 or not method_hits_map.get("statistical analysis"):
+        failures.append("Methods are missing general structure categories: " + ", ".join(missing_methods))
 
     mixing_score = _chinese_english_mixing_score(full_zh)
     if mixing_score > 20:

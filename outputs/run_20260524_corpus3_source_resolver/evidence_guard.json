@@ -1,0 +1,148 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "section": "Title",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "healing"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Structured Abstract",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "mri",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "preclinical",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "snq",
+        "tendon",
+        "healing",
+        "SNQ"
+      ],
+      "forbidden_terms": [
+        "stem cell"
+      ],
+      "passed": false
+    },
+    {
+      "section": "Materials and Methods",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "masson",
+        "model",
+        "mri",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "snq",
+        "stiffness",
+        "tendon",
+        "healing",
+        "SNQ",
+        "Masson"
+      ],
+      "forbidden_terms": [
+        "stem cell"
+      ],
+      "passed": false
+    },
+    {
+      "section": "Results",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "masson",
+        "mri",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rat",
+        "snq",
+        "stiffness",
+        "tendon",
+        "healing",
+        "SNQ",
+        "Masson"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Discussion",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "mri",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "preclinical",
+        "rapamycin",
+        "rat",
+        "rotator cuff",
+        "snq",
+        "stiffness",
+        "tendon",
+        "healing",
+        "SNQ"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Figure Legends",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "masson",
+        "mri",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rat",
+        "rotator cuff",
+        "snq",
+        "stiffness",
+        "tendon",
+        "healing",
+        "SNQ",
+        "Masson"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    }
+  ],
+  "issues": [
+    "Structured Abstract failed evidence guard; forbidden terms: stem cell",
+    "Materials and Methods failed evidence guard; forbidden terms: stem cell"
+  ]
+}

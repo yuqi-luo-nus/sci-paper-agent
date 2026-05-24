@@ -1,0 +1,29 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Results below minimum word count: 413 < 1400"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 7088 < 7500"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: the provided materials (15)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: not detected in the source caption (10)"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results below required range for biomechanical_study: 413 < 1400"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results contain unsupported findings/statistics/outcomes: P < .01; collagen organization"
+    }
+  ]
+}

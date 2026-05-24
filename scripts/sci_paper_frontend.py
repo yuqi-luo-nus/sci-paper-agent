@@ -94,10 +94,15 @@ try:
         write_preflight_bundle,
     )
     from skill_pipeline_orchestrator import run_skill_pipeline
+    from llm_providers import get_deepseek_config
+    from similarity_checker import run_similarity_check, test_project_pubmed_retrieval
 except ImportError:
     SciPaperOrchestrator = None
     run_pipeline = None
     run_skill_pipeline = None
+    get_deepseek_config = None
+    run_similarity_check = None
+    test_project_pubmed_retrieval = None
 
 try:
     from docx import Document
@@ -667,14 +672,22 @@ def main():
         st.divider()
         st.subheader("🧠 新版：真正按 Skill 流水线生成")
         st.caption("先做 intake / gap / evidence map，再分 section 调用不同 Skill，最后输出审稿式 audit。适合验证是否真的用了 Skill。")
+        if get_deepseek_config is not None:
+            ds_cfg = get_deepseek_config(require_key=False)
+            st.info(
+                "Current LLM provider: DeepSeek\n\n"
+                f"Model intro: {ds_cfg.get('model_intro', 'deepseek-chat')}\n\n"
+                f"Model review: {ds_cfg.get('model_review', 'deepseek-chat')}\n\n"
+                f"Execution mode: {'real_api' if ds_cfg.get('api_key') else 'deepseek_unavailable'}"
+            )
 
         skill_cols = st.columns(3)
         with skill_cols[0]:
-            skill_mode = st.selectbox("Skill 运行模式", ["local", "auto", "openai"], index=0, help="local 不需要 API；auto 有 API 就调用模型；openai 强制调用模型。")
+            skill_mode = st.selectbox("Skill 运行模式", ["deepseek"], index=0, help="当前主流程固定使用 DeepSeek real_api；不可用时直接阻断生成。")
         with skill_cols[1]:
             skill_journal = st.text_input("目标期刊", value="American Journal of Sports Medicine")
         with skill_cols[2]:
-            skill_model = st.text_input("模型名", value=os.environ.get("OPENAI_MODEL", "gpt-4o-mini"))
+            skill_model = st.text_input("模型名", value=(get_deepseek_config(require_key=False).get("model_intro", "deepseek-chat") if get_deepseek_config is not None else "deepseek-chat"))
 
         if st.button("运行新版 Skill Pipeline", use_container_width=True):
             if run_skill_pipeline is None:
@@ -716,7 +729,8 @@ def main():
                         with dl2:
                             st.download_button("下载新版 Skill 全部输出", zip_path.read_bytes(), file_name=zip_path.name, mime="application/zip")
                     except Exception as e:
-                        st.error(f"❌ 新版 Skill Pipeline 运行失败：{e}")
+                        st.error("DeepSeek API unavailable. Draft generation was blocked. Please check DEEPSEEK_API_KEY, DEEPSEEK_BASE_URL, model name, balance, or network.")
+                        st.caption(str(e))
                     finally:
                         if tmp_path and os.path.exists(tmp_path):
                             os.remove(tmp_path)
@@ -1355,11 +1369,14 @@ def main_v2():
                         reviewer_score = json.loads(reviewer_score_path.read_text(encoding="utf-8")) if reviewer_score_path.exists() else {}
                         figure_index = json.loads(figure_index_path.read_text(encoding="utf-8")) if figure_index_path.exists() else {}
                         revision_suggestions = revision_suggestions_path.read_text(encoding="utf-8") if revision_suggestions_path.exists() else ""
-                        try:
-                            build_manuscript_pdf(full_en, out_dir, pdf_path)
-                        except Exception as pdf_error:
+                        if final_output_path.exists():
+                            try:
+                                build_manuscript_pdf(full_en, out_dir, pdf_path)
+                            except Exception as pdf_error:
+                                pdf_path = None
+                                st.warning(f"PDF 导出失败：{pdf_error}")
+                        else:
                             pdf_path = None
-                            st.warning(f"PDF 导出失败：{pdf_error}")
                         figure_module_parts = []
                         for figure_file in [
                             out_dir / "figures" / "quantitative_figure_results.md",
@@ -1837,7 +1854,7 @@ def _run_pipeline_from_workflow(uploaded_file, uploaded_figures, corpus: str, ta
             st.warning(f"Results 定量提示生成失败，已使用占位内容继续：{exc}")
             _show_debug_traceback("Quantitative results debug traceback", exc)
             results_quant = "# Results Quantitative Writing\n\n- 定量结果提示暂未生成，请人工核对。"
-        pdf_path = safe_export_pdf(full_en, final_dir, "full_paper_en_with_figures.pdf")
+        pdf_path = safe_export_pdf(full_en, final_dir, "full_paper_en_with_figures.pdf") if final_output_path.exists() else ""
         try:
             zip_path = make_zip_archive(final_dir)
         except Exception as exc:
@@ -1989,11 +2006,251 @@ def _render_quality_dashboard() -> None:
         st.info("80 分以下：不建议生成 final output；80–90 分：可生成可修改初稿；90 分以上：可生成高质量初稿。")
 
 
-def _download_if_text(label: str, value: str, file_name: str) -> None:
+def _download_if_text(label: str, value: str, file_name: str, mime: str = "text/markdown") -> None:
     if value:
-        st.download_button(label, value, file_name=file_name, mime="text/markdown")
+        st.download_button(label, value, file_name=file_name, mime=mime)
     else:
         st.button(label, disabled=True)
+
+
+def _download_if_file(label: str, file_path: str, file_name: str, mime: str) -> None:
+    path = Path(file_path) if file_path else None
+    if path and path.exists():
+        st.download_button(label, path.read_bytes(), file_name=file_name, mime=mime)
+    else:
+        st.button(label, disabled=True)
+
+
+def _load_similarity_upload(uploaded_file) -> str:
+    if not uploaded_file:
+        return ""
+    name = uploaded_file.name.lower()
+    try:
+        uploaded_file.seek(0)
+        if name.endswith(".docx"):
+            return load_corpus_from_file(uploaded_file)
+        raw = uploaded_file.read()
+        for encoding in ("utf-8-sig", "utf-8", "gb18030", "latin-1"):
+            try:
+                return raw.decode(encoding)
+            except UnicodeDecodeError:
+                continue
+        return raw.decode("utf-8", errors="ignore")
+    except Exception as exc:
+        st.warning(f"文件读取失败，已跳过：{uploaded_file.name}（{exc}）")
+        return ""
+
+
+def _render_similarity_check() -> None:
+    st.info("Similarity / originality report 只是原创性风险自检，不等于正式 iThenticate、Turnitin 或 Crossref Similarity Check 查重结果，也不能直接判定抄袭或学术不端。")
+    if run_similarity_check is None:
+        st.error("论文反查重模块未成功导入，请检查 scripts/similarity_checker.py。")
+        return
+
+    current_text = st.session_state.get("last_full_en") or st.session_state.get("generated_manuscript_text", "")
+    manuscript_path_value = st.session_state.get("generated_manuscript_path", "")
+    st.caption(f"当前生成稿：`{manuscript_path_value or '尚未生成，将使用下方上传稿'}`")
+
+    manuscript_upload = st.file_uploader(
+        "上传待自检论文初稿（可选，MD / DOCX / TXT / HTML）",
+        type=["md", "markdown", "docx", "txt", "html", "htm"],
+        key="similarity_manuscript_upload",
+    )
+    report_upload = st.file_uploader(
+        "上传查重报告（iThenticate / Turnitin / Crossref Similarity Check 导出的 TXT / HTML / DOCX / MD）",
+        type=["txt", "html", "htm", "docx", "md", "markdown"],
+        key="similarity_report_upload",
+    )
+    uploaded_manuscript_text = _load_similarity_upload(manuscript_upload)
+    uploaded_report_text = _load_similarity_upload(report_upload)
+
+    manuscript_text = uploaded_manuscript_text or current_text
+    if report_upload:
+        st.success(f"已上传查重报告：{report_upload.name}")
+
+    option_cols = st.columns([1, 1, 2])
+    with option_cols[0]:
+        enable_pubmed = st.checkbox("启用 PubMed 外部溯源", value=True)
+    with option_cols[1]:
+        pubmed_retmax = st.slider("每段候选文献", 5, 10, 10)
+    with option_cols[2]:
+        embedding_model = st.selectbox(
+            "Embedding model",
+            ["all-MiniLM-L6-v2", "bge-large-en", "PubMedBERT/BioClinicalBERT if locally available"],
+        )
+    model_name = "all-MiniLM-L6-v2" if embedding_model.startswith("PubMedBERT") else embedding_model
+
+    cols = st.columns(4)
+    with cols[0]:
+        run_clicked = st.button("论文反查重", use_container_width=True)
+    with cols[1]:
+        view_clicked = st.button("查看风险段落", use_container_width=True)
+    with cols[2]:
+        suggest_clicked = st.button("生成降重建议", use_container_width=True)
+    with cols[3]:
+        test_pubmed_clicked = st.button("Test Project PubMed Retrieval", use_container_width=True)
+
+    if test_pubmed_clicked:
+        if test_project_pubmed_retrieval is None:
+            st.error("PubMed retrieval test function 未成功导入。")
+        else:
+            with st.spinner("正在运行项目内部 PubMed retrieval test，不运行全文 similarity..."):
+                retrieval_test = test_project_pubmed_retrieval()
+                st.session_state["last_pubmed_retrieval_test"] = retrieval_test
+                if retrieval_test.get("success"):
+                    st.success("Project PubMed retrieval test succeeded.")
+                else:
+                    st.error("Project PubMed retrieval test failed. See output/pubmed_debug_log.txt for traceback.")
+
+    if st.session_state.get("last_pubmed_retrieval_test"):
+        with st.expander("Project PubMed Retrieval Test", expanded=True):
+            retrieval_test = st.session_state["last_pubmed_retrieval_test"]
+            status_text = "Success" if retrieval_test.get("success") else "Failed"
+            st.write(f"**Status:** {status_text}")
+            st.write(f"**PMID count:** {retrieval_test.get('pmid_count', 0)}")
+            st.write(f"**First 3 PMIDs:** {', '.join(retrieval_test.get('parsed_pmids', [])[:3]) or 'None'}")
+            if not retrieval_test.get("success"):
+                st.write(f"**failure_stage:** {retrieval_test.get('failure_stage', '')}")
+                st.write(f"**exception_type:** {retrieval_test.get('exception_type', '')}")
+                st.write(f"**exception_message:** {retrieval_test.get('exception_message', '')}")
+                st.code(retrieval_test.get("traceback", ""), language="text")
+            st.json(retrieval_test)
+
+    if run_clicked or suggest_clicked or view_clicked:
+        if not manuscript_text.strip():
+            st.warning("请先在 Step 4 生成论文初稿，或在本区域上传 MD / DOCX / TXT 初稿。")
+            return
+        similarity_manuscript_path = manuscript_upload.name if manuscript_upload else manuscript_path_value or None
+        if similarity_manuscript_path and not manuscript_upload and not Path(similarity_manuscript_path).exists():
+            st.warning(f"当前记录的稿件路径不存在，将使用页面缓存文本继续自检：{similarity_manuscript_path}")
+        spinner_text = "正在进行段落级原创性风险自检，不会覆盖原论文正文..."
+        if enable_pubmed:
+            spinner_text += " PubMed 检索可能需要一些时间。"
+        with st.spinner(spinner_text):
+            try:
+                result = run_similarity_check(
+                    manuscript_text=manuscript_text,
+                    manuscript_path=similarity_manuscript_path,
+                    report_text=uploaded_report_text,
+                    output_dir=Path("output"),
+                    enable_pubmed=enable_pubmed,
+                    enable_embeddings=True,
+                    enable_ai_risk=True,
+                    local_only_fallback=True,
+                    pubmed_retmax=pubmed_retmax,
+                    embedding_model=model_name,
+                )
+            except Exception:
+                traceback.print_exc()
+                st.error("Similarity check failed. See logs for details.")
+                return
+        st.session_state["last_similarity_result"] = result
+        st.success("论文反查重自检已完成，原文未被覆盖。")
+
+    result = st.session_state.get("last_similarity_result", {})
+    if not result:
+        st.caption("自检结果将保存为 output/plagiarism_check_report.md、output/plagiarism_check_report.docx 和 output/plagiarism_check_report.json。")
+        return
+
+    summary = result.get("summary", {})
+    metadata = result.get("metadata", {})
+    metrics = st.columns(5)
+    metrics[0].metric("已检查段落", summary.get("paragraphs_checked", 0))
+    metrics[1].metric("高风险段落", summary.get("high_risk", 0))
+    metrics[2].metric("中风险段落", summary.get("moderate_risk", 0))
+    metrics[3].metric("低风险段落", summary.get("low_risk", 0))
+    metrics[4].metric("PubMed", summary.get("pubmed_status", summary.get("external_pubmed_search", "Failed")))
+    st.write(f"**Embedding status：** {summary.get('embedding_status', metadata.get('embedding_status', 'Failed'))}")
+    st.write(f"**PubMed ESearch：** {summary.get('pubmed_esearch_status', metadata.get('pubmed_esearch_status', 'Skipped'))}")
+    st.write(f"**PubMed EFetch：** {summary.get('pubmed_efetch_status', metadata.get('pubmed_efetch_status', 'Skipped'))}")
+    st.write(f"**External similarity mode：** {summary.get('external_similarity_mode', metadata.get('external_similarity_mode', 'Local-only estimate'))}")
+    st.write(f"**报告模式：** {summary.get('report_mode', 'Local-only estimate')}")
+    st.write(f"**Embedding：** {summary.get('embedding_mode') or metadata.get('embedding_mode', 'local-token-cosine')}")
+    if metadata.get("embedding_note"):
+        st.caption(metadata["embedding_note"])
+    st.write(f"**Markdown 报告：** `{result.get('report_path', 'output/plagiarism_check_report.md')}`")
+    st.write(f"**DOCX 报告：** `{result.get('docx_report_path', 'output/plagiarism_check_report.docx')}`")
+    st.write(f"**JSON 报告：** `{result.get('json_report_path', 'output/plagiarism_check_report.json')}`")
+    if summary.get("pubmed_status") == "Disabled":
+        st.info("PubMed disabled by configuration.")
+    elif metadata.get("pubmed_efetch_status") == "Failed":
+        st.warning("PubMed esearch succeeded, but efetch failed.")
+    elif metadata.get("embedding_status") == "Failed" and metadata.get("pubmed_esearch_status") == "Success":
+        st.warning("PubMed retrieval succeeded, but embedding failed.")
+    elif summary.get("pubmed_status") == "RetrievalSucceededDownstreamFailed":
+        st.warning("PubMed retrieval succeeded, but downstream similarity processing failed.")
+    elif metadata.get("pubmed_failures") and summary.get("pubmed_status", summary.get("external_pubmed_search")) == "Failed":
+        st.warning("PubMed retrieval_failed，本次报告已降级为 Local-only。")
+
+    with st.expander("Debug / Retrieval Logs"):
+        retrieval_logs = metadata.get("retrieval_logs", [])
+        if retrieval_logs:
+            for item in retrieval_logs:
+                st.write(
+                    f"Paragraph {item.get('paragraph_index')} | {item.get('section')} | "
+                    f"Status: {item.get('status')} | PMID count: {item.get('pmid_count', 0)}"
+                )
+                st.write("Queries: " + ("; ".join(item.get("queries", [])) or "None"))
+                if item.get("fallback_reason"):
+                    st.write("Fallback reason: " + item.get("fallback_reason", ""))
+                request_logs = item.get("request_logs", [])
+                if request_logs:
+                    st.json(request_logs)
+        else:
+            st.caption("No PubMed retrieval logs for this run.")
+
+    result_tabs = st.tabs(["自检报告", "风险段落", "章节摘要", "降重建议"])
+    result_tabs[0].markdown(result.get("report_markdown", "尚未生成报告。"))
+    risks = result.get("risks", [])
+    visible_risks = risks
+    if visible_risks:
+        for risk in visible_risks:
+            title = f"Paragraph {risk.get('index')} | {risk.get('section')} | {risk.get('level')} | {risk.get('final_score', risk.get('score'))}/100"
+            with result_tabs[1].expander(title) as exp:
+                score_cols = exp.columns(4)
+                score_cols[0].metric("Internal", risk.get("internal_repetition_score", 0))
+                score_cols[1].metric("External", risk.get("external_similarity_score", 0))
+                score_cols[2].metric("AI-style", risk.get("ai_style_risk_score", 0))
+                score_cols[3].metric("Sentence order", risk.get("sentence_order_score", 0))
+                exp.markdown("**原始段落**")
+                exp.markdown(risk.get("text", ""))
+                exp.markdown("**对应文献 Top 3**")
+                literature = risk.get("most_similar_literature", [])
+                if literature:
+                    for item in literature:
+                        exp.write(
+                            f"- {item.get('title', 'Untitled')} | {item.get('journal', 'Not available')} | "
+                            f"{item.get('year', 'Not available')} | PMID: {item.get('pmid', 'Not available')} | "
+                            f"DOI: {item.get('doi') or 'Not available'} | Similarity: {item.get('similarity_score', 0)}/100"
+                        )
+                else:
+                    exp.write("- 无 PubMed title/abstract 匹配；若外部检索失败，本段按 local-only estimate 处理。")
+                exp.markdown("**相似依据**")
+                exp.write(risk.get("similarity_evidence_explanation", ""))
+                if risk.get("matched_concepts"):
+                    exp.write("Overlapping concepts: " + ", ".join(risk.get("matched_concepts", [])))
+                exp.markdown("**AI-style 解释**")
+                exp.write(risk.get("ai_style_explanation", ""))
+                exp.markdown("**修改建议**")
+                exp.write(risk.get("suggested_revision_direction", ""))
+    else:
+        result_tabs[1].info("暂无可展示段落。")
+    section_rows = result.get("section_summary", [])
+    if section_rows:
+        result_tabs[2].dataframe(section_rows, use_container_width=True)
+    else:
+        result_tabs[2].info("暂无章节摘要。")
+    result_tabs[3].markdown(result.get("suggestions_markdown", "尚未生成降重建议。"))
+
+    dl1, dl2, dl3, dl4 = st.columns(4)
+    with dl1:
+        _download_if_text("下载 MD 报告", result.get("report_markdown", ""), "plagiarism_check_report.md")
+    with dl2:
+        _download_if_file("下载 DOCX 报告", result.get("docx_report_path", ""), "plagiarism_check_report.docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document")
+    with dl3:
+        _download_if_text("下载 JSON 报告", json.dumps(result.get("report_json", {}), ensure_ascii=False, indent=2), "plagiarism_check_report.json", "application/json")
+    with dl4:
+        _download_if_text("下载降重建议", result.get("suggestions_markdown", ""), "similarity_rewrite_suggestions.md")
 
 
 def safe_get_lit_field(item, field: str, default: Any = "") -> Any:
@@ -2146,7 +2403,8 @@ def main_workflow_demo():
         st.markdown("Step 4：分章节生成论文")
         st.markdown("Step 5：图表管理与图文一致性检查")
         st.markdown("Step 6：Reviewer 评分与 Quality Gate")
-        st.markdown("Step 7：最终输出与下载")
+        st.markdown("Step 7：论文反查重 / Similarity Check")
+        st.markdown("Step 8：最终输出与下载")
         st.divider()
         st.caption(f"当前模型：{skill_model}")
         st.caption(f"目标期刊：{target_journal}")
@@ -2160,7 +2418,8 @@ def main_workflow_demo():
         "Step 4 章节生成",
         "Step 5 图表检查",
         "Step 6 质量审查",
-        "Step 7 输出下载",
+        "Step 7 论文反查重",
+        "Step 8 输出下载",
     ])
 
     with tabs[0]:
@@ -2372,10 +2631,15 @@ def main_workflow_demo():
         report_tabs[1].markdown(st.session_state.get("last_reviewer_loop", "尚未生成 Reviewer 报告。"))
         report_tabs[2].markdown(st.session_state.get("last_audit", "尚未生成幻觉审计。"))
         report_tabs[3].markdown(st.session_state.get("last_revision_suggestions", "尚未生成修改建议。"))
-        _next_step_hint("在质量通过后下载英文初稿、中文说明稿、文献综述、评分报告和全部文件包。")
+        _next_step_hint("在投稿前进行相似度风险自检，查看高风险重复段落并生成降重建议。")
 
     with tabs[6]:
-        _step_header("Step 7：最终输出与下载", "集中展示和下载论文初稿、综述、图注、Reviewer 与 Quality Gate 报告。")
+        _step_header("Step 7：论文反查重 / Similarity Check", "投稿前相似度风险自检；可上传正式查重报告辅助定位重复来源。")
+        _render_similarity_check()
+        _next_step_hint("下载英文初稿、中文说明稿、文献综述、评分报告和全部文件包。")
+
+    with tabs[7]:
+        _step_header("Step 8：最终输出与下载", "集中展示和下载论文初稿、综述、图注、Reviewer 与 Quality Gate 报告。")
         st.warning("本稿为 AI 辅助生成初稿，仅供医生审阅和修改，不可直接作为最终投稿版本。")
         output_tabs = st.tabs(["英文论文初稿", "中文说明稿", "文献综述", "Figure Legends", "Reviewer 评分报告", "Quality Gate 报告"])
         generated_sections = st.session_state.get("generated_sections", {})

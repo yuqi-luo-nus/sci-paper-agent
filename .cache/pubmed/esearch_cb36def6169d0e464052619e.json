@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "query": "release support pcl-peg carrier",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=release+support+pcl-peg+carrier&retmode=json&retmax=5",
+  "pmids": [
+    "33181015",
+    "33098910",
+    "32207921",
+    "30689945",
+    "26848506"
+  ]
+}

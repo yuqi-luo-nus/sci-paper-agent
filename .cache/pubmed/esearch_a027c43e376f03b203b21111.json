@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "query": "similarity disclaimer report local",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=similarity+disclaimer+report+local&retmode=json&retmax=5",
+  "pmids": [
+    "41484258",
+    "41298860",
+    "40786909",
+    "40050780",
+    "40009343"
+  ]
+}

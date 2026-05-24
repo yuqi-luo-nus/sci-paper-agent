@@ -1,0 +1,12 @@
+{
+  "markdown_image_count": 0,
+  "expected_present_count": 0,
+  "mapped_figures": [],
+  "rendered_figures": [],
+  "missing_files": [],
+  "missing_markdown": [],
+  "passed": true,
+  "debug_log": [
+    "image detected: 0 markdown image tags"
+  ]
+}

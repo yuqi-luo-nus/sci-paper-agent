@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "41573516",
+    "41245638",
+    "40977708",
+    "40689085",
+    "39888084"
+  ],
+  "records": [
+    {
+      "title": "Advanced engineering strategies for biomaterial scaffolds application in tendon-bone interface regeneration.",
+      "journal": "Burns & trauma",
+      "year": "2026",
+      "pmid": "41573516",
+      "doi": "10.1093/burnst/tkaf078",
+      "abstract": "Tendon-bone interface injuries, such as rotator cuff tears and anterior cruciate ligament ruptures, remain challenging due to the enthesis's complex structure and poor healing capacity. Conventional repair often fails to restore the fibrocartilaginous transition, causing mismatched integration and high retear rates. Biomaterial-based scaffolds provide biomechanical support and bioactive regulation, showing great promise for regeneration. Recent advances span natural polymers, synthetic polymers, bioceramics, and composites, with designs evolving from monophasic to multiphasic, gradient-based, and functionalized scaffolds. Emerging strategies emphasize immunomodulation, bio-signal delivery, and physical responsiveness, establishing a structure-signal-function paradigm to guide multi-tissue integration. However, translation faces major barriers, including inadequate animal models, manufacturing and scalability challenges, long-term safety concerns, and regulatory complexity, as well as the need to balance personalization with cost. Future directions point to intelligent biomaterials, AI-driven design, and integrated translational frameworks to bridge preclinical research and clinical application. Overall, advanced scaffold engineering offers transformative potential for functional tendon-bone regeneration, but successful translation will depend on close collaboration among biology, materials science, engineering, and medicine.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "PRP-loaded hydrogel for rotator cuff repair by promoting osteogenic differentiation and tendon regeneration.",
+      "journal": "Frontiers in bioengineering and biotechnology",
+      "year": "2025",
+      "pmid": "41245638",
+      "doi": "10.3389/fbioe.2025.1655809",
+      "abstract": "OBJECTIVE: Rotator cuff injuries are a common and challenging shoulder joint pathology that significantly impacts shoulder function and quality of life. Current treatments, particularly arthroscopic repair, face high failure rates due to the difficulty of regenerating the native tendon-bone interface. This study aimed to develop and evaluate a platelet-rich plasma-carboxymethyl chitosan-tannic acid composite hydrogel (PRP-CMCS-TA), designed to address these limitations and enhance the repair and regeneration of the tendon-bone interface. METHODS: The composite hydrogel was synthesized by creating a CMCS-TA hydrogel via chemical cross-linking, which was then integrated with PRP. Its functionality was assessed through a series of in vitro biocompatibility, bioactivity, and sustained-release assays, and its efficacy in promoting tendon-bone interface regeneration was evaluated in a rat rotator cuff injury model using micro-CT, biomechanical testing, and histological analysis. RESULTS: In vitro experiments demonstrated the biocompatibility and bioactivity of PRP-CMCS-TA. The hydrogel supported cell viability and proliferation, and sustained the release of PRP components, which are critical for promoting tenogenic and osteogenic differentiation. The in vitro results indicated that PRP-CMCS-TA could provide a suitable environment for cell growth and tissue repair. In vivo studies were conducted using a rat rotator cuff injury model. The model was divided into three groups: Control, CMCS-TA, and PRP-CMCS-TA. Micro-CT scans and histological analyses were performed at predetermined time points to evaluate the repair capability of the composite hydrogel. The results showed that PRP-CMCS-TA significantly promoted bone regeneration and achieved superior tendon-bone interface repair compared to the other groups. CONCLUSION: The PRP-CMCS-TA composite hydrogel exhibits good biocompatibility and effectively repairs the tendon-bone interface by promoting osteogenic differentiation and tendon regeneration. This study provides new insights into the application of bioactive materials for rotator cuff injuries and offers a promising strategy for improving the outcomes of rotator cuff repair. Further research and clinical trials are needed to translate these findings into practical applications and to establish the hydrogel as a standard treatment option for rotator cuff injuries.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "The interplay between mesenchymal stem cells and the immune microenvironment in rotator cuff tendon-to-bone healing: current progress and future directions.",
+      "journal": "Frontiers in immunology",
+      "year": "2025",
+      "pmid": "40977708",
+      "doi": "10.3389/fimmu.2025.1661340",
+      "abstract": "Rotator cuff injuries frequently result in poor tendon-to-bone healing due to the failure to regenerate the native fibrocartilaginous enthesis and the persistence of a dysregulated immune microenvironment. Mesenchymal stem cells (MSCs) have emerged as promising therapeutic agents, not only for their multilineage differentiation potential but also for their potent immunomodulatory functions. Emerging evidence highlights that MSCs engage in bidirectional crosstalk with immune cells such as macrophages, T cells, and NK cells through both paracrine factors and direct cell-cell contact, critically shaping the reparative versus fibrotic outcome of tendon-to-bone healing. This review summarizes the biological mechanisms underlying MSC-mediated tendon-to-bone healing, with a focus on immune modulation. We discuss recent advances in cell-free approaches, biomaterial-assisted delivery systems, and strategies to enhance the local immune milieu. Current challenges-including MSC heterogeneity, variable patient immune responses, and translational barriers-are also addressed. Finally, we highlight future directions such as personalized immunomodulatory therapies, 3D humanized testing models, and AI-based prediction tools aimed at improving clinical outcomes. Specifically, AI algorithms that integrate patient-specific immune profiles-such as single-cell transcriptomics and cytokine signatures-may enable responder stratification and guide individualized MSC-based interventions. Understanding and leveraging the MSC-immune interaction is key to unlocking the full potential of regenerative therapies in rotator cuff repair.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "UC MSCs Educated Tenon (METn) Stimulates Tendon Regeneration Through Rejuvenation of the Complex and Tendon-Derived Cells (TDCs).",
+      "journal": "Stem cells international",
+      "year": "2025",
+      "pmid": "40689085",
+      "doi": "10.1155/sci/8681205",
+      "abstract": "Aging, linked to reduced tendon healing and higher injury susceptibility, is associated to the high incidence of rotator cuff (RC) tears in the elderly. Even after RC repair, disordered neofibrovascular scar tissue often occurs, lowering mechanical strength, and tendon-derived cell (TDC) senescence has been suggested as one of the causes. Age reduces the efficacy of mesenchymal stem cell (MSC) therapy for tendon regeneration. However, certain biomaterial exposure may increase MSC differentiation and paracrine effects. We aimed to develop and evaluate an optimal tenon-MSC complex (TSC) for tendon regeneration and investigate its efficacy and antisenescence mechanisms in aged and degenerated TDCs. We proposed a novel method to isolate a maximum quantity of tenon with col6-rich pericellular matrix (PCM) per gram of tendon, utilizing 2% collagenase. In a fibrin 3D gel culture system, rejuvenated METn (TSC) had higher tenogenic marker expression, collagen fiber quantity, and quality than MSC-only or METc (TDC-MSC complex). METn could repair DNA damage and improve cellular metabolism in senescent TDCs by releasing antisenescence factors. TDCs, which overcomes senescence by the METn_CM treatment, also produced a higher quality tendon matrix. In conclusion, this study demonstrates that rejuvenated and functional TSC significantly enhances tendon regeneration by countering senescence in aged and degenerated TDCs, offering a safe approach to enhance the therapeutic potential of autologous senescent MSCs from the elderly.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Tissue Mimetic Membranes for Healing Augmentation of Tendon-Bone Interface in Rotator Cuff Repair.",
+      "journal": "Advanced materials (Deerfield Beach, Fla.)",
+      "year": "2025",
+      "pmid": "39888084",
+      "doi": "10.1002/adma.202407358",
+      "abstract": "The globally prevalent rotator cuff tear has a high re-rupture rate, attributing to the failure to reproduce the interfacial fibrocartilaginous enthesis. Herein, a hierarchically organized membrane is developed that mimics the heterogeneous anatomy and properties of the natural enthesis and finely facilitates the reconstruction of tendon-bone interface. A biphasic membrane consisting of a microporous layer and a mineralized fibrous layer is constructed through the non-solvent induced phase separation (NIPS) strategy followed by a co-axial electrospinning procedure. Cationic kartogenin (KGN)-conjugated nanogel (nGel-KGN) and osteo-promotive struvite are incorporated within the membranes in a region-specific manner. During in vivo repair, the nGel-KGN-functionalized microporous layer is adjacent to the tendon which intends to suppress scar tissue formation at the lesion and simultaneously heightens chondrogenesis. Meanwhile, the struvite-containing fibrous layer covers the tubercula minus to enhance stem cell aggregation and bony ingrowth. Such tissue-specific features and spatiotemporal release behaviors contribute to effective guidance of specific defect-healing events at the transitional region, further leading to the remarkably promoted regenerative outcome in terms of the fibrocartilaginous tissue formation, collagen fiber alignment, and optimized functional motion of rotator cuff. These findings render a novel biomimetic membrane as a promising material for clinical rotator cuff repair.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

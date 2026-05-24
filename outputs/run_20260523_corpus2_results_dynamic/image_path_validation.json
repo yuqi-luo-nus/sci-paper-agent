@@ -1,0 +1,34 @@
+{
+  "markdown_image_count": 5,
+  "expected_present_count": 5,
+  "mapped_figures": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "rendered_figures": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "missing_files": [],
+  "missing_markdown": [],
+  "passed": true,
+  "debug_log": [
+    "image detected: 5 markdown image tag(s)",
+    "image mapped: Figure 1 -> figures/figure1.png",
+    "image rendered: Figure 1 markdown tag retained",
+    "image mapped: Figure 2 -> figures/figure2.png",
+    "image rendered: Figure 2 markdown tag retained",
+    "image mapped: Figure 3 -> figures/figure3.png",
+    "image rendered: Figure 3 markdown tag retained",
+    "image mapped: Figure 4 -> figures/figure4.png",
+    "image rendered: Figure 4 markdown tag retained",
+    "image mapped: Figure 5 -> figures/figure5.png",
+    "image rendered: Figure 5 markdown tag retained"
+  ]
+}

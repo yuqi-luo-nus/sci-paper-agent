@@ -1,0 +1,37 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Introduction below minimum word count: 763 < 1000"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Results below minimum word count: 397 < 1800"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Discussion below minimum word count: 1309 < 2200"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "References below minimum count: 12 < 40"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 5563 < 8000"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: not detected in the source caption (10)"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction below required range: 763 < 1000"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction contains source-unsupported terms: rotator cuff tear"
+    }
+  ]
+}

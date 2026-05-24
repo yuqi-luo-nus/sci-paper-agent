@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "query": "section paragraphs average risk",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=section+paragraphs+average+risk&retmode=json&retmax=5",
+  "pmids": [
+    "39295655",
+    "37011175",
+    "35653734",
+    "35377688",
+    "31368755"
+  ]
+}

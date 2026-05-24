@@ -1,0 +1,12 @@
+{
+  "ai_style_score": 26,
+  "threshold": 35,
+  "requires_rewrite": false,
+  "repetitive_sentence_openings": {},
+  "figure_restatement_count": 0,
+  "figure_mention_count": 6,
+  "generic_phrase_hits": [
+    "it is important"
+  ],
+  "template_transition_count": 3
+}

@@ -1,0 +1,29 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Main Text below minimum word count: 0 < 5000"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Discussion or Perspective below minimum word count: 0 < 1500"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "References below minimum count: 12 < 60"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 6391 < 8000"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction missing a clear study purpose."
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction missing a clear hypothesis."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "41588846",
+    "25245131",
+    "41356539",
+    "38641016",
+    "38521207"
+  ],
+  "records": [
+    {
+      "title": "Electrical Stimulation and Its Role in Offsetting the Detrimental Effects of Immobilization After Rotator Cuff Repair in a Rat Model.",
+      "journal": "The American journal of sports medicine",
+      "year": "2026",
+      "pmid": "41588846",
+      "doi": "10.1177/03635465251411310",
+      "abstract": "BACKGROUND: After rotator cuff repair, immobilization (IM) is routinely employed to limit mechanical loading at the repaired enthesis and reduce the risk of reinjury. However, prolonged IM can lead to stiffness, muscle atrophy, and impaired healing, including fatty degeneration and abnormal matrix remodeling. HYPOTHESIS/PURPOSE: The purpose of this study was to determine whether adjunctive electrical stimulation (ES) during postoperative IM mitigates disuse-related impairments and promotes tendon-to-bone healing and functional recovery after rotator cuff repair in a rat model. ES applied during IM would mitigate IM-related impairments, enhance tendon-bone healing, and accelerate functional recovery. STUDY DESIGN: Controlled laboratory study. METHODS: A total of 45 adult male Sprague-Dawley rats underwent unilateral supraspinatus repair and were randomized to the control, IM, or IM with ES (IM/ES) groups. IM was achieved by forelimb fixation, and the IM/ES group received daily transcutaneous ES. Outcomes at 2 and 4 weeks included histology, magnetic resonance imaging mapping, biomechanical testing, and gait analysis. RESULTS: Rats that underwent IM/ES exhibited a more mature tendon-bone interface with increased proteoglycan deposition and collagen organization compared with the control and IM groups (P < .001). Chondrogenic marker expression was upregulated, whereas fatty infiltration (FABP4) was suppressed. At 4 weeks, the IM/ES group demonstrated lower T2 relaxation times (140.2 ± 24.4 ms) and higher ultimate failure load (27.7 ± 2.1 N) versus the IM (16.6 ± 1.7 N) and control groups (13.9 ± 1.3 N) (P < .0001). Gait analysis confirmed superior functional recovery. CONCLUSION: ES administered during IM improved tendon-bone healing by reducing FABP4 and enhancing fibrocartilaginous remodeling, resulting in superior structural, biomechanical, and functional outcomes. CLINICAL RELEVANCE: These findings suggest that adjunctive ES during the IM after rotator cuff repair may offset the detrimental effects of disuse and promote earlier and stronger tendon-bone healing, supporting its potential translation to postoperative rehabilitation strategies.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Inhibition of 5-LOX, COX-1, and COX-2 increases tendon healing and reduces muscle fibrosis and lipid accumulation after rotator cuff repair.",
+      "journal": "The American journal of sports medicine",
+      "year": "2014",
+      "pmid": "25245131",
+      "doi": "10.1177/0363546514549943",
+      "abstract": "BACKGROUND: The repair and restoration of function after chronic rotator cuff tears are often complicated by muscle atrophy, fibrosis, and fatty degeneration of the diseased muscle. The inflammatory response has been implicated in the development of fatty degeneration after cuff injuries. Licofelone is a novel anti-inflammatory drug that inhibits 5-lipoxygenase (5-LOX), as well as cyclooxygenase (COX)-1 and COX-2 enzymes, which play important roles in inducing inflammation after injuries. While previous studies have demonstrated that nonsteroidal anti-inflammatory drugs and selective inhibitors of COX-2 (coxibs) may prevent the proper healing of muscles and tendons, studies about bone and cartilage have demonstrated that drugs that inhibit 5-LOX concurrently with COX-1 and COX-2 may enhance tissue regeneration. HYPOTHESIS: After the repair of a chronic rotator cuff tear in rats, licofelone would increase the load to failure of repaired tendons and increase the force production of muscle fibers. STUDY DESIGN: Controlled laboratory study. METHODS: Rats underwent supraspinatus release followed by repair 28 days later. After repair, rats began a treatment regimen of either licofelone or a vehicle for 14 days, at which time animals were euthanized. Supraspinatus muscles and tendons were then subjected to contractile, mechanical, histological, and biochemical analyses. RESULTS: Compared with controls, licofelone-treated rats had a grossly apparent decrease in inflammation and increased fibrocartilage formation at the enthesis, along with a 62% increase in the maximum load to failure and a 51% increase in peak stress to failure. Licofelone resulted in a marked reduction in fibrosis and lipid content in supraspinatus muscles as well as reduced expression of several genes involved in fatty infiltration. Despite the decline in fibrosis and fat accumulation, muscle fiber specific force production was reduced by 23%. CONCLUSION: The postoperative treatment of cuff repair with licofelone may reduce fatty degeneration and enhance the development of a stable bone-tendon interface, although decreases in muscle fiber specific force production were observed, and force production in fact declined. CLINICAL RELEVANCE: This study demonstrates that the inhibition of 5-LOX, COX-1, and COX-2 modulates the healing process of repaired rotator cuff tendons. Although further studies are necessary, the treatment of patients with licofelone after cuff repair may improve the development of a stable enthesis and enhance postoperative outcomes.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Acetaminophen Inhibits Fatty Infiltration without Impairing Tendon-Bone Interface Healing in a Rat Model of Acute Rotator Cuff Repair.",
+      "journal": "Clinics in orthopedic surgery",
+      "year": "2025",
+      "pmid": "41356539",
+      "doi": "10.4055/cios24500",
+      "abstract": "BACKGROUD: Rotator cuff (RC) tears are a common shoulder disorder associated with pain, dysfunction, and progressive muscle degeneration. Postoperative muscle atrophy and fatty infiltration are key factors contributing to poor healing outcomes, increased rerupture rates, and long-term functional impairment. While acetaminophen (APAP) is widely used for pain management, its potential effects on muscle fatty infiltration and tendon-bone interface (TBI) healing remain unclear. This study aimed to investigate whether APAP influences fatty infiltration and TBI healing after RC surgery. We hypothesized that APAP would reduce fatty infiltration by downregulating peroxisome proliferator-activated receptor gamma (PPAR-γ) while preserving histological and biomechanical TBI integrity. METHODS: A RC repair rat model was created using 12-week-old male Sprague-Dawley rats. Ten rats in the APAP group received an oral dose of 30 mg/kg APAP daily for 4 weeks after RC tendon transection, and 10 rats in the control group were administered only 0.9% saline. All rats were sacrificed 4 weeks after surgery. Fatty infiltration was analyzed qualitatively and quantitatively in the proximal part of the supraspinatus muscle. TBI was evaluated for RC healing effect through general tissue staining and biomechanical strength measurements. RESULTS: Four weeks after tendon repair, the APAP group showed significant prevention of supraspinatus fatty infiltration compared to the control group (p < 0.001). These results were confirmed through immunohistochemical results showing that PPAR-γ, a marker gene for fatty infiltration, was significantly decreased in the APAP group (p < 0.001). Histological healing assessments between the 2 groups were not significantly different (p = 0.634). Additionally, mechanical strength was not negatively affected. CONCLUSIONS: APAP treatment was associated with prevention of supraspinatus fatty infiltration without adversely affecting TBI healing in an RC repair model.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Editorial Commentary: Collagen Bridging of Massive Rotator Cuff Tears Using Fascia Lata Autograft Could Provide a Lasting Solution.",
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "year": "2024",
+      "pmid": "38641016",
+      "doi": "10.1016/j.arthro.2024.04.006",
+      "abstract": "Shoulder rotator cuff tears are ideally primarily repaired, but large and massive, chronic, and/or retracted tears result in challenges. In response, innovative solutions include superior capsular reconstruction, tendon transfer, subacromial balloon spacer placement, tuberoplasty, partial repair, and marginal convergence. A recent innovation is to use collagen tissue to bridge repair of compromised tendon. Recent research using fascia lata autograft for supraspinatus tendon reconstruction in a rat model has shown positive outcomes with structural similarity to the normal muscle-tendon interface, decreased fatty infiltration, and increased type I and III collagen, suggesting enhanced mechanical strength. In human subjects, the advantages of autograft outweigh harvest-site morbidity, noting that Dacron, Teflon, and xenograft show poor results. Ideally, a graft might be composed of a degradable scaffold, possess mechanical strength, and amalgamate stem cells, growth factors, and matrix proteins to facilitate host-tissue integration.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Fascia Lata Autografts Achieve Interface Healing With the Supraspinatus Muscle Histologically and Mechanically in a Rat Supraspinatus Tendon Reconstruction Model for Massive Irreparable Rotator Cuff Tears.",
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "year": "2024",
+      "pmid": "38521207",
+      "doi": "10.1016/j.arthro.2024.02.048",
+      "abstract": "PURPOSE: To evaluate the histologic healing process and mechanical characteristics of the interface between a fascia lata autograft and supraspinatus muscle by establishing a supraspinatus tendon reconstruction model for chronic massive irreparable rotator cuff tears (MIRCTs). METHODS: A total of 40 rats were studied. Eight rats were killed to establish an intact control group, and the other rats were first established as a chronic MIRCT model and then developed as the supraspinatus tendon reconstruction model. Histology, fatty infiltration, mechanics, and open field test for the interface between the fascia lata autograft and muscle were assessed at 2, 4, 8, and 16 weeks postoperatively. RESULTS: Histologically, the interface between the fascia lata autograft and muscle gradually regenerated structural characteristics similar to the normal muscle-tendon interface by 16 weeks postoperatively. The amount of collagen I and III increased significantly during the healing time and stabilized at 8 weeks postoperatively. Fatty infiltration was obvious in the supraspinatus muscle 4 weeks after establishing the MIRCT model. However, the degree of fatty infiltration in the supraspinatus muscle gradually decreased after supraspinatus tendon reconstruction and stabilized at 8 weeks postoperatively. The ultimate failure force and ultimate stress gradually increased from 2 to 16 weeks and reached the level of the intact control tendon at 16 weeks postoperatively (P = .086). The movability of the forepaw returned to normal in the open field test (P = .907). CONCLUSIONS: In this rat supraspinatus tendon reconstruction model, fascia lata autografts showed good interface healing with the supraspinatus muscle, and fatty infiltration in the supraspinatus muscle was histologically decreased. The interface between the fascia lata autograft and muscle showed mechanical strength similar to the anatomic muscle-tendon interface. CLINICAL RELEVANCE: A supraspinatus tendon reconstruction technique using fascia lata autografts might be a good histologic and biomechanical option for treating MIRCTs.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

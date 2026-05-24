@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "36594256",
+    "35228901",
+    "33292704",
+    "23568519",
+    "21554939"
+  ],
+  "records": [
+    {
+      "title": "Sirolimus-exuding core-shell nanofibers as an implantable carrier for breast cancer therapy: preparation, characterization,",
+      "journal": "Drug development and industrial pharmacy",
+      "year": "2022",
+      "pmid": "36594256",
+      "doi": "10.1080/03639045.2022.2161559",
+      "abstract": "OBJECTIVE: Breast cancer accounts for significant mortality worldwide. Here, we develop a localized, sustained-release delivery system for breast cancer therapy. METHODS: Sirolimus (SIR) core-shell nanofibers (NFs) are fabricated by coaxial electrospinning with poly(ε-caprolactone) (PCL) for the core and chitosan and PCL for the shell. The NFs were characterized by SEM, AFM, TEM, XRD, FTIR, water uptake, water contact angle, mechanical properties, drug content, and in vitro release. In vitro and in vivo anticancer effects were investigated. RESULTS: A sustained release behavior is observed during 480 h that is more extended compared to monoaxial NFs. In vitro cytotoxicity and Annexin V/propidium iodide assays indicate that SIR-loaded coaxial NFs are effective in inhibiting proliferation of 4T1 and MCF-7 cells. Implantation of SIR NFs in 4T1 breast tumor-bearing mice inhibits tumor growth significantly compared to free drug. Histopathological examination shows that suppression of tumor growth by SIR NFs is associated with apoptotic cell death. Furthermore, anti-cancer effects are also confirmed by decreased expression levels of Ki-67, MMP-2, and MMP-9. Histological observation of organs, serological analyses, and the lack of body weight changes indicate in vivo safety of SIR NFs. CONCLUSIONS: Altogether, we show here that incorporation of SIR into core-shell NFs could act as an effective drug release depot and induce a sustained antitumor response.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Membrane tethering of CreER decreases uninduced cell labeling and cytotoxicity while maintaining recombination efficiency.",
+      "journal": "Molecular therapy. Nucleic acids",
+      "year": "2022",
+      "pmid": "35228901",
+      "doi": "10.1016/j.omtn.2022.01.022",
+      "abstract": "Genetic lineage tracing is indispensable to unraveling the origin, fate, and plasticity of cells. However, the intrinsic leakiness in the CreER-loxP system raises concerns on data interpretation. Here, we reported the generation of a novel dual inducible CreER-loxP system with superior labeling characteristics. This two-component system consists of membrane localized CreER (mCreER: CD8α-FRB-CS-CreER) and TEV protease (mTEVp: CD8α-FKBP-TEVp), which are fusion proteins incorporated with the chemically induced dimerization machinery. Rapamycin and tamoxifen induce sequential dimerization of FKBP and FRB, cleavage of CreER from the membrane, and translocation into the nucleus. The labeling leakiness in Ad293 cells reduced dramatically from more than 70% to less than 5%. This tight labeling feature depends largely on the association of mCreER with HSP90, which conceals the TEV protease cutting site between FRB and CreER and thus preventing uninduced cleavage of the membrane-tethering CreER. Membrane-bound CreER also diminished significantly cytotoxicity. Our studies showed mCreER under the control of the rat insulin promoter increased labeling specificity in MIN6 islet beta-cells. Viability and insulin secretion of MIN6 cells remained intact. Our results demonstrate that this novel system can provide more stringent temporal and spatial control of gene expression and will be useful in cell fate probing.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "The market for amino acids: understanding supply and demand of substrate for more efficient milk protein synthesis.",
+      "journal": "Journal of animal science and biotechnology",
+      "year": "2020",
+      "pmid": "33292704",
+      "doi": "10.1186/s40104-020-00514-6",
+      "abstract": "For dairy production systems, nitrogen is an expensive nutrient and potentially harmful waste product. With three quarters of fed nitrogen ending up in the manure, significant research efforts have focused on understanding and mitigating lactating dairy cows' nitrogen losses. Recent changes proposed to the Nutrient Requirement System for Dairy Cattle in the US include variable efficiencies of absorbed essential AA for milk protein production. This first separation from a purely substrate-based system, standing on the old limiting AA theory, recognizes the ability of the cow to alter the metabolism of AA. In this review we summarize a compelling amount of evidence suggesting that AA requirements for milk protein synthesis are based on a demand-driven system. Milk protein synthesis is governed at mammary level by a set of transduction pathways, including the mechanistic target of rapamycin complex 1 (mTORC1), the integrated stress response (ISR), and the unfolded protein response (UPR). In tight coordination, these pathways not only control the rate of milk protein synthesis, setting the demand for AA, but also manipulate cellular AA transport and even blood flow to the mammary glands, securing the supply of those needed nutrients. These transduction pathways, specifically mTORC1, sense specific AA, as well as other physiological signals, including insulin, the canonical indicator of energy status. Insulin plays a key role on mTORC1 signaling, controlling its activation, once AA have determined mTORC1 localization to the lysosomal membrane. Based on this molecular model, AA and insulin signals need to be tightly coordinated to maximize milk protein synthesis rate. The evidence in lactating dairy cows supports this model, in which insulin and glucogenic energy potentiate the effect of AA on milk protein synthesis. Incorporating the effect of specific signaling AA and the differential role of energy sources on utilization of absorbed AA for milk protein synthesis seems like the evident following step in nutrient requirement systems to further improve N efficiency in lactating dairy cow rations.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Electrospun rapamycin-eluting polyurethane fibers for vascular grafts.",
+      "journal": "Pharmaceutical research",
+      "year": "2013",
+      "pmid": "23568519",
+      "doi": "10.1007/s11095-013-1016-5",
+      "abstract": "PURPOSE: To develop rapamycin-eluting electrospun polyurethane (PU) vascular grafts that could effectively suppress local smooth muscle cell (SMC) proliferation. METHODS: Rapamycin (RM) was incorporated in PU fibers by blend electrospinning using three distinct blending methods. The drug release profiles and the bioavailability of RM-containing PU fibers in the form of fibrous mats and vascular grafts were evaluated up to 77 days in vitro. RESULTS: RM-contained PU fibers generated by the three distinct blending methods exhibited significantly different fiber diameters (200-500 nm) and distinct RM release kinetics. Young's moduli of the electrospun fibrous mats increased with higher RM contents and decreased with larger fiber diameters. For all blending methods, RM release kinetics was characteristic of a Fickian diffusion for at least 77 days in vitro. RM-PU fibers generated via powder blending showed the highest encapsulation efficiency. The RM in grafts made of these fibers remained bioactive and was still able to inhibit smooth muscle cell proliferation after 77 days of continual in vitro release. CONCLUSIONS: Electrospun RM-containing PU fibers can serve as effective drug carriers for the local suppression of SMC proliferation and could be used as RM-eluting scaffolds for vascular grafts.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Use of remote film loading methodology to entrap sirolimus into liposomes: preparation, characterization and in vivo efficacy for treatment of restenosis.",
+      "journal": "International journal of pharmaceutics",
+      "year": "2011",
+      "pmid": "21554939",
+      "doi": "10.1016/j.ijpharm.2011.04.055",
+      "abstract": "The main objective of this study was to formulate an effective controlled-release liposomal drug delivery system for sirolimus (SIR), a potent antiproliferative and anti-inflammatory drug, to be used for the treatment of restenosis following local vascular delivery. Liposomes were prepared using remote film loading method and characterized with regard to entrapment efficiency (EE), size distribution and zeta potential. The effects of key formulation and proceeding variables on both EE and drug release were studied using a fractional factorial design. By means of this entrapment technique, 98% SIR incorporation was achieved. Nanoliposomes were found to have average size of 110 nm and zeta potential of -9 mV. Developed formulations were found to have prolonged drug release for up to 3 weeks in vitro; this was best fitted by the Higuchi model. Other scopes of this work were to determine the applicability of sirolimus-loaded nanoliposomes (SIR-L) as drug carriers for the treatment of restenosis and to evaluate the effect of the presence of rigid lipids on the in vivo efficacy of the liposomal carrier of SIR. In vivo studies in balloon injured rat carotid arteries revealed the potential of SIR-loaded liposomes as efficient local and controlled drug delivery systems to reduce restenosis.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

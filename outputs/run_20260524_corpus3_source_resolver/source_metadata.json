@@ -1,0 +1,9 @@
+{
+  "corpus_path": "corpus_3_data.txt",
+  "target_journal": "American Journal of Sports Medicine",
+  "image_context_read": false,
+  "uploaded_figure_count": 0,
+  "original_figure_source": "D:\\AI_engineer\\ai_prompt\\sci5 (4)\\sci5\\data\\#U8bed#U65993.docx",
+  "extracted_image_count": 10,
+  "source_matching_rule": "corpus_filename_rule: corpus_3_data.txt"
+}

@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "query": "rotator cuff repair tendon-to-bone healing fatty infiltration biological",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=rotator+cuff+repair+tendon-to-bone+healing+fatty+infiltration+biological&retmode=json&retmax=5",
+  "pmids": [
+    "41588846",
+    "40349799",
+    "35940739",
+    "24578118",
+    "21980023"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "success": true,
+  "query": "section paragraphs average risk high moderate introduction 21.0",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=section+paragraphs+average+risk+high+moderate+introduction+21.0&retmode=json&retmax=5",
+  "pmids": []
+}

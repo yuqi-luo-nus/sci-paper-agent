@@ -1,0 +1,6 @@
+{
+  "success": true,
+  "query": "rotator cuff repair tendon healing tendon-to-bone fibrocartilage regeneration biomechanical paragraph introduction status success pmid",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=rotator+cuff+repair+tendon+healing+tendon-to-bone+fibrocartilage+regeneration+biomechanical+paragraph+introduction+status+success+pmid&retmode=json&retmax=5",
+  "pmids": []
+}

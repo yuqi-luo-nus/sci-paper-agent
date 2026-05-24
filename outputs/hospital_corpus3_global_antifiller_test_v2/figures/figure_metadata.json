@@ -1,0 +1,169 @@
+[
+  {
+    "figure_number": "Figure 1",
+    "number": 1,
+    "caption": "Illustration of howrapamycin/polycaprolactone-polyethyleneglycol (RAPA/PCL-PEG) nanoparticles(NPs) reducefattyinfiltrationandpromote tendon healing in RCTs. The assembled NPs displayed an intensity-average hydrodynamic size of 78.33±0.13 nm with a polydispersity index(PDI) of 0.017±0.01 and an average zeta potential of -5.71±0.21 mV (Table 1​ and Figure 2B). The average encapsulation efficiency of RAPA in the RAPA/PCL-PEG NPs was 96.01±2.13%. The average loading efficiency of RAPA in the RAPA/PCL-PEG NPs was 61.56±2.95%(Table 2)",
+    "panels": [],
+    "modality": "schematic",
+    "time_points": [],
+    "groups": [],
+    "metrics": [],
+    "statistical_markers": [],
+    "magnification": [],
+    "scale_bar": "not detected",
+    "source_media": {
+      "index": "1",
+      "source_name": "word/media/image1.png",
+      "extracted_path": "outputs\\hospital_corpus3_global_antifiller_test_v2\\figures\\figure1.png"
+    }
+  },
+  {
+    "figure_number": "Figure 2",
+    "number": 2,
+    "caption": "Preparation and characterization of nanoparticles. A) Illustration of the structure of RAPA/PCL-PEG NPs B) The size of RAPA/PCL-PEG NPs. C) SEMmicrographs of RAPA/PCL-PEG NPs. D) The size and PDI of RAPA/PCL-PEG NPs over 7 days. E) Dissolution profiles of RAPA, RAPA/PCL NPs and RAPA/PCL-PEG NPs. F) Viability of the RMDSCs after incubation with RAPA/PCL-PEG NPs for 24 h. G) IF imaging showing the cellular uptake of PKH67. (* p < 0.001)",
+    "panels": [],
+    "modality": "schematic",
+    "time_points": [],
+    "groups": [],
+    "metrics": [],
+    "statistical_markers": [
+      "p < 0.001",
+      "*** p < 0.001"
+    ],
+    "magnification": [],
+    "scale_bar": "not detected",
+    "source_media": {
+      "index": "2",
+      "source_name": "word/media/image2.png",
+      "extracted_path": "outputs\\hospital_corpus3_global_antifiller_test_v2\\figures\\figure2.png"
+    }
+  },
+  {
+    "figure_number": "Figure 3",
+    "number": 3,
+    "caption": "The in vitro efficacy of RAPA/PCL-PEG nanoparticles on inhibition of adipogenesis. A) IF imaging showing the adipogenic marker BODIPY in the Con, RAPA 1 nM, RAPA 10 nM, and RAPA/PCL-PEG 10 nM groups. B) IF imaging showing the adipogenic marker Nile Red in the Con, RAPA 1 nM, RAPA 10 nM, and RAPA/PCL-PEG 10 nM groups. C) Quantification of the fluorescence intensity of BODIPY. D) Quantification of the Nile Red f luorescence intensity. E) Viability of the induced RMDSCs treated with RAPA and RAPA/PCL-PEG NPs. (* p < 0.05, p < 0.01, * p < 0.001, p < 0.0001)",
+    "panels": [],
+    "modality": "figure",
+    "time_points": [],
+    "groups": [],
+    "metrics": [],
+    "statistical_markers": [
+      "p < 0.05",
+      "p < 0.01",
+      "p < 0.001",
+      "p < 0.0001",
+      "* p < 0.05",
+      "** p < 0.01",
+      "*** p < 0.001",
+      "**** p < 0.0001"
+    ],
+    "magnification": [],
+    "scale_bar": "not detected",
+    "source_media": {
+      "index": "3",
+      "source_name": "word/media/image3.png",
+      "extracted_path": "outputs\\hospital_corpus3_global_antifiller_test_v2\\figures\\figure3.png"
+    }
+  },
+  {
+    "figure_number": "Figure 4",
+    "number": 4,
+    "caption": "Fatty infiltration in animal experiments. A) HE, BODIPY and Nile Red imaging of the supraspinatus in the Con, Transection, RAPA, and RAPA/PCL-PEG groups. B) Quantification of the fluorescence intensity of BODIPY. C) Quantification of the Nile Red fluorescence intensity. D) qRT‒PCR gene expression results of the adipogenic markers C/EBP𝛼 and PPAR𝛾.(*p< 0.05, p < 0.01, * p < 0.001, p < 0.0001)",
+    "panels": [],
+    "modality": "figure",
+    "time_points": [],
+    "groups": [],
+    "metrics": [],
+    "statistical_markers": [
+      "p< 0.05",
+      "p < 0.01",
+      "p < 0.001",
+      "p < 0.0001",
+      "*p< 0.05",
+      "** p < 0.01",
+      "*** p < 0.001",
+      "**** p < 0.0001"
+    ],
+    "magnification": [],
+    "scale_bar": "not detected",
+    "source_media": {
+      "index": "4",
+      "source_name": "word/media/image4.png",
+      "extracted_path": "outputs\\hospital_corpus3_global_antifiller_test_v2\\figures\\figure4.png"
+    }
+  },
+  {
+    "figure_number": "Figure 5",
+    "number": 5,
+    "caption": "MRI findings, the level of muscle atrophy and gait analysis. A) MRI imaging of the rotator cuff in the control (Con), transection, RAPA, and RAPA/PCL-PEG groups. Blue circles indicate the area of subscapularis’ belly. Yellow circles indicate the area of fatty infiltration. B) Quantification of the SNQbased on MRI imaging. C) Change in the wet muscle weight of the supraspinatus in the Con, transection, RAPA, and RAPA/PCL-PEG groups. D) Cross-sectional area of the supraspinatus in the Con, transection, RAPA, and RAPA/PCL-PEG groups. (* p < 0.05, * p < 0.001, p < 0.0001)",
+    "panels": [],
+    "modality": "MRI",
+    "time_points": [],
+    "groups": [],
+    "metrics": [
+      "SNQ"
+    ],
+    "statistical_markers": [
+      "p < 0.05",
+      "p < 0.001",
+      "p < 0.0001",
+      "* p < 0.05",
+      "*** p < 0.001",
+      "**** p < 0.0001"
+    ],
+    "magnification": [],
+    "scale_bar": "not detected",
+    "source_media": {
+      "index": "5",
+      "source_name": "word/media/image5.png",
+      "extracted_path": "outputs\\hospital_corpus3_global_antifiller_test_v2\\figures\\figure5.png"
+    }
+  },
+  {
+    "figure_number": "Figure 6",
+    "number": 6,
+    "caption": "H&E, Masson staining and tendon healing score. A) H&E and Masson staining in the Con, Transection, RAPA and RAPA/PCL-PEG groups. T tendon, B bone, I tendon to bone interface. White arrows indicate the location of fibers. B) Tendon healing score in the Con, Transection, RAPA, and RAPA/PCL-PEG groups. C) Maximum load of SS tendon in the Con, transection, RAPA, and RAPA/PCL-PEG groups. D) Stride length of the operated side in the Con, transection, RAPA, and RAPA/PCL-PEG groups. (* p < 0.05, p < 0.01, * p < 0.001, p < 0.0001). Mechanical testing demonstrated that the mechanical properties(maximum load, stiffness and strength) of SS tendons from the transection group were significantly inferior to those in the other three groups(Figure 6C and Table 3)",
+    "panels": [],
+    "modality": "histology",
+    "time_points": [],
+    "groups": [],
+    "metrics": [
+      "stiffness"
+    ],
+    "statistical_markers": [
+      "p < 0.05",
+      "p < 0.01",
+      "p < 0.001",
+      "p < 0.0001",
+      "* p < 0.05",
+      "** p < 0.01",
+      "*** p < 0.001",
+      "**** p < 0.0001"
+    ],
+    "magnification": [],
+    "scale_bar": "not detected",
+    "source_media": {
+      "index": "6",
+      "source_name": "word/media/image6.png",
+      "extracted_path": "outputs\\hospital_corpus3_global_antifiller_test_v2\\figures\\figure6.png"
+    }
+  },
+  {
+    "figure_number": "Figure 7",
+    "number": 7,
+    "caption": "Flow Diagram of the Experimental Design. Con (N = 15) is the control group",
+    "panels": [],
+    "modality": "schematic",
+    "time_points": [],
+    "groups": [],
+    "metrics": [],
+    "statistical_markers": [],
+    "magnification": [],
+    "scale_bar": "not detected",
+    "source_media": {
+      "index": "7",
+      "source_name": "word/media/image7.png",
+      "extracted_path": "outputs\\hospital_corpus3_global_antifiller_test_v2\\figures\\figure7.png"
+    }
+  }
+]

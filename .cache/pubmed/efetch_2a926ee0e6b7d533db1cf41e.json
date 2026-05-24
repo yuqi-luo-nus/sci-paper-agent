@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "42002715",
+    "41893346",
+    "41732102",
+    "41619700",
+    "41488659"
+  ],
+  "records": [
+    {
+      "title": "Axillary Pathologic Complete Response as a Stronger Prognostic Marker than Breast pCR in Clinically Node-Positive Stage II-III Breast Cancer.",
+      "journal": "Annals of surgical oncology",
+      "year": "2026",
+      "pmid": "42002715",
+      "doi": "10.1245/s10434-026-19630-0",
+      "abstract": "BACKGROUND: Pathologic complete response (pCR) after neoadjuvant systemic therapy (NAST) predicts improved survival in breast cancer, but the relative prognostic value of breast versus axillary pCR in initially node-positive disease remains unclear. METHODS: We analyzed 455 patients with clinically node-positive stage II-III breast cancer treated with NAST (2010-2022). Patients were classified by breast-axilla response patterns: both-site pCR (n = 99), breast-only pCR (n = 24), axilla-only pCR (n = 117), and neither pCR (n = 215). The primary endpoint was invasive disease-free survival (IDFS); overall survival (OS) was secondary. Multivariable Cox models assessed prognostic associations adjusted for clinicopathologic covariates. RESULTS: Median follow-up was 57.2 months; 135 IDFS events, and 118 deaths occurred. In head-to-head analysis, axillary pCR showed numerically stronger prognostic associations than breast pCR (IDFS adjusted hazard ratio [aHR] 0.441 vs. 0.501; OS aHR 0.373 vs. 0.544). Compared with neither pCR, both-site pCR (IDFS aHR 0.217, 95% confidence interval [CI] 0.12-0.394) and pooled discordant response patterns achieving one-site pCR (aHR 0.464, 95% CI 0.304-0.709) demonstrated favorable outcomes, whereas breast-only pCR, observed in small, underpowered subgroup (n = 24), did not show a statistically significant benefit (aHR 0.928, P = 0.849). Five-year IDFS was 89% (both-site pCR), 77% (axilla-only pCR), 65% (breast-only pCR), and 63% (neither pCR). Findings remained robust in sensitivity analyses restricted to biopsy-confirmed node-positive patients and ALND-only subsets. CONCLUSIONS: In clinically node-positive breast cancer treated with NAST, axillary pCR showed numerically stronger prognostic associations than breast pCR, although this apparent difference should be interpreted cautiously. Post-neoadjuvant nodal status may help to refine risk stratification and inform adjuvant treatment planning.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "HbA1c as a Continuous Marker of Microvascular Vulnerability: Development of a Non-Linear Risk Framework in a Real-World Cohort.",
+      "journal": "Metabolites",
+      "year": "2026",
+      "pmid": "41893346",
+      "doi": "10.3390/metabo16030197",
+      "abstract": "BACKGROUND: Glycated hemoglobin (HbA1c) is widely used for the diagnosis and monitoring of diabetes mellitus; however, its interpretation is largely based on fixed diagnostic thresholds. This study moves beyond describing a glycemic continuum by translating the non-linear HbA1c-microvascular relationship into an individualized risk estimation framework. METHODS: In this cross-sectional observational study, adult subjects from a real-world clinical cohort were analyzed using HbA1c as a continuous variable. Associations between HbA1c and metabolic parameters were assessed using correlation analysis. Linear regression was applied to evaluate the relationship between HbA1c and cumulative diabetes-related complication burden. Non-linear associations between HbA1c and the risk of presenting at least one complication were explored using restricted cubic spline logistic regression models. Additional risk estimation analyses focused on the HbA1c gray zone (5.5-6.4%). RESULTS: HbA1c showed a strong continuous association with fasting plasma glucose (ρ = 0.73, p < 0.001) and was positively associated with cumulative complication burden (β = 0.016 per 1% increase in HbA1c, p = 0.009). Non-linear modeling revealed a progressive increase in complication risk beginning below the diagnostic threshold for diabetes, with an inflection of the risk curve within the HbA1c gray zone. Individuals within this interval exhibited a higher prevalence and increased odds of presenting at least one complication compared with lower HbA1c values, although some estimates did not reach statistical significance. CONCLUSIONS: HbA1c acts as a continuous and non-linear marker of metabolic stress, with potentially biologically meaningful increases in complication risk emerging below traditional diagnostic thresholds. We demonstrate a non-linear acceleration of microvascular risk within the 5.5-6.4% interval, rather than a simple linear gradient. These findings support the concept of a glycemic risk continuum and highlight the clinical relevance of the HbA1c sub-diagnostic interval for early risk stratification and preventive strategies.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "The Association Between the Aggregate Index of Systemic Inflammation (AISI) and Prevalence of Psoriasis: Cross Sectional NHANES Study 2003-2006 and 2009-2014.",
+      "journal": "Experimental dermatology",
+      "year": "2026",
+      "pmid": "41732102",
+      "doi": "10.1111/exd.70224",
+      "abstract": "The aggregate index of systemic inflammation (AISI), calculated from monocyte, neutrophil, lymphocyte, and platelet counts, is a blood-count-derived composite marker of systemic inflammation. This cross-sectional study aimed to examine the association between AISI and the prevalence of psoriasis among U.S. adults. The dataset was obtained from the National Health and Nutrition Examination Survey (NHANES) database from 2003 to 2006 and from 2009 to 2014. The relevant covariates were adjusted during the analysis. We employed restricted cubic spline (RCS) regression and logistic regression frameworks to statistically assess the correlation between the AISI standard and psoriasis. The study also included subgroup analyses to determine whether the effectiveness of AISI varied among different categories. Compared with individuals without psoriasis, participants with psoriasis had higher AISI values. A total of 17 776 participants were included in the analysis. In multivariable logistic regression analyses, higher AISI levels were independently associated with higher odds of prevalent psoriasis after adjustment for potential confounders (p for trend < 0.001). Restricted cubic spline analyses demonstrated an approximately linear positive association between ln-transformed AISI and psoriasis prevalence (p for non-linearity > 0.05). Subgroup analyses showed no statistically significant interactions across most strata, suggesting overall consistency of the association. Receiver operating characteristic analysis indicated that AISI had limited discriminatory ability for prevalent psoriasis, with an AUC (95% CI) of 0.58 (0.55-0.60). In this large, population-based cross-sectional study, higher AISI levels were associated with the prevalence of psoriasis among U.S. adults. Given the cross-sectional design and the modest discriminatory ability (AUC = 0.58), AISI is best interpreted as a correlate of systemic inflammation rather than as a marker with predictive or causal utility for psoriasis.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Temperature at admission and mortality in older adults with infection: Limited prognostic value in non-sepsis cases.",
+      "journal": "The American journal of emergency medicine",
+      "year": "2026",
+      "pmid": "41619700",
+      "doi": "10.1016/j.ajem.2026.01.045",
+      "abstract": "BACKGROUND: Temperature abnormalities are established prognostic markers in sepsis, but their predictive value in older adults with infection without sepsis remains unclear. OBJECTIVE: To examine the association between arrival temperature and 28-day all-cause mortality among emergency department patients aged ≥65 years with infection, stratified by sepsis status. METHODS: We performed a post-hoc analysis of a prospective cohort from a Danish emergency department. Sepsis was defined as infection plus an acute ≥2 point increase in the Sequential Organ Failure Assessment (SOFA) score. Propensity score matching balanced covariates between groups. The restricted cubic spline regression modelled non-linear temperature-mortality associations. Sensitivity analyses excluded patients with comorbidities that affected baseline SOFA and used the National Early Warning Score (NEWS2) to classify likely sepsis. RESULTS: Among 1431 patients (median age 78.9 years; 49.3% male), 545 (38.1%) met sepsis criteria. In non-sepsis patients, mortality was stable across 36-41 °C with no statistically significant association (global spline p = 0.320), although a modest increase was observed below 36 °C. In sepsis, hypothermia (<36 °C) was associated with higher mortality, whereas fever (>38 °C) was protective. At temperature extremes (<36 °C and > 39 °C), confidence intervals widened substantially due to sparse data. Findings were consistent across sensitivity analyses. CONCLUSIONS: In older adults with infection but without sepsis, arrival temperature did not predict 28-day mortality. In sepsis, hypothermia was associated with higher mortality, and fever with lower mortality. The prognostic interpretation of very low or very high temperatures remains uncertain, suggesting clinical caution in these temperature ranges.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Joint association between pan-immune inflammation value and physical pain with self-perception of patients in rheumatoid arthritis: a retrospective cohort study employing traditional statistics and interpretable machine learning.",
+      "journal": "Frontiers in immunology",
+      "year": "2025",
+      "pmid": "41488659",
+      "doi": "10.3389/fimmu.2025.1711081",
+      "abstract": "BACKGROUND: Patients with rheumatoid arthritis (RA) frequently experience increased physical pain and impaired self-perception. However, the combined impact of the pan-immune-inflammation value (PIV) and the visual analogue scale (VAS), representing subjective pain on SPP has not been thoroughly investigated. METHODS: This retrospective cohort study included baseline clinical data of patients with RA admitted to the First Affiliated Hospital of Anhui University of Chinese Medicine. The study outcome was defined as SPP scores, while the exposure variables were the initial PIV and VAS values. The associations were evaluated using Spearman's correlation, restricted cubic splines, and multivariate logistic regression. Interaction effects were evaluated by incorporating product terms, and potential mechanisms were explored through mediation analysis. Additionally, Extreme gradient boosting (XGBoost) models were developed for SPP outcomes, followed by the Shapley Additive exPlanations (SHAP) method to explain predicted values. RESULTS: The analysis included 1,426 patients with RA. Patients with concurrent high levels of PIV and VAS exhibited significantly elevated inflammatory markers and the poorest SPP scores (all P < 0.001). Higher levels of PIV and VAS were independently associated with increased risks of deterioration across multiple SPP domains, with significant multiplicative and additive interactions observed. Compared with the low PIV and low VAS group, the high PIV and high VAS group demonstrated the greatest risk of decline in physical functioning, bodily pain, vitality, role-emotional, mental health, the Chinese Patient-Reported Activity Index for RA (CPRI-RA), Syndrome Score of Dampness-Heat, and Syndrome Score of Dampness Stagnancy due to Spleen Deficiency. Mediation analysis revealed VAS partially mediated the association between PIV and several SPP outcomes. The XGBoost models integrating PIV and VAS achieved superior predictive performance for social functioning and CPRI-RA (AUC = 0.755 and 0.748, respectively). SHAP analysis identified VAS and PIV as the most important predictive features. CONCLUSION: PIV and VAS are independent and synergistic risk factors for impaired SPP in RA patients. Combined assessment of PIV and VAS improves the prediction of SPP deterioration and may serve as a valuable strategy for optimizing clinical management.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

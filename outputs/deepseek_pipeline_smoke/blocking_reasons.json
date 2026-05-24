@@ -1,0 +1,41 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Abstract above maximum word count: 7288 > 400"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Introduction below minimum word count: 0 < 1200"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Materials and Methods below minimum word count: 0 < 2200"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Results below minimum word count: 0 < 1800"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Discussion below minimum word count: 0 < 2200"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "References below minimum count: 12 < 40"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 7480 < 8000"
+    },
+    {
+      "gate": "methods_subsections",
+      "reason": "Methods missing general structure categories: study_design, study_object, grouping_or_exposure, procedure_or_collection, outcome_measures, statistical_analysis (0/6 detected)"
+    },
+    {
+      "gate": "methods_subsections",
+      "reason": "Methods missing general structure category: statistical_analysis"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "section": "Title",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "biomaterial"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Structured Abstract",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "healing",
+        "biomaterial"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Materials and Methods",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "mri",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "biomaterial"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Results",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "mri",
+        "nanoparticle",
+        "pcl-peg",
+        "rapamycin",
+        "rat",
+        "rotator cuff",
+        "snq",
+        "stiffness",
+        "tendon",
+        "biomaterial",
+        "SNQ"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Discussion",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "healing",
+        "biomaterial"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Figure Legends",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "masson",
+        "mri",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rat",
+        "rotator cuff",
+        "snq",
+        "stiffness",
+        "tendon",
+        "healing",
+        "SNQ",
+        "Masson"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    }
+  ],
+  "issues": [
+    "Evidence guard passed for required manuscript sections."
+  ]
+}

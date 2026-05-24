@@ -1,0 +1,29 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Materials and Methods below minimum word count: 1646 < 2200"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Results below minimum word count: 250 < 1800"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Discussion below minimum word count: 757 < 2200"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "References below minimum count: 12 < 40"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 4207 < 8000"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: not detected in the source caption (10)"
+    }
+  ]
+}

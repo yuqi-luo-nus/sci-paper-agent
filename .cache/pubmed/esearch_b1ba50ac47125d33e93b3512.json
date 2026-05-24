@@ -1,0 +1,6 @@
+{
+  "success": true,
+  "query": "pubmed success paragraphs mode",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=pubmed+success+paragraphs+mode&retmode=json&retmax=5",
+  "pmids": []
+}

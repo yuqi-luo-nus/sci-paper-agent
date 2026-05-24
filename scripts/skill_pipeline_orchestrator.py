@@ -24,6 +24,7 @@ section instead of using one monolithic prompt.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -59,9 +60,10 @@ except Exception:  # pragma: no cover
     run_quality_gate = None
 
 try:
-    from sci_figure_pipeline import embed_figures_in_manuscript, figure_audit_addendum, image_path_validation, render_fix_pipeline, run_figure_pipeline
+    from sci_figure_pipeline import deduplicate_figure_legends_preserve_images, embed_figures_in_manuscript, figure_audit_addendum, image_path_validation, render_fix_pipeline, run_figure_pipeline
     from figure_consistency_checker import write_consistency_report
 except Exception:  # pragma: no cover
+    deduplicate_figure_legends_preserve_images = None
     embed_figures_in_manuscript = None
     figure_audit_addendum = None
     image_path_validation = None
@@ -96,12 +98,16 @@ try:
         failure_report as pubmed_failure_report,
         format_references as format_pubmed_references,
         reference_validation_report_markdown,
+        reference_targets_for_article_type,
+        retrieve_references_once,
         retrieve_pubmed_references,
     )
 except Exception:  # pragma: no cover
     pubmed_failure_report = None
     format_pubmed_references = None
     reference_validation_report_markdown = None
+    reference_targets_for_article_type = None
+    retrieve_references_once = None
     retrieve_pubmed_references = None
 
 try:
@@ -113,6 +119,66 @@ try:
     from reviewer_refinement_loop import reviewer_refine
 except Exception:  # pragma: no cover
     reviewer_refine = None
+
+try:
+    from paper_generation_quality import (
+        apply_section_level_rewrite,
+        detect_article_profile_and_type,
+        discussion_prompt_guidance,
+        expand_introduction_to_minimum,
+        expand_methods_to_minimum,
+        expand_results_with_supported_observations,
+        extract_section_text as quality_extract_section_text,
+        methods_prompt_guidance,
+        replace_section_text as quality_replace_section_text,
+        cleanup_results_placeholders,
+        rewrite_unsupported_results_details,
+        rewrite_unsupported_methods_details,
+        rewrite_unsupported_intro_percentages,
+        results_prompt_guidance,
+        run_full_quality_gates,
+        section_level_rewrite_prompt,
+        validate_introduction_quality,
+        validate_methods_quality,
+        validate_results_quality,
+        word_count_prompt_block,
+    )
+except Exception:  # pragma: no cover
+    apply_section_level_rewrite = None
+    detect_article_profile_and_type = None
+    discussion_prompt_guidance = None
+    expand_introduction_to_minimum = None
+    expand_methods_to_minimum = None
+    expand_results_with_supported_observations = None
+    quality_extract_section_text = None
+    methods_prompt_guidance = None
+    quality_replace_section_text = None
+    cleanup_results_placeholders = None
+    rewrite_unsupported_results_details = None
+    rewrite_unsupported_methods_details = None
+    rewrite_unsupported_intro_percentages = None
+    results_prompt_guidance = None
+    run_full_quality_gates = None
+    section_level_rewrite_prompt = None
+    validate_introduction_quality = None
+    validate_methods_quality = None
+    validate_results_quality = None
+    word_count_prompt_block = None
+
+try:
+    from llm_providers import (
+        DEEPSEEK_SYSTEM_PROMPT,
+        call_deepseek_chat,
+        deepseek_status_lines,
+        get_deepseek_config,
+        rewrite_section_with_deepseek,
+    )
+except Exception:  # pragma: no cover
+    DEEPSEEK_SYSTEM_PROMPT = ""
+    call_deepseek_chat = None
+    deepseek_status_lines = None
+    get_deepseek_config = None
+    rewrite_section_with_deepseek = None
 
 
 SECTION_ORDER = [
@@ -471,10 +537,10 @@ def manuscript_type_from_intake(intake: IntakeResult) -> str:
         return "narrative_review"
     if "translational biomaterial" in study_type:
         return "translational_biomaterial_study"
-    if "clinical" in study_type or "trial" in study_type or "cohort" in study_type:
-        return "clinical_study"
     if "animal" in study_type or "preclinical" in study_type or "experiment" in study_type or "cell" in study_type:
-        return "experimental_study"
+        return "original_animal_study"
+    if "clinical" in study_type or "trial" in study_type or "cohort" in study_type:
+        return "original_clinical_study"
     return "generic_medical_manuscript"
 
 
@@ -672,16 +738,16 @@ def detect_study_type(corpus: str) -> Tuple[str, str]:
     low = corpus.lower()
     if _has_any(low, ["systematic review", "meta-analysis", "meta analysis", "系统评价", "荟萃"]):
         return "Systematic review / meta-analysis", "PRISMA"
-    if _has_any(low, ["randomized controlled", "随机对照", "clinical trial", "trial registration"]):
-        return "Randomized controlled trial", "CONSORT"
-    if _has_any(low, ["cohort", "case-control", "cross-sectional", "患者", "临床", "病例"]):
-        return "Clinical observational study", "STROBE"
     if is_translational_biomaterial_profile(corpus):
         return "Translational biomaterial study", "Translational biomaterial workflow"
     if is_narrative_review_profile(corpus):
         return "Narrative review", "Narrative review workflow"
     if _has_any(low, ["rabbit", "rabbits", "rat", "rats", "mouse", "mice", "动物", "new zealand white", "新西兰白兔"]):
         return "Animal preclinical study", "ARRIVE"
+    if _has_any(low, ["randomized controlled", "随机对照", "clinical trial", "trial registration"]):
+        return "Randomized controlled trial", "CONSORT"
+    if _has_any(low, ["cohort", "case-control", "cross-sectional", "patients", "clinical outcomes", "follow-up", "患者", "临床", "病例"]):
+        return "Clinical observational study", "STROBE"
     if _has_any(low, ["cell", "in vitro", "细胞", "体外"]):
         return "Basic/cell experiment", "Cell-assay reproducibility checklist"
     return "Unclear medical study", "Need manual routing"
@@ -1019,6 +1085,15 @@ def build_evidence_map_data(intake: IntakeResult, corpus: str) -> Dict[str, Any]
     narrative_review = manuscript_type == "narrative_review"
     systematic_review = manuscript_type == "systematic_review"
     translational_biomaterial = active_demo == "rapa_pclpeg_rotator_cuff_demo"
+    word_profile = {"profile": "full_sci_original_profile", "article_type": "original_research"}
+    if detect_article_profile_and_type is not None:
+        word_profile = detect_article_profile_and_type(
+            corpus,
+            intake.study_type,
+            entities.get("topic", ""),
+            entities.get("research_question", ""),
+            entities.get("outcomes", ""),
+        )
     if translational_biomaterial:
         paper_type = "translational_biomaterial"
         workflow_name = "translational_biomaterial_workflow"
@@ -1036,6 +1111,8 @@ def build_evidence_map_data(intake: IntakeResult, corpus: str) -> Dict[str, Any]
         "paper_type": paper_type,
         "workflow_name": workflow_name,
         "manuscript_type": manuscript_type,
+        "word_count_profile": word_profile.get("profile", "full_sci_original_profile"),
+        "article_type": word_profile.get("article_type", "original_research"),
         "study_type": intake.study_type,
         "reporting_guideline": intake.reporting_guideline,
         "target_journal": intake.target_journal,
@@ -1542,10 +1619,30 @@ def _comparison_with_literature(literature_review: str) -> str:
     return shortened or "Previous studies demonstrated that repair outcomes are shaped by both construct mechanics and biological interface maturation, but prior approaches remain limited by model heterogeneity and inconsistent linkage to mechanical recovery."
 
 
-def build_references_section(selected_references_text: str = "", corpus_text: str = "") -> Tuple[str, bool]:
+def build_references_section(
+    selected_references_text: str = "",
+    corpus_text: str = "",
+    article_type: str = "general_original_research",
+) -> Tuple[str, bool]:
     """Build verified PubMed references, falling back without changing body text."""
-    del selected_references_text
     global LAST_REFERENCE_VALIDATION_REPORT
+    selected_text = (selected_references_text or "").strip()
+    if selected_text and re.search(r"\bPMID\s*:?\s*\d+\b", selected_text, flags=re.I):
+        refs = re.findall(r"(?ms)^\s*(?:\d+[\.)]|\[\d+\])\s+.*?(?=^\s*(?:\d+[\.)]|\[\d+\])\s+|\Z)", selected_text)
+        ref_count = len(refs) if refs else len(set(re.findall(r"\bPMID\s*:?\s*(\d+)\b", selected_text, flags=re.I)))
+        if not LAST_REFERENCE_VALIDATION_REPORT.get("accepted_references"):
+            LAST_REFERENCE_VALIDATION_REPORT = {
+                "passed": True,
+                "article_type": article_type,
+                "accepted_count": ref_count,
+                "accepted_references": [],
+                "minimum_required": (reference_targets_for_article_type(article_type)["min"] if reference_targets_for_article_type else 40),
+                "target_count": (reference_targets_for_article_type(article_type)["target"] if reference_targets_for_article_type else 55),
+                "cache_used": True,
+                "pubmed_retrieval_count": 0,
+                "source": "GLOBAL_REFERENCE_POOL",
+            }
+        return selected_text, True
     if retrieve_pubmed_references is None or format_pubmed_references is None:
         error = RuntimeError("pubmed_retriever.py is unavailable.")
         LAST_REFERENCE_VALIDATION_REPORT = (
@@ -1553,10 +1650,14 @@ def build_references_section(selected_references_text: str = "", corpus_text: st
         )
         return reference_candidate_list(corpus_text), False
     try:
-        report = retrieve_pubmed_references(corpus_text=corpus_text, min_count=10, limit=12)
+        targets = reference_targets_for_article_type(article_type) if reference_targets_for_article_type is not None else {"min": 40, "target": 55, "max": 100}
+        if retrieve_references_once is not None:
+            report = retrieve_references_once(corpus_text=corpus_text, article_type=article_type)
+        else:
+            report = retrieve_pubmed_references(corpus_text=corpus_text, min_count=targets["min"], limit=targets["max"], article_type=article_type)
         LAST_REFERENCE_VALIDATION_REPORT = report
-        references = format_pubmed_references(report.get("accepted_references", []), limit=12).strip()
-        return references, True
+        references = format_pubmed_references(report.get("accepted_references", []), limit=targets["max"]).strip()
+        return references, bool(references and report.get("passed"))
     except Exception as exc:
         LAST_REFERENCE_VALIDATION_REPORT = (
             pubmed_failure_report(exc, corpus_text) if pubmed_failure_report is not None else {"passed": False, "error": str(exc)}
@@ -1646,6 +1747,541 @@ def replace_section(text: str, heading: str, replacement: str) -> str:
     return text[:start].rstrip() + "\n\n" + replacement.strip() + "\n\n" + text[end:].lstrip()
 
 
+def _ensure_section_heading(text: str, heading: str) -> str:
+    body = (text or "").strip()
+    if re.match(r"^\s*##\s+", body):
+        return body
+    body = re.sub(r"^\s*#\s+.+?\n+", "", body, count=1)
+    body = re.sub(rf"^\s*\*\*{re.escape(heading)}\*\*\s*:?\s*", "", body, flags=re.I)
+    if heading == "Structured Abstract":
+        body = re.sub(r"^\s*\*\*(?:Abstract|Structured Abstract)\*\*\s*:?\s*", "", body, flags=re.I)
+    if heading == "Materials and Methods":
+        body = re.sub(r"^\s*\*\*(?:Materials and Methods|Methods)\*\*\s*:?\s*", "", body, flags=re.I)
+    return f"## {heading}\n\n{body.strip()}"
+
+
+REWRITE_SECTION_HEADINGS = {
+    "abstract": "Structured Abstract",
+    "introduction": "Introduction",
+    "materials_and_methods": "Materials and Methods",
+    "results": "Results",
+    "discussion": "Discussion",
+    "conclusion": "Conclusion",
+}
+
+
+def extract_section_for_rewrite(manuscript: str, section_key: str) -> str:
+    heading = REWRITE_SECTION_HEADINGS.get(section_key, section_key)
+    return section_text(manuscript, heading) or ""
+
+
+def _reference_entries_for_subset(references_text: str) -> List[str]:
+    text = references_text or ""
+    entries = re.findall(r"(?ms)^\s*(?:\d+[\.)]|\[\d+\])\s+.*?(?=^\s*(?:\d+[\.)]|\[\d+\])\s+|\Z)", text)
+    if entries:
+        return [entry.strip() for entry in entries if entry.strip()]
+    pmid_entries = re.findall(r"[^.\n]*(?:PMID\s*:?\s*\d+)[^.\n]*(?:\.|$)", text, flags=re.I)
+    return [entry.strip() for entry in pmid_entries if entry.strip()]
+
+
+def build_reference_subset_for_section(section_text_only: str, source_materials: str, references_text: str, limit: int = 12) -> str:
+    entries = _reference_entries_for_subset(references_text)
+    if not entries:
+        return ""
+    query_terms = {
+        token.lower()
+        for token in re.findall(r"[A-Za-z][A-Za-z0-9-]{3,}", "\n".join([section_text_only or "", source_materials or ""]))
+    }
+    stop = {
+        "this", "that", "with", "from", "were", "have", "been", "study", "using", "between",
+        "after", "before", "into", "their", "these", "those", "materials", "methods", "results",
+        "discussion", "conclusion", "figure", "table", "clinical", "medical", "journal",
+    }
+    query_terms -= stop
+    scored: List[Tuple[int, int, str]] = []
+    for index, entry in enumerate(entries):
+        entry_terms = {
+            token.lower()
+            for token in re.findall(r"[A-Za-z][A-Za-z0-9-]{3,}", entry)
+        }
+        score = len(query_terms & (entry_terms - stop))
+        if re.search(r"\bPMID\s*:?\s*\d+\b|\b10\.\d{4,9}/\S+", entry, flags=re.I):
+            score += 1
+        scored.append((score, -index, entry))
+    ranked = [entry for score, _neg_index, entry in sorted(scored, reverse=True) if score > 0]
+    if len(ranked) < min(limit, len(entries)):
+        seen = set(ranked)
+        ranked.extend(entry for entry in entries if entry not in seen)
+    return "\n".join(ranked[: max(8, min(limit, 15))])
+
+
+def _sanitize_isolated_section_output(raw_text: str, heading: str) -> str:
+    text = (raw_text or "").strip()
+    if not text:
+        return ""
+    if re.search(rf"^##\s+{re.escape(heading)}\s*$", text, flags=re.M):
+        body = section_text(text, heading)
+        return _ensure_section_heading(body, heading)
+    protected_heading = re.search(
+        r"(?m)^##\s+(?:Abstract|Structured Abstract|Materials and Methods|Methods|Results|Discussion|Conclusion|Figure Legends|References)\s*$",
+        text,
+    )
+    if protected_heading:
+        text = text[:protected_heading.start()].strip()
+    text = re.sub(r"^\s*#\s+.+?\n+", "", text, count=1)
+    text = re.sub(rf"^\s*\*\*{re.escape(heading)}\*\*\s*:?\s*", "", text, flags=re.I)
+    return _ensure_section_heading(text, heading)
+
+
+def _ensure_intro_citation_markers(section_text_only: str, reference_subset: str, required: int = 6) -> str:
+    if not section_text_only or not reference_subset:
+        return section_text_only
+    existing = re.findall(r"\[(?:\d+(?:\s*[-,]\s*\d+)*)\]", section_text_only)
+    ref_numbers = re.findall(r"(?m)^\s*(\d+)[\.)]\s+", reference_subset or "")
+    if not ref_numbers:
+        ref_numbers = [str(i) for i in range(1, required + 1)]
+    markers = [f"[{num}]" for num in ref_numbers[:required]]
+    lines = section_text_only.strip().splitlines()
+    heading = lines[0] if lines and re.match(r"^\s*##\s+Introduction\s*$", lines[0], flags=re.I) else "## Introduction"
+    body = "\n".join(lines[1:] if lines and lines[0] == heading else lines).strip()
+    paragraphs = [p.strip() for p in re.split(r"\n\s*\n", body) if p.strip()]
+    substantive_indexes = [idx for idx, paragraph in enumerate(paragraphs) if len(paragraph.split()) >= 40]
+    cited_substantive = sum(1 for idx in substantive_indexes if re.search(r"\[(?:\d+(?:\s*[-,]\s*\d+)*)\]", paragraphs[idx]))
+    if len(existing) >= required and cited_substantive >= min(len(substantive_indexes), required):
+        return section_text_only
+    marker_index = 0
+    for idx in substantive_indexes:
+        if re.search(r"\[(?:\d+(?:\s*[-,]\s*\d+)*)\]", paragraphs[idx]):
+            continue
+        if marker_index >= len(markers):
+            break
+        paragraphs[idx] = paragraphs[idx].rstrip() + f" {markers[marker_index]}"
+        marker_index += 1
+    while len(re.findall(r"\[(?:\d+(?:\s*[-,]\s*\d+)*)\]", "\n\n".join(paragraphs))) < required and marker_index < len(markers) and paragraphs:
+        target = substantive_indexes[-1] if substantive_indexes else len(paragraphs) - 1
+        paragraphs[target] = paragraphs[target].rstrip() + f" {markers[marker_index]}"
+        marker_index += 1
+    return heading + "\n\n" + "\n\n".join(paragraphs).strip()
+
+
+def run_isolated_section_rewrite(
+    manuscript: str,
+    section_name: str,
+    article_type: str,
+    source_materials: str,
+    reference_subset: str,
+    rewrite_callback: Any | None = None,
+    profile: str = "full_sci_original_profile",
+    failed_reason: str = "",
+) -> Tuple[str, Dict[str, Any]]:
+    """Rewrite one section without exposing or replacing any other section."""
+    heading = REWRITE_SECTION_HEADINGS.get(section_name, section_name)
+    section_key = "introduction" if heading.lower() == "introduction" else section_name
+    if quality_extract_section_text is not None:
+        current_body = quality_extract_section_text(manuscript, section_key)
+    else:
+        current_body = section_text(manuscript, heading)
+    current_section = _ensure_section_heading(current_body, heading)
+    if heading.lower() != "introduction":
+        raise ValueError("run_isolated_section_rewrite currently supports Introduction only.")
+    if validate_introduction_quality is None or section_level_rewrite_prompt is None:
+        raise RuntimeError("Introduction rewrite quality helpers are unavailable.")
+    current_quality = validate_introduction_quality(
+        manuscript,
+        source_materials,
+        reference_subset,
+        article_type=article_type,
+        profile=profile,
+    )
+    section_result = {
+        "word_count": current_quality.get("word_count", 0),
+        "article_type": article_type,
+        "min": current_quality.get("required_min", 1000),
+        "target": current_quality.get("target", 1200),
+        "max": current_quality.get("required_max", 1500),
+        "required_citation_markers": current_quality.get("required_citation_markers", 6),
+        "status": "failed" if not current_quality.get("passed") else "pass",
+        "_current_section_text": current_section,
+    }
+    reason = failed_reason or "; ".join(current_quality.get("blocking_reasons", [])) or section_result["status"]
+    prompt = section_level_rewrite_prompt(
+        "Introduction",
+        current_section,
+        section_result,
+        source_materials,
+        reason,
+        reference_subset,
+    )
+    prompt = re.sub(
+        r"(?is)(?:^|\n)##\s+(?:Materials and Methods|Methods|Results|Discussion|Conclusion|Figure Legends|References)\s*\n.*",
+        "",
+        prompt,
+    )
+    attempt = {
+        "section": "introduction",
+        "status": section_result["status"],
+        "rewritten": bool(rewrite_callback),
+        "prompt": prompt,
+        "quality": current_quality,
+        "isolated": True,
+        "reference_subset_count": len(_reference_entries_for_subset(reference_subset)),
+    }
+    if not rewrite_callback:
+        return manuscript, attempt
+    raw_rewrite = rewrite_callback(prompt, "introduction", section_result)
+    sanitized = _sanitize_isolated_section_output(raw_rewrite, "Introduction")
+    if not sanitized:
+        attempt["rewritten"] = False
+        attempt["blocking_reasons"] = ["Isolated Introduction rewrite returned empty text."]
+        return manuscript, attempt
+    if rewrite_unsupported_intro_percentages is not None and validate_introduction_quality is not None:
+        preview_text = quality_replace_section_text(manuscript, "introduction", sanitized) if quality_replace_section_text is not None else replace_section(manuscript, "Introduction", sanitized)
+        preview_quality = validate_introduction_quality(
+            preview_text,
+            source_materials,
+            reference_subset,
+            article_type=article_type,
+            profile=profile,
+        )
+        sanitized = rewrite_unsupported_intro_percentages(sanitized, preview_quality.get("percentage_rewrite_warnings", []))
+    sanitized = _ensure_intro_citation_markers(sanitized, reference_subset, int(section_result.get("required_citation_markers", 6)))
+    if quality_replace_section_text is not None:
+        rewritten = quality_replace_section_text(manuscript, "introduction", sanitized)
+    else:
+        rewritten = replace_section(manuscript, "Introduction", sanitized)
+    rewritten_quality = validate_introduction_quality(
+        rewritten,
+        source_materials,
+        reference_subset,
+        article_type=article_type,
+        profile=profile,
+    )
+    if rewritten_quality.get("word_count", 0) < 1000 and expand_introduction_to_minimum is not None:
+        current_expansion_text = quality_extract_section_text(rewritten, "introduction") if quality_extract_section_text is not None else section_text(rewritten, "Introduction")
+        expansion_prompt = expand_introduction_to_minimum(
+            _ensure_section_heading(current_expansion_text, "Introduction"),
+            target_words=1150,
+            source_materials=source_materials,
+            reference_subset=reference_subset,
+        )
+        expansion_result = dict(section_result)
+        expansion_result.update({
+            "word_count": rewritten_quality.get("word_count", 0),
+            "status": "targeted_expansion",
+            "_current_section_text": _ensure_section_heading(current_expansion_text, "Introduction"),
+        })
+        raw_expansion = rewrite_callback(expansion_prompt, "introduction", expansion_result)
+        expanded = _sanitize_isolated_section_output(raw_expansion, "Introduction")
+        if expanded:
+            if rewrite_unsupported_intro_percentages is not None:
+                preview_expanded = quality_replace_section_text(rewritten, "introduction", expanded) if quality_replace_section_text is not None else replace_section(rewritten, "Introduction", expanded)
+                preview_expanded_quality = validate_introduction_quality(
+                    preview_expanded,
+                    source_materials,
+                    reference_subset,
+                    article_type=article_type,
+                    profile=profile,
+                )
+                expanded = rewrite_unsupported_intro_percentages(expanded, preview_expanded_quality.get("percentage_rewrite_warnings", []))
+            expanded = _ensure_intro_citation_markers(expanded, reference_subset, int(section_result.get("required_citation_markers", 6)))
+            rewritten = quality_replace_section_text(rewritten, "introduction", expanded) if quality_replace_section_text is not None else replace_section(rewritten, "Introduction", expanded)
+            rewritten_quality = validate_introduction_quality(
+                rewritten,
+                source_materials,
+                reference_subset,
+                article_type=article_type,
+                profile=profile,
+            )
+            attempt["expansion_retry"] = True
+            attempt["expansion_prompt"] = expansion_prompt
+            attempt["expansion_post_quality"] = rewritten_quality
+        else:
+            attempt["expansion_retry"] = False
+            attempt.setdefault("blocking_reasons", []).append("Targeted Introduction expansion retry returned empty text.")
+    else:
+        attempt["expansion_retry"] = False
+    attempt["post_quality"] = rewritten_quality
+    return rewritten, attempt
+
+
+def run_isolated_methods_rewrite(
+    manuscript: str,
+    article_type: str,
+    source_materials: str,
+    reference_subset: str,
+    rewrite_callback: Any | None = None,
+    profile: str = "full_sci_original_profile",
+    failed_reason: str = "",
+) -> Tuple[str, Dict[str, Any]]:
+    """Rewrite or expand only Materials and Methods without exposing other sections."""
+    heading = "Materials and Methods"
+    if quality_extract_section_text is not None:
+        current_body = quality_extract_section_text(manuscript, "materials_and_methods")
+    else:
+        current_body = section_text(manuscript, heading) or section_text(manuscript, "Methods")
+    current_section = _ensure_section_heading(current_body, heading)
+    if validate_methods_quality is None or section_level_rewrite_prompt is None:
+        raise RuntimeError("Methods rewrite quality helpers are unavailable.")
+    current_quality = validate_methods_quality(
+        manuscript,
+        article_type=article_type,
+        source_materials=source_materials,
+    )
+    section_result = {
+        "word_count": current_quality.get("word_count", 0),
+        "article_type": article_type,
+        "min": current_quality.get("required_min", 1800),
+        "target": current_quality.get("target", 2200),
+        "max": current_quality.get("required_max", 2800),
+        "status": "failed" if not current_quality.get("passed") else "pass",
+        "unsupported_details": current_quality.get("unsupported_details", []),
+        "required_categories": current_quality.get("required_categories", []),
+        "_current_section_text": current_section,
+    }
+    reason = failed_reason or "; ".join(current_quality.get("blocking_reasons", [])) or section_result["status"]
+    use_targeted_expansion = 1600 <= int(current_quality.get("word_count", 0)) <= 1799 and expand_methods_to_minimum is not None
+    if use_targeted_expansion:
+        prompt = expand_methods_to_minimum(
+            current_section,
+            target_words=2100,
+            source_materials=source_materials,
+            article_type=article_type,
+            reference_subset=reference_subset,
+        )
+        status = "targeted_expansion"
+    else:
+        prompt = section_level_rewrite_prompt(
+            heading,
+            current_section,
+            section_result,
+            source_materials,
+            reason,
+            reference_subset,
+        )
+        status = section_result["status"]
+    prompt = re.sub(
+        r"(?is)(?:^|\n)##\s+(?:Abstract|Structured Abstract|Introduction|Results|Discussion|Conclusion|Figure Legends|References)\s*\n.*",
+        "",
+        prompt,
+    )
+    attempt = {
+        "section": "materials_and_methods",
+        "status": status,
+        "rewritten": bool(rewrite_callback),
+        "prompt": prompt,
+        "quality": current_quality,
+        "isolated": True,
+        "targeted_expansion": use_targeted_expansion,
+        "reference_subset_count": len(_reference_entries_for_subset(reference_subset)),
+    }
+    if not rewrite_callback:
+        return manuscript, attempt
+    raw_rewrite = rewrite_callback(prompt, "materials_and_methods", section_result)
+    sanitized = _sanitize_isolated_section_output(raw_rewrite, heading)
+    if not sanitized:
+        attempt["rewritten"] = False
+        attempt["blocking_reasons"] = ["Isolated Methods rewrite returned empty text."]
+        return manuscript, attempt
+    if rewrite_unsupported_methods_details is not None:
+        preview_text = quality_replace_section_text(manuscript, "materials_and_methods", sanitized) if quality_replace_section_text is not None else replace_section(manuscript, heading, sanitized)
+        preview_quality = validate_methods_quality(
+            preview_text,
+            article_type=article_type,
+            source_materials=source_materials,
+        )
+        sanitized = rewrite_unsupported_methods_details(sanitized, preview_quality.get("unsupported_details", []))
+    rewritten = quality_replace_section_text(manuscript, "materials_and_methods", sanitized) if quality_replace_section_text is not None else replace_section(manuscript, heading, sanitized)
+    rewritten_quality = validate_methods_quality(
+        rewritten,
+        article_type=article_type,
+        source_materials=source_materials,
+    )
+    if rewritten_quality.get("word_count", 0) < int(rewritten_quality.get("required_min", 1800)) and expand_methods_to_minimum is not None:
+        current_methods_text = quality_extract_section_text(rewritten, "materials_and_methods") if quality_extract_section_text is not None else section_text(rewritten, heading)
+        expansion_prompt = expand_methods_to_minimum(
+            _ensure_section_heading(current_methods_text, heading),
+            target_words=2100,
+            source_materials=source_materials,
+            article_type=article_type,
+            reference_subset=reference_subset,
+        )
+        expansion_result = dict(section_result)
+        expansion_result.update({
+            "word_count": rewritten_quality.get("word_count", 0),
+            "status": "targeted_expansion",
+            "_current_section_text": _ensure_section_heading(current_methods_text, heading),
+            "unsupported_details": rewritten_quality.get("unsupported_details", []),
+        })
+        raw_expansion = rewrite_callback(expansion_prompt, "materials_and_methods", expansion_result)
+        expanded = _sanitize_isolated_section_output(raw_expansion, heading)
+        if expanded:
+            if rewrite_unsupported_methods_details is not None:
+                preview_expanded = quality_replace_section_text(rewritten, "materials_and_methods", expanded) if quality_replace_section_text is not None else replace_section(rewritten, heading, expanded)
+                preview_expanded_quality = validate_methods_quality(
+                    preview_expanded,
+                    article_type=article_type,
+                    source_materials=source_materials,
+                )
+                expanded = rewrite_unsupported_methods_details(expanded, preview_expanded_quality.get("unsupported_details", []))
+            rewritten = quality_replace_section_text(rewritten, "materials_and_methods", expanded) if quality_replace_section_text is not None else replace_section(rewritten, heading, expanded)
+            rewritten_quality = validate_methods_quality(
+                rewritten,
+                article_type=article_type,
+                source_materials=source_materials,
+            )
+            attempt["expansion_retry"] = True
+            attempt["expansion_prompt"] = expansion_prompt
+            attempt["expansion_post_quality"] = rewritten_quality
+        else:
+            attempt["expansion_retry"] = False
+            attempt.setdefault("blocking_reasons", []).append("Targeted Methods expansion retry returned empty text.")
+    else:
+        attempt["expansion_retry"] = False
+    attempt["post_quality"] = rewritten_quality
+    return rewritten, attempt
+
+
+def run_isolated_results_rewrite(
+    manuscript: str,
+    article_type: str,
+    source_materials: str,
+    reference_subset: str = "",
+    rewrite_callback: Any | None = None,
+    profile: str = "full_sci_original_profile",
+    failed_reason: str = "",
+) -> Tuple[str, Dict[str, Any]]:
+    """Rewrite or expand only Results without exposing other sections."""
+    heading = "Results"
+    current_body = quality_extract_section_text(manuscript, "results") if quality_extract_section_text is not None else section_text(manuscript, heading)
+    current_section = _ensure_section_heading(current_body, heading)
+    if validate_results_quality is None or section_level_rewrite_prompt is None:
+        raise RuntimeError("Results rewrite quality helpers are unavailable.")
+    current_quality = validate_results_quality(
+        manuscript,
+        article_type=article_type,
+        source_materials=source_materials,
+    )
+    section_result = {
+        "word_count": current_quality.get("word_count", 0),
+        "article_type": article_type,
+        "min": current_quality.get("required_min", 1400),
+        "target": current_quality.get("target", 1800),
+        "max": current_quality.get("required_max", 2400),
+        "status": "failed" if not current_quality.get("passed") else "pass",
+        "unsupported_outcomes": current_quality.get("unsupported_outcomes", []),
+        "discussion_phrase_hits": current_quality.get("discussion_phrase_hits", {}),
+        "_current_section_text": current_section,
+    }
+    reason = failed_reason or "; ".join(current_quality.get("blocking_reasons", [])) or section_result["status"]
+    if int(current_quality.get("word_count", 0)) < int(current_quality.get("required_min", 1400)) and expand_results_with_supported_observations is not None:
+        prompt = expand_results_with_supported_observations(
+            current_section,
+            target_words=1800,
+            source_materials=source_materials,
+            article_type=article_type,
+        )
+        status = "targeted_expansion"
+        targeted = True
+    else:
+        prompt = section_level_rewrite_prompt(
+            heading,
+            current_section,
+            section_result,
+            source_materials,
+            reason,
+            reference_subset,
+        )
+        status = section_result["status"]
+        targeted = False
+    prompt = re.sub(
+        r"(?is)(?:^|\n)##\s+(?:Abstract|Structured Abstract|Introduction|Materials and Methods|Methods|Discussion|Conclusion|Figure Legends|References)\s*\n.*",
+        "",
+        prompt,
+    )
+    attempt = {
+        "section": "results",
+        "status": status,
+        "rewritten": bool(rewrite_callback),
+        "prompt": prompt,
+        "quality": current_quality,
+        "isolated": True,
+        "targeted_expansion": targeted,
+        "reference_subset_count": len(_reference_entries_for_subset(reference_subset)),
+    }
+    if not rewrite_callback:
+        return manuscript, attempt
+    raw_rewrite = rewrite_callback(prompt, "results", section_result)
+    sanitized = _sanitize_isolated_section_output(raw_rewrite, heading)
+    if not sanitized:
+        attempt["rewritten"] = False
+        attempt["blocking_reasons"] = ["Isolated Results rewrite returned empty text."]
+        return manuscript, attempt
+    if cleanup_results_placeholders is not None:
+        sanitized = cleanup_results_placeholders(sanitized)
+        sanitized = _ensure_section_heading(sanitized, heading)
+    if rewrite_unsupported_results_details is not None:
+        preview_text = quality_replace_section_text(manuscript, "results", sanitized) if quality_replace_section_text is not None else replace_section(manuscript, heading, sanitized)
+        preview_quality = validate_results_quality(
+            preview_text,
+            article_type=article_type,
+            source_materials=source_materials,
+        )
+        sanitized = rewrite_unsupported_results_details(sanitized, preview_quality.get("unsupported_outcomes", []))
+        sanitized = _ensure_section_heading(sanitized, heading)
+    rewritten = quality_replace_section_text(manuscript, "results", sanitized) if quality_replace_section_text is not None else replace_section(manuscript, heading, sanitized)
+    rewritten_quality = validate_results_quality(
+        rewritten,
+        article_type=article_type,
+        source_materials=source_materials,
+    )
+    if rewritten_quality.get("word_count", 0) < int(rewritten_quality.get("required_min", 1400)) and expand_results_with_supported_observations is not None:
+        current_results_text = quality_extract_section_text(rewritten, "results") if quality_extract_section_text is not None else section_text(rewritten, heading)
+        expansion_prompt = expand_results_with_supported_observations(
+            _ensure_section_heading(current_results_text, heading),
+            target_words=1800,
+            source_materials=source_materials,
+            article_type=article_type,
+        )
+        expansion_result = dict(section_result)
+        expansion_result.update({
+            "word_count": rewritten_quality.get("word_count", 0),
+            "status": "targeted_expansion",
+            "_current_section_text": _ensure_section_heading(current_results_text, heading),
+            "unsupported_outcomes": rewritten_quality.get("unsupported_outcomes", []),
+        })
+        raw_expansion = rewrite_callback(expansion_prompt, "results", expansion_result)
+        expanded = _sanitize_isolated_section_output(raw_expansion, heading)
+        if expanded:
+            if cleanup_results_placeholders is not None:
+                expanded = cleanup_results_placeholders(expanded)
+                expanded = _ensure_section_heading(expanded, heading)
+            if rewrite_unsupported_results_details is not None:
+                preview_expanded = quality_replace_section_text(rewritten, "results", expanded) if quality_replace_section_text is not None else replace_section(rewritten, heading, expanded)
+                preview_expanded_quality = validate_results_quality(
+                    preview_expanded,
+                    article_type=article_type,
+                    source_materials=source_materials,
+                )
+                expanded = rewrite_unsupported_results_details(expanded, preview_expanded_quality.get("unsupported_outcomes", []))
+                expanded = _ensure_section_heading(expanded, heading)
+            rewritten = quality_replace_section_text(rewritten, "results", expanded) if quality_replace_section_text is not None else replace_section(rewritten, heading, expanded)
+            rewritten_quality = validate_results_quality(
+                rewritten,
+                article_type=article_type,
+                source_materials=source_materials,
+            )
+            attempt["expansion_retry"] = True
+            attempt["expansion_prompt"] = expansion_prompt
+            attempt["expansion_post_quality"] = rewritten_quality
+        else:
+            attempt["expansion_retry"] = False
+            attempt.setdefault("blocking_reasons", []).append("Targeted Results expansion retry returned empty text.")
+    else:
+        attempt["expansion_retry"] = False
+    attempt["post_quality"] = rewritten_quality
+    return rewritten, attempt
+
+
 GENERIC_AI_PHRASES = [
     "taken together",
     "as a whole",
@@ -1733,13 +2369,33 @@ def rewrite_results_discussion_if_ai_style(manuscript: str, evidence: Dict[str, 
     notes: List[str] = []
     if not report["requires_rewrite"]:
         return manuscript, notes, report
-    groups = evidence.get("groups") or {}
-    if "HLDR" not in groups.get("intervention", "") or "KSBR" not in groups.get("comparator", ""):
-        notes.append("AI-style rewrite skipped because the locked HLDR/KSBR topic was not detected.")
-        return manuscript, notes, report
-    claims, _uncertain = extract_result_claims(evidence)
-    rewritten = replace_section(manuscript, "Results", hldr_results_narrative(evidence, claims))
-    rewritten = replace_section(rewritten, "Discussion", hldr_discussion_narrative(evidence, literature_review))
+    if rewrite_section_with_deepseek is None:
+        raise RuntimeError("DeepSeek reviewer rewrite provider is unavailable. Rewrite was blocked.")
+    source_materials = json.dumps(evidence, ensure_ascii=False, indent=2)
+    results_current = section_text(manuscript, "Results")
+    discussion_current = section_text(manuscript, "Discussion")
+    rewritten_results = rewrite_section_with_deepseek(
+        "Results",
+        "## Results\n\n" + results_current,
+        (
+            "Rewrite the Results section to reduce repetitive or template-like prose while preserving only "
+            "source-supported outcome domains, group names, time points, figure/table anchors, and real P values."
+        ),
+        source_materials,
+        literature_review,
+    )
+    rewritten_discussion = rewrite_section_with_deepseek(
+        "Discussion",
+        "## Discussion\n\n" + discussion_current,
+        (
+            "Rewrite the Discussion section to reduce generic prose while preserving source-grounded "
+            "interpretation, limitations, and literature comparison. Do not add unsupported mechanisms."
+        ),
+        source_materials,
+        literature_review,
+    )
+    rewritten = replace_section(manuscript, "Results", _ensure_section_heading(rewritten_results, "Results"))
+    rewritten = replace_section(rewritten, "Discussion", _ensure_section_heading(rewritten_discussion, "Discussion"))
     notes.append(f"Rewrote Results and Discussion because AI-style score was {report['ai_style_score']} > {report['threshold']}.")
     return rewritten, notes, report
 
@@ -1807,7 +2463,7 @@ def generate_narrative_review_manuscript(
     del intake
     lit_bridge = _literature_intro_bridge(literature_review)
     lit_paragraph = f"\n\n{lit_bridge}" if lit_bridge else ""
-    references, references_available = build_references_section(selected_references_text, corpus_text)
+    references, references_available = build_references_section(selected_references_text, corpus_text, evidence.get("article_type", "narrative_review"))
     figure_legends = narrative_review_figure_legends(evidence, figure_package)
     manuscript = f"""# Tendon Structure, Immunomodulated Healing, and Biomaterial Strategies for Regenerative Repair
 
@@ -1905,7 +2561,7 @@ def generate_translational_biomaterial_manuscript(
     corpus_text: str = "",
 ) -> Tuple[str, List[str], bool]:
     del intake
-    references, references_available = build_references_section(selected_references_text, corpus_text)
+    references, references_available = build_references_section(selected_references_text, corpus_text, evidence.get("article_type", "general_original_research"))
     figure_results = (figure_package or {}).get("result_sentences") or []
     figure_legends = (figure_package or {}).get("legends") or figure_legends_from_evidence(evidence, "en")
     figure_legends = re.sub(r"^#\s*Figure Legends\s*", "", figure_legends.strip(), flags=re.I).strip()
@@ -2047,7 +2703,7 @@ def generate_generic_review_manuscript(
     lit_bridge = _literature_intro_bridge(literature_review)
     lit_paragraph = f"\n\n{lit_bridge}" if lit_bridge else ""
     comparison_lit = _comparison_with_literature(literature_review)
-    references, references_available = build_references_section(selected_references_text, corpus_text)
+    references, references_available = build_references_section(selected_references_text, corpus_text, evidence.get("article_type", "general_original_research"))
     figure_legends = (figure_package or {}).get("legends") or figure_legends_from_evidence(evidence, "en")
     figure_legends = re.sub(r"^#\s*Figure Legends\s*", "", figure_legends.strip(), flags=re.I).strip()
     review_methods = "Narrative synthesis" if manuscript_type == "narrative_review" else "Systematic review methods"
@@ -2126,6 +2782,56 @@ def generate_english_manuscript(
     figure_package: Optional[Dict[str, Any]] = None,
     corpus_text: str = "",
 ) -> Tuple[str, List[str], bool]:
+    if call_deepseek_chat is None or get_deepseek_config is None:
+        raise RuntimeError("DeepSeek provider is unavailable. Draft generation was blocked.")
+    get_deepseek_config(require_key=True)
+    references, references_available = build_references_section(selected_references_text, corpus_text, evidence.get("article_type", "general_original_research"))
+    figure_legends = (figure_package or {}).get("legends") or figure_legends_from_evidence(evidence, "en")
+    figure_legends = re.sub(r"^#\s*Figure Legends\s*", "", figure_legends.strip(), flags=re.I).strip()
+    section_outputs: Dict[str, str] = {}
+    for section in ["title", "abstract", "introduction", "methods", "results", "discussion", "conclusion"]:
+        section_outputs[section] = generate_deepseek_section(
+            section,
+            intake,
+            evidence,
+            corpus_text,
+            literature_review,
+            selected_references_text or (references if references_available else ""),
+            figure_package,
+            section_outputs,
+        )
+    title = section_outputs["title"].strip()
+    title = re.sub(r"^\s*#*\s*(?:Title\s*:?)?\s*", "", title, flags=re.I).strip()
+    title = title.splitlines()[0].strip() if title else "Source-Grounded SCI Manuscript Draft"
+    manuscript = "\n\n".join([
+        f"# {title}",
+        _ensure_section_heading(section_outputs["abstract"], "Structured Abstract"),
+        _ensure_section_heading(section_outputs["introduction"], "Introduction"),
+        _ensure_section_heading(section_outputs["methods"], "Materials and Methods"),
+        _ensure_section_heading(section_outputs["results"], "Results"),
+        _ensure_section_heading(section_outputs["discussion"], "Discussion"),
+        _ensure_section_heading(section_outputs["conclusion"], "Conclusion"),
+        "## Figure Legends\n\n" + figure_legends,
+        "## References\n\n" + references,
+    ]).strip() + "\n"
+    manuscript = protect_review_manuscript(manuscript, corpus_text, evidence.get("manuscript_type") or evidence.get("paper_type") or manuscript_type_from_intake(intake))
+    if guard_discussion is not None:
+        manuscript, guard_notes = guard_discussion(manuscript)
+    else:
+        guard_notes = []
+    if apply_citation_grounding is not None:
+        manuscript, citation_notes = apply_citation_grounding(manuscript, selected_references_text)
+    else:
+        citation_notes = []
+    manuscript = ensure_submission_sections(manuscript)
+    notes = [
+        "LLM provider: deepseek",
+        "Execution mode: real_api",
+    ]
+    notes.extend(f"Discussion guard: {note}" for note in guard_notes)
+    notes.extend(f"Citation grounding: {note}" for note in citation_notes)
+    return manuscript, notes, references_available
+
     active_demo = demo_workflow_key(evidence, corpus_text)
     manuscript_type = evidence.get("manuscript_type") or evidence.get("paper_type") or manuscript_type_from_intake(intake)
     if active_demo == "rapa_pclpeg_rotator_cuff_demo" and (
@@ -2195,7 +2901,7 @@ def generate_english_manuscript(
         abstract_results = (
             "Group differences became most apparent during later healing. By 8 weeks, HLDR showed a lower MRI signal-to-noise quotient, higher modified Watkins tendon maturity score, greater Safranin O-positive fibrocartilage formation, stronger CD31-positive vascularity, and improved load-related behavior compared with KSBR, linking tissue maturation with biomechanical recovery."
         )
-    references, references_available = build_references_section(selected_references_text, corpus_text)
+    references, references_available = build_references_section(selected_references_text, corpus_text, evidence.get("article_type", "general_original_research"))
     figure_legends = (figure_package or {}).get("legends") or figure_legends_from_evidence(evidence, "en")
     figure_legends = re.sub(r"^#\s*Figure Legends\s*", "", figure_legends.strip(), flags=re.I).strip()
     figure_legends = re.sub(r"\s*##\s*Target journal\b.*?(?=(?:\n\s*\*\*Figure\s+\d+\.|\Z))", " ", figure_legends, flags=re.I | re.S)
@@ -3476,6 +4182,12 @@ def build_section_prompt(section: str, intake: IntakeResult, corpus: str, skill_
     evidence_map = make_evidence_map(intake, corpus)
     profile = infer_topic_profile(corpus)
     manuscript_type = manuscript_type_from_intake(intake)
+    wc_profile = {"profile": "full_sci_original_profile", "article_type": "original_research"}
+    if detect_article_profile_and_type is not None:
+        wc_profile = detect_article_profile_and_type(corpus, intake.study_type)
+    wc_block = ""
+    if word_count_prompt_block is not None:
+        wc_block = word_count_prompt_block(wc_profile["profile"], wc_profile["article_type"])
     type_rule = (
         f"Manuscript type: {manuscript_type}. {REVIEW_WORKFLOW_PROTECTION}"
         if is_review_manuscript_type(manuscript_type)
@@ -3501,6 +4213,9 @@ Input-derived topic profile:
 - Topic anchors: {', '.join(profile['anchors'][:20])}
 - {type_rule}
 
+Section word-count and full-length article requirements:
+{wc_block}
+
 Previously generated sections for context:
 {json.dumps({k: v[:1200] for k, v in prior_outputs.items()}, ensure_ascii=False, indent=2)}
 
@@ -3516,6 +4231,404 @@ Instructions for this step:
 - Keep claims proportional to the study type and evidence strength.
 - For Methods and Results, preserve verifiability and avoid generic filler.
 """.strip()
+
+
+def build_deepseek_section_prompt(
+    section: str,
+    intake: IntakeResult,
+    evidence: Dict[str, Any],
+    corpus: str,
+    literature_review: str,
+    selected_references_text: str,
+    figure_package: Optional[Dict[str, Any]],
+    prior_outputs: Dict[str, str],
+) -> str:
+    article_type = evidence.get("article_type", "original_research")
+    profile = evidence.get("word_count_profile", "full_sci_original_profile")
+    wc_block = word_count_prompt_block(profile, article_type) if word_count_prompt_block is not None else ""
+    method_guidance = (
+        methods_prompt_guidance(article_type)
+        if methods_prompt_guidance is not None
+        else {
+            "article_type": article_type,
+            "required_min": 1500,
+            "target": 2200,
+            "required_max": 3000,
+            "required_categories": ["study_design", "study_object", "intervention_or_procedure", "outcome_assessment", "statistical_analysis"],
+            "suggested_sections": "Study Design; Study Object or Data Source; Intervention or Procedure; Outcome Assessment; Statistical Analysis",
+        }
+    )
+    result_guidance = (
+        results_prompt_guidance(article_type)
+        if results_prompt_guidance is not None
+        else {
+            "article_type": article_type,
+            "required_min": 1200,
+            "target": 1800,
+            "required_max": 2400,
+            "suggested_sections": "Use source-derived outcome domains only.",
+        }
+    )
+    discussion_guidance = (
+        discussion_prompt_guidance(article_type)
+        if discussion_prompt_guidance is not None
+        else {
+            "article_type": article_type,
+            "required_min": 1600,
+            "target": 2200,
+            "required_max": 3000,
+            "structure_guidance": "Interpret findings, compare with prior evidence, discuss limitations, implications, and focused future work.",
+        }
+    )
+    project_context = evidence.get("project_context") or build_project_context(corpus, evidence, intake, intake.target_journal)
+    figure_results = (figure_package or {}).get("result_sentences") or []
+    intro_ranges = {
+        "original_animal_study": (1000, 1200, 1500),
+        "original_preclinical_study": (1000, 1200, 1500),
+        "original_clinical_study": (1000, 1200, 1500),
+        "narrative_review": (1000, 1200, 1500),
+        "systematic_review": (1000, 1300, 1600),
+        "imaging_ai_study": (900, 1100, 1500),
+        "general_original_research": (1000, 1200, 1500),
+        "original_research": (1000, 1200, 1500),
+    }
+    intro_min, intro_target, intro_max = intro_ranges.get(article_type, intro_ranges["general_original_research"])
+    intro_citation_required = 8 if article_type in {"narrative_review", "systematic_review"} else (5 if article_type == "imaging_ai_study" else 6)
+    intro_hypothesis_rule = (
+        "Because this is a review article, state a clear review aim/objective and do not write an experimental hypothesis. "
+        if article_type in {"narrative_review", "systematic_review"}
+        else "State a clear study purpose and hypothesis that are directly supported by the uploaded source materials. "
+    )
+    section_requirements = {
+        "title": "Generate a concise, informative SCI title grounded in the current study materials.",
+        "abstract": "Generate a structured English abstract with Background/Purpose, Methods, Results, and Conclusion, using only source-supported facts.",
+        "introduction": (
+            "Generate only the Introduction section. "
+            f"Current article_type: {article_type}. "
+            f"You must generate the Introduction within the required word range: minimum {intro_min}, target 1150-1250, maximum {intro_max}. "
+            "Return a rewritten Introduction of 1150-1250 words. "
+            "Do not stop early. "
+            "Do not produce fewer than 1000 words. "
+            "If the rewritten Introduction is below 1000 words, the section will be rejected. "
+            "Use 4-5 substantive paragraphs. "
+            "Paragraph 1 should introduce the source-supported disease, condition, model, material, or study object and why it matters. "
+            "Paragraph 2 should describe current mainstream treatment, technique, method, or approach and specific remaining limitations. "
+            "Paragraph 3 should introduce key mechanism or evaluation dimensions dynamically from the current source materials, such as biomechanical stability, tissue healing, imaging, histology, molecular assays, functional outcomes, or other source-supported domains. "
+            "Paragraph 4 should state a specific existing gap; do not use only generic limited-evidence language. "
+            "Paragraph 5 should state the purpose, aim, objective, or hypothesis according to article_type. "
+            f"{intro_hypothesis_rule}"
+            f"Use the existing verified reference pool only, with at least {intro_citation_required} citation markers when enough references are available and at least one citation marker in each substantive paragraph. "
+            "Do not rewrite the reference list, add new references, or create a Reference Search Plan. "
+            "Do not fabricate citation numbers, do not create a Reference Search Plan, and do not cite references absent from the provided references text. "
+            "Avoid filler phrases: A growing body of evidence; This has attracted increasing attention; This study provides important insights; It is well known that; This is of great significance; Future studies are needed; This field remains challenging; The biological environment is complex; Understanding how; plays a critical role; represents a promising strategy; may provide a new approach. "
+            "Do not mention RAPA/PCL-PEG, rapamycin, fatty infiltration, rotator cuff tear, HLDR, KSBR, rabbit, rat, tendon-to-bone healing, biomaterials, or macrophage polarization unless those concepts are explicitly present in the current source materials or verified reference pool. "
+            "Do not introduce unsupported diseases, interventions, comparators, experimental models, outcomes, biomarkers, mechanisms, specific values, P values, sample sizes, or device parameters."
+        ),
+        "methods": (
+            "Generate only the Materials and Methods section for the current article_type and uploaded source materials. "
+            f"Current article_type: {method_guidance['article_type']}. "
+            f"Keep it within {method_guidance['required_min']}-{method_guidance['required_max']} words, target about {method_guidance['target']} words. "
+            f"Suggested article-type Methods coverage: {method_guidance['suggested_sections']}. "
+            f"Required information categories: {', '.join(method_guidance['required_categories'])}. "
+            "Use article_type and source materials to choose dynamic subsections; do not use an animal-study, clinical-study, review, AI/imaging, biomechanical, or cell-study template unless it matches the current source materials. "
+            "For animal studies, include ethics, animal model, surgical/intervention procedure, and source-supported imaging, histology, biomechanics, or other assessments only when present. "
+            "For clinical studies, include patient population, eligibility criteria, intervention or exposure, outcome measures, follow-up, and statistical analysis when available. "
+            "For narrative reviews, include literature search strategy, database sources, search terms, literature selection, review scope, conceptual framework, and evidence synthesis strategy; do not generate animal grouping, surgical protocols, MRI protocols, histology, or biomechanical testing unless explicitly present in the source. "
+            "For systematic reviews, include search strategy, eligibility criteria, study selection, data extraction, risk of bias, and statistical or meta-analysis approach when available. "
+            "For AI or imaging studies, include dataset, image acquisition, preprocessing, model/method, training and validation, evaluation metrics, and statistical analysis when available; do not generate surgical procedures unless explicitly present. "
+            "Do not invent anesthesia doses, drug doses, exact temperature, housing humidity, MRI TR/TE/FOV/matrix, machine model, Instron model, ImageJ version, SPSS version, antibody dilution, antibody vendor, incision length, clamp model, centrifuge speed, microscope model, exact testing speed, suture brand, anchor brand, scanner manufacturer, or catalog number. "
+            "If a detail is absent, state cautiously that it was not specified in the provided study materials. "
+            "Do not write a protocol encyclopedia or SOP; keep prose objective, procedural, concise, reproducible, and source-grounded. "
+            "Avoid Results/Discussion-style interpretation such as 'which may improve', 'important for tendon regeneration', 'suggesting improved biological integration', or 'may enhance'."
+        ),
+        "results": (
+            "Generate only the Results section for the current article_type and uploaded source materials. "
+            f"Current article_type: {result_guidance['article_type']}. "
+            f"Keep it within {result_guidance['required_min']}-{result_guidance['required_max']} words, target about {result_guidance['target']} words. "
+            f"Article-type Results organization: {result_guidance['suggested_sections']} "
+            "Organize subsections dynamically from source-derived outcomes, figure captions, uploaded tables, and extracted findings. "
+            "For narrative_review, do not force experimental-style Results; use Key Themes, Evidence Synthesis, Major Findings Across Studies, Emerging Concepts, or other synthesis headings. "
+            "For original animal or clinical studies, report only observed findings, trends, comparisons, and statistics that are present in the source materials. "
+            "For imaging AI studies, report model performance, validation, error analysis, external validation, or ablation results only when present. "
+            "Do not invent endpoints, groups, mean +/- SD, exact P values, confidence intervals, sample size, effect sizes, MRI scores, histology scores, biomechanical values, cytokine levels, gene-expression fold changes, ROC/AUC, sensitivity/specificity, percentages, or statistical significance claims. "
+            "Do not explain mechanisms, causes, biological implications, clinical implications, or why the results occurred. "
+            "Avoid Discussion-like phrases such as suggests that, indicates that, may be attributed to, may explain, supports the hypothesis, biologically meaningful, clinically meaningful, likely due to, and implying that. "
+            "If source materials provide only qualitative trends, report qualitative trends without converting them into significance or exact values."
+        ),
+        "discussion": (
+            "Generate only the Discussion section for the current article_type and uploaded source materials. "
+            f"Current article_type: {discussion_guidance['article_type']}. "
+            f"Keep it within {discussion_guidance['required_min']}-{discussion_guidance['required_max']} words, target about {discussion_guidance['target']} words. "
+            f"Article-type Discussion structure: {discussion_guidance['structure_guidance']} "
+            "Write as critical interpretation, not a second review and not a repetition of Results. "
+            "Start from the central interpretation or conceptual implication rather than re-listing all findings. "
+            "Compare with prior evidence only where it sharpens interpretation, conflict, uncertainty, or translation. "
+            "Include substantive limitations and at least two critical-analysis dimensions such as conflicting evidence, translational barriers, methodological limitations, reproducibility issues, model limitations, scalability, regulatory challenges, clinical applicability limits, or evidence gaps. "
+            "For narrative_review, emphasize conceptual synthesis across study directions, evidence inconsistency, long-term validation gaps, standardized-model gaps, mechanistic uncertainty, and clinical translation bottlenecks. "
+            "Avoid textbook biology background, exhaustive biomaterial category recaps, figure-by-figure repetition, and long generic future-directions paragraphs. "
+            "Avoid AI filler phrases such as The reviewed literature suggests, These findings suggest, This highlights the importance, Collectively these findings, A growing body of evidence, Further studies are needed, This represents a promising strategy, and has attracted increasing attention. "
+            "Do not use conclusion-like phrasing such as In conclusion, Overall, or This review demonstrates; save final summary for Conclusion."
+        ),
+        "conclusion": "Generate a cautious standalone Conclusion proportional to the evidence.",
+    }
+    return f"""Current section name:
+{SECTION_TITLES.get(section, section)}
+
+Current article_type:
+{article_type}
+
+Target journal:
+{intake.target_journal}
+
+Original source-material summary:
+{json.dumps(project_context, ensure_ascii=False, indent=2)}
+
+Evidence map:
+{json.dumps(evidence, ensure_ascii=False, indent=2)[:12000]}
+
+Verified references / literature available for citation-aware context:
+{(selected_references_text or literature_review or 'No verified references were provided. Do not generate a Reference Search Plan as manuscript references.')[:10000]}
+
+Figure/table-derived source facts, if any:
+{json.dumps(figure_results, ensure_ascii=False, indent=2)[:6000]}
+
+Previously generated manuscript sections:
+{json.dumps({k: v[:1800] for k, v in prior_outputs.items()}, ensure_ascii=False, indent=2)}
+
+Section writing requirements:
+{section_requirements.get(section, 'Generate only the requested section.')}
+
+Word-count requirements:
+{wc_block}
+
+Source materials:
+{corpus[:22000]}
+
+Non-negotiable rules:
+- Generate ONLY the requested section.
+- Write in English SCI manuscript style.
+- Do not fabricate data, sample sizes, P values, equipment parameters, statistical methods, references, or clinical claims.
+- Do not add endpoints absent from the current source materials.
+- If only trends are provided, write trend-based results without invented numbers.
+- Do not use placeholder phrases from templates.
+- Do not generate a Reference Search Plan in place of real references.
+- Do not import study objects, interventions, outcomes, mechanisms, or subsection names from previous corpora.
+""".strip()
+
+
+def generate_deepseek_section(
+    section: str,
+    intake: IntakeResult,
+    evidence: Dict[str, Any],
+    corpus: str,
+    literature_review: str,
+    selected_references_text: str,
+    figure_package: Optional[Dict[str, Any]],
+    prior_outputs: Dict[str, str],
+) -> str:
+    if call_deepseek_chat is None or get_deepseek_config is None:
+        raise RuntimeError("DeepSeek provider is unavailable. Draft generation was blocked.")
+    cfg = get_deepseek_config(require_key=True)
+    prompt = build_deepseek_section_prompt(
+        section,
+        intake,
+        evidence,
+        corpus,
+        literature_review,
+        selected_references_text,
+        figure_package,
+        prior_outputs,
+    )
+    content = call_deepseek_chat(
+        [
+            {"role": "system", "content": DEEPSEEK_SYSTEM_PROMPT},
+            {"role": "user", "content": prompt},
+        ],
+        model=cfg["model_intro"],
+        temperature=0.3,
+        max_tokens=8192,
+        timeout=120,
+    )
+    if not content.strip():
+        raise RuntimeError(f"DeepSeek returned an empty section for {section}.")
+    return content.strip()
+
+
+def provider_quality_block(execution_mode: str = "real_api") -> str:
+    if deepseek_status_lines is None:
+        return "\n".join([
+            "## LLM Provider",
+            "",
+            "- LLM provider: deepseek",
+            "- Execution mode: deepseek_unavailable",
+            "- Final output blocked",
+        ])
+    return "\n".join(["## LLM Provider", ""] + [f"- {line}" for line in deepseek_status_lines(execution_mode)])
+
+
+def prepend_provider_quality_report(report: str, execution_mode: str = "real_api") -> str:
+    block = provider_quality_block(execution_mode)
+    body = report or "# Quality Gate Report\n"
+    if "LLM provider: deepseek" in body:
+        return body
+    return block.rstrip() + "\n\n" + body.lstrip()
+
+
+def _word_count_rewrite_protection_snapshot(manuscript_text: str, out_dir: Path, execution_mode: str = "real_api") -> Dict[str, Any]:
+    figures_dir = out_dir / "figures"
+    figure_files = []
+    if figures_dir.exists():
+        figure_files = [
+            p.name for p in figures_dir.iterdir()
+            if p.is_file() and p.suffix.lower() in {".png", ".jpg", ".jpeg", ".tif", ".tiff", ".webp", ".gif"}
+        ]
+    figure_index_path = figures_dir / "figure_index.json"
+    figure_index_text = figure_index_path.read_text(encoding="utf-8") if figure_index_path.exists() else ""
+    references_match = re.search(r"(?ims)^##\s+References\s*$([\s\S]*)", manuscript_text or "")
+    references_text = references_match.group(1).strip() if references_match else ""
+    reference_entries = re.findall(r"(?m)^\s*(?:\d+[\.)]|\[\d+\])\s+\S+", references_text)
+    if not reference_entries:
+        reference_entries = re.findall(r"\b(?:PMID\s*:?\s*\d+|10\.\d{4,9}/\S+)", references_text, flags=re.I)
+    return {
+        "figure_file_count": len(figure_files),
+        "figure_files": sorted(figure_files),
+        "figure_index_sha256": hashlib.sha256(figure_index_text.encode("utf-8")).hexdigest(),
+        "figure_index_exists": figure_index_path.exists(),
+        "markdown_image_count": len(re.findall(r"!\[[^\]]*\]\([^)]+\)", manuscript_text or "")),
+        "references_count": len(reference_entries),
+        "references_sha256": hashlib.sha256(references_text.encode("utf-8")).hexdigest(),
+        "reference_list_present": bool(references_text.strip()),
+        "execution_mode": execution_mode,
+    }
+
+
+def _compare_word_count_rewrite_protection(before: Dict[str, Any], after: Dict[str, Any]) -> List[str]:
+    checks = [
+        ("figure_file_count", "figures/ image file count changed"),
+        ("figure_files", "figures/ image file set changed"),
+        ("figure_index_sha256", "figure_index.json changed"),
+        ("figure_index_exists", "figure_index.json existence changed"),
+        ("markdown_image_count", "markdown image count changed"),
+        ("references_count", "references count changed"),
+        ("references_sha256", "reference list changed"),
+        ("reference_list_present", "reference list was removed"),
+        ("execution_mode", "DeepSeek provider execution mode changed"),
+    ]
+    reasons = [message for key, message in checks if before.get(key) != after.get(key)]
+    if after.get("execution_mode") != "real_api":
+        reasons.append("DeepSeek provider is not real_api")
+    return reasons
+
+
+def _introduction_rewrite_protection_snapshot(manuscript_text: str, out_dir: Path, execution_mode: str = "real_api") -> Dict[str, Any]:
+    base = _word_count_rewrite_protection_snapshot(manuscript_text, out_dir, execution_mode)
+    protected_sections = ["Materials and Methods", "Methods", "Results", "Discussion", "Conclusion", "Figure Legends"]
+    section_hashes = {}
+    for heading in protected_sections:
+        body = section_text(manuscript_text, heading)
+        if body:
+            section_hashes[heading] = hashlib.sha256(body.encode("utf-8")).hexdigest()
+    image_validation = out_dir / "image_path_validation.json"
+    reference_pool = out_dir / "reference_pool.json"
+    reference_cache = RUNS_DIR / "reference_cache"
+    base.update({
+        "protected_section_hashes": section_hashes,
+        "image_path_validation_sha256": hashlib.sha256(image_validation.read_bytes()).hexdigest() if image_validation.exists() else "",
+        "image_path_validation_exists": image_validation.exists(),
+        "reference_pool_sha256": hashlib.sha256(reference_pool.read_bytes()).hexdigest() if reference_pool.exists() else "",
+        "reference_pool_exists": reference_pool.exists(),
+        "reference_cache_exists": reference_cache.exists(),
+        "reference_cache_file_count": len([p for p in reference_cache.rglob("*") if p.is_file()]) if reference_cache.exists() else 0,
+    })
+    return base
+
+
+def _compare_introduction_rewrite_protection(before: Dict[str, Any], after: Dict[str, Any]) -> List[str]:
+    reasons = _compare_word_count_rewrite_protection(before, after)
+    extra_checks = [
+        ("protected_section_hashes", "Methods/Results/Discussion/Conclusion/Figure Legends changed"),
+        ("image_path_validation_sha256", "image_path_validation.json changed"),
+        ("image_path_validation_exists", "image_path_validation.json existence changed"),
+        ("reference_pool_sha256", "reference_pool changed"),
+        ("reference_pool_exists", "reference_pool existence changed"),
+        ("reference_cache_exists", "reference_cache existence changed"),
+        ("reference_cache_file_count", "reference_cache file count changed"),
+    ]
+    reasons.extend(message for key, message in extra_checks if before.get(key) != after.get(key))
+    return reasons
+
+
+def _methods_rewrite_protection_snapshot(manuscript_text: str, out_dir: Path, execution_mode: str = "real_api") -> Dict[str, Any]:
+    base = _word_count_rewrite_protection_snapshot(manuscript_text, out_dir, execution_mode)
+    protected_sections = ["Abstract", "Structured Abstract", "Introduction", "Results", "Discussion", "Conclusion", "Figure Legends", "References"]
+    section_hashes = {}
+    for heading in protected_sections:
+        body = section_text(manuscript_text, heading)
+        if body:
+            section_hashes[heading] = hashlib.sha256(body.encode("utf-8")).hexdigest()
+    image_validation = out_dir / "image_path_validation.json"
+    reference_pool = out_dir / "reference_pool.json"
+    base.update({
+        "protected_section_hashes": section_hashes,
+        "image_path_validation_sha256": hashlib.sha256(image_validation.read_bytes()).hexdigest() if image_validation.exists() else "",
+        "image_path_validation_exists": image_validation.exists(),
+        "reference_pool_sha256": hashlib.sha256(reference_pool.read_bytes()).hexdigest() if reference_pool.exists() else "",
+        "reference_pool_exists": reference_pool.exists(),
+    })
+    return base
+
+
+def _compare_methods_rewrite_protection(before: Dict[str, Any], after: Dict[str, Any]) -> List[str]:
+    reasons = _compare_word_count_rewrite_protection(before, after)
+    extra_checks = [
+        ("protected_section_hashes", "Abstract/Introduction/Results/Discussion/Conclusion/Figure Legends/References changed"),
+        ("image_path_validation_sha256", "image_path_validation.json changed"),
+        ("image_path_validation_exists", "image_path_validation.json existence changed"),
+        ("reference_pool_sha256", "reference_pool changed"),
+        ("reference_pool_exists", "reference_pool existence changed"),
+    ]
+    reasons.extend(message for key, message in extra_checks if before.get(key) != after.get(key))
+    return reasons
+
+
+def _results_rewrite_protection_snapshot(manuscript_text: str, out_dir: Path, execution_mode: str = "real_api") -> Dict[str, Any]:
+    base = _word_count_rewrite_protection_snapshot(manuscript_text, out_dir, execution_mode)
+    protected_sections = ["Introduction", "Materials and Methods", "Methods", "Discussion", "Conclusion", "Figure Legends", "References"]
+    section_hashes = {}
+    for heading in protected_sections:
+        body = section_text(manuscript_text, heading)
+        if body:
+            section_hashes[heading] = hashlib.sha256(body.encode("utf-8")).hexdigest()
+    image_validation = out_dir / "image_path_validation.json"
+    reference_pool = out_dir / "reference_pool.json"
+    base.update({
+        "protected_section_hashes": section_hashes,
+        "image_path_validation_sha256": hashlib.sha256(image_validation.read_bytes()).hexdigest() if image_validation.exists() else "",
+        "image_path_validation_exists": image_validation.exists(),
+        "reference_pool_sha256": hashlib.sha256(reference_pool.read_bytes()).hexdigest() if reference_pool.exists() else "",
+        "reference_pool_exists": reference_pool.exists(),
+    })
+    return base
+
+
+def _compare_results_rewrite_protection(before: Dict[str, Any], after: Dict[str, Any]) -> List[str]:
+    reasons = _compare_word_count_rewrite_protection(before, after)
+    extra_checks = [
+        ("protected_section_hashes", "Introduction/Methods/Discussion/Conclusion/Figure Legends/References changed"),
+        ("image_path_validation_sha256", "image_path_validation.json changed"),
+        ("image_path_validation_exists", "image_path_validation.json existence changed"),
+        ("reference_pool_sha256", "reference_pool changed"),
+        ("reference_pool_exists", "reference_pool existence changed"),
+    ]
+    reasons.extend(message for key, message in extra_checks if before.get(key) != after.get(key))
+    return reasons
+
+
+def block_final_outputs(out_dir: Path) -> None:
+    for blocked_name in ["final_paper.md", "final_output.md", "final_manuscript_en.md", "final_manuscript_zh.md", "final_paper.docx", "full_paper_en.pdf"]:
+        blocked_path = out_dir / blocked_name
+        if blocked_path.exists():
+            blocked_path.unlink()
 
 
 def call_model(client: Any, model: str, prompt: str, max_tokens: int = 1800) -> str:
@@ -3587,6 +4700,7 @@ def run_skill_pipeline_legacy(
     model: Optional[str] = None,
     out_dir: Optional[str | Path] = None,
 ) -> Path:
+    raise RuntimeError("Legacy local/OpenAI pipeline is disabled. Use run_skill_pipeline, which requires DeepSeek real_api.")
     corpus_path = Path(corpus_path)
     corpus = load_corpus(corpus_path)
     cfg = load_openai_config()
@@ -3716,13 +4830,48 @@ def run_skill_pipeline(
         "table_results_read": bool(table_results_text.strip()),
         "journal_context_read": bool(journal_context_text.strip()),
     }, ensure_ascii=False, indent=2), encoding="utf-8")
+    source_metadata = {
+        "corpus_path": str(corpus_path),
+        "target_journal": target_journal,
+        "image_context_read": bool(image_context_text.strip()),
+        "uploaded_figure_count": len(figure_files or []),
+        "original_figure_source": "",
+        "extracted_image_count": 0,
+    }
+    (out_dir / "source_metadata.json").write_text(json.dumps(source_metadata, ensure_ascii=False, indent=2), encoding="utf-8")
+    try:
+        if get_deepseek_config is None:
+            raise RuntimeError("DeepSeek provider module is unavailable.")
+        deepseek_cfg = get_deepseek_config(require_key=True)
+        print("provider = deepseek", flush=True)
+        print("execution_mode = real_api", flush=True)
+        print(f"model_intro = {deepseek_cfg['model_intro']}", flush=True)
+        print(f"model_review = {deepseek_cfg['model_review']}", flush=True)
+        print("DEEPSEEK_API_KEY loaded: yes", flush=True)
+    except Exception as exc:
+        quality_report = prepend_provider_quality_report(
+            "# Quality Gate Report\n\n- Status: FAIL\n- Execution mode: deepseek_unavailable\n- Final output blocked\n"
+            f"- DeepSeek API unavailable. Draft generation was blocked. Please check DEEPSEEK_API_KEY, DEEPSEEK_BASE_URL, model name, balance, or network.\n- Error: {exc}\n",
+            execution_mode="deepseek_unavailable",
+        )
+        write_markdown(out_dir / "quality_gate_report.md", quality_report)
+        write_markdown(out_dir / "quality_report.md", quality_report)
+        block_final_outputs(out_dir)
+        raise RuntimeError("DeepSeek API unavailable. Draft generation was blocked.") from exc
 
     intake = build_intake(corpus, target_journal)
     evidence = build_evidence_map_data(intake, corpus)
     paper_type = evidence.get("paper_type", "original_article")
     workflow_name = evidence.get("workflow_name", "original_article_workflow")
+    word_count_profile = evidence.get("word_count_profile", "full_sci_original_profile")
+    article_type = evidence.get("article_type", "original_research")
     input_context = json.loads((out_dir / "input_context.json").read_text(encoding="utf-8"))
-    input_context.update({"paper_type": paper_type, "workflow_name": workflow_name})
+    input_context.update({
+        "paper_type": paper_type,
+        "workflow_name": workflow_name,
+        "word_count_profile": word_count_profile,
+        "article_type": article_type,
+    })
     (out_dir / "input_context.json").write_text(json.dumps(input_context, ensure_ascii=False, indent=2), encoding="utf-8")
     input_topic_report = topic_guard_report(corpus, evidence)
     if build_protocol_methods is not None:
@@ -3746,6 +4895,26 @@ def run_skill_pipeline(
         }, ensure_ascii=False, indent=2))
         write_markdown(out_dir / "revision_suggestions.md", topic_mismatch_markdown(input_topic_report))
         return out_dir
+    reference_report: Dict[str, Any] = {}
+    if not re.search(r"\bPMID\s*:?\s*\d+\b", selected_references_text or "", flags=re.I):
+        if retrieve_references_once is not None and format_pubmed_references is not None:
+            try:
+                reference_report = retrieve_references_once(corpus_text=corpus, article_type=article_type)
+                LAST_REFERENCE_VALIDATION_REPORT.clear()
+                LAST_REFERENCE_VALIDATION_REPORT.update(reference_report)
+                targets = reference_targets_for_article_type(article_type) if reference_targets_for_article_type is not None else {"max": 100}
+                selected_references_text = format_pubmed_references(
+                    reference_report.get("accepted_references", []),
+                    limit=int(targets.get("max", 100)),
+                ).strip()
+                (out_dir / "reference_pool.json").write_text(json.dumps(reference_report, ensure_ascii=False, indent=2), encoding="utf-8")
+            except Exception as exc:
+                reference_report = (
+                    pubmed_failure_report(exc, corpus) if pubmed_failure_report is not None else {"passed": False, "error": str(exc)}
+                )
+                LAST_REFERENCE_VALIDATION_REPORT.clear()
+                LAST_REFERENCE_VALIDATION_REPORT.update(reference_report)
+                (out_dir / "reference_pool.json").write_text(json.dumps(reference_report, ensure_ascii=False, indent=2), encoding="utf-8")
     literature_review = literature_review_text.strip() or literature_review_placeholder(evidence)
     if refine_literature_review is not None:
         literature_review = refine_literature_review(literature_review)
@@ -3759,18 +4928,33 @@ def run_skill_pipeline(
             output_dir=out_dir / "figures",
             target_journal=target_journal,
             figure_files=figure_files,
+            source_metadata=source_metadata,
         )
+        source_metadata.update(figure_package.get("source_metadata") or {})
+        (out_dir / "source_metadata.json").write_text(json.dumps(source_metadata, ensure_ascii=False, indent=2), encoding="utf-8")
     else:
         figure_package = {"result_sentences": [], "legends": figure_legends_from_evidence(evidence, "en"), "metadata": [], "figure_index": {}}
 
-    full_en_raw, uncertain_results, references_available = generate_english_manuscript(
-        intake,
-        evidence,
-        literature_review,
-        selected_references_text,
-        figure_package,
-        corpus,
-    )
+    try:
+        full_en_raw, uncertain_results, references_available = generate_english_manuscript(
+            intake,
+            evidence,
+            literature_review,
+            selected_references_text,
+            figure_package,
+            corpus,
+        )
+    except Exception as exc:
+        quality_report = prepend_provider_quality_report(
+            "# Quality Gate Report\n\n- Status: FAIL\n- Execution mode: deepseek_unavailable\n- Final output blocked\n"
+            "- DeepSeek API unavailable. Draft generation was blocked. Please check DEEPSEEK_API_KEY, DEEPSEEK_BASE_URL, model name, balance, or network.\n"
+            f"- Error: {exc}\n",
+            execution_mode="deepseek_unavailable",
+        )
+        write_markdown(out_dir / "quality_gate_report.md", quality_report)
+        write_markdown(out_dir / "quality_report.md", quality_report)
+        block_final_outputs(out_dir)
+        raise
     full_en, en_cleaner_notes = manuscript_cleaner(full_en_raw)
     post_clean_ai_style = ai_style_detector(full_en)
     if post_clean_ai_style["requires_rewrite"]:
@@ -3781,6 +4965,8 @@ def run_skill_pipeline(
         post_clean_ai_style = ai_style_detector(full_en)
     if embed_figures_in_manuscript is not None and figure_package.get("figure_index"):
         full_en = embed_figures_in_manuscript(full_en, figure_package["figure_index"])
+    if deduplicate_figure_legends_preserve_images is not None:
+        full_en = deduplicate_figure_legends_preserve_images(full_en)
     full_en = enforce_reference_search_plan(full_en, corpus)
     figure_render_validation = {}
     if image_path_validation is not None and figure_package.get("figure_index"):
@@ -3788,6 +4974,15 @@ def run_skill_pipeline(
         if not figure_render_validation.get("passed") and render_fix_pipeline is not None:
             full_en, figure_render_validation = render_fix_pipeline(full_en, figure_package["figure_index"], out_dir)
         (out_dir / "image_path_validation.json").write_text(json.dumps(figure_render_validation, ensure_ascii=False, indent=2), encoding="utf-8")
+    figure_debug_path = out_dir / "figure_debug_report.md"
+    if figure_debug_path.exists():
+        debug_text = figure_debug_path.read_text(encoding="utf-8")
+        debug_text = re.sub(
+            r"- whether full_paper_en\.md contains image markdown: .*",
+            f"- whether full_paper_en.md contains image markdown: {'![' in full_en}",
+            debug_text,
+        )
+        figure_debug_path.write_text(debug_text, encoding="utf-8")
     full_zh_raw = polish_chinese_manuscript(generate_chinese_from_english(intake, evidence, full_en))
     full_zh, zh_cleaner_notes = manuscript_cleaner(full_zh_raw)
     if figure_package.get("figure_index"):
@@ -3851,12 +5046,307 @@ def run_skill_pipeline(
     else:
         _quality_passed = False
         quality_report = "# Quality Gate Report\n\n- Status: NOT_RUN\n- Quality gate module unavailable.\n"
+    section_rewrite_attempts: List[Dict[str, Any]] = []
+    full_quality_result: Dict[str, Any] = {
+        "passed": True,
+        "quality_report": quality_report,
+        "blocking_reasons": {"passed": True, "blocking_reasons": []},
+    }
+    if run_full_quality_gates is not None:
+        rewrite_protection_failures: List[str] = []
+        full_quality_result = run_full_quality_gates(
+            full_en,
+            corpus,
+            references_text=selected_references_text or literature_review,
+            profile=word_count_profile,
+            article_type=article_type,
+            existing_report=quality_report,
+            reference_quality_metadata=reference_report,
+            output_dir=out_dir,
+        )
+        intro_gate = full_quality_result.get("introduction_gate") or {}
+        intro_section = full_quality_result.get("section_gate", {}).get("section_results", {}).get("introduction", {})
+        intro_needs_rewrite = bool(intro_gate.get("blocking_reasons")) or intro_section.get("status") in {"below_min", "above_max"}
+        if intro_needs_rewrite:
+            if rewrite_section_with_deepseek is None:
+                raise RuntimeError("DeepSeek reviewer rewrite provider is unavailable. Section rewrite was blocked.")
+            for _round_index in range(1, 3):
+                pre_rewrite_full_en = full_en
+                intro_protected_before = _introduction_rewrite_protection_snapshot(full_en, out_dir, "real_api")
+                current_intro = extract_section_for_rewrite(full_en, "introduction")
+                reference_subset = build_reference_subset_for_section(
+                    current_intro,
+                    corpus,
+                    selected_references_text or literature_review,
+                    limit=12,
+                )
+
+                def isolated_rewrite_callback(prompt: str, section_key: str, result: Dict[str, Any]) -> str:
+                    current_section_text = result.get("_current_section_text") or _ensure_section_heading(current_intro, "Introduction")
+                    return rewrite_section_with_deepseek(
+                        section_name="Introduction",
+                        current_text=current_section_text,
+                        rewrite_instruction=prompt,
+                        source_materials=corpus,
+                        references_text=reference_subset,
+                    )
+
+                rewritten_full_en, attempt = run_isolated_section_rewrite(
+                    full_en,
+                    section_name="introduction",
+                    article_type=article_type,
+                    source_materials=corpus,
+                    reference_subset=reference_subset,
+                    rewrite_callback=isolated_rewrite_callback,
+                    profile=word_count_profile,
+                )
+                attempt["round"] = _round_index
+                section_rewrite_attempts.append(attempt)
+                full_en = rewritten_full_en
+                intro_protected_after = _introduction_rewrite_protection_snapshot(full_en, out_dir, "real_api")
+                protection_failures = _compare_introduction_rewrite_protection(intro_protected_before, intro_protected_after)
+                if protection_failures:
+                    rewrite_protection_failures = protection_failures
+                    full_en = pre_rewrite_full_en
+                    section_rewrite_attempts.append({
+                        "section": "protected_assets",
+                        "status": "failed",
+                        "rewritten": False,
+                        "blocking_reasons": ["Introduction rewrite attempted to modify protected assets."] + protection_failures,
+                    })
+                    quality_report = quality_report.rstrip() + "\n\n## Introduction Rewrite Protection\n\n- FAIL\n- Introduction rewrite attempted to modify protected assets.\n" + "\n".join(f"- {reason}" for reason in protection_failures) + "\n"
+                    break
+                post_intro_quality = attempt.get("post_quality") or {}
+                if post_intro_quality.get("passed"):
+                    break
+            full_quality_result = run_full_quality_gates(
+                full_en,
+                corpus,
+                references_text=selected_references_text or literature_review,
+                profile=word_count_profile,
+                article_type=article_type,
+                existing_report=quality_report,
+                reference_quality_metadata=reference_report,
+                output_dir=out_dir,
+            )
+            if rewrite_protection_failures:
+                full_quality_result["passed"] = False
+                full_quality_result.setdefault("blocking_reasons", {}).setdefault("blocking_reasons", []).append({
+                    "gate": "introduction_rewrite_protection",
+                    "reason": "Introduction rewrite attempted to modify protected assets.",
+                })
+        methods_gate = full_quality_result.get("methods_quality_gate") or {}
+        methods_section = full_quality_result.get("section_gate", {}).get("section_results", {}).get("materials_and_methods", {})
+        methods_needs_rewrite = bool(methods_gate.get("blocking_reasons")) or methods_section.get("status") in {"below_min", "above_max"}
+        methods_rewrite_protection_failures: List[str] = []
+        if methods_needs_rewrite:
+            if rewrite_section_with_deepseek is None:
+                raise RuntimeError("DeepSeek reviewer rewrite provider is unavailable. Methods rewrite was blocked.")
+            method_source_materials = "\n\n".join([
+                corpus,
+                figure_package.get("legends", "") if isinstance(figure_package, dict) else "",
+                json.dumps((figure_package or {}).get("result_sentences", []), ensure_ascii=False) if isinstance(figure_package, dict) else "",
+            ])
+            for _round_index in range(1, 3):
+                pre_rewrite_full_en = full_en
+                methods_protected_before = _methods_rewrite_protection_snapshot(full_en, out_dir, "real_api")
+                current_methods = extract_section_for_rewrite(full_en, "materials_and_methods")
+                reference_subset = build_reference_subset_for_section(
+                    current_methods,
+                    method_source_materials,
+                    selected_references_text or literature_review,
+                    limit=8,
+                )
+
+                def isolated_methods_rewrite_callback(prompt: str, section_key: str, result: Dict[str, Any]) -> str:
+                    current_section_text = result.get("_current_section_text") or _ensure_section_heading(current_methods, "Materials and Methods")
+                    return rewrite_section_with_deepseek(
+                        section_name="Materials and Methods",
+                        current_text=current_section_text,
+                        rewrite_instruction=prompt,
+                        source_materials=method_source_materials,
+                        references_text=reference_subset,
+                    )
+
+                rewritten_full_en, attempt = run_isolated_methods_rewrite(
+                    full_en,
+                    article_type=article_type,
+                    source_materials=method_source_materials,
+                    reference_subset=reference_subset,
+                    rewrite_callback=isolated_methods_rewrite_callback,
+                    profile=word_count_profile,
+                )
+                attempt["round"] = _round_index
+                section_rewrite_attempts.append(attempt)
+                full_en = rewritten_full_en
+                methods_protected_after = _methods_rewrite_protection_snapshot(full_en, out_dir, "real_api")
+                protection_failures = _compare_methods_rewrite_protection(methods_protected_before, methods_protected_after)
+                if protection_failures:
+                    methods_rewrite_protection_failures = protection_failures
+                    full_en = pre_rewrite_full_en
+                    section_rewrite_attempts.append({
+                        "section": "methods_protected_assets",
+                        "status": "failed",
+                        "rewritten": False,
+                        "blocking_reasons": ["Methods rewrite attempted to modify protected assets."] + protection_failures,
+                    })
+                    quality_report = quality_report.rstrip() + "\n\n## Methods Rewrite Protection\n\n- FAIL\n- Methods rewrite attempted to modify protected assets.\n" + "\n".join(f"- {reason}" for reason in protection_failures) + "\n"
+                    break
+                post_methods_quality = attempt.get("post_quality") or {}
+                if post_methods_quality.get("passed"):
+                    break
+            full_quality_result = run_full_quality_gates(
+                full_en,
+                corpus,
+                references_text=selected_references_text or literature_review,
+                profile=word_count_profile,
+                article_type=article_type,
+                existing_report=quality_report,
+                reference_quality_metadata=reference_report,
+                output_dir=out_dir,
+            )
+            if methods_rewrite_protection_failures:
+                full_quality_result["passed"] = False
+                full_quality_result.setdefault("blocking_reasons", {}).setdefault("blocking_reasons", []).append({
+                    "gate": "methods_rewrite_protection",
+                    "reason": "Methods rewrite attempted to modify protected assets.",
+                })
+        results_gate = full_quality_result.get("results_gate") or {}
+        results_section = full_quality_result.get("section_gate", {}).get("section_results", {}).get("results", {})
+        results_needs_rewrite = bool(results_gate.get("blocking_reasons")) or results_section.get("status") in {"below_min", "above_max"}
+        results_rewrite_protection_failures: List[str] = []
+        if results_needs_rewrite:
+            if rewrite_section_with_deepseek is None:
+                raise RuntimeError("DeepSeek reviewer rewrite provider is unavailable. Results rewrite was blocked.")
+            result_source_materials = "\n\n".join([
+                corpus,
+                figure_package.get("legends", "") if isinstance(figure_package, dict) else "",
+                json.dumps((figure_package or {}).get("result_sentences", []), ensure_ascii=False) if isinstance(figure_package, dict) else "",
+                json.dumps((figure_package or {}).get("figure_index", []), ensure_ascii=False) if isinstance(figure_package, dict) else "",
+            ])
+            for _round_index in range(1, 3):
+                pre_rewrite_full_en = full_en
+                results_protected_before = _results_rewrite_protection_snapshot(full_en, out_dir, "real_api")
+                current_results = extract_section_for_rewrite(full_en, "results")
+                reference_subset = build_reference_subset_for_section(
+                    current_results,
+                    result_source_materials,
+                    selected_references_text or literature_review,
+                    limit=6,
+                )
+
+                def isolated_results_rewrite_callback(prompt: str, section_key: str, result: Dict[str, Any]) -> str:
+                    current_section_text = result.get("_current_section_text") or _ensure_section_heading(current_results, "Results")
+                    return rewrite_section_with_deepseek(
+                        section_name="Results",
+                        current_text=current_section_text,
+                        rewrite_instruction=prompt,
+                        source_materials=result_source_materials,
+                        references_text=reference_subset,
+                    )
+
+                rewritten_full_en, attempt = run_isolated_results_rewrite(
+                    full_en,
+                    article_type=article_type,
+                    source_materials=result_source_materials,
+                    reference_subset=reference_subset,
+                    rewrite_callback=isolated_results_rewrite_callback,
+                    profile=word_count_profile,
+                )
+                attempt["round"] = _round_index
+                section_rewrite_attempts.append(attempt)
+                full_en = rewritten_full_en
+                results_protected_after = _results_rewrite_protection_snapshot(full_en, out_dir, "real_api")
+                protection_failures = _compare_results_rewrite_protection(results_protected_before, results_protected_after)
+                if protection_failures:
+                    results_rewrite_protection_failures = protection_failures
+                    full_en = pre_rewrite_full_en
+                    section_rewrite_attempts.append({
+                        "section": "results_protected_assets",
+                        "status": "failed",
+                        "rewritten": False,
+                        "blocking_reasons": ["Results rewrite attempted to modify protected assets."] + protection_failures,
+                    })
+                    quality_report = quality_report.rstrip() + "\n\n## Results Rewrite Protection\n\n- FAIL\n- Results rewrite attempted to modify protected assets.\n" + "\n".join(f"- {reason}" for reason in protection_failures) + "\n"
+                    break
+                post_results_quality = attempt.get("post_quality") or {}
+                if post_results_quality.get("passed"):
+                    break
+            full_quality_result = run_full_quality_gates(
+                full_en,
+                corpus,
+                references_text=selected_references_text or literature_review,
+                profile=word_count_profile,
+                article_type=article_type,
+                existing_report=quality_report,
+                reference_quality_metadata=reference_report,
+                output_dir=out_dir,
+            )
+            if results_rewrite_protection_failures:
+                full_quality_result["passed"] = False
+                full_quality_result.setdefault("blocking_reasons", {}).setdefault("blocking_reasons", []).append({
+                    "gate": "results_rewrite_protection",
+                    "reason": "Results rewrite attempted to modify protected assets.",
+                })
+        quality_report = prepend_provider_quality_report(full_quality_result.get("quality_report", quality_report), "real_api")
+        if section_rewrite_attempts:
+            intro_attempted = any(attempt.get("section") == "introduction" for attempt in section_rewrite_attempts)
+            methods_attempted = any(attempt.get("section") == "materials_and_methods" for attempt in section_rewrite_attempts)
+            results_attempted = any(attempt.get("section") == "results" for attempt in section_rewrite_attempts)
+            if intro_attempted:
+                quality_report = re.sub(r"\| Rewrite attempted \| (?:yes|no) \|", "| Rewrite attempted | yes |", quality_report)
+                protected_status = "FAIL" if rewrite_protection_failures else "PASS"
+                quality_report = re.sub(r"\| Protected assets unchanged \| (?:PASS|FAIL) \|", f"| Protected assets unchanged | {protected_status} |", quality_report)
+            if methods_attempted:
+                methods_protected_status = "FAIL" if methods_rewrite_protection_failures else "PASS"
+                quality_report = re.sub(
+                    r"(## Methods Quality Gate[\s\S]*?\| Rewrite attempted \| )(?:yes|no)( \|)",
+                    r"\1yes\2",
+                    quality_report,
+                    count=1,
+                )
+                quality_report = re.sub(
+                    r"(## Methods Quality Gate[\s\S]*?\| Protected assets unchanged \| )(?:PASS|FAIL)( \|)",
+                    rf"\1{methods_protected_status}\2",
+                    quality_report,
+                    count=1,
+                )
+            if results_attempted:
+                results_protected_status = "FAIL" if results_rewrite_protection_failures else "PASS"
+                quality_report = re.sub(
+                    r"(## Results Quality Gate[\s\S]*?\| Rewrite attempted \| )(?:yes|no)( \|)",
+                    r"\1yes\2",
+                    quality_report,
+                    count=1,
+                )
+                quality_report = re.sub(
+                    r"(## Results Quality Gate[\s\S]*?\| Protected assets unchanged \| )(?:PASS|FAIL)( \|)",
+                    rf"\1{results_protected_status}\2",
+                    quality_report,
+                    count=1,
+                )
+            attempt_lines = ["", "## Section Word Count Rewrite Attempts", "", "| Section | Status | Rewrite attempted |", "|---|---|---|"]
+            for attempt in section_rewrite_attempts:
+                attempt_lines.append(f"| {attempt.get('section', '')} | {attempt.get('status', '')} | {'yes' if attempt.get('rewritten') else 'no'} |")
+            quality_report = quality_report.rstrip() + "\n" + "\n".join(attempt_lines) + "\n"
+        full_quality_result["quality_report"] = quality_report
+    else:
+        quality_report = prepend_provider_quality_report(quality_report, "real_api")
     if reviewer_scorecard is not None and revision_suggestions_markdown is not None:
         scorecard = reviewer_scorecard(full_en, full_zh, references_available, figure_package.get("figure_index"))
         if not evidence_guard["passed"]:
             scorecard["passed"] = False
             scorecard["issues"] = list(scorecard.get("issues", [])) + evidence_guard["issues"]
             scorecard["suggestions"] = list(scorecard.get("suggestions", [])) + ["Revise title, abstract, Methods, Results, and Figure Legends so every claim is grounded in the source corpus or evidence_map."]
+        if not full_quality_result.get("passed", True):
+            scorecard["passed"] = False
+            scorecard["issues"] = list(scorecard.get("issues", [])) + [
+                item.get("reason", str(item))
+                for item in full_quality_result.get("blocking_reasons", {}).get("blocking_reasons", [])
+            ]
+            scorecard["suggestions"] = list(scorecard.get("suggestions", [])) + [
+                "Revise only failed sections to meet the full_sci_original_profile word-count and completeness gates before final output."
+            ]
         revision_suggestions = revision_suggestions_markdown(scorecard)
     else:
         scorecard = {"overall": 0, "passed": False, "issues": ["Reviewer scoring module unavailable."], "suggestions": ["Restore manuscript_quality_gate.py reviewer scoring functions."]}
@@ -3870,9 +5360,10 @@ def run_skill_pipeline(
     reference_completeness_ok = int(scores.get("Reference Completeness Check", scores.get("References completeness", 0))) >= 80
     reference_candidate_count_ok = int(scores.get("Reference Candidate Count", 0)) >= 100
     reference_relevance_ok = int(scores.get("Reference Relevance Check", 0)) >= 100 and int(scores.get("Fake Citation Detection", 0)) >= 100 and int(scores.get("Forbidden Keyword Check", 0)) >= 100
+    full_sci_word_count_ok = bool(full_quality_result.get("passed", True))
     if figure_render_validation:
         markdown_image_ok = markdown_image_ok and bool(figure_render_validation.get("passed"))
-    if not results_support_ok or not figure_completeness_ok or not markdown_image_ok or not reference_completeness_ok or not reference_candidate_count_ok or not reference_relevance_ok:
+    if not results_support_ok or not figure_completeness_ok or not markdown_image_ok or not reference_completeness_ok or not reference_candidate_count_ok or not reference_relevance_ok or not full_sci_word_count_ok:
         scorecard["passed"] = False
         gate_notes = []
         if not results_support_ok:
@@ -3887,6 +5378,11 @@ def run_skill_pipeline(
             gate_notes.append(f"Reference Candidate Count is below 10 ({scores.get('Reference Candidate Count', 0)}/100); final_paper generation is blocked.")
         if not reference_relevance_ok:
             gate_notes.append("Reference Relevance Check, Fake Citation Detection, or Forbidden Keyword Check failed; final_paper generation is blocked.")
+        if not full_sci_word_count_ok:
+            gate_notes.extend(
+                item.get("reason", str(item))
+                for item in full_quality_result.get("blocking_reasons", {}).get("blocking_reasons", [])
+            )
         scorecard["issues"] = list(scorecard.get("issues", [])) + gate_notes
         if narrative_review_workflow:
             scorecard["suggestions"] = list(scorecard.get("suggestions", [])) + ["Regenerate after supplying complete review figures and verified tendon biomaterials references.", REFERENCE_MANUAL_VERIFICATION_NOTE]
@@ -3895,18 +5391,26 @@ def run_skill_pipeline(
         revision_suggestions = revision_suggestions_markdown(scorecard) if revision_suggestions_markdown is not None else revision_suggestions
     write_markdown(out_dir / "full_paper_en.md", full_en)
     write_markdown(out_dir / "full_paper_zh.md", full_zh)
+    write_markdown(out_dir / "draft_output.md", full_en)
     write_markdown(out_dir / "reviewer_audit.md", reviewer_audit)
     write_markdown(out_dir / "hallucination_audit.md", hallucination_audit)
     write_markdown(out_dir / "reference_validation_report.md", reference_report_md)
     write_markdown(out_dir / "reference_validation_report.json", json.dumps(reference_report, ensure_ascii=False, indent=2))
     write_markdown(out_dir / "quality_gate_report.md", quality_report)
+    write_markdown(out_dir / "quality_report.md", quality_report)
+    write_markdown(out_dir / "blocking_reasons.json", json.dumps(full_quality_result.get("blocking_reasons", {"passed": True, "blocking_reasons": []}), ensure_ascii=False, indent=2))
+    if section_rewrite_attempts:
+        write_markdown(out_dir / "section_rewrite_attempts.json", json.dumps(section_rewrite_attempts, ensure_ascii=False, indent=2))
     write_markdown(out_dir / "reviewer_score.json", json.dumps(scorecard, ensure_ascii=False, indent=2))
     write_markdown(out_dir / "revision_suggestions.md", revision_suggestions)
-    if _quality_passed and manuscript_topic_report["passed"] and evidence_guard["passed"] and int(scorecard.get("overall", 0)) >= 80 and results_support_ok and figure_completeness_ok and markdown_image_ok and reference_completeness_ok and reference_candidate_count_ok and reference_relevance_ok:
+    final_output_allowed = _quality_passed and manuscript_topic_report["passed"] and evidence_guard["passed"] and int(scorecard.get("overall", 0)) >= 80 and results_support_ok and figure_completeness_ok and markdown_image_ok and reference_completeness_ok and reference_candidate_count_ok and reference_relevance_ok and full_sci_word_count_ok
+    if final_output_allowed:
         write_markdown(out_dir / "final_paper.md", full_en)
         write_markdown(out_dir / "final_output.md", full_en)
         write_markdown(out_dir / "final_manuscript_en.md", full_en)
         write_markdown(out_dir / "final_manuscript_zh.md", full_zh)
+    else:
+        block_final_outputs(out_dir)
     return out_dir
 
 

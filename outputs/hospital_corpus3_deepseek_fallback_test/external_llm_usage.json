@@ -1,0 +1,12 @@
+{
+  "deepseek": {
+    "configured": false,
+    "sections": [],
+    "models": {},
+    "checks": {},
+    "fallback_used": true,
+    "message": "DeepSeek API not configured, fallback used.",
+    "model_intro": "deepseek-chat",
+    "section_metadata": {}
+  }
+}

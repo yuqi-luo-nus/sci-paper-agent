@@ -1,0 +1,13 @@
+{
+  "corpus_path": "temp_demo_input.txt",
+  "target_journal": "American Journal of Sports Medicine",
+  "uploaded_corpus_read": true,
+  "image_context_read": false,
+  "uploaded_figure_count": 0,
+  "table_results_read": false,
+  "journal_context_read": false,
+  "paper_type": "translational_biomaterial",
+  "workflow_name": "translational_biomaterial_workflow",
+  "word_count_profile": "full_sci_original_profile",
+  "article_type": "original_research"
+}

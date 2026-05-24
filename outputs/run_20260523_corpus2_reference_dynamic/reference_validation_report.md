@@ -1,0 +1,496 @@
+# Reference Validation Report
+
+- Status: PASS
+- Article type: narrative_review
+- Retrieved count: 1565
+- Accepted references: 150
+- Required minimum: 60
+- Target count: 80
+- Cache used: no
+- PubMed retrieval count: 10
+- Cache path: D:\AI_engineer\ai_prompt\sci5 (4)\sci5\outputs\reference_cache\reference_pool_narrative_review_63b21eef590644a7db4c.json
+- Rejected references: 326
+
+## PubMed Query
+
+((tendon[Title/Abstract]) AND (repair[Title/Abstract] OR healing[Title/Abstract]) AND (biomaterial[Title/Abstract] OR scaffold[Title/Abstract])) OR ((tendon[Title/Abstract]) AND (macrophage[Title/Abstract] OR immunomodulation[Title/Abstract]) AND (healing[Title/Abstract] OR regeneration[Title/Abstract])) OR ((tendon[Title/Abstract]) AND (scaffold[Title/Abstract]) AND (tenogenic[Title/Abstract] OR tenogenesis[Title/Abstract] OR collagen[Title/Abstract])) OR ((tendon[Title/Abstract]) AND ("growth factor"[Title/Abstract] OR PDGF[Title/Abstract] OR GDF-5[Title/Abstract]) AND repair[Title/Abstract]) OR ((tendon[Title/Abstract]) AND (nanoparticle[Title/Abstract] OR microparticle[Title/Abstract] OR delivery[Title/Abstract]) AND repair[Title/Abstract]) OR ((tendon[Title/Abstract]) AND ("mesenchymal stem cell"[Title/Abstract] OR tenocyte[Title/Abstract] OR fibroblast[Title/Abstract]) AND regeneration[Title/Abstract]) OR ((tendon[Title/Abstract]) AND ("extracellular matrix"[Title/Abstract] OR ECM[Title/Abstract]) AND scaffold[Title/Abstract]) OR ((tendon[Title/Abstract]) AND (inflammation[Title/Abstract]) AND (regeneration[Title/Abstract] OR healing[Title/Abstract])) OR ((tendon[Title/Abstract]) AND (mechanical[Title/Abstract] OR biomechanical[Title/Abstract]) AND scaffold[Title/Abstract]) OR ((tendon[Title/Abstract]) AND (biomaterial[Title/Abstract]) AND ("Acta biomaterialia"[Journal]))
+
+## Accepted References
+- PMID 42172722: The soft tissue healing diamond (ST-Diamond) concept: A translational framework for tendon and ligament regeneration
+- PMID 26850145: Increasing the strength and bioactivity of collagen scaffolds using customizable arrays of 3D-printed polymer fibers
+- PMID 34082095: Biomaterials strategies to balance inflammation and tenogenesis for tendon repair
+- PMID 40918434: Enhanced rotator cuff tendon-bone interface regeneration with injectable manganese-based mesoporous silica nanoparticle-loaded dual crosslinked hydrogels
+- PMID 41773418: ROS-Responsive Spatiotemporal Delivery System Targeting Tendon-Bone Interface for Rotator Cuff Repair
+- PMID 40529900: Regulating inflammation microenvironment and tenogenic differentiation as sequential therapy promotes tendon healing in diabetic rats
+- PMID 42100943: Nanofiber based transformative approaches for tendon regenerative engineering: past, present and future
+- PMID 39185339: Structure, ingredient, and function-based biomimetic scaffolds for accelerated healing of tendon-bone interface
+- PMID 19941450: Tendon regeneration and repair with adipose derived stem cells
+- PMID 40766973: ZIF-8-loaded decellularized porcine annulus fibrosus bioadhesive enhances rotator cuff tendon-to-bone healing in a rat model
+- PMID 37545569: Bi-lineage inducible and immunoregulatory electrospun fibers scaffolds for synchronous regeneration of tendon-to-bone interface
+- PMID 31007094: The influence of cyclic tensile strain on multi-compartment collagen-GAG scaffolds for tendon-bone junction repair
+- PMID 29702290: Construction of tendon replacement tissue based on collagen sponge and mesenchymal stem cells by coupled mechano-chemical induction and evaluation of its tendon repair abilities
+- PMID 35647785: Mesenchymal Stem Cell Delivery via Topographically Tenoinductive Collagen Biotextile Enhances Regeneration of Segmental Tendon Defects
+- PMID 30816590: -Book-shaped decellularized tendon matrix scaffold combined with bone marrow mesenchymal stem cells-sheets for repair of achilles tendon defect in rabbit
+- PMID 34013429: Differentiation of human adipose-derived mesenchymal stem cells toward tenocyte by platelet-derived growth factor-BB and growth differentiation factor-6
+- PMID 35196571: The recombinant human fibroblast growth factor-18 (sprifermin) improves tendon-to-bone healing by promoting chondrogenesis in a rat rotator cuff repair model
+- PMID 40012485: Biological Augmentation Using Electrospun Constructs with Dual Growth Factor Release for Rotator Cuff Repair
+- PMID 33670973: Current Update of Collagen Nanomaterials-Fabrication, Characterisation and Its Applications: A Review
+- PMID 40740251: Engineered decellularized tendon hydrogel with sustained zinc ion release orchestrates anti-inflammatory microenvironment and functional regeneration in Achilles tendinopathy
+- PMID 41295058: Implications of Tissue Engineering for Tendon Repair and Regeneration
+- PMID 42119938: An Icariin-Loaded PCL Electrospun Scaffold for Enhanced Tendon-Bone Healing in Rotator Cuff Repair
+- PMID 37306312: Three-Dimensional Bioprinting of a Structure-, Composition-, and Mechanics-Graded Biomimetic Scaffold Coated with Specific Decellularized Extracellular Matrix to Improve the Tendon-to-Bone Healing
+- PMID 36758166: Wnt3a-Modified Nanofiber Scaffolds Facilitate Tendon Healing by Driving Macrophage Polarization during Repair
+- PMID 32707028: Mesenchymal Stem Cells Seeded Decellularized Tendon Scaffold for Tissue Engineering
+- PMID 28502669: Biomimetic tendon extracellular matrix composite gradient scaffold enhances ligament-to-bone junction reconstruction
+- PMID 32796603: Biocompatibility of a Marine Collagen-Based Scaffold In Vitro and In Vivo
+- PMID 41463643: Advances in Achilles Tendon Tissue Engineering: Integrating Cells, Scaffolds, and Mechanical Loading for Functional Regeneration
+- PMID 40316256: Pathophysiology and healing of insertional Achilles tendinopathy: Current concepts
+- PMID 35194136: Altered TGFB1 regulated pathways promote accelerated tendon healing in the superhealer MRL/MpJ mouse
+- PMID 40636026: Dissolvable microneedle-assisted transdermal administration of diacerein nanoparticles achieved satisfactory therapeutic effects in tendon-bone insertion repair by reducing oxidative stress and inflammation
+- PMID 31588948: Pro-chondrogenic and immunomodulatory melatonin-loaded electrospun membranes for tendon-to-bone healing
+- PMID 29024514: Therapeutic potential of hAECs for early Achilles tendon defect repair through regeneration
+- PMID 33437635: Effect of book-shaped acellular tendon scaffold with bone marrow mesenchymal stem cells sheets on bone-tendon interface healing
+- PMID 41573516: Advanced engineering strategies for biomaterial scaffolds application in tendon-bone interface regeneration
+- PMID 42006723: Recent advances in immunoregulatory biomaterials for tendon healing: From immune remodeling to functional regeneration
+- PMID 30954886: Oriented collagen fiber membranes formed through counter-rotating extrusion and their application in tendon regeneration
+- PMID 25702535: Synthesis, development, characterization and effectiveness of bovine pure platelet gel-collagen-polydioxanone bioactive graft on tendon healing
+- PMID 34126215: Autograft Long Head Biceps Tendon Can Be Used as a Scaffold for Biologically Augmenting Rotator Cuff Repairs
+- PMID 40755897: Injectable composite microspheres/hydrogel membranes for Achilles tendon regeneration
+- PMID 39938707: Improved tendon repair with optimized chemically modified mRNAs: Combined delivery of Pdgf-BB and IL-1Ra using injectable nanoparticles
+- PMID 39741471: Injectable Fibrocartilage-Forming Cores Enhance Bone-Tendon Healing in a Rat Rotator Cuff Model
+- PMID 37004269: The potential mechanism of hypoxia-induced tenogenic differentiation of mesenchymal stem cell for tendon regeneration
+- PMID 35642544: Insulin-Functionalized Bioactive Fiber Matrices with Bone Marrow-Derived Stem Cells in Rat Achilles Tendon Regeneration
+- PMID 27280798: Stepwise Differentiation of Mesenchymal Stem Cells Augments Tendon-Like Tissue Formation and Defect Repair In Vivo
+- PMID 34062407: The glucagon-like peptide 1 receptor agonist Exendin-4 induces tenogenesis in human mesenchymal stem cells
+- PMID 22771087: Adipose-derived stem cells enhance primary tendon repair: biomechanical and immunohistochemical evaluation
+- PMID 35671924: Tendon progenitor cells as biological augmentation improve functional gait and reduce scar formation after rotator cuff repair
+- PMID 33510795: Comparative Analysis of Tenogenic Gene Expression in Tenocyte-Derived Induced Pluripotent Stem Cells and Bone Marrow-Derived Mesenchymal Stem Cells in Response to Biochemical and Biomechanical Stimuli
+- PMID 32875433: Induction of tenogenic differentiation of equine adipose-derived mesenchymal stem cells by platelet-derived growth factor-BB and growth differentiation factor-6
+- PMID 41930817: Tendon homeostasis and regeneration: Interplay of cells, immune response, and bioactive compounds
+- PMID 40541765: Mechanically-adaptive Janus hydrogel enhances scarless tendon healing with tissue-adhesion prevention
+- PMID 40325895: Remodeling the Senescent Microenvironment for Promoting Osteoporotic Tendon-to-Bone Healing via Synergizing Senolytic Quercetin and Aligned Nanowire-Structured Hydrogels
+- PMID 40618081: Natural fish swim bladder-derived MPN-nanofibrous biomimetic system exhibit ECM-responsive signal regulation and promote robust tendon-bone healing
+- PMID 40613083: Functionally graded scaffold with M2 macrophage-derived LncRNA-Encoded peptide: Mechanistic and therapeutic evaluation for rotator cuff repair
+- PMID 40754072: Gradient hydrogel with bioactive glass for tendon-bone interface regeneration: Enhancing biomechanical strength and synchronized tissue regeneration
+- PMID 23246065: Engineered scaffold-free tendon tissue produced by tendon-derived stem cells
+- PMID 40689085: UC MSCs Educated Tenon (METn) Stimulates Tendon Regeneration Through Rejuvenation of the Complex and Tendon-Derived Cells (TDCs)
+- PMID 36961351: iPSC-derived tenocytes seeded on microgrooved 3D printed scaffolds for Achilles tendon regeneration
+- PMID 40362278: Synergistic Effects of Insulin-like Growth Factor-1 and Platelet-Derived Growth Factor-BB in Tendon Healing
+- PMID 34739346: Decellularized Human Umbilical Cord Wharton Jelly Scaffold Improves Tendon Regeneration in a Rabbit Rotator Cuff Tendon Defect Model
+- PMID 41704264: The use of molecular cues to regenerate musculoskeletal tissues
+- PMID 33715366: Macroporous 3D Scaffold with Self-Fitting Capability for Effectively Repairing Massive Rotator Cuff Tear
+- PMID 38440323: Controlled-release hydrogel loaded with magnesium-based nanoflowers synergize immunomodulation and cartilage regeneration in tendon-bone healing
+- PMID 39788393: Editorial Commentary: Suppression of Inflammatory Macrophages Is a Potential Strategy to Improve Rotator Cuff Healing and Has Shown Promise in Preclinical Models
+- PMID 39813740: Procyanidin-crosslinked gradient silk fibroin composite nanofiber scaffold with sandwich structure for rotator cuff repair
+- PMID 41669166: ROS-responsive adhesive nanocomposite hydrogel promotes tendon-to-bone healing by modulating the inflammatory microenvironment and pro-differentiation
+- PMID 18310707: The role of macrophages in early healing of a tendon graft in a bone tunnel
+- PMID 27061844: Immune modulation with primed mesenchymal stem cells delivered via biodegradable scaffold to repair an Achilles tendon segmental defect
+- PMID 29678676: An asymmetric chitosan scaffold for tendon tissue engineering: In vitro and in vivo evaluation with rat tendon stem/progenitor cells
+- PMID 36411499: Platelet-derived growth factor AA-modified electrospun fibers promote tendon healing
+- PMID 38282578: Dual Growth Factor Delivery Using Photo-Cross-Linkable Gelatin Hydrogels for Effectively Reinforced Regeneration of the Rotator Cuff Tendon
+- PMID 20653042: Growth differentiation factor-5 regulation of extracellular matrix gene expression in murine tendon fibroblasts
+- PMID 41465392: Photobiomodulation-Driven Tenogenic Differentiation of MSCs in Hydrogel Culture
+- PMID 30603438: Platelet-derived growth factor-BB-immobilized asymmetrically porous membrane for enhanced rotator cuff tendon healing
+- PMID 21246611: Sustained delivery of transforming growth factor beta three enhances tendon-to-bone healing in a rat model
+- PMID 21406666: Calcium-phosphate matrix with or without TGF-β3 improves tendon-bone healing after rotator cuff repair
+- PMID 24078497: Tendon and ligament regeneration and repair: clinical relevance and developmental paradigm
+- PMID 27750374: Advances in biologic augmentation for rotator cuff repair
+- PMID 32215953: Localized delivery of ibuprofen via a bilayer delivery system (BiLDS) for supraspinatus tendon healing in a rat model
+- PMID 27140055: Tendon Regeneration with Tendon Hydrogel-Based Cell Delivery: A Comparison of Fibroblasts and Adipose-Derived Stem Cells
+- PMID 28778532: Flexible bipolar nanofibrous membranes for improving gradient microstructure in tendon-to-bone healing
+- PMID 38357866: A Combined Treatment of BMP2 and Soluble VEGFR1 for the Enhancement of Tendon-Bone Healing by Regulating Injury-Activated Skeletal Stem Cell Lineage
+- PMID 31670896: Possibilities and limitations of electrospun chitosan-coated polycaprolactone grafts for rotator cuff tear repair
+- PMID 40089128: Modeling and fabrication of MEW-3D tubular scaffolds with tendon mechanical behavior for tenocyte differentiation
+- PMID 24095259: Efficacy of tendon stem cells in fibroblast-derived matrix for tendon tissue engineering
+- PMID 41303871: Avocado-Soybean Unsaponifiables Enhance Tendon Healing via Anti-Inflammatory and Antioxidant Mechanisms in a Rat Achilles Injury Model
+- PMID 25604072: In vitro evaluation of a novel non-mulberry silk scaffold for use in tendon regeneration
+- PMID 41974952: Photosensitive and extracellular matrix-mimicking hydrogels promote the tendon-bone healing in rotator cuff injury
+- PMID 41279636: Engineering a Biomimetic Multiphasic Suture Anchor System for Enhanced Rotator Cuff Enthesis Regeneration
+- PMID 26799369: Immunomodulatory effects of amniotic membrane matrix incorporated into collagen scaffolds
+- PMID 39135411: Augmentation of Tendon and Ligament Repair with Fiber-Reinforced Hydrogel Composites
+- PMID 40420476: Advancements in biomaterials and scaffold design for tendon repair and regeneration
+- PMID 29355716: Cell-material interactions in tendon tissue engineering
+- PMID 38702986: Magnetic Seeding of SPIO-BMSCs Into a Biphasic Scaffold Can Promote Tendon-Bone Healing After Rotator Cuff Repair
+- PMID 40500937: Prim-O-Glucosylcimifugin Repairs Diabetic Tendon Injury by Rescuing Tendon Stem/Progenitor Cell Hypofunction Through AMPK Pathway Activation
+- PMID 39807394: Effect of curcumin-loaded polycaprolactone scaffold on Achilles tendon repair in rats
+- PMID 30270569: Tendon stem progenitor cells: Understanding the biology to inform therapeutic strategies for tendon repair
+- PMID 38100814: Micro-nano hierarchical scaffold providing temporal-matched biological constraints for tendon reconstruction
+- PMID 39417770: Transcriptome-Optimized Hydrogel Design of a Stem Cell Niche for Enhanced Tendon Regeneration
+- PMID 39491818: Fabrication of MnO2-Modified Decellularized Tendon Membrane for Enhancing Tendon Repair
+- PMID 35304821: A Natural Hydrogel with Prohealing Properties Enhances Tendon Regeneration
+- PMID 32566858: Tendon-Inspired Nanotopographic Scaffold for Tissue Regeneration in Rotator Cuff Injuries
+- PMID 42151034: Optimizing strategies in tendon tissue engineering through effective scaffold design: overview of recent advancements
+- PMID 40600944: A Biomimetic Janus Fibrous Membrane for Scarless Achilles Tendon Regeneration via Synergistic Modulation of an Oxidative-Inflammatory Cascade
+- PMID 34138189: MOFs-Based Nitric Oxide Therapy for Tendon Regeneration
+- PMID 37227145: Cryopreserved Adipose-Derived Stem Cell Sheets: An Off-the-Shelf Scaffold for Augmenting Tendon-to-Bone Healing in a Rabbit Model of Chronic Rotator Cuff Tear
+- PMID 34343026: Improved Healing of Rabbit Patellar Tendon Defects After an Atelocollagen Injection
+- PMID 34976729: A bio-inductive collagen scaffold that supports human primary tendon-derived cell growth for rotator cuff repair
+- PMID 40178926: Injectable Piezoelectric Hydrogel Promotes Tendon-Bone Healing via Reshaping the Electrophysiological Microenvironment and M2 Macrophage Polarization
+- PMID 40242507: Janus piezoelectric adhesives regulate macrophage TRPV1/Ca2+/cAMP axis to stimulate tendon-to-bone healing by multi-omics analysis
+- PMID 39971363: [Molecular mechanism of magnesium alloy promoting macrophage M2 polarization through modulation of PI3K/AKT signaling pathway for tendon-bone healing in rotator cuff injury repair]
+- PMID 38193194: The Transplantation of 3-Dimensional Spheroids of Adipose-Derived Stem Cells Promotes Achilles Tendon Healing in Rabbits by Enhancing the Proliferation of Tenocytes and Suppressing M1 Macrophages
+- PMID 42106811: An intelligent nano-engineered PLGA@IGF-1 hydrogel for programmed immune modulation and tendon regeneration via IGF-1R/AKT signaling
+- PMID 33610048: Conditioned medium of human bone marrow-derived stem cells promotes tendon-bone healing of the rotator cuff in a rat model
+- PMID 41451438: Advanced Hydrogel/Electrospun Nanofiber Composite Scaffold With Sequential Bioactive Factor Release for Rotator Cuff Repair
+- PMID 27677963: The effect of mesenchymal stromal cell sheets on the inflammatory stage of flexor tendon healing
+- PMID 26945631: Multilayered polycaprolactone/gelatin fiber-hydrogel composite for tendon tissue engineering
+- PMID 24474722: Preferential tendon stem cell response to growth factor supplementation
+- PMID 23800970: Molecular and cellular mechanisms of bone morphogenetic proteins and activins in the skin: potential benefits for wound healing
+- PMID 34656163: Combined therapy of platelet-rich plasma and basic fibroblast growth factor using gelatin-hydrogel sheet for rotator cuff healing in rat models
+- PMID 26753125: Recent Scientific Advances Towards the Development of Tendon Healing Strategies
+- PMID 22381688: Exploring the application of stem cells in tendon repair and regeneration
+- PMID 35837555: Gene Therapy in Orthopaedics: Progress and Challenges in Pre-Clinical Development and Translation
+- PMID 28777535: Electrospun Nanofibers: New Concepts, Materials, and Applications
+- PMID 35324992: Stem cell sheet interpositioned between the tendon and bone would be better for healing than stem cell sheet overlaid above the tendon-to-bone junction in rotator cuff repair of rats
+- PMID 31561236: In situ tissue engineering of the tendon-to-bone interface by endogenous stem/progenitor cells
+- PMID 39512422: Controlled TPCA-1 delivery engineers a pro-tenogenic niche to initiate tendon regeneration by targeting IKKβ/NF-κB signaling
+- PMID 28369135: Engineered stem cell niche matrices for rotator cuff tendon regenerative engineering
+- PMID 32574078: Progress with stem cell therapies for tendon tissue regeneration
+- PMID 41300383: Total Flavonoids of Rhizoma drynariae Enhance Bone Marrow Mesenchymal Stem Cell-Mediated Tendon-Bone Healing by Promoting Tissue Regeneration, Angiogenesis, and Modulation of Cytokine Expression
+- PMID 23197761: Concise review: role of mesenchymal stem cells in wound repair
+- PMID 41957779: Transcriptomic and functional comparison of adipose-and bone marrow-derived mesenchymal stem cells for tendon regeneration
+- PMID 20805884: Mesenchymal stem cell therapy regenerates the native bone-tendon junction after surgical repair in a degenerative rat model
+- PMID 41522455: Combination of Atelocollagen Gel With Induced Pluripotent Stem Cell-Derived Tenocyte for Rotator Cuff Tendon Regeneration in a Rat Model
+- PMID 32183051: Tenogenic Contribution to Skeletal Muscle Regeneration: The Secretome of Scleraxis Overexpressing Mesenchymal Stem Cells Enhances Myogenic Differentiation In Vitro
+- PMID 38890041: The effect of L-Arginine therapy on achilles tendon healing: A histological and biomechanical investigation in an animal model
+- PMID 42099998: Biomimetic double-layered electrospun nanofibrous scaffold with mussel adhesive protein coating and TGF-β3 encapsulation for enhanced tendon-bone healing in rotator cuff tears
+- PMID 36074173: Bioactive extracellular matrix fragments in tendon repair
+- PMID 33968170: Effects of leukocyte- and platelet-rich plasma on tendon disorders based on in vitro and in vivo studies (Review)
+- PMID 30603458: The Role of the Lysyl Oxidases in Tissue Repair and Remodeling: A Concise Review
+- PMID 28736687: Tissue-Engineered Tendon for Enthesis Regeneration in a Rat Rotator Cuff Model
+- PMID 37470279: Enhancement of Tendon-to-Bone Healing: Choose a Monophasic or Hierarchical Scaffold?
+- PMID 34532315: Boost Tendon/Ligament Repair With Biomimetic and Smart Cellular Constructs
+- PMID 32139045: Editorial Commentary: Rotator Cuff Tendon Healing May Be Enhanced With a Blanket
+- PMID 30294929: Bone Marrow Stem Cells-Seeded Polyethylene Terephthalate Scaffold in Repair and Regeneration of Rabbit Achilles Tendon
+- PMID 39901352: Hypoxia-Mimicking Microenvironment Scaffold for Enhanced Tendon Regeneration
+- PMID 36297586: Topographical and Compositional Gradient Tubular Scaffold for Bone to Tendon Interface Regeneration
+- PMID 39844867: Hierarchy Reproduction: Multiphasic Strategies for Tendon/Ligament-Bone Junction Repair
+- PMID 29317260: Growth factor delivery strategies for rotator cuff repair and regeneration
+
+## Rejected References and Reasons
+- PMID 33540895: off-topic keyword: film, films (Silk Fibroin as a Functional Biomaterial for Tissue Engineering)
+- PMID 39120049: off-topic keyword: extracellular vesicle (Circadian Rhythm-Regulated ADSC-Derived sEVs and a Triphasic Microneedle Delivery System to Enhance Tendon-to-Bone Healing)
+- PMID 41370401: off-topic keyword: hedgehog (A bioinspired mineralized collagen scaffold promotes enthesis healing and activates Gli1 expression in preclinical models)
+- PMID 40343165: off-topic keyword: exosome (CBD-conjugated BMP-inhibiting exosomes on collagen scaffold dual-target Achilles tendon repair: Synergistic regeneration and heterotopic ossification prevention)
+- PMID 41859647: insufficient tendon biomaterial/immunomodulation relevance (Grafts in tendon repair)
+- PMID 41410245: off-topic keyword: exosome (Exosome-Infused DTM-MPs Hydrogel Scaffold: A Smart Platform for Tendon Repair with Sustained Bioactivity and Anti-Inflammatory Benefits)
+- PMID 37972886: off-topic keyword: exosome (Engineered exosomes: a promising strategy for tendon-bone healing)
+- PMID 40091692: off-topic keyword: hormone, parathyroid (Biomimetic Microstructured Scaffold with Release of Re-Modified Teriparatide for Osteoporotic Tendon-to-Bone Regeneration via Balancing Bone Homeostasis)
+- PMID 35694228: off-topic keyword: extracellular vesicle, fatty infiltration (Advances in Stem Cell Therapies for Rotator Cuff Injuries)
+- PMID 38641016: off-topic keyword: fatty infiltration (Editorial Commentary: Collagen Bridging of Massive Rotator Cuff Tears Using Fascia Lata Autograft Could Provide a Lasting Solution)
+- PMID 35386329: off-topic keyword: fatty infiltration (Crimped nanofiber scaffold mimicking tendon-to-bone interface for fatty-infiltrated massive rotator cuff repair)
+- PMID 40901255: off-topic keyword: exosome (Research advances in mesenchymal stem cells and related therapies for rotator cuff tendon-to-bone healing)
+- PMID 31154535: off-topic keyword: exosome, extracellular vesicle (Therapeutic potential of exosomes in rotator cuff tendon healing)
+- PMID 30620556: off-topic keyword: hedgehog (Book-Shaped Acellular Fibrocartilage Scaffold with Cell-loading Capability and Chondrogenic Inducibility for Tissue-Engineered Fibrocartilage and Bone-Tendon Healing)
+- PMID 38219093: off-topic keyword: fatty infiltration, hormone, parathyroid (Editorial Commentary: Biocomposite Implant Combined With Local Human Recombinant Parathyroid Hormone Enhances the Histological Quality and Biomechanical Strength of Rotator Cuff Repairs)
+- PMID 21794211: missing metadata: doi (Tendon phenotype should dictate tissue engineering modality in tendon repair: a review)
+- PMID 35197108: off-topic keyword: exosome (Exosomes from tendon derived stem cells promote tendon repair through miR-144-3p-regulated tenocyte proliferation and migration)
+- PMID 40662251: off-topic keyword: hedgehog (Biomimetic Scaffolds with Dual Gradients of Biological Effectors for Tendon-to-Bone Repair)
+- PMID 35633872: off-topic keyword: silicate (Nano-calcium silicate mineralized fish scale scaffolds for enhancing tendon-bone healing)
+- PMID 37867219: off-topic keyword: extracellular vesicle (Macroporous Granular Hydrogels Functionalized with Aligned Architecture and Small Extracellular Vesicles Stimulate Osteoporotic Tendon-To-Bone Healing)
+- PMID 40799043: insufficient tendon biomaterial/immunomodulation relevance (Biological tendon regeneration, are we almost there or is it still a stretch?)
+- PMID 25150331: missing metadata: doi (Biologic augmentation in rotator cuff repair--should we do it, who should get it, and has it worked?)
+- PMID 30325952: off-topic keyword: film, films (Experimental study of tendon sheath repair via decellularized amnion to prevent tendon adhesion)
+- PMID 41480394: off-topic keyword: exosome (Optimizing mesenchymal stem cell therapy for tendon-bone healing: Multifaceted approaches and future directions)
+- PMID 41835791: off-topic keyword: exosome (Tendon healing in the era of regenerative medicine: literature review)
+- PMID 37866405: off-topic keyword: exosome (Recent advances of exosomes in soft tissue injuries in sports medicine: A critical review on biological and biomaterial applications)
+- PMID 40809349: off-topic keyword: exosome (SHED-derived exosome-mimetics promotes rotator cuff tendon-bone healing via macrophage immunomodulation through NF-κB suppression and autophagy activation)
+- PMID 38459643: off-topic keyword: exosome (Healthy Tendon Stem Cell-Derived Exosomes Promote Tendon-To-Bone Healing of Aged Chronic Rotator Cuff Tears by Breaking the Positive-Feedback Cross-Talk between Senescent Tendon Stem Cells and Macrophages through the Modulation of Macrophage Polarization)
+- PMID 34816470: off-topic keyword: film, films (Self-Healing Hydrogel Embodied with Macrophage-Regulation and Responsive-Gene-Silencing Properties for Synergistic Prevention of Peritendinous Adhesion)
+- PMID 39906648: off-topic keyword: exosome (Restoring tendon microenvironment in tendinopathy: Macrophage modulation and tendon regeneration with injectable tendon hydrogel and tendon-derived stem cells exosomes)
+- PMID 39558915: off-topic keyword: exosome (Dendritic Cell-Derived Exosomes Promote Tendon Healing and Regulate Macrophage Polarization in Preventing Tendinopathy)
+- PMID 35841008: off-topic keyword: exosome (BMSC-derived exosomes promote tendon-bone healing after anterior cruciate ligament reconstruction by regulating M1/M2 macrophage polarization in rats)
+- PMID 41226837: off-topic keyword: exosome, extracellular vesicle (Platelet-Rich Plasma (PRP): Molecular Mechanisms, Actions and Clinical Applications in Human Body)
+- PMID 39040569: off-topic keyword: exosome (Exosomes derived from tendon stem/progenitor cells enhance tendon-bone interface healing after rotator cuff repair in a rat model)
+- PMID 31809738: insufficient tendon biomaterial/immunomodulation relevance (Hic1 Defines Quiescent Mesenchymal Progenitor Subpopulations with Distinct Functions and Fates in Skeletal Muscle Regeneration)
+- PMID 37936229: off-topic keyword: exosome, fatty infiltration (Polarized macrophages regulate fibro/adipogenic progenitor (FAP) adipogenesis through exosomes)
+- PMID 39982019: off-topic keyword: fatty infiltration (Leptin Enhances M1 Macrophage Polarization and Impairs Tendon-Bone Healing in Rotator Cuff Repair: A Rat Model)
+- PMID 29534011: insufficient tendon biomaterial/immunomodulation relevance (Immunology Guides Skeletal Muscle Regeneration)
+- PMID 37204068: off-topic keyword: extracellular vesicle (NLRP3-Dependent Crosstalk between Pyroptotic Macrophage and Senescent Cell Orchestrates Trauma-Induced Heterotopic Ossification During Aberrant Wound Healing)
+- PMID 39761039: off-topic keyword: exosome (Primary Human Macrophage and Tenocyte Tendon Healing Phenotypes Changed by Exosomes Per Cell Origin)
+- PMID 38457502: off-topic keyword: silicate (Immunomodulatory multicellular scaffolds for tendon-to-bone regeneration)
+- PMID 39326562: off-topic keyword: exosome (M2 Macrophage-Derived Exosomes Promote Tendon-to-Bone Healing by Alleviating Cellular Senescence in Aged Rats)
+- PMID 41111094: off-topic keyword: extracellular vesicle (Pak4-mediated crosstalk between necroptotic macrophages and tendon stem/progenitor cells contributes to traumatic heterotopic ossification formation)
+- PMID 42108374: off-topic keyword: extracellular vesicle (Priming of Mesenchymal Stem Cells for Tendon Regeneration: Mechanisms and Clinical Translation)
+- PMID 37367263: off-topic keyword: exosome (Therapeutic Potential of Exosomes in Tendon and Tendon-Bone Healing: A Systematic Review of Preclinical Studies)
+- PMID 36641814: off-topic keyword: extracellular vesicle (Bioactive glass-elicited stem cell-derived extracellular vesicles regulate M2 macrophage polarization and angiogenesis to improve tendon regeneration and functional recovery)
+- PMID 40791857: off-topic keyword: exosome, extracellular vesicle (Restoration of tendon repair microenvironment by grapefruit exosome-loaded microneedle system for tendinopathy therapy)
+- PMID 40034408: off-topic keyword: chiral (Polylactic acid electrospun membranes coated with chiral hierarchical-structured hydroxyapatite nanoplates promote tendon healing based on a macrophage-homeostatic modulation strategy)
+- PMID 41710885: off-topic keyword: exosome (Macrophage polarisation under immune regulation as a therapeutic target for tendon-bone healing: multifactorial regulation and mechanistic insights)
+- PMID 30720911: off-topic keyword: exosome, extracellular vesicle (Extracellular Vesicle-Educated Macrophages Promote Early Achilles Tendon Healing)
+- PMID 41766137: off-topic keyword: hormone (Immuno-Metabolic Reprogramming by EPO Delivery System Accelerates Achilles Tendon Regeneration via Macrophage Polarization and Mitochondrial Rescue)
+- PMID 33141458: off-topic keyword: exosome (Exosome-educated macrophages and exosomes differentially improve ligament healing)
+- PMID 40722604: off-topic keyword: extracellular vesicle (Plantar Fasciitis Pathophysiology and the Potential Role of Mesenchymal Stem Cell-Derived Extracellular Vesicles as Therapy)
+- PMID 39672241: off-topic keyword: hormone (Growth Hormone-Releasing Peptide 2 May Be Associated With Decreased M1 Macrophage Production and Increased Histologic and Biomechanical Tendon-Bone Healing Properties in a Rat Rotator Cuff Tear Model)
+- PMID 40110584: off-topic keyword: film, films (Piezoelectric nanofilms fabricated by coaxial electrospun polycaprolactone/Barium titanate promote Achilles tendon regeneration by reducing IL-17A/NF-κB-mediated inflammation)
+- PMID 37085269: off-topic keyword: extracellular vesicle (Extracellular Vesicles From Primed Adipose-Derived Stem Cells Enhance Achilles Tendon Repair by Reducing Inflammation and Promoting Intrinsic Healing)
+- PMID 36778262: off-topic keyword: extracellular vesicle (Extracellular Vesicles from Inflammation-Primed Adipose-Derived Stem Cells Enhance Achilles Tendon Repair by Reducing Inflammation and Promoting Intrinsic Healing)
+- PMID 42057204: off-topic keyword: exosome (Exosomes derived from BMSCs regulate macrophage M1/M2 polarization and promoting tendon-bone healing through circRNA1052)
+- PMID 32369458: off-topic keyword: exosome (Exosomes Derived from Bone Marrow Stromal Cells (BMSCs) Enhance Tendon-Bone Healing by Regulating Macrophage Polarization)
+- PMID 36792933: off-topic keyword: exosome, extracellular vesicle (Exosome Cell Origin Affects In Vitro Markers of Tendon Repair in Ovine Macrophages and Tenocytes)
+- PMID 36899012: off-topic keyword: rapamycin (Parishin A-loaded mesoporous silica nanoparticles modulate macrophage polarization to attenuate tendinopathy)
+- PMID 38982446: off-topic keyword: exosome (Endothelial cells-derived exosomes-based hydrogel improved tendinous repair via anti-inflammatory and tissue regeneration-promoting properties)
+- PMID 38790904: off-topic keyword: extracellular vesicle (The Use of Extracellular Vesicles in Achilles Tendon Repair: A Systematic Review)
+- PMID 35224997: off-topic keyword: exosome (Infrapatellar Fat Pad Mesenchymal Stromal Cell-Derived Exosomes Accelerate Tendon-Bone Healing and Intra-articular Graft Remodeling After Anterior Cruciate Ligament Reconstruction)
+- PMID 41828360: off-topic keyword: extracellular vesicle (The Role of Phagocytic Cells in the Achilles Tendon)
+- PMID 30594070: off-topic keyword: exosome (Macrophage-Derived miRNA-Containing Exosomes Induce Peritendinous Fibrosis after Tendon Injury through the miR-21-5p/Smad7 Pathway)
+- PMID 39014919: off-topic keyword: extracellular vesicle (Bioactive Glass in Tissue Regeneration: Unveiling Recent Advances in Regenerative Strategies and Applications)
+- PMID 38342242: off-topic keyword: extracellular vesicle (Extracellular vesicles are key players in mesenchymal stem cells' dual potential to regenerate and modulate the immune system)
+- PMID 34685532: off-topic keyword: extracellular vesicle (Mesenchymal Stem Cell-Derived Extracellular Vesicles in Tendon and Ligament Repair-A Systematic Review of In Vivo Studies)
+- PMID 40875146: off-topic keyword: extracellular vesicle (Mesenchymal stem cell therapy in veterinary orthopaedics: Evidence from canine clinical medicine)
+- PMID 41419728: off-topic keyword: extracellular vesicle (Harnessing MSC Immunomodulation in Orthopedics: Clinical Insights for Comorbidities)
+- PMID 31286564: off-topic keyword: extracellular vesicle (Stem cell-derived extracellular vesicles attenuate the early inflammatory response after tendon injury and repair)
+- PMID 42165785: off-topic keyword: fatty infiltration (Multi-Omics Profiling Reveals Immunomodulatory and Pro-Regenerative Effects of a Graphene Oxide-Collagen Scaffold in Massive Rotator Cuff Tears)
+- PMID 37446034: off-topic keyword: extracellular vesicle (Mesenchymal Stem Cell Conditioned Medium Modulates Inflammation in Tenocytes: Complete Conditioned Medium Has Superior Therapeutic Efficacy than Its Extracellular Vesicle Fraction)
+- PMID 34513819: off-topic keyword: exosome (Exosomes From M2 Macrophage Promote Peritendinous Fibrosis Posterior Tendon Injury via the MiR-15b-5p/FGF-1/7/9 Pathway by Delivery of circRNA-Ep400)
+- PMID 34259608: off-topic keyword: exosome (Adipose Stem Cell-Derived Exosomes Ameliorate Chronic Rotator Cuff Tendinopathy by Regulating Macrophage Polarization: From a Mouse Model to a Study in Human Tissue)
+- PMID 41945863: off-topic keyword: extracellular vesicle (Senomorphic Small Extracellular Vesicles Delivered by a Tissue-Adhesive α-Lipoic-Acid Hydrogel Enable Immuno-Rejuvenation for Bone-Tendon Interface Regeneration)
+- PMID 17487092: missing metadata: doi (Cellular effects of platelet rich plasma: a study on HL-60 macrophage-like cells)
+- PMID 12411145: missing metadata: doi ([Expression of macrophage migration inhibitory factor mRNA in Schwann cells])
+- PMID 36753437: insufficient tendon biomaterial/immunomodulation relevance (Collagen Nanoyarns: Hierarchical Three-Dimensional Biomaterial Constructs)
+- PMID 38015033: insufficient tendon biomaterial/immunomodulation relevance (Regulation of Tendon Stem Cell Behavior by Designed Nanoporous Topography of Microfibers)
+- PMID 30979136: insufficient tendon biomaterial/immunomodulation relevance (Application of Collagen Scaffold in Tissue Engineering: Recent Advances and New Perspectives)
+- PMID 40896985: insufficient tendon biomaterial/immunomodulation relevance (Collagen scaffold anisotropy and static tension maintain human tendon cell phenotype in culture)
+- PMID 37457943: insufficient tendon biomaterial/immunomodulation relevance (Multimaterial and multiscale scaffold for engineering enthesis organ)
+- PMID 25372082: insufficient tendon biomaterial/immunomodulation relevance (Protein-based materials in load-bearing tissue-engineering applications)
+- PMID 38664570: insufficient tendon biomaterial/immunomodulation relevance (Characterization of TGFβ1-induced tendon-like structure in the scaffold-free three-dimensional tendon cell culture system)
+- PMID 37021102: insufficient tendon biomaterial/immunomodulation relevance (Fabrication and compatibility evaluation of polycaprolactone/hydroxyapatite/collagen-based fiber scaffold for anterior cruciate ligament injury)
+- PMID 35596907: insufficient tendon biomaterial/immunomodulation relevance (Assessing the biocompatibility of bovine tendon scaffold, a step forward in tendon tissue engineering)
+- PMID 18295915: insufficient tendon biomaterial/immunomodulation relevance (Tendon tissue engineering using scaffold enhancing strategies)
+- PMID 39479042: insufficient tendon biomaterial/immunomodulation relevance (Endoscopic Application of a Collagen Scaffold for Treatment of Achilles Tendinopathy)
+- PMID 30520436: missing metadata: doi (Knitted silk mesh-like scaffold incorporated with sponge-like regenerated silk fibroin/collagen I and seeded with mesenchymal stem cells for repairing Achilles tendon in rabbits)
+- PMID 27524008: off-topic keyword: film, films (Ovine tendon collagen: Extraction, characterisation and fabrication of thin films for tissue engineering applications)
+- PMID 28380688: insufficient tendon biomaterial/immunomodulation relevance (Fabrication and characterization of a decellularized bovine tendon sheet for tendon reconstruction)
+- PMID 37478916: off-topic keyword: extracellular vesicle (Decellularized tendon scaffolds loaded with collagen targeted extracellular vesicles from tendon-derived stem cells facilitate tendon regeneration)
+- PMID 29854782: insufficient tendon biomaterial/immunomodulation relevance (Biomechanical, Biochemical, and Cell Biological Evaluation of Different Collagen Scaffolds for Tendon Augmentation)
+- PMID 38537375: insufficient tendon biomaterial/immunomodulation relevance (Magnetic biocomposite scaffold based on decellularized tendon ECM and MNP-deposited halloysite nanotubes: physicochemical, thermal, rheological, mechanical andin vitrobiological evaluations)
+- PMID 36909235: insufficient tendon biomaterial/immunomodulation relevance (CD206+ tendon resident macrophages and their potential crosstalk with fibroblasts and the ECM during tendon growth and maturation)
+- PMID 20110546: insufficient tendon biomaterial/immunomodulation relevance (Implantation increases tensile strength and collagen content of self-assembled tendon constructs)
+- PMID 26229962: insufficient tendon biomaterial/immunomodulation relevance (Cyclic Tensile Strain Induces Tenogenic Differentiation of Tendon-Derived Stem Cells in Bioreactor Culture)
+- PMID 39801753: insufficient tendon biomaterial/immunomodulation relevance (ColMA-based bioprinted 3D scaffold allowed to study tenogenic events in human tendon stem cells)
+- PMID 39451395: off-topic keyword: extracellular vesicle (Diseased Tendon Models Demonstrate Influence of Extracellular Matrix Alterations on Extracellular Vesicle Profile)
+- PMID 26661573: insufficient tendon biomaterial/immunomodulation relevance (Mechanical Actuation Systems for the Phenotype Commitment of Stem Cell-Based Tendon and Ligament Tissue Substitutes)
+- PMID 18512112: insufficient tendon biomaterial/immunomodulation relevance (Mechanoactive scaffold induces tendon remodeling and expression of fibrocartilage markers)
+- PMID 17122917: insufficient tendon biomaterial/immunomodulation relevance (Skeletal tissues as nanomaterials)
+- PMID 28508516: insufficient tendon biomaterial/immunomodulation relevance (Fell Muir Lecture: Collagen fibril formation in vitro and in vivo)
+- PMID 37440460: insufficient tendon biomaterial/immunomodulation relevance (Bioinspired scaffolds based on aligned polyurethane nanofibers mimic tendon and ligament fascicles)
+- PMID 10171110: missing metadata: doi (Anterior cruciate ligament replacement: a review)
+- PMID 37405626: insufficient tendon biomaterial/immunomodulation relevance (Nanoscale vibration could promote tenogenic differentiation of umbilical cord mesenchymal stem cells)
+- PMID 40321094: insufficient tendon biomaterial/immunomodulation relevance (Comparison of Collagen and Polylactic Acid Multifilament Yarns for Developing Textile Scaffolds for Tendon Tissue Engineering Applications)
+- PMID 35324816: insufficient tendon biomaterial/immunomodulation relevance (Modular Bioreactor Design for Directed Tendon/Ligament Tissue Engineering)
+- PMID 28984044: insufficient tendon biomaterial/immunomodulation relevance (An engineered tendon/ligament bioscaffold derived from decellularized and demineralized cortical bone matrix)
+- PMID 32592610: off-topic keyword: film (Evaluation of a new collagen-based medical device (ElastiCo®) for the treatment of acute Achilles tendon injury and prevention of peritendinous adhesions: An in vitro biocompatibility and in vivo investigation)
+- PMID 29484567: insufficient tendon biomaterial/immunomodulation relevance (Development of 3D printed fibrillar collagen scaffold for tissue engineering)
+- PMID 37097733: insufficient tendon biomaterial/immunomodulation relevance (Material Stiffness in Cooperation with Macrophage Paracrine Signals Determines the Tenogenic Differentiation of Mesenchymal Stem Cells)
+- PMID 41899886: insufficient tendon biomaterial/immunomodulation relevance (Immortalized Rat Tendon-Derived Stem Cells for Tendon Tissue Engineering)
+- PMID 38043667: insufficient tendon biomaterial/immunomodulation relevance (On the effect of pepsin incubation on type I collagen from horse tendon: Fine tuning of its physico-chemical and rheological properties)
+- PMID 36339372: insufficient tendon biomaterial/immunomodulation relevance (Multimodal analysis of the differential effects of cyclic strain on collagen isoform composition, fibril architecture and biomechanics of tissue engineered tendon)
+- PMID 22711488: insufficient tendon biomaterial/immunomodulation relevance (Successful recellularization of human tendon scaffolds using adipose-derived mesenchymal stem cells and collagen gel)
+- PMID 25383167: insufficient tendon biomaterial/immunomodulation relevance (Co-cultured tissue-specific scaffolds for tendon/bone interface engineering)
+- PMID 21880362: insufficient tendon biomaterial/immunomodulation relevance (The development of collagen-GAG scaffold-membrane composites for tendon tissue engineering)
+- PMID 34988236: off-topic keyword: exosome (Intrinsic Tendon Regeneration After Application of Purified Exosome Product: An In Vivo Study)
+- PMID 41239486: insufficient tendon biomaterial/immunomodulation relevance (A new biological enhancement therapy for anterior cruciate ligament reconstruction: the preclinical proof of anterior cruciate ligament reconstruction with tendon graft reseeded with autologous anterior cruciate ligament-derived cells)
+- PMID 21436509: off-topic keyword: film, films (Tendon tissue engineering: adipose-derived stem cell and GDF-5 mediated regeneration using electrospun matrix systems)
+- PMID 30154348: insufficient tendon biomaterial/immunomodulation relevance (Tenogenic Properties of Mesenchymal Progenitor Cells Are Compromised in an Inflammatory Environment)
+- PMID 26055027: missing metadata: doi (Treatment of Tendon Injuries of the Lower Limb with Growth Factors Associated with Autologous Fibrin Scaffold or Collagenous Scaffold)
+- PMID 28817059: insufficient tendon biomaterial/immunomodulation relevance (Oriented Collagen Scaffolds for Tissue Engineering)
+- PMID 34251657: insufficient tendon biomaterial/immunomodulation relevance (Dental follicle cell differentiation towards periodontal ligament-like tissue in a self-assembly three-dimensional organoid model)
+- PMID 38559900: insufficient tendon biomaterial/immunomodulation relevance (Engineering a functional ACL reconstruction graft containing a triphasic enthesis-like structure in bone tunnel for the enhancement of graft-to-bone integration)
+- PMID 19995669: insufficient tendon biomaterial/immunomodulation relevance (The regulation of tendon stem cell differentiation by the alignment of nanofibers)
+- PMID 30684384: insufficient tendon biomaterial/immunomodulation relevance (Evaluation of an elastic decellularized tendon-derived scaffold for the vascular tissue engineering application)
+- PMID 33463336: off-topic keyword: hormone (Toward the Understanding of Small Protein-Mediated Collagen Intrafibrillar Mineralization)
+- PMID 36304447: off-topic keyword: hedgehog (Impact of the host response and osteoblast lineage cells on periodontal disease)
+- PMID 38767289: off-topic keyword: chiral, silicate, film, films (Hierarchical Chiral Calcium Silicate Hydrate Films Promote Vascularization for Tendon-to-Bone Healing)
+- PMID 34288082: missing metadata: authors (Retraction)
+- PMID 29090349: off-topic keyword: hedgehog (Bone Disease in Axial Spondyloarthritis)
+- PMID 34807418: off-topic keyword: hormone (Growth Factor Roles in Soft Tissue Physiology and Pathophysiology)
+- PMID 35188803: off-topic keyword: hormone, parathyroid (Novel Growth Factor Combination for Improving Rotator Cuff Repair: A Rat In Vivo Study)
+- PMID 37462644: off-topic keyword: film (Can pirfenidone prevent tendon adhesions? An experimental study in rats)
+- PMID 28289610: missing metadata: doi (Effect of Basic Fibroblast Growth Factor on Achilles Tendon Healing in Rabbit)
+- PMID 27192539: off-topic keyword: hormone (Therapeutic augmentation of the growth hormone axis to improve outcomes following peripheral nerve injury)
+- PMID 24443021: off-topic keyword: hormone (Advances in the use of growth factors for treatment of disorders of soft tissues)
+- PMID 29315990: off-topic keyword: rapamycin (Activation of AKT-mTOR Signaling Directs Tenogenesis of Mesenchymal Stem Cells)
+- PMID 12846521: missing metadata: doi (An overview of shock wave therapy in musculoskeletal disorders)
+- PMID 21735786: missing metadata: doi ([Effect of local basic fibroblast growth factor and 5-fluorouracil on accelerating healing and preventing tendon adhesion after flexor tendon repair])
+- PMID 39232106: off-topic keyword: fatty infiltration (Effect of polydeoxyribonucleotide and polynucleotide on rotator cuff healing and fatty infiltration in a diabetic rat model)
+- PMID 34178957: off-topic keyword: exosome (Current Biological Strategies to Enhance Surgical Treatment for Rotator Cuff Repair)
+- PMID 29286087: insufficient tendon biomaterial/immunomodulation relevance (Growth differentiation factor‑5 induces tenomodulin expression via phosphorylation of p38 and promotes viability of murine mesenchymal stem cells from compact bone)
+- PMID 38288645: off-topic keyword: film (In Vitro Assessment of Bacterial Adhesion and Biofilm Formation on Novel Bioactive, Biodegradable Electrospun Fiber Meshes Intended to Support Tendon Rupture Repair)
+- PMID 41692714: off-topic keyword: estrogen (Patient-specific risk factors for repair failure and poor functional outcome after rotator cuff repair - an umbrella review)
+- PMID 36119932: off-topic keyword: exosome (VEGFA-Enriched Exosomes from Tendon-Derived Stem Cells Facilitate Tenocyte Differentiation, Migration, and Transition to a Fibroblastic Phenotype)
+- PMID 38427372: missing metadata: doi (Experimental Study of Autologous Platelet-rich Plasma Combined With Sodium Hyaluronate on Tendon-bone Healing After Rotator Cuff Injury Repair in Rabbits)
+- PMID 28132919: off-topic keyword: film, films (TGF-β1 activation in human hamstring cells through growth factor binding peptides on polycaprolactone surfaces)
+- PMID 32919047: off-topic keyword: fatty infiltration (The inflammatory response of the supraspinatus muscle in rotator cuff tear conditions)
+- PMID 36642728: off-topic keyword: exosome, extracellular vesicle (Therapeutic potential and mechanisms of mesenchymal stem cell-derived exosomes as bioactive materials in tendon-bone healing)
+- PMID 36779444: off-topic keyword: exosome (Young Exosome Bio-Nanoparticles Restore Aging-Impaired Tendon Stem/Progenitor Cell Function and Reparative Capacity)
+- PMID 39351162: off-topic keyword: exosome, extracellular vesicle (Exosome-loaded biomaterials for tendon/ligament repair)
+- PMID 40741088: off-topic keyword: film, films (A Novel Bi-Directional and Bi-Temporal Delivery System for Enhancing Intrasynovial Tendon Repair)
+- PMID 39720215: off-topic keyword: exosome (Adipose Mesenchymal Stem Cell-Derived Exosomes as Nanocarriers for Treating Musculoskeletal Disorders)
+- PMID 38543220: off-topic keyword: extracellular vesicle (Research Progress of Extracellular Vesicles-Loaded Microneedle Technology)
+- PMID 39800717: off-topic keyword: exosome (Regenerative properties of bone marrow mesenchymal stem cell derived exosomes in rotator cuff tears)
+- PMID 40809697: off-topic keyword: exosome, estrogen, film, films (Gynecologic postoperative anti-adhesion barriers: From biomaterials to barrier development)
+- PMID 35409228: off-topic keyword: exosome, extracellular vesicle (The Therapeutic Potential of Exosomes in Soft Tissue Repair and Regeneration)
+- PMID 35112483: off-topic keyword: exosome, film, films (Recent advances on transdermal delivery systems for the treatment of arthritic injuries: From classical treatment to nanomedicines)
+- PMID 37146960: off-topic keyword: hedgehog (Targeting the hedgehog signaling pathway to improve tendon-to-bone integration)
+- PMID 21980023: off-topic keyword: fatty infiltration (Biologic and pharmacologic augmentation of rotator cuff repairs)
+- PMID 40416911: off-topic keyword: exosome (Biologic Therapies in the Management of Sports-Related Tendon and Ligament Injuries: A Narrative Review)
+- PMID 37984013: off-topic keyword: exosome (Platelet-rich plasma-derived exosomes promote rotator cuff tendon-bone healing)
+- PMID 37937691: off-topic keyword: exosome, extracellular vesicle (Bone marrow mesenchymal stem cell‑derived exosomes: A novel therapeutic agent for tendon‑bone healing (Review))
+- PMID 36804538: off-topic keyword: exosome (Rejuvenation of tendon stem/progenitor cells for functional tendon regeneration through platelet-derived exosomes loaded with recombinant Yap1)
+- PMID 34454029: off-topic keyword: exosome (Novel approaches of the nanotechnology-based drug delivery systems for knee joint injuries: A review)
+- PMID 40244687: off-topic keyword: exosome (Biodegradable Cryo-Self-Assembled Silk Fibroin Sponge for Enzyme-Responsive Exosome Delivery to Enhance Tendon Regeneration)
+- PMID 12708651: missing metadata: doi (Mesenchymal stem cell therapy in joint disease)
+- PMID 35809976: off-topic keyword: exosome, extracellular vesicle, fatty infiltration (Editorial Commentary: Stem Cell Exosomes Can Promote Healing and Muscle Function After Rotator Cuff Repair)
+- PMID 41932412: off-topic keyword: exosome (Bone marrow mesenchymal stem cell-derived exosomes enhance tendon regeneration and promote TDSC migration and differentiation)
+- PMID 41913328: off-topic keyword: hedgehog (Localized Delivery of a Small Molecule Hedgehog Agonist via Poly(ε-caprolactone) Scaffolds Enhances Tendon-to-Bone Integration)
+- PMID 36645050: off-topic keyword: extracellular vesicle (Evaluation of the Potential of Umbilical Cord Mesenchymal Stromal Cell-Derived Small Extracellular Vesicles to Improve Rotator Cuff Healing: A Pilot Ovine Study)
+- PMID 40320220: off-topic keyword: exosome, extracellular vesicle (Editorial Commentary: Rotator Cuff Repairs Augmented With Exosomes in a Rabbit Model Are Stronger and Histologically Superior to Repairs Performed in Isolation)
+- PMID 39589737: off-topic keyword: hedgehog (The 2024 Kappa Delta Young Investigator Award: Leveraging Insights From Development to Improve Adult Repair: Hedgehog Signaling as a Master Regulator of Enthesis Fibrocartilage Formation)
+- PMID 16735009: missing metadata: doi (Current concepts in gene therapy of the musculoskeletal system)
+- PMID 42125260: off-topic keyword: extracellular vesicle (Muc1 drives tendon regeneration by activating an endothelial-to-tenocyte PDGFA signaling axis via extracellular vesicles)
+- PMID 41484803: off-topic keyword: extracellular vesicle (Mesenchymal stem cell-derived extracellular vesicles in musculoskeletal regeneration: mechanisms, applications, and future prospects)
+- PMID 32027991: off-topic keyword: exosome (Bone marrow mesenchymal stem cell-derived exosomes promote tendon regeneration by facilitating the proliferation and migration of endogenous tendon stem/progenitor cells)
+- PMID 11039769: off-topic keyword: hormone, parathyroid (Nonviral in vivo gene therapy for tissue engineering of articular cartilage and tendon repair)
+- PMID 23060357: off-topic keyword: film (Synthesis, characterization and histomorphometric analysis of cellular response to a new elastic DegraPol® polymer for rabbit Achilles tendon rupture repair)
+- PMID 29341933: off-topic keyword: film (The effects of platelet lysate patches on the activity of tendon-derived cells)
+- PMID 40706782: off-topic keyword: rapamycin (DLP 3D printing of hyperelastic photocurable perivascular scaffolds enabling patient-specific vascular remodeling)
+- PMID 27840356: missing metadata: doi (Topical Delivery of Mesenchymal Stem Cells "Secretomes" in Wound Repair)
+- PMID 30691449: off-topic keyword: exosome, extracellular vesicle (Exosomes isolation and identification from equine mesenchymal stem cells)
+- PMID 35867349: off-topic keyword: exosome, extracellular vesicle (Comparative Effects of Exosomes and Ectosomes Isolated From Adipose-Derived Mesenchymal Stem Cells on Achilles Tendinopathy in a Rat Model)
+- PMID 39189009: off-topic keyword: exosome, fatty infiltration (Exosomes derived from bone marrow mesenchymal stem cell preconditioned by low-intensity pulsed ultrasound stimulation promote bone-tendon interface fibrocartilage regeneration and ameliorate rotator cuff fatty infiltration)
+- PMID 42121916: off-topic keyword: extracellular vesicle (Mesenchymal Stem Cell Secretome in Tendon Regeneration: Therapeutic Potential, Mechanisms of Action, and Future Perspectives)
+- PMID 39170747: off-topic keyword: extracellular vesicle (Mesenchymal stem cell-derived extracellular vesicles in joint diseases: Therapeutic effects and underlying mechanisms)
+- PMID 37387410: off-topic keyword: exosome (Mesenchymal stem cells: An efficient cell therapy for tendon repair (Review))
+- PMID 41025103: off-topic keyword: exosome (Bone marrow mesenchymal stem cell-derived exosomal lactate dehydrogenase A promotes tendon-bone healing via histone lactylation-mediated cartilage regeneration)
+- PMID 23671814: missing metadata: doi (Mesenchymal stem cell and regenerative medicine: regeneration versus immunomodulatory challenges)
+- PMID 27612948: off-topic keyword: exosome, extracellular vesicle (Secreted trophic factors of mesenchymal stem cells support neurovascular and musculoskeletal therapies)
+- PMID 37967180: off-topic keyword: hedgehog (Single-cell analysis reveals distinct fibroblast plasticity during tenocyte regeneration in zebrafish)
+- PMID 34074136: off-topic keyword: exosome, extracellular vesicle ("Smart Exosomes": A Smart Approach for Tendon Regeneration)
+- PMID 35178155: off-topic keyword: extracellular vesicle (Eugenol-Preconditioned Mesenchymal Stem Cell-Derived Extracellular Vesicles Promote Antioxidant Capacity of Tendon Stem Cells In Vitro and In Vivo)
+- PMID 38847377: off-topic keyword: exosome (The Application of Photobiomodulation on Mesenchymal Stem Cells and its Potential Use for Tenocyte Differentiation)
+- PMID 15758422: missing metadata: doi (Adult mesenchymal stem cells: potential for muscle and tendon regeneration and use in gene therapy)
+- PMID 34090456: off-topic keyword: rapamycin, exosome, extracellular vesicle (MicroRNA engineered umbilical cord stem cell-derived exosomes direct tendon regeneration by mTOR signaling)
+- PMID 40033856: off-topic keyword: extracellular vesicle (Hybrid lipid nanoparticles derived from human mesenchymal stem cell extracellular vesicles by microfluidic sonication for collagen I mRNA delivery to human tendon progenitor stem cells)
+- PMID 37616178: off-topic keyword: extracellular vesicle (An Extracellular Vesicle-Cloaked Multifaceted Biocatalyst for Ultrasound-Augmented Tendon Matrix Reconstruction and Immune Microenvironment Regulation)
+- PMID 40806255: insufficient tendon biomaterial/immunomodulation relevance (Electromagnetic Transduction Therapy (EMTT) Enhances Tenocyte Regenerative Potential: Evidence for Senolytic-like Effects and Matrix Remodeling)
+- PMID 36837285: insufficient tendon biomaterial/immunomodulation relevance (Occlusive and Proliferative Properties of Different Collagen Membranes-An In Vitro Study)
+- PMID 23738300: missing metadata: doi (Mesenchymal stem cell applications to tendon healing)
+- PMID 33197012: off-topic keyword: hedgehog (Murine Limb Bud Organ Cultures for Studying Musculoskeletal Development)
+- PMID 35757032: off-topic keyword: exosome (Exosomes derived from magnetically actuated bone mesenchymal stem cells promote tendon-bone healing through the miR-21-5p/SMAD7 pathway)
+- PMID 36879794: off-topic keyword: exosome (Exosomes from CD133+ human urine-derived stem cells combined adhesive hydrogel facilitate rotator cuff healing by mediating bone marrow mesenchymal stem cells)
+- PMID 39104021: off-topic keyword: film (Reliable Fabrication of Mineral-Graded Scaffolds by Spin-Coating and Laser Machining for Use in Tendon-to-Bone Insertion Repair)
+- PMID 31726959: insufficient tendon biomaterial/immunomodulation relevance (Regenerative effects of mesenchymal stem cells by dosage in a chronic rotator cuff tendon tear in a rabbit model)
+- PMID 41963425: off-topic keyword: exosome (Mesenchymal stem cell derived exosomes and injectable platelet-rich fibrin enhance SDFT healing in a donkey tendonitis model)
+- PMID 39548341: off-topic keyword: exosome (GelMA encapsulating BMSCs-exosomes combined with interference screw or suture anchor promotes tendon-bone healing in a rabbit model)
+- PMID 39030590: off-topic keyword: exosome (Exosomes derived from mir-337-3p over-expressing tendon stem cells protect against apoptosis of tenocytes via targeting caspase3)
+- PMID 41503520: off-topic keyword: exosome (NSUN2-engineered human umbilical cord mesenchymal stem cell-derived exosomes ameliorate tendon injury by promoting DNM2 expression)
+- PMID 26305076: off-topic keyword: estrogen (Effect of adipose-derived mesenchymal stromal cells on tendon healing in aging and estrogen deficiency: an in vitro co-culture model)
+- PMID 24324367: off-topic keyword: hormone (Recombinant human adiponectin as a potential protein for treating diabetic tendinopathy promotes tenocyte progenitor cells proliferation and tenogenic differentiation in vitro)
+- PMID 40412508: off-topic keyword: film, films (Exoskeletal cuticle proteins enable Drosophila locomotion)
+- PMID 40837830: off-topic keyword: silicate (In-vitro evaluation of multicomponent scaffold with kappa carrageenan, tendon extracellular matrix and calcium-magnesium silicate for periodontal bone regeneration)
+- PMID 37406920: insufficient tendon biomaterial/immunomodulation relevance (Evolution of biomimetic ECM scaffolds from decellularized tissue matrix for tissue engineering: A comprehensive review)
+- PMID 24417915: insufficient tendon biomaterial/immunomodulation relevance (Decellularized tissue and cell-derived extracellular matrices as scaffolds for orthopaedic tissue engineering)
+- PMID 38260745: insufficient tendon biomaterial/immunomodulation relevance (Biocompatibility of hydrogel derived from equine tendon extracellular matrix in horses subcutaneous tissue)
+- PMID 23184771: off-topic keyword: film, films (Silk fibroin in tissue engineering)
+- PMID 22378703: insufficient tendon biomaterial/immunomodulation relevance (Preparation and characterization of decellularized tendon slices for tendon tissue engineering)
+- PMID 27062597: insufficient tendon biomaterial/immunomodulation relevance (Tendon Differentiation on Decellularized Extracellular Matrix Under Cyclic Loading)
+- PMID 19256337: missing metadata: doi ([Preparation and characterization of an extracellular matrix of artificial tendon tissue from natural macromolecules])
+- PMID 38692180: insufficient tendon biomaterial/immunomodulation relevance (In vitro development of a muscle-tendon junction construct using decellularised extracellular matrix: Effect of cyclic tensile loading)
+- PMID 19839921: insufficient tendon biomaterial/immunomodulation relevance (Growth factor-rich plasma increases tendon cell proliferation and matrix synthesis on a synthetic scaffold: an in vitro study)
+- PMID 36682172: insufficient tendon biomaterial/immunomodulation relevance (Characterisation of native and decellularised porcine tendon under tension and compression: A closer look at glycosaminoglycan contribution to tendon mechanics)
+- PMID 33069236: insufficient tendon biomaterial/immunomodulation relevance (A new decellularized tendon scaffold for rotator cuff tears - evaluation in rabbits)
+- PMID 24713061: insufficient tendon biomaterial/immunomodulation relevance (A fast and mild decellularization protocol for obtaining extracellular matrix)
+- PMID 32723005: insufficient tendon biomaterial/immunomodulation relevance (Combined Use of Detergents and Ultrasonication for Generation of an Acellular Pig Larynx)
+- PMID 16982091: insufficient tendon biomaterial/immunomodulation relevance (Techniques for biological characterization of tissue-engineered tendon and ligament)
+- PMID 23724028: insufficient tendon biomaterial/immunomodulation relevance (Functional characterization of detergent-decellularized equine tendon extracellular matrix for tissue engineering applications)
+- PMID 15534553: insufficient tendon biomaterial/immunomodulation relevance (Matrix metalloproteinases and their clinical applications in orthopaedics)
+- PMID 31797254: off-topic keyword: exosome (Matrix regeneration proteins in the hypoxia-triggered exosomes of shoulder tenocytes and adipose-derived mesenchymal stem cells)
+- PMID 24269790: insufficient tendon biomaterial/immunomodulation relevance (Mechanical recruitment of N- and C-crosslinks in collagen type I)
+- PMID 24661496: insufficient tendon biomaterial/immunomodulation relevance (Stringent requirement for spatial arrangement of extracellular matrix in supporting cell morphogenesis and differentiation)
+- PMID 27989921: insufficient tendon biomaterial/immunomodulation relevance (A model system for developing a tissue engineered meniscal enthesis)
+- PMID 32785204: insufficient tendon biomaterial/immunomodulation relevance (Warp-Knitted Spacer Fabrics: A Versatile Platform to Generate Fiber-Reinforced Hydrogels for 3D Tissue Engineering)
+- PMID 37330074: off-topic keyword: fatty infiltration (Cocktail-like gradient gelatin/hyaluronic acid bioimplant for enhancing tendon-bone healing in fatty-infiltrated rotator cuff injury models)
+- PMID 34652242: insufficient tendon biomaterial/immunomodulation relevance (Histologic Analysis of Porcine Dermal Graft Augmentation in Treatment of Rotator Cuff Tears)
+- PMID 23879725: insufficient tendon biomaterial/immunomodulation relevance (Freeze-thaw cycles enhance decellularization of large tendons)
+- PMID 33445522: insufficient tendon biomaterial/immunomodulation relevance (In Situ "Humanization" of Porcine Bioprostheses: Demonstration of Tendon Bioprostheses Conversion into Human ACL and Possible Implications for Heart Valve Bioprostheses)
+- PMID 37514060: insufficient tendon biomaterial/immunomodulation relevance (Bio-Enhanced Neoligaments Graft Bearing FE002 Primary Progenitor Tenocytes: Allogeneic Tissue Engineering & Surgical Proofs-of-Concept for Hand Ligament Regenerative Medicine)
+- PMID 18801572: insufficient tendon biomaterial/immunomodulation relevance (Collagen fiber alignment and biaxial mechanical behavior of porcine urinary bladder derived extracellular matrix)
+- PMID 28360084: insufficient tendon biomaterial/immunomodulation relevance (The revitalisation of flexor tendon allografts with bone marrow stromal cells and mechanical stimulation: An ex vivo model revitalising flexor tendon allografts)
+- PMID 19911384: off-topic keyword: film, films (Biocompatibility of polyhydroxyalkanoate as a potential material for ligament and tendon scaffold material)
+- PMID 42081860: off-topic keyword: extracellular vesicle (Genetically engineered extracellular vesicles-based collagen-targeting bioinspired scaffold for tendon regenerative repair)
+- PMID 23237459: insufficient tendon biomaterial/immunomodulation relevance (In situ cell-matrix mechanics in tendon fascicles and seeded collagen gels: implications for the multiscale design of biomaterials)
+- PMID 23346952: insufficient tendon biomaterial/immunomodulation relevance (Engineering cellular fibers for musculoskeletal soft tissues using directed self-assembly)
+- PMID 26636672: insufficient tendon biomaterial/immunomodulation relevance (Preparation and Characterization of a Novel Decellularized Fibrocartilage "Book" Scaffold for Use in Tissue Engineering)
+- PMID 31193148: insufficient tendon biomaterial/immunomodulation relevance (Histological evaluation of tendon formation using a scaffold-free three-dimensional-bioprinted construct of human dermal fibroblasts under in vitro static tensile culture)
+- PMID 34024097: off-topic keyword: film (Mechanical Strain Alters the Surface Charge of Collagen Fibrils)
+- PMID 17627479: insufficient tendon biomaterial/immunomodulation relevance (Construction of collagen scaffolds that mimic the three-dimensional architecture of specific tissues)
+- PMID 27505971: missing metadata: doi ([A review of research on the application of small intestinal submucosa in repairing osteoarticular injury])
+- PMID 19105224: insufficient tendon biomaterial/immunomodulation relevance (Multilayer tendon slices seeded with bone marrow stromal cells: a novel composite for tendon engineering)
+- PMID 16499446: insufficient tendon biomaterial/immunomodulation relevance (Characterization of a novel polymeric scaffold for potential application in tendon/ligament tissue engineering)
+- PMID 20728589: insufficient tendon biomaterial/immunomodulation relevance (Dynamic culture enhances stem cell infiltration and modulates extracellular matrix production on aligned electrospun nanofibrous scaffolds)
+- PMID 39694619: insufficient tendon biomaterial/immunomodulation relevance (Control of Tissue Strain Is Essential for Enhanced Dermal Innervation in the Three-Dimensional Skin Engineering)
+- PMID 24515660: insufficient tendon biomaterial/immunomodulation relevance (Cyclic tension promotes fibroblastic differentiation of human MSCs cultured on collagen-fibre scaffolds)
+- PMID 17518566: insufficient tendon biomaterial/immunomodulation relevance (Chitosan microchannel scaffolds for tendon tissue engineering characterized using optical coherence tomography)
+- PMID 29302336: insufficient tendon biomaterial/immunomodulation relevance (An acellular biologic scaffold treatment for volumetric muscle loss: results of a 13-patient cohort study)
+- PMID 15928894: insufficient tendon biomaterial/immunomodulation relevance (Alginate and chitosan polyion complex hybrid fibers for scaffolds in ligament and tendon tissue engineering)
+- PMID 17209760: insufficient tendon biomaterial/immunomodulation relevance (Development of self-assembled, tissue-engineered ligament from bone marrow stromal cells)
+- PMID 34940326: insufficient tendon biomaterial/immunomodulation relevance (Stiffness Variation of 3D Collagen Networks by Surface Functionalization of Network Fibrils with Sulfonated Polymers)
+- PMID 23038413: off-topic keyword: film, films (Electrospun fibre diameter, not alignment, affects mesenchymal stem cell differentiation into the tendon/ligament lineage)
+- PMID 17541614: insufficient tendon biomaterial/immunomodulation relevance (Tissue engineering of the anterior cruciate ligament: a new method using acellularized tendon allografts and autologous fibroblasts)
+- PMID 15646363: missing metadata: doi ([Recent researches on the responses of fibroblasts exposed to cyclic mechanical stretching in vitro])
+- PMID 34831443: insufficient tendon biomaterial/immunomodulation relevance (Amniotic Epithelial Stem Cells Counteract Acidic Degradation By-Products of Electrospun PLGA Scaffold by Improving Their Immunomodulatory Profile In Vitro)
+- PMID 29387633: insufficient tendon biomaterial/immunomodulation relevance (Spheroid formation and modulation of tenocyte-specific gene expression under simulated microgravity)
+- PMID 26919401: insufficient tendon biomaterial/immunomodulation relevance (Human Adipose Stem Cells Differentiated on Braided Polylactide Scaffolds Is a Potential Approach for Tendon Tissue Engineering)
+- PMID 41239895: insufficient tendon biomaterial/immunomodulation relevance (Directed Cell Self-Assembly to Form Tendon and Muscle Models for Studying Early Stages of Musculoskeletal Tissue Formation)
+- PMID 18377199: insufficient tendon biomaterial/immunomodulation relevance (Oxygen diffusion through natural extracellular matrices: implications for estimating "critical thickness" values in tendon tissue engineering)
+- PMID 16849830: missing metadata: doi (Biology of tendon injury: healing, modeling and remodeling)
+- PMID 33239091: off-topic keyword: exosome (Bone marrow mesenchymal stem cell-derived exosomes promote rotator cuff tendon-bone healing by promoting angiogenesis and regulating M1 macrophages in rats)
+- PMID 26958533: insufficient tendon biomaterial/immunomodulation relevance (Hyaluronic acid and tendon lesions)
+- PMID 37671630: insufficient tendon biomaterial/immunomodulation relevance (From fetal tendon regeneration to adult therapeutic modalities: TGF-β3 in scarless healing)
+- PMID 32943109: off-topic keyword: exosome (Tendon stem cell-derived exosomes regulate inflammation and promote the high-quality healing of injured tendon)
+- PMID 31361101: missing metadata: doi (Management of Chronic Tendon Injuries)
+- PMID 38943181: off-topic keyword: exosome (Platelet-derived exosomes alleviate tendon stem/progenitor cell senescence and ferroptosis by regulating AMPK/Nrf2/GPX4 signaling and improve tendon-bone junction regeneration in rats)
+- PMID 37291064: off-topic keyword: extracellular vesicle (Current progress in growth factors and extracellular vesicles in tendon healing)
+- PMID 31238964: off-topic keyword: extracellular vesicle (Extracellular vesicles from bone marrow-derived multipotent mesenchymal stromal cells regulate inflammation and enhance tendon healing)
+- PMID 1638640: missing metadata: doi (Cell-matrix response in tendon injury)
+- PMID 38978635: insufficient tendon biomaterial/immunomodulation relevance (The roles and mechanisms of the NF-κB signaling pathway in tendon disorders)
+- PMID 39314362: off-topic keyword: hormone (Tenascin C Deletion Impairs Tendon Healing and Functional Recovery After Rotator Cuff Repair)
+- PMID 38162837: off-topic keyword: exosome, extracellular vesicle (Prospect of Exosome in Ligament Healing: A Systematical Review)
+- PMID 34261369: off-topic keyword: exosome (Mesenchymal stem cell-derived exosomes: therapeutic implications for rotator cuff injury)
+- PMID 40675622: off-topic keyword: extracellular vesicle (Hypoxia Induces HIF-1α Activation in Tendon Stem Cells to Enhance Extracellular Vesicle-Mediated Tendon Repair)
+- PMID 41559078: off-topic keyword: exosome (Bionic Janus hydrogel drives infected Achilles tendon regeneration via mechano-immune spatiotemporal steering)
+- PMID 40939549: off-topic keyword: exosome (Regenerative medicine and tissue engineering potential of mesenchymal stem cells exosomes-derived microRNAs)
+- PMID 38433820: insufficient tendon biomaterial/immunomodulation relevance (Optimizing tendon repair and regeneration: how does the in vivo environment shape outcomes following rupture of a tendon such as the Achilles tendon?)
+- PMID 40499576: off-topic keyword: extracellular vesicle (Proteomic profiling reveals the potential role of allogenic equine platelet-rich plasma and extracellular vesicles in modulating tendon inflammation and repair)
+- PMID 39601211: off-topic keyword: hormone (Tenascin C deletion impairs tendon healing and functional recovery after rotator cuff repair)
+- PMID 38391644: off-topic keyword: exosome (Treatment of Tendon Injuries in the Servicemember Population across the Spectrum of Pathology: From Exosomes to Bioinductive Scaffolds)
+- PMID 41162979: off-topic keyword: fatty infiltration (The effects of N-acetylcysteine and adipose-derived stem cells on tendon healing in chronic rotator cuff tears: a rabbit model study)
+- PMID 40844086: off-topic keyword: extracellular vesicle (ADSC-EVs Activate Autophagy Via the AKT/FOXO1 Pathway to Inhibit Tendon Fibrosis)
+- PMID 28670649: missing metadata: doi (Mesenchymal Stem Cell Therapy on Tendon/Ligament Healing)
+- PMID 9392942: missing metadata: doi (Ankle sprains: evaluation, treatment, rehabilitation)
+- PMID 41143113: off-topic keyword: film, films (Solid-Liquid Interface Lubricating Hydrogels for Tendon-Bone Healing)
+- PMID 41476411: off-topic keyword: exosome (Purified Exosome Product Enhances Tendon-Bone Healing in a Rat Rotator Cuff Repair Model)
+- PMID 35150831: off-topic keyword: fatty infiltration (Early-stage inflammation changes in supraspinatus muscle after rotator cuff tear)
+- PMID 30306456: off-topic keyword: fatty infiltration (Genes interconnecting AMPK and TREM-1 and associated microRNAs in rotator cuff tendon injury)
+- PMID 26445979: off-topic keyword: film, films (Silk scaffolds for musculoskeletal tissue engineering)
+- PMID 33537704: insufficient tendon biomaterial/immunomodulation relevance (Mechanobiology in Tendon, Ligament, and Skeletal Muscle Tissue Engineering)
+- PMID 27109607: insufficient tendon biomaterial/immunomodulation relevance (Novel fiber-based pure chitosan scaffold for tendon augmentation: biomechanical and cell biological evaluation)
+- PMID 37343191: insufficient tendon biomaterial/immunomodulation relevance (Soft Perfusable Device to Culture Skeletal Muscle 3D Constructs in Air)
+- PMID 22323314: insufficient tendon biomaterial/immunomodulation relevance (Mechanical characteristics of native tendon slices for tissue engineering scaffold)
+- PMID 26545751: insufficient tendon biomaterial/immunomodulation relevance (Hard-Soft Tissue Interface Engineering)
+- PMID 39446075: insufficient tendon biomaterial/immunomodulation relevance (3D Printing of a Biomimetic Myotendinous Junction Assisted by Artificial Intelligence)
+- PMID 37756408: off-topic keyword: film (Inversely engineered biomimetic flexible network scaffolds for soft tissue regeneration)
+- PMID 39204570: insufficient tendon biomaterial/immunomodulation relevance (Mechanical, Biological and In Vitro Degradation Investigation of Braided Scaffolds for Tendon and Ligament Tissue Engineering Based on Different Polycaprolactone Materials with Chitosan-Graft-PCL Surface Modification)
+- PMID 25589157: insufficient tendon biomaterial/immunomodulation relevance (Nano/micro hybrid scaffold of PCL or P3HB nanofibers combined with silk fibroin for tendon and ligament tissue engineering)
+- PMID 18314043: insufficient tendon biomaterial/immunomodulation relevance (Regenerative medicine for tendinous and ligamentous injuries of sport horses)
+- PMID 19483576: insufficient tendon biomaterial/immunomodulation relevance (Flexor tendon tissue engineering: acellularized and reseeded tendon constructs)
+- PMID 23933048: insufficient tendon biomaterial/immunomodulation relevance (Strong and tough mineralized PLGA nanofibers for tendon-to-bone scaffolds)
+- PMID 37747804: insufficient tendon biomaterial/immunomodulation relevance (Multimodal Three-Dimensional Printing for Micro-Modulation of Scaffold Stiffness Through Machine Learning)
+- PMID 23811279: insufficient tendon biomaterial/immunomodulation relevance (Structural and mechanical multi-scale characterization of white New-Zealand rabbit Achilles tendon)
+- PMID 23757879: missing metadata: doi ([Research progress of cell-scaffold complex in tendon tissue engineering])
+- PMID 33660730: off-topic keyword: film, films (A novel biocompatible polymeric blend for applications requiring high toughness and tailored degradation rate)
+- PMID 41411754: insufficient tendon biomaterial/immunomodulation relevance (A review on gradient and hierarchical scaffolds: mechanical design and fabrication via electrospinning and extrusion techniques)
+- PMID 38904220: off-topic keyword: exosome (3-Dimensional Bioprinting of a Tendon Stem Cell-Derived Exosomes Loaded Scaffold to Bridge the Unrepairable Massive Rotator Cuff Tear)
+- PMID 36669548: insufficient tendon biomaterial/immunomodulation relevance (Mechanochemistry of collagen)
+- PMID 41101613: insufficient tendon biomaterial/immunomodulation relevance (Designing biomaterials with oriented organic nanocrystals for tissue engineering applications)
+- PMID 28159718: insufficient tendon biomaterial/immunomodulation relevance (Mechanical function near defects in an aligned nanofiber composite is preserved by inclusion of disorganized layers: Insight into meniscus structure and function)

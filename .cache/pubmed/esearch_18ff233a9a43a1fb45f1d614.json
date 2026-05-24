@@ -1,0 +1,6 @@
+{
+  "success": true,
+  "query": "risk external similarity paragraph",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=risk+external+similarity+paragraph&retmode=json&retmax=5",
+  "pmids": []
+}

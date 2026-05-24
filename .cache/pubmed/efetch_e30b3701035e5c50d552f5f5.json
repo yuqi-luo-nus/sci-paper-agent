@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "33181015",
+    "33098910",
+    "32207921",
+    "30689945",
+    "26848506"
+  ],
+  "records": [
+    {
+      "title": "Natural Antibiotic Oregano in Hydroxyapatite-Coated Titanium Reduces Osteoclastic Bone Resorption for Orthopedic and Dental Applications.",
+      "journal": "ACS applied materials & interfaces",
+      "year": "2020",
+      "pmid": "33181015",
+      "doi": "10.1021/acsami.0c14993",
+      "abstract": "Traditional infection prevention and treatment methods include synthetic antibiotics, which can cause severe adverse side effects. Carvacrol and thymol are biologically active monoterpenoid extractants from oregano leaves with antibiotic capabilities; however, little is known regarding their effects on bone tissue engineering. The objective of this work is to understand their effects on osteogenesis, specifically with osteoblast and osteoclast cells, from surface-modified Ti6Al4V with plasma sprayed hydroxyapatite (HA) coatings. This system is an alternative to cemented implants to aid in bone healing. Results reveal that full carvacrol release from the HA matrix is successful in aqueous environments and modulation of release kinetics can also be made using polycaprolactone (PCL) and polyethylene glycol (PEG) polymers. From HA-pressed disc samples in physiological pH, full carvacrol release is achieved in 10 days using PCL/PEG, about 95% release in 50 days using no polymer, and 60% in 50 days when using a PCL coating. Without polymer, full carvacrol release is achieved after 3 days from HA coatings in both physiological pH and acidic pH, mimicking the post-surgery environment. The release is assessed as a diffusion-based mechanism in phosphate-buffered saline but degradation-based mechanism in acetate buffer solution. Carvacrol and thymol show bacterial inhibition of Staphylococcus epidermidis and no cytotoxic effects on osteoblast proliferation in vitro. Carvacrol and thymol also induce a significant 7% reduction in osteoclast tartrate-resistant acid phosphatase (TRAP) activity, caused by poorly attached cellular morphologies, leading to an approximately 65% reduction in osteoclast resorption pit formation. Our goal is to demonstrate a natural medicinal system that can support bone healing while providing infection prevention and reducing costly revision surgeries for orthopedic and dental applications.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Correlation between in vitro stability and pharmacokinetics of poly(ε-caprolactone)-based micelles loaded with a photosensitizer.",
+      "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+      "year": "2020",
+      "pmid": "33098910",
+      "doi": "10.1016/j.jconrel.2020.10.040",
+      "abstract": "Polymeric micelles are extensively investigated as drug delivery systems for hydrophobic drugs including photosensitizers (PSs). In order to benefit from micelles as targeted delivery systems for PS, rather than only solubilizers, the stability and cargo retention of the (PS-loaded) micelles should be properly assessed in biologically relevant media to get insight into the essential parameters predicting their in vivo performance (i.e., pharmacokinetics). In the present study, asymmetric flow field-flow fractionation (AF4) was used to investigate the in vitro stability in human plasma of empty and meta-tetra(hydroxyphenyl)chlorin (mTHPC)-loaded dithiolane-crosslinked micelles based on poly(ɛ-caprolactone)-co-poly(1,2-dithiolane‑carbonate)-b-poly(ethylene glycol) (p(CL-co-DTC)-PEG) and non (covalently)-crosslinked micelles composed of poly(ε-caprolactone)-b-poly(ethylene glycol) (pCL-PEG). AF4 allows separation of the micelles from plasma proteins, which showed that small non (covalently)-crosslinked pCL9-PEG (17 nm) and pCL15-PEG (22 nm) micelles had lower stability in plasma than pCL23-PEG micelles with larger size (43 nm) and higher degree of crystallinity of pCL, and had also lower stability than covalently crosslinked p(CL9-DTC3.9)-PEG and p(CL18-DTC7.5)-PEG micelles with similar small sizes (~20 nm). In addition, PS (re)distribution to specific plasma proteins was observed by AF4, giving strong indications for the (in)stability of PS-loaded micelles in plasma. Nevertheless, fluorescence spectroscopy in human plasma showed that the retention of mTHPC in non (covalently)-crosslinked but semi-crystalline pCL23-PEG micelles (>8 h) was much longer than that in covalently crosslinked p(CL18-DTC7.5)-PEG micelles (~4 h). In line with this, in vivo circulation kinetics showed that pCL23-PEG micelles loaded with mTHPC had significantly longer half-life values (t½-β of micelles and mTHPC was 14 and 18 h, respectively) than covalently crosslinked p(CL18-DTC7.5)-PEG micelles (t½-β of both micelles and mTHPC was ~2 h). As a consequence, long circulating pCL23-PEG micelles resulted in significantly higher tumor accumulation of both the micelles and loaded mTHPC as compared to short circulating p(CL18-DTC7.5)-PEG micelles. These in vivo data were in good agreement with the in vitro stability studies. In conclusion, the present study points out that AF4 and fluorescence spectroscopy are excellent tools to evaluate the (in)stability of nanoparticles in biological media and thus predict the (in)stability of drug loaded nanoparticles after i.v. administration, which is favorable to screen promising delivery systems with reduced experimental time and costs and without excessive use of animals.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Surfactant-Free, Self-Assembled Nanomicelles-Based Transdermal Hydrogel for Safe and Targeted Delivery of Methotrexate against Rheumatoid Arthritis.",
+      "journal": "ACS nano",
+      "year": "2020",
+      "pmid": "32207921",
+      "doi": "10.1021/acsnano.0c00364",
+      "abstract": "Methotrexate (MTX) is the first line agent for therapy against rheumatoid arthritis (RA); however, orally its efficacy is hampered by poor solubility, less permeability, short plasma half-life, and reduced bioavailability. Meanwhile, parenteral formulations are associated with severe adverse effects. In an attempt to improve the efficacy of MTX, we synthesized polycaprolactone-polyethylene glycol-polycaprolactone (PCL-PEG-PCL) triblock copolymer by a ring-opening copolymerization reaction and used it as a carrier for the fabrication of MTX-loaded nanomicelles. Surfactant-free, self-assembled nanomicelles were prepared by nanoprecipitation technique and optimized through central composite design. The optimized nanomicelles exhibited a size distribution of 31 nm and an encapsulation efficiency of 91%. In vitro, the nanomicelles exhibited hemocompatibility, sustained release, and significantly high uptake in lipopolysaccharide activated macrophages. To facilitate application on the skin, optimized nanomicelles were loaded into a Carbopol 934-based hydrogel with eucalyptus oil as a penetration enhancer. Eucalyptus oil significantly improved the permeation of nanomicelles through the skin (p < 0.001). When the hydrogel was applied on the RA mice model, nanomicelles exhibited preferentially highest accumulation in the inflamed joints than other organs. As compared with the free MTX, MTX nanomicelles significantly improved the pharmacokinetic (4.34-fold greater half-life, 3.68-fold higher AUC0-t, and 3.15-fold higher mean residence time) and pharmacodynamic profile ascertained through low inflammatory cytokines expression, improved oxidation protection, recovered behavioral responses, and radiological analysis. MTX nanomicelles-based hydrogel also significantly reduced the hepatotoxicity and did not activate the immune system. These results suggest that the MTX-loaded nanomicelles-based transdermal hydrogel can prove to be a promising agent against RA.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Rod-Shaped Micelles Based on PHF- g-(PCL-PEG) with pH-Triggered Doxorubicin Release and Enhanced Cellular Uptake.",
+      "journal": "Biomacromolecules",
+      "year": "2019",
+      "pmid": "30689945",
+      "doi": "10.1021/acs.biomac.8b01430",
+      "abstract": "A biodegradable brush-type copolymer PHF- g-(PCL-PEG) based on a cleavable polyacetal backbone and biodegradable side chain modified with polyethylene glycol (PEG) was synthesized in this paper. This particular structure was directional to facilitate the formation of spherical or rod-shaped micelles. Flow cytometry showed that rod-shaped micelles displayed enhanced cellular uptake compared to spherical micelles. Rod-shaped micelles were selected to investigate their drug delivery abilities in detail. In vitro experiments verified the pH-triggered drug release of DOX-loaded micelles, and the release rate of doxorubicin (DOX) was 77% at pH 5.0 and 26% at pH 7.4. In drug-release kinetic analysis, a double-exponential model achieved the best fit. The copolymer appeared to be almost nontoxic, while the DOX-loaded micelles showed equivalent cytotoxicity compared to DOX at high concentration. The endocytosis of DOX-loaded micelles was two times that of DOX. Our findings suggest that the pH-sensitive brush type copolymer could be a possible carrier in drug delivery.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Real-Time Fluorescence Tracking of Protoporphyrin Incorporated Thermosensitive Hydrogel and Its Drug Release in Vivo.",
+      "journal": "ACS applied materials & interfaces",
+      "year": "2016",
+      "pmid": "26848506",
+      "doi": "10.1021/acsami.5b11493",
+      "abstract": "Fluorescence imaging in vivo will pave an important way for the evaluation of biomaterials. The major advantage of fluorescence imaging compared to other imaging modalities is the possibility of tracking two or more fluorescence probes simultaneously with multispectral fluorescence imaging. It is essential to elucidate the location, erosion, drug release and resection of implanted biomaterials in vivo. Herein, a thermosensitive hydrogel with a protoporphyrin core based on a PEG and PCL copolymer (PCL-PEG-PPOR-PEG-PCL) was synthesized by ring-opening polymerization using protoporphyrin as a fluorescence tag. The optical properties of the hydrogel were investigated by UV-vis and fluorescence spectroscopy in vitro and by fluorescence imaging system in vivo. The hydrogel erosion and drug delivery in vivo were monitored and tracked by multispectral fluorescence imaging system in nude mice. The results show that the thermosensitive hydrogel exhibits fluorescence and injectability in vivo with good biocompatibility. Through the modality of fluorescence imaging, the status of the hydrogel is reflected in situ in vivo including its location and erosion. Multispectral analysis separates the autofluorescence signals from the specific label and provides the ability to locate the drug and carrier. The protoporphyrin incorporated thermosensitive hydrogel can be a potential visiable biomedical implant for tissue repair or drug delivery.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

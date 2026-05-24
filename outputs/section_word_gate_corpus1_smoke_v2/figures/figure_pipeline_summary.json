@@ -1,0 +1,9 @@
+{
+  "figure_count": 8,
+  "quantitative_sentence_count": 13,
+  "metadata_path": "outputs\\section_word_gate_corpus1_smoke_v2\\figures\\figure_metadata.json",
+  "interpretation_path": "outputs\\section_word_gate_corpus1_smoke_v2\\figures\\figure_interpretation.md",
+  "legends_path": "outputs\\section_word_gate_corpus1_smoke_v2\\figures\\figure_legends.md",
+  "consistency_report_path": "outputs\\section_word_gate_corpus1_smoke_v2\\figures\\figure_consistency_report.md",
+  "figure_index_path": "outputs\\section_word_gate_corpus1_smoke_v2\\figures\\figure_index.json"
+}

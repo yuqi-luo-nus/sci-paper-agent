@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "query": "rotator cuff repair translational biomaterial",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=rotator+cuff+repair+translational+biomaterial&retmode=json&retmax=5",
+  "pmids": [
+    "41573516",
+    "41245638",
+    "40977708",
+    "40689085",
+    "39888084"
+  ]
+}

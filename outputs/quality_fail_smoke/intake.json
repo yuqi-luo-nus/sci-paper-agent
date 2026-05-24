@@ -1,0 +1,58 @@
+{
+  "study_type": "Translational biomaterial study",
+  "reporting_guideline": "Translational biomaterial workflow",
+  "target_journal": "American Journal of Sports Medicine",
+  "readiness_level": "Level 4: near-submission translational biomaterial package after author verification",
+  "readiness_score": 95,
+  "critical_missing": [
+    "缺少可核验数值、样本量、均值±标准差或精确 P 值。",
+    "缺少伦理批准/IACUC/IRB 信息。",
+    "缺少已核验参考文献列表。",
+    "缺少图表标题/图注或图表源文件说明。",
+    "缺少可核验数值、样本量、均值±标准差或精确 P 值。",
+    "缺少伦理批准/IACUC/IRB 信息。",
+    "缺少已核验参考文献列表。",
+    "缺少图表标题/图注或图表源文件说明。",
+    "Protocol detail missing: rabbit number.",
+    "Protocol detail missing: rabbit strain.",
+    "Protocol detail missing: randomization method.",
+    "Protocol detail missing: anesthesia.",
+    "Protocol detail missing: suture material.",
+    "Protocol detail missing: loading speed.",
+    "Protocol detail missing: MRI parameters.",
+    "Protocol detail missing: microscope magnification.",
+    "Protocol detail missing: statistical software.",
+    "Protocol detail missing: statistical tests."
+  ],
+  "draftable_sections": [
+    "title",
+    "structured_abstract",
+    "introduction",
+    "materials_and_methods",
+    "mechanism_centered_results",
+    "translational_biomaterial_discussion",
+    "conclusion",
+    "figure_legends",
+    "references",
+    "audit"
+  ],
+  "evidence_facts": {
+    "entities": [
+      "research_topic: ## Uploaded corpus",
+      "disease_or_condition: rat preclinical model",
+      "population_model: rat preclinical model",
+      "intervention: rapamycin-loaded PCL-PEG nanoparticles",
+      "comparator: [待医生补充]",
+      "outcomes: [待医生补充]",
+      "timepoints: [待医生补充]"
+    ],
+    "numbers": [],
+    "figures": []
+  },
+  "risks": [
+    "Do not write literature-supported background as verified fact without references.",
+    "Do not claim ethics approval or animal-care compliance number.",
+    "Do not invent p-values, confidence intervals, or exact effect sizes.",
+    "Center Discussion on drug mechanism, sustained-release biomaterial design, local delivery, safety, and translational barriers rather than generic sports-medicine biomechanics."
+  ]
+}

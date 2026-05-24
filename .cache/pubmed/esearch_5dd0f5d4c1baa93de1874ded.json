@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "query": "drug carrier particle efficiency",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=drug+carrier+particle+efficiency&retmode=json&retmax=5",
+  "pmids": [
+    "42143737",
+    "42142673",
+    "42142203",
+    "42141355",
+    "42136282"
+  ]
+}

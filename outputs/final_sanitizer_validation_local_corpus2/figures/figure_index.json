@@ -1,0 +1,66 @@
+{
+  "figure_index": [
+    {
+      "figure_number": "Figure 1",
+      "number": 1,
+      "filename": "figure1.png",
+      "markdown_path": "figures/figure1.png",
+      "caption": "Figure summary. Structure of the tendon. The part between the osteotendinous junction (OTJ) and myotendinous junction (MTJ) is called the tendon proper. The tendon proper can be roughly divided into two parts. The first part is the extrinsic compartment, which is composed of paratenon, epitenon, and endotenon. These tissues include macrophages, mesenchymal stem cells, fibroblasts, and vascular systems. The second is the tendon core, which is a dense matrix of parallel Col I fibers and tenocytes",
+      "source_path": "outputs\\final_sanitizer_validation_local_corpus2\\figures\\figure1.png",
+      "status": "present"
+    },
+    {
+      "figure_number": "Figure 2",
+      "number": 2,
+      "filename": "figure2.png",
+      "markdown_path": "figures/figure2.png",
+      "caption": "Figure summary. Overview of key players and events during the repair process for an injured tendon without biochemical treatment or tissue engineering. The three overlapping stages of tendon repair are inflammation, proliferation, and remodeling. This figure describes the roles of the molecules and cell types that characterize each stage",
+      "source_path": "outputs\\final_sanitizer_validation_local_corpus2\\figures\\figure2.png",
+      "status": "present"
+    },
+    {
+      "figure_number": "Figure 3",
+      "number": 3,
+      "filename": "figure3.png",
+      "markdown_path": "figures/figure3.png",
+      "caption": "Figure summary. Macrophage phenotype spectrum. Subject to different inducers, macrophages can polarize to perform different combinations of immune functions; those relevant to tendon healing are the M1, M2a, M2b, and M2c phenotypes. A polarized macrophage can convert back to a monocyte or another phenotype depending on the stimulus",
+      "source_path": "outputs\\final_sanitizer_validation_local_corpus2\\figures\\figure3.png",
+      "status": "present"
+    },
+    {
+      "figure_number": "Figure 4",
+      "number": 4,
+      "filename": "figure4.png",
+      "markdown_path": "figures/figure4.png",
+      "caption": "",
+      "source_path": "outputs\\final_sanitizer_validation_local_corpus2\\figures\\figure4.png",
+      "status": "present"
+    },
+    {
+      "figure_number": "Figure 5",
+      "number": 5,
+      "filename": "figure5.png",
+      "markdown_path": "figures/figure5.png",
+      "caption": "Surgical repair photographs. Overview of three potential treatment strategies throughout the stages of tendon repair. Biodegradable scaffolds, biochemical cues, and therapeutic cells can be designed and tuned to augment the processes unique to each stage and ultimately improve the mechanical function of the healed tendon compared to solely surgical intervention. Figure created with BioRender.com",
+      "source_path": "outputs\\final_sanitizer_validation_local_corpus2\\figures\\figure5.png",
+      "status": "present"
+    }
+  ],
+  "figure_filename_mapping": {
+    "Figure 1": "figure1.png",
+    "Figure 2": "figure2.png",
+    "Figure 3": "figure3.png",
+    "Figure 4": "figure4.png",
+    "Figure 5": "figure5.png"
+  },
+  "caption_mapping": {
+    "Figure 1": "Figure summary. Structure of the tendon. The part between the osteotendinous junction (OTJ) and myotendinous junction (MTJ) is called the tendon proper. The tendon proper can be roughly divided into two parts. The first part is the extrinsic compartment, which is composed of paratenon, epitenon, and endotenon. These tissues include macrophages, mesenchymal stem cells, fibroblasts, and vascular systems. The second is the tendon core, which is a dense matrix of parallel Col I fibers and tenocytes",
+    "Figure 2": "Figure summary. Overview of key players and events during the repair process for an injured tendon without biochemical treatment or tissue engineering. The three overlapping stages of tendon repair are inflammation, proliferation, and remodeling. This figure describes the roles of the molecules and cell types that characterize each stage",
+    "Figure 3": "Figure summary. Macrophage phenotype spectrum. Subject to different inducers, macrophages can polarize to perform different combinations of immune functions; those relevant to tendon healing are the M1, M2a, M2b, and M2c phenotypes. A polarized macrophage can convert back to a monocyte or another phenotype depending on the stimulus",
+    "Figure 5": "Surgical repair photographs. Overview of three potential treatment strategies throughout the stages of tendon repair. Biodegradable scaffolds, biochemical cues, and therapeutic cells can be designed and tuned to augment the processes unique to each stage and ultimately improve the mechanical function of the healed tendon compared to solely surgical intervention. Figure created with BioRender.com"
+  },
+  "missing_figures": [],
+  "figures_dir": "outputs\\final_sanitizer_validation_local_corpus2\\figures",
+  "docx_extracted_count": 8,
+  "docx_extraction_used": true
+}

@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "query": "nanoparticle interface histological repair biomechanical biological",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=nanoparticle+interface+histological+repair+biomechanical+biological&retmode=json&retmax=5",
+  "pmids": [
+    "24924347"
+  ]
+}

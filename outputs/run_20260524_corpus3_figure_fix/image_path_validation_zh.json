@@ -1,0 +1,130 @@
+{
+  "markdown_image_count": 0,
+  "expected_present_count": 0,
+  "figures_expected": 7,
+  "images_found": 0,
+  "mapped_figures": [],
+  "rendered_figures": [],
+  "missing_files": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4",
+    "Figure 5",
+    "Figure 6",
+    "Figure 7"
+  ],
+  "missing_markdown": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4",
+    "Figure 5",
+    "Figure 6",
+    "Figure 7"
+  ],
+  "missing_images": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4",
+    "Figure 5",
+    "Figure 6",
+    "Figure 7"
+  ],
+  "caption_without_image": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4",
+    "Figure 5",
+    "Figure 6",
+    "Figure 7"
+  ],
+  "broken_paths": [],
+  "table_rows": [
+    {
+      "figure": "Figure 1",
+      "image_path": "",
+      "exists": false,
+      "caption_exists": true,
+      "status": "FAIL"
+    },
+    {
+      "figure": "Figure 2",
+      "image_path": "",
+      "exists": false,
+      "caption_exists": true,
+      "status": "FAIL"
+    },
+    {
+      "figure": "Figure 3",
+      "image_path": "",
+      "exists": false,
+      "caption_exists": true,
+      "status": "FAIL"
+    },
+    {
+      "figure": "Figure 4",
+      "image_path": "",
+      "exists": false,
+      "caption_exists": true,
+      "status": "FAIL"
+    },
+    {
+      "figure": "Figure 5",
+      "image_path": "",
+      "exists": false,
+      "caption_exists": true,
+      "status": "FAIL"
+    },
+    {
+      "figure": "Figure 6",
+      "image_path": "",
+      "exists": false,
+      "caption_exists": true,
+      "status": "FAIL"
+    },
+    {
+      "figure": "Figure 7",
+      "image_path": "",
+      "exists": false,
+      "caption_exists": true,
+      "status": "FAIL"
+    }
+  ],
+  "passed": false,
+  "debug_log": [
+    "image detected: 0 markdown image tag(s)",
+    "image mapped: Figure 1 missing file at [no markdown_path]",
+    "image rendered: Figure 1 markdown tag missing",
+    "image mapped: Figure 2 missing file at [no markdown_path]",
+    "image rendered: Figure 2 markdown tag missing",
+    "image mapped: Figure 3 missing file at [no markdown_path]",
+    "image rendered: Figure 3 markdown tag missing",
+    "image mapped: Figure 4 missing file at [no markdown_path]",
+    "image rendered: Figure 4 markdown tag missing",
+    "image mapped: Figure 5 missing file at [no markdown_path]",
+    "image rendered: Figure 5 markdown tag missing",
+    "image mapped: Figure 6 missing file at [no markdown_path]",
+    "image rendered: Figure 6 markdown tag missing",
+    "image mapped: Figure 7 missing file at [no markdown_path]",
+    "image rendered: Figure 7 markdown tag missing",
+    "render_fix pipeline: reinserted figure markdown block",
+    "image detected: 0 markdown image tag(s)",
+    "image mapped: Figure 1 missing file at [no markdown_path]",
+    "image rendered: Figure 1 markdown tag missing",
+    "image mapped: Figure 2 missing file at [no markdown_path]",
+    "image rendered: Figure 2 markdown tag missing",
+    "image mapped: Figure 3 missing file at [no markdown_path]",
+    "image rendered: Figure 3 markdown tag missing",
+    "image mapped: Figure 4 missing file at [no markdown_path]",
+    "image rendered: Figure 4 markdown tag missing",
+    "image mapped: Figure 5 missing file at [no markdown_path]",
+    "image rendered: Figure 5 markdown tag missing",
+    "image mapped: Figure 6 missing file at [no markdown_path]",
+    "image rendered: Figure 6 markdown tag missing",
+    "image mapped: Figure 7 missing file at [no markdown_path]",
+    "image rendered: Figure 7 markdown tag missing"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Abstract below minimum word count: 299 < 300"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Introduction below minimum word count: 926 < 1000"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Results below minimum word count: 375 < 1400"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 5905 < 7500"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: not detected in the source caption (10)"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results below required range for biomechanical_study: 375 < 1400"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results contain unsupported findings/statistics/outcomes: P < .01; collagen organization"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction below required range: 926 < 1000"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction contains source-unsupported content: collagen type I, device parameter: matrix composition of the healing enthesis"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction paragraph citation support insufficient: 4/5 substantive paragraph(s) contain citation markers."
+    },
+    {
+      "gate": "methods_quality",
+      "reason": "Methods contain unsupported experimental detail(s): 35 mg/kg; 5 mg/kg; 0.01 mg/kg; 150 mg/kg; 50%; 10%; 3%; 22°C; 2°C; 4°C; 2.0 mm; 0.2 mm"
+    }
+  ]
+}

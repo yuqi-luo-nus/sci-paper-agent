@@ -1,0 +1,30 @@
+[2026-05-18 16:39:35] stage=configuration event=start
+{
+  "enable_pubmed": false,
+  "similarity_mode": "Local-only",
+  "use_local_library": false,
+  "online_pubmed_enabled": false,
+  "manuscript_path": "D:\\AI_engineer\\ai_prompt\\sci5 (4)\\sci5\\outputs\\run_20260513_corpus3_post_routing_check_v2\\full_paper_en.md",
+  "output_dir": "outputs\\similarity_reports_smoke"
+}
+
+[Similarity Run Configuration]
+enable_pubmed=False
+pubmed_preflight_status=Skipped
+similarity_mode=Local-only
+manuscript_path=D:\AI_engineer\ai_prompt\sci5 (4)\sci5\outputs\run_20260513_corpus3_post_routing_check_v2\full_paper_en.md
+paragraph_count=19
+[2026-05-18 16:39:35] stage=final_similarity_state event=summary
+{
+  "success_count": 0,
+  "partial_count": 0,
+  "failure_count": 0,
+  "pmid_count": 0,
+  "record_count": 0,
+  "pubmed_status": "Disabled",
+  "pubmed_esearch_status": "Skipped",
+  "pubmed_efetch_status": "Skipped",
+  "embedding_status": "Skipped",
+  "external_similarity_mode": "Local-only"
+}
+

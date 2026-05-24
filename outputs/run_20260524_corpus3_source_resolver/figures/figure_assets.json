@@ -1,0 +1,76 @@
+{
+  "original_figure_source": "D:\\AI_engineer\\ai_prompt\\sci5 (4)\\sci5\\data\\#U8bed#U65993.docx",
+  "extracted_image_count": 10,
+  "assets": [
+    {
+      "number": "1",
+      "figure_number": "Figure 1",
+      "source_name": "word/media/image1.png",
+      "path": "outputs\\run_20260524_corpus3_source_resolver\\figures\\figure1.png",
+      "markdown_path": "figures/figure1.png"
+    },
+    {
+      "number": "2",
+      "figure_number": "Figure 2",
+      "source_name": "word/media/image2.png",
+      "path": "outputs\\run_20260524_corpus3_source_resolver\\figures\\figure2.png",
+      "markdown_path": "figures/figure2.png"
+    },
+    {
+      "number": "3",
+      "figure_number": "Figure 3",
+      "source_name": "word/media/image3.png",
+      "path": "outputs\\run_20260524_corpus3_source_resolver\\figures\\figure3.png",
+      "markdown_path": "figures/figure3.png"
+    },
+    {
+      "number": "4",
+      "figure_number": "Figure 4",
+      "source_name": "word/media/image4.png",
+      "path": "outputs\\run_20260524_corpus3_source_resolver\\figures\\figure4.png",
+      "markdown_path": "figures/figure4.png"
+    },
+    {
+      "number": "5",
+      "figure_number": "Figure 5",
+      "source_name": "word/media/image5.png",
+      "path": "outputs\\run_20260524_corpus3_source_resolver\\figures\\figure5.png",
+      "markdown_path": "figures/figure5.png"
+    },
+    {
+      "number": "6",
+      "figure_number": "Figure 6",
+      "source_name": "word/media/image6.png",
+      "path": "outputs\\run_20260524_corpus3_source_resolver\\figures\\figure6.png",
+      "markdown_path": "figures/figure6.png"
+    },
+    {
+      "number": "7",
+      "figure_number": "Figure 7",
+      "source_name": "word/media/image7.png",
+      "path": "outputs\\run_20260524_corpus3_source_resolver\\figures\\figure7.png",
+      "markdown_path": "figures/figure7.png"
+    },
+    {
+      "number": "8",
+      "figure_number": "Figure 8",
+      "source_name": "word/media/image8.png",
+      "path": "outputs\\run_20260524_corpus3_source_resolver\\figures\\figure8.png",
+      "markdown_path": "figures/figure8.png"
+    },
+    {
+      "number": "9",
+      "figure_number": "Figure 9",
+      "source_name": "word/media/image9.png",
+      "path": "outputs\\run_20260524_corpus3_source_resolver\\figures\\figure9.png",
+      "markdown_path": "figures/figure9.png"
+    },
+    {
+      "number": "10",
+      "figure_number": "Figure 10",
+      "source_name": "word/media/image10.png",
+      "path": "outputs\\run_20260524_corpus3_source_resolver\\figures\\figure10.png",
+      "markdown_path": "figures/figure10.png"
+    }
+  ]
+}

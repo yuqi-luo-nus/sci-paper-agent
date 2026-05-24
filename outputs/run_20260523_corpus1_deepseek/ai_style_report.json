@@ -1,0 +1,12 @@
+{
+  "ai_style_score": 28,
+  "threshold": 35,
+  "requires_rewrite": false,
+  "repetitive_sentence_openings": {
+    "at 8 weeks": 5
+  },
+  "figure_restatement_count": 0,
+  "figure_mention_count": 10,
+  "generic_phrase_hits": [],
+  "template_transition_count": 0
+}

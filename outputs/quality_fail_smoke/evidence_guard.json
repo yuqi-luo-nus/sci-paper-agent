@@ -1,0 +1,109 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "section": "Title",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "biomaterial"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Structured Abstract",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "healing",
+        "biomaterial"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Materials and Methods",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "biomaterial"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Results",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "pcl-peg",
+        "rapamycin",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "biomaterial"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Discussion",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "rapamycin",
+        "rat",
+        "rotator cuff",
+        "tendon",
+        "healing",
+        "biomaterial"
+      ],
+      "forbidden_terms": [
+        "adipogenesis"
+      ],
+      "passed": false
+    },
+    {
+      "section": "Figure Legends",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    }
+  ],
+  "issues": [
+    "Discussion failed evidence guard; forbidden terms: adipogenesis",
+    "Figure Legends failed evidence guard; no input-derived evidence anchor found"
+  ]
+}

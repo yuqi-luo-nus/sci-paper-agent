@@ -1,0 +1,49 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Abstract above maximum word count: 465 > 400"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Materials and Methods below minimum word count: 1007 < 1400"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Results below minimum word count: 643 < 1000"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 5529 < 8000"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: the provided materials (5)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: not detected in the source caption (1)"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results below required range for biomechanical_study: 643 < 1000"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results contain unsupported findings/statistics/outcomes: 78.33 ± 0.13; 0.017 ± 0.01; 5.71 ± 0.21; 96.01%; 61.56%; 80%; collagen organization; biomechanical testing"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction citation support insufficient: 0 citation marker(s) < 5 expected."
+    },
+    {
+      "gate": "methods_quality",
+      "reason": "Methods below required range for biomechanical_study: 1007 < 1400"
+    },
+    {
+      "gate": "methods_quality",
+      "reason": "Methods contain unsupported experimental detail(s): 96.01%; 61.56%"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "ai_style_score": 70,
+  "threshold": 35,
+  "requires_rewrite": true,
+  "repetitive_sentence_openings": {},
+  "figure_restatement_count": 0,
+  "figure_mention_count": 22,
+  "generic_phrase_hits": [],
+  "template_transition_count": 0
+}

@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "41484258",
+    "41298860",
+    "40786909",
+    "40050780",
+    "40009343"
+  ],
+  "records": [
+    {
+      "title": "Large scale analysis of dataset and simulation biases in SLAM research.",
+      "journal": "Scientific reports",
+      "year": "2026",
+      "pmid": "41484258",
+      "doi": "10.1038/s41598-025-32990-z",
+      "abstract": "The performance of visual SLAM and localization methods is generally reported on famous datasets. These datasets are generally captured under human supervision and hence, are prone to human biases. In this work we expose two such biases (capture bias and negative world bias) in well-known SLAM datasets. Photo-realistic simulators provide a platform for gathering data without human supervision and hence human bias. However, not every simulator is suited for benchmarking visual localization methods. This is due to the difficulty of calibrating the first-view camera of these simulators. The calibration parameters (both intrinsic and extrinsic), while routinely provided with the datasets, are not generally available for simulators and virtual worlds. We propose a novel and user-friendly method to calibrate these simulators which is an essential requirement for using them for visual navigation. We demonstrate our method on a well-known simulator (MINOS), as well as a highly popular open world game (GTA-V). Finally, we also analyze the simulation-to-reality gap of these virtual platforms and propose a method to reduce this gap. We show that the performance of visual navigation algorithms (e.g., simultaneous localization and mapping: SLAM) significantly degrades when tested on novel situations available in virtual worlds.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "TAP-I Deficiency Presenting With Chronic Granulomatous Rubella Virus-Driven Cutaneous Ulceration: A Case Report and Scoping Literature Review.",
+      "journal": "Journal of clinical immunology",
+      "year": "2025",
+      "pmid": "41298860",
+      "doi": "10.1007/s10875-025-01919-6",
+      "abstract": "Autosomal recessive mutations in TAP1, TAP2, TAPBP, or B2M, are associated with major histocompatibility complex (MHC) class I deficiency. Individuals may present with granulomatous skin ulceration, but the underlying antigenic triggers remain largely unknown. We identified TAP1 deficiency in a 32-year-old female referred with a 7-year history of localized skin ulceration. Histologic immunofluorescence revealed that rubella virus (RuV) infection was a likely driver of the associated inflammation, and modest clinical improvement was observed following topical calcineurin inhibition. To better define the natural history, clinical, and immunological manifestations of this condition, we also performed a scoping literature review. We identified 45 unique individuals from 36 reports with a combined follow-up duration of 1,184 patient years. Chronic necrotizing granulomatous skin lesions and childhood-onset bronchiectasis were common. Five deaths were reported (median age 36 years), typically linked to respiratory complications. Phenotypic heterogeneity was evident, with at least four individuals reaching adulthood without clinical symptoms. Diagnostic delay frequently exceeded a decade amongst symptomatic individuals, with misdiagnosis of granulomatous disease prompting systemic immunosuppression and infection-related morbidity. The presence of an abnormal CD8+ T-cell count or a history of consanguinity offered low sensitivity for MHC I deficiency (~ 50%), indicating a low threshold for further investigation is required for correct diagnosis. Graphical review of case reports identified morphologically similar lesions in other MHC I-deficient individuals. These findings suggest that the phenomenon of MHC I deficiency is underreported and that diagnosis should prompt testing for RuV.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Comprehensive ecosystem analysis of two small, urban wetlands from Costa Rica.",
+      "journal": "Biodiversity data journal",
+      "year": "2025",
+      "pmid": "40786909",
+      "doi": "10.3897/BDJ.13.e154073",
+      "abstract": "Urban wetlands, although important ecosystems for biodiversity, are highly vulnerable due to human activities. This work aims to study the water quality and the biodiversity present in two small, urban wetlands in Costa Rica, comparing the information collected with that reported for similar wetlands across the Neotropics. We performed a thorough literature review and field visits to elaborate a species list of terrestrial vertebrates and plants. We also analysed water samples from both wetlands to determine the water quality of the study sites. We also assembled a species list extracted from literature referring to urban wetlands. We identified a total of 453 species from our study sites (160 plants and 293 animals), with a low percentage (41%) of shared species between both sites. Fourteen species are considered threatened and two species are endemic to Costa Rica. We found low similarity amongst urban wetlands across the Neotropics. The water from both wetlands showed signs of contamination, such that they are considered for conservation of nature. We suggest that the conservation of urban wetlands should be part of the policies of local governments and more efforts for environmental education should be carried out to protect this type of ecosystem.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Implementation of an infection prevention and control response strategy to combat the Sudan Virus Disease outbreak in an urban setting, the Kampala Metropolitan area, Uganda, 2022.",
+      "journal": "BMC infectious diseases",
+      "year": "2025",
+      "pmid": "40050780",
+      "doi": "10.1186/s12879-025-10720-0",
+      "abstract": "BACKGROUND: In October 2022, the Uganda Ministry of Health (MoH) confirmed the first case of a Sudan Virus Disease (SVD) outbreak in the Kampala Metropolitan area (KMA). A multicomponent infection prevention and control (IPC) strategy was implemented to control the spread of Orthoebolavirus sudanense (SUDV) in KMA. We describe the deployment of this strategy, its effect on IPC capacities, and the successful control of the SVD outbreak in KMA during the 2022 outbreak. METHODOLOGY: The multicomponent IPC strategy included (1) IPC pillar coordination: an IPC task force convened by government and health partner representatives and designated focal persons at the district level (2) Ring IPC: intense and targeted IPC support was developed to provide support to healthcare facilities (HCFs) and communities around each confirmed case, (3) IPC in HCFs: HCFs were assessed using a modified WHO SVD IPC scorecard rapid assessment tool that measured 15 IPC capacity domains, mentorship and IPC supplies were provided to HCFs with low scores on the rapid assessment. RESULTS: A KMA task force was established, and 13 IPC Rings were activated; 790 HCFs were assessed for IPC readiness, and 2,235 healthcare workers (HCWs) were trained. The mean (± standard-deviation) IPC score was 59.2% (± 18.6%) at baseline and increased to 65.5% (± 14.7%) at follow-up after 2 weeks (p < 0.001) of support. The mean IPC scores at baseline were lowest for primary HCFs (57%) and private-for-profit HCFs (47.1%). Similar gaps were revealed across all HCFs, with eight out of 15 (53.3%) IPC capacity areas assessed, resulting in scores < 50% at baseline. At follow-up, only four out of 15 (26.7%) capacity areas (26.7%) were below this threshold. CONCLUSION: The IPC strategy enhanced the IPC capacities at HCFs and could be adopted for future outbreaks. Leadership commitment and resource allocation to IPC during non-outbreak periods are critical for preparedness, rapid response, and access to safe care.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Outcomes of acute pancreatitis in elderly are comparable to those in adults in India: A propensity score-matched analysis.",
+      "journal": "Indian journal of gastroenterology : official journal of the Indian Society of Gastroenterology",
+      "year": "2025",
+      "pmid": "40009343",
+      "doi": "10.1007/s12664-024-01734-8",
+      "abstract": "BACKGROUND AND OBJECTIVES: The ageing population is increasing in India and there is hardly any information on outcomes of acute pancreatitis (AP) in the elderly in India. Hence we studied the comprehensive clinical characteristics and outcomes of AP in elderly patients. METHODS: This study included patients admitted with AP to a tertiary care centre from October 2018 to October 2022. Patients with the first episode of AP presenting within 14 days of disease onset were eligible for inclusion. The elderly population was defined as age ≥ 60 years. Recurrent AP, chronic pancreatitis and AP presenting after 14 days of disease onset were excluded. Propensity score matching was performed based on etiology and severity to compare elderly and non-elderly groups. Primary outcome was serious adverse outcome (SAO: in-hospital mortality or discharge in critical state). Secondary outcomes included organ failures, local complications, necrosis, mesenteric vascular thrombosis (MVT), length of hospital stay, intensive care unit (ICU) admission and infections. RESULTS: Of 630 eligible patients, 120 were > 60 years of age. Among the elderly, 72 (60%) were males. The median age was 68 (IQR 63-74) years. The most common etiology was biliary 76 (63.3%) followed by idiopathic 25 (20.8%) and alcohol eight (6.7%). Mild AP was seen in 72 (60%), while 21 (17.5%) had moderately severe and 27 (22.5%) had severe AP. Organ failures occurred in 27.5%, necrotizing pancreatitis in 15.2%, local complications in 27.6% and MVT in 3.3%. Infections affected 28.3%. Median hospital stay was four days (IQR 1-28), with 12.5% requiring ICU admission. SAO occurred in 8.3% of elderly patients, comparable to 11.4% in the non-elderly (p = 0.334). Bedside index for severity in acute pancreatitis (BISAP) score (adjusted OR 2.7, 95% CI 1.05-6.96, p = 0.04) and Charlson comorbidity index (without age) (adjusted OR 1.94, 95% CI 1.07-3.51, p = 0.03) independently predicted SAO in the elderly. CONCLUSION: The outcomes of AP in the elderly in India are similar to patients < 60 years. Charlson comorbidity index and BISAP score predicted serious adverse outcomes in the elderly.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

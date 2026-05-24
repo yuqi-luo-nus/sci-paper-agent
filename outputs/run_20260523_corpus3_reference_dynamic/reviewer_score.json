@@ -1,0 +1,143 @@
+{
+  "scores": {
+    "Topic Consistency": 100,
+    "Translational Biomaterial Structure": 88,
+    "Biomaterial Mechanism Reasoning": 100,
+    "Drug Delivery Logic": 100,
+    "Methods completeness": 0,
+    "Discussion depth": 0,
+    "Results data support": 100,
+    "Human Writing Score": 30,
+    "AI repetition risk": 92,
+    "Figure Completeness Score": 0,
+    "DOCX Figure Extraction Score": 70,
+    "Figure Mapping Validation": 0,
+    "Markdown Image Integrity Check": 70,
+    "Figure Rendering Score": 70,
+    "Renderer Validation": 70,
+    "Prompt Leakage Detection": 100,
+    "References completeness": 100,
+    "Reference Completeness Check": 100,
+    "Reference Candidate Count": 100,
+    "Reference Relevance Check": 100,
+    "Fake Citation Detection": 0,
+    "Forbidden Keyword Check": 100
+  },
+  "overall": 68,
+  "passed": false,
+  "issues": [
+    "Missing translational biomaterial sections: Introduction",
+    "Methods missing translational biomaterial subsections: Study Design, Preparation and Physicochemical Characterization of RAPA/PCL-PEG Nanoparticles, In Vitro Anti-Adipogenic Mechanism and Cytotoxicity, In Vivo Delayed Rotator Cuff Repair and Local Delivery, Multilevel Outcome Assessment, Statistical Analysis",
+    "Discussion missing biomaterial-mechanism subsections: Principal Translational Finding, Drug Mechanism: Anti-Adipogenic Modulation Through Sustained Rapamycin Exposure, Biomaterial Reasoning: Why PCL-PEG Nanoparticles Matter, Safety and Therapeutic Index, Regenerative Logic Across Scales, Translational Barriers and Future Directions",
+    "Markdown Image Integrity Check failed; figure files may exist without retained markdown image tags.",
+    "Fake Citation Detection failed; citation-like template fields remain in References.",
+    "Structured Abstract failed evidence guard; forbidden terms: stem cell",
+    "Materials and Methods failed evidence guard; forbidden terms: stem cell",
+    "Abstract above maximum word count: 465 > 400",
+    "Materials and Methods below minimum word count: 1007 < 1400",
+    "Results below minimum word count: 643 < 1000",
+    "Total body words below minimum: 5529 < 8000",
+    "Placeholder phrase detected: the provided materials (5)",
+    "Placeholder phrase detected: not detected in the source caption (1)",
+    "Results below required range for biomechanical_study: 643 < 1000",
+    "Results contain unsupported findings/statistics/outcomes: 78.33 ± 0.13; 0.017 ± 0.01; 5.71 ± 0.21; 96.01%; 61.56%; 80%; collagen organization; biomechanical testing",
+    "Introduction citation support insufficient: 0 citation marker(s) < 5 expected.",
+    "Methods below required range for biomechanical_study: 1007 < 1400",
+    "Methods contain unsupported experimental detail(s): 96.01%; 61.56%",
+    "Figure Completeness Score is below 90 (0/100); final_paper generation is blocked.",
+    "Markdown Image Integrity Check or Renderer Validation is below 90; final_paper generation is blocked.",
+    "Reference Relevance Check, Fake Citation Detection, or Forbidden Keyword Check failed; final_paper generation is blocked.",
+    "Abstract above maximum word count: 465 > 400",
+    "Materials and Methods below minimum word count: 1007 < 1400",
+    "Results below minimum word count: 643 < 1000",
+    "Total body words below minimum: 5529 < 8000",
+    "Placeholder phrase detected: the provided materials (5)",
+    "Placeholder phrase detected: not detected in the source caption (1)",
+    "Results below required range for biomechanical_study: 643 < 1000",
+    "Results contain unsupported findings/statistics/outcomes: 78.33 ± 0.13; 0.017 ± 0.01; 5.71 ± 0.21; 96.01%; 61.56%; 80%; collagen organization; biomechanical testing",
+    "Introduction citation support insufficient: 0 citation marker(s) < 5 expected.",
+    "Methods below required range for biomechanical_study: 1007 < 1400",
+    "Methods contain unsupported experimental detail(s): 96.01%; 61.56%"
+  ],
+  "suggestions": [
+    "Regenerate using the translational_biomaterial_workflow section map.",
+    "Complete formulation, characterization, mechanism, local delivery, multilevel outcomes, and statistics subsections.",
+    "Expand Discussion around drug mechanism, carrier design, safety, multiscale regeneration, and translational barriers.",
+    "Revise title, abstract, Methods, Results, and Figure Legends so every claim is grounded in the source corpus or evidence_map.",
+    "Revise only failed sections to meet the full_sci_original_profile word-count and completeness gates before final output.",
+    "Regenerate after supplying complete quantitative Results evidence, Figure 1-8 image files, and verified references.",
+    "References require manual verification or PubMed integration."
+  ],
+  "ai_style_detector": {
+    "AI Style Score": 70,
+    "Human Writing Score": 30,
+    "repetitive_openings": {},
+    "figure_restatement_count": 0,
+    "figure_mention_count": 18,
+    "generic_phrase_hits": [
+      "it is important"
+    ],
+    "template_transition_count": 2
+  },
+  "figure_completeness": {
+    "score": 0,
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "with_images": [],
+    "missing": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "caption_without_figure": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "mapping_validation": 0,
+    "docx_extraction_score": 70
+  },
+  "markdown_image_integrity": {
+    "score": 70,
+    "markdown_image_count": 0,
+    "expected_present": [],
+    "tag_numbers": [],
+    "missing_markdown": [],
+    "path_mismatches": [],
+    "passed": false
+  },
+  "prompt_leakage": {
+    "score": 100,
+    "hits": [],
+    "passed": true
+  },
+  "reference_completeness": {
+    "score": 100,
+    "empty": false,
+    "pending": false,
+    "verified": true,
+    "candidate_count": 0,
+    "real_pubmed_count": 90,
+    "unverified_identifier_count": 0,
+    "fake_citation_hits": [
+      "\\bVolume\\b"
+    ],
+    "forbidden_keywords": [],
+    "message": "Verified references are present."
+  }
+}

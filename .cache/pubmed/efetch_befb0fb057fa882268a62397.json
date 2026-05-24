@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "39704218",
+    "39032686",
+    "38810913",
+    "37621014",
+    "32970360"
+  ],
+  "records": [
+    {
+      "title": "NEDD4 enhances bone‑tendon healing in rotator cuff tears by reducing fatty infiltration.",
+      "journal": "Molecular medicine reports",
+      "year": "2025",
+      "pmid": "39704218",
+      "doi": "10.3892/mmr.2024.13420",
+      "abstract": "Rotator cuff tears (RCT) can cause shoulder pain, weakness and stiffness, significantly affecting daily life. Analysis of the GSE103266 dataset revealed significant changes in the mTOR/PI3K/Akt signaling pathway and lipid metabolism‑related pathways, suggesting that fatty infiltration may affect RCT. The analysis indicated that the ubiquitin ligase NEDD4 plays a critical role in RCT. NEDD4 was found to be highly associated with the mTOR/PI3K/Akt signaling pathway. An RCT model in Sprague‑Dawley (SD) rats was established to study the role of NEDD4 in regulating the mTOR pathway and investigate its effects on fatty infiltration. SD rats were divided into NEDD4 overexpression and knockout groups. Tissue recovery, apoptosis and fat deposition were measured through histological staining, reverse transcription‑quantitative PCR and western blotting. Additionally, cell culture of fibro‑adipogenic progenitors and lentiviral transfection were conducted to investigate the effect of NEDD4 on adipocyte differentiation. NEDD4 overexpression significantly reduced lipid accumulation, whereas NEDD4 knockdown enhanced lipid accumulation. NEDD4 was found to regulate the mTOR pathway and the expression of adipogenesis‑related genes, promoting fat metabolism and inhibiting adipocyte differentiation. Histological analysis indicated that NEDD4 overexpression improved tissue recovery and reduced apoptosis. Targeting NEDD4 offers a potential therapeutic strategy to improve the clinical outcomes of patients with RCT by modulating the mTOR pathway and fat metabolism.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Overexpression of PRDM16 improves muscle function after rotator cuff tears.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2024",
+      "pmid": "39032686",
+      "doi": "10.1016/j.jse.2024.05.037",
+      "abstract": "BACKGROUND: Muscle atrophy, fibrosis, and fatty infiltration are commonly seen in rotator cuff tears (RCTs), which are critical factors that directly determine the clinical outcomes for patients with this injury. Therefore, improving muscle quality after RCT is crucial in improving the clinical outcome of tendon repair. In recent years, it has been discovered that adults have functional beige/brown adipose tissue (BAT) that can secrete batokines to promote muscle growth. PRDM16, a PR-domain-containing protein, was discovered with the ability to determine the brown fat cell fate and stimulate its development. Thus, the goal of this study was to discover the role of PRDM16 in improving muscle function after massive tendon tears using a transgenic mouse model with an elevated level of PRDM16 expression. METHODS: Transgenic aP2-driven PRDM16-overexpressing mice and C57BL/6J mice underwent unilateral supraspinatus (SS) tendon transection and suprascapular nerve transection (TTDN) as described previously (n = 8 in each group). DigiGait was performed to evaluate forelimb function at 6 weeks post the TTDN injury. Bilateral SS muscles, interscapular brown fat, epididymal white fat, and inguinal beige fat were harvested for analysis. The expression of PRDM16 in adipose tissue was detected by Western blot. Masson Trichrome staining was conducted to evaluate the muscle fibrosis, and Oil Red O staining was used to determine the fat infiltration. Muscle fiber type was determined by major histocompatibility complex (MHC) expression via immunostaining. All data were presented in the form of mean ± standard deviation. t test and 2-way analysis of variance was performed to determine a statistically significant difference between groups. Significance was considered when P < .05. RESULTS: Western blot data showed an increased expression of PRDM16 protein in both white and brown fat in PRDM16-overexpressing mice compared with wild-type (WT) mice. Even though PRDM16 overexpression had no effect on increasing muscle weight, it significantly improved the forelimbs function with longer brake, stance, and stride time and larger stride length and paw area in mice after RCT. Additionally, PRDM16-overexpressing mice showed no difference in the amount of fibrosis when compared to WT mice; however, they had a significantly reduced area of fatty infiltration. These mice also exhibited abundant MHC-IIx fiber percentage in the supraspinatus muscle after TTDN. CONCLUSION: Overexpression of PRDM16 significantly improved muscle function and reduced fatty infiltration after rotator cuff tears. Promoting BAT activity is beneficial in improving rotator cuff muscle quality and shoulder function after RCT.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Parathyroid hormone promotes induction of beige adipocytes and reversibly ameliorates muscle quality and atrophy following chronic rotator cuff tear in a rat model.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2025",
+      "pmid": "38810913",
+      "doi": "10.1016/j.jse.2024.03.068",
+      "abstract": "BACKGROUND: Fatty infiltration (FI) and muscle atrophy (MA) in the rotator cuff muscles following rotator cuff tears (RCT) persist postrepair, increasing the risk of re-tears. Brown adipocyte-like \"beige adipocytes\" are expected to have a therapeutic effect on intramuscular FI and MA due to their lipolytic activity and the muscle regenerative effects of their secreted factors. However, whether parathyroid hormone (PTH) ameliorates the already advanced FI and MA remains unknown. Therefore, this study aimed to clarify whether PTH promotes the expression of beige adipocytes and ameliorates advanced FI and MA following chronic RCT in rats. METHODS: Supraspinatus muscles were harvested from rats with chronic RCT after 4 or 8 weeks of PTH treatment and compared to those in the control group or to those at the start of treatment. FI was assessed by Oil Red O staining, and the staining area was evaluated as a percentage of the muscle cross-sectional area. MA was evaluated by measuring muscle wet weight and cross-sectional area of muscle fiber. Beige adipocyte expression was evaluated by immunostaining for uncoupling protein 1 (UCP1). Fibro-adipogenic progenitors (FAPs) were separated from muscle-injured mice. We assessed whether PTH could diminish fat droplet accumulation by promoting the differentiation of FAPs into beige adipocytes. RESULTS: After 4 weeks, PTH reduced the area fraction of FI in the rat supraspinatus muscle following chronic RCT compared with that at the beginning of treatment (P = .028). In addition, PTH increased wet muscle mass (P < .001), and muscle fiber cross-sectional area (P = .018) compared with measurements at the start of treatment. PTH administration promoted the expression of UCP1, a beige adipocyte marker, in the supraspinatus muscle (P = .019). PTH increased gene expression of beige adipocyte-related markers and suppressed fat droplet accumulation even after adipogenic differentiation of FAPs (P = .004) but did not reduce fat droplets that had already accumulated in in vitro experiments. CONCLUSIONS: PTH facilitated beige adipocyte expression and reversibly ameliorated muscle quality and atrophy following chronic RCT by hindering fat droplet accumulation and facilitating muscle regeneration. Therefore, PTH may be a medical treatment for FI and MA following RCT, leading to expanded rotator cuff repair indications.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Parathyroid Hormone Inhibits Fatty Infiltration and Muscle Atrophy After Rotator Cuff Tear by Browning of Fibroadipogenic Progenitors in a Rodent Model.",
+      "journal": "The American journal of sports medicine",
+      "year": "2023",
+      "pmid": "37621014",
+      "doi": "10.1177/03635465231190389",
+      "abstract": "BACKGROUND: Progressive fatty infiltration and muscle atrophy after rotator cuff tears lead to tendon repair failure and poor outcomes. Fibro-adipogenic progenitors (FAPs) are involved in fatty infiltration and muscle homeostasis of skeletal muscle. Inducing FAP differentiation into brown adipocyte-like \"beige adipocytes\" suppresses fatty infiltration and muscle atrophy. HYPOTHESIS: Parathyroid hormone (PTH) suppresses fatty infiltration and muscle atrophy after rotator cuff tears in a rat model by browning of FAPs. STUDY DESIGN: Controlled laboratory study. METHODS: PTH was administered subcutaneously for 4 or 8 weeks to a rotator cuff tear model in rats. After treatment, fatty infiltration of supraspinatus muscles was assessed using Oil Red O staining and muscle atrophy using wet muscle weight and muscle fiber cross-sectional area. Costaining of platelet-derived growth factor receptor α (FAP marker) and uncoupling protein 1 (browning marker) was performed to confirm FAP browning by PTH. Mouse-isolated FAPs were cultured with PTH and evaluated for browning-related gene expression and adipogenic differentiation using BODIPY staining. Myogenic differentiation of C2C12 myoblasts was evaluated using coculture of PTH-treated browning FAPs with C2C12. RESULTS: PTH inhibited fatty infiltration after rotator cuff tear at 8 weeks. Rotator cuff wet muscle loss of PTH-treated rats was inhibited at 4 and 8 weeks. Furthermore, PTH-treated rats demonstrated larger myofiber cross-sectional area than did untreated rats at 4 and 8 weeks. Costaining indicated colocalization of platelet-derived growth factor receptor α and uncoupling protein 1 and promoted PTH-induced FAP browning. PTH increased the expression of browning-related genes in FAPs and suppressed fat droplet accumulation in vitro. Coculture with PTH-treated FAPs promoted C2C12 cell differentiation into myotubes. CONCLUSION: PTH induced FAP-derived beige adipocytes by upregulating browning-related gene expression, and the browning effect of PTH on FAPs inhibited fatty infiltration and muscle atrophy in the rat rotator cuff tear model. PTH might have potential as a therapeutic drug for fatty infiltration and muscle atrophy after rotator cuff tears. CLINICAL RELEVANCE: PTH may expand treatment options for rotator cuff tears by reducing fatty infiltration and muscle atrophy after rotator cuff tears by browning of FAPs.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Trichostatin A regulates fibro/adipogenic progenitor adipogenesis epigenetically and reduces rotator cuff muscle fatty infiltration.",
+      "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+      "year": "2021",
+      "pmid": "32970360",
+      "doi": "10.1002/jor.24865",
+      "abstract": "Rotator cuff (RC) muscle fatty infiltration (FI) is an important factor that determines the clinical outcome of patients with RC repair. There is no effective treatment for RC muscle FI at this time. The goal of this study is to define the role Trichostatin A (TSA), a histone deacetylase (HDAC) inhibitor in regulating muscle fibro/adipogenic progenitors (FAPs) adipogenesis and treating muscle fatty degeneration after massive RC tears in a mouse model. We hypothesize that TSA reduces muscle FI after massive RC tears. HDAC activity was measured in FAPs in RC muscle after tendon/nerve transection or sham surgery. FAPs were treated with TSA for 2 weeks and FAP adipogenesis was evaluated with perilipin and Oil Red O staining, as well as reverse transcript-polymerase chain reaction for adipogenesis-related genes. About 0.5 mg/kg TSA or dimethyl sulfoxide was administered to C57B/L6 mice with massive rotator cuff tears through daily intraperitoneal injection for 6 weeks. Supraspinatus muscles were harvested for biochemical and histology analysis. We found that FAPs showed significantly higher HDAC activity after RC tendon/nerve transection. TSA treatment significantly reduced HDAC activity and inhibited adipogenesis of FAPs. TSA also abolished the role of bone morphogenetic protein-7 in inducing FAP adipogenesis and promoted FAP brown/beige adipose tissue (BAT) differentiation. TSA injection significantly increased histone H3 acetylation and reduced FI of rotator cuff muscles after massive tendon tears. Results from this study showed that TSA can regulate FAP adipogenesis and promote FAP BAT differentiation epigenetically. HDAC inhibition may be a new treatment strategy to reduce muscle FI after RC tears and repair.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

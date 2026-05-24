@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "41761488",
+    "36403324",
+    "34637957",
+    "33737496",
+    "42137045"
+  ],
+  "records": [
+    {
+      "title": "Regenerative Effect of Injectable Collagen Loaded With Mesenchymal Stem Cell-Derived Extracellular Vesicles in a Collagenase-Induced Tendinopathy Rat Model.",
+      "journal": "The American journal of sports medicine",
+      "year": "2026",
+      "pmid": "41761488",
+      "doi": "10.1177/03635465261421555",
+      "abstract": "BACKGROUND: Tendinopathy remains a major clinical challenge due to the limited regenerative capacity of tendon tissue. Mesenchymal stem cell (MSC)-derived extracellular vesicles (EVs) show therapeutic promise; however, strategies to enhance their local retention and therapeutic efficacy remain necessary. PURPOSE: To evaluate the regenerative efficacy of an injectable collagen-EV system delivering human umbilical cord-derived MSC-EVs in a collagenase-induced supraspinatus tendinopathy rat model. STUDY DESIGN: Controlled laboratory study. METHODS: EVs were isolated from MSCs and characterized using nanoparticle tracking analysis. EVs were incorporated into an injectable collagen scaffold. In vivo fluorescence tracking of PKH26-labeled EVs was performed in a separate cohort (4 shoulders per group) to evaluate EV retention over 14 days. A collagenase-induced tendinopathy model was established in the supraspinatus tendons of 16 rats. Rats were randomly assigned to 4 treatment groups (control, collagen, EV, and collagen + EV) and received local injections (8 shoulders per group). Magnetic resonance imaging (MRI) was performed at weeks 3 and 4 to evaluate tendon signal intensity and thickness after treatment. At week 4, all rats were sacrificed for histological and immunofluorescence analysis. RESULTS: Fluorescence tracking revealed sustained retention of EVs within the tendon for 14 days via collagen scaffold delivery. MRI analysis at weeks 3 and 4 showed significantly reduced tendon signal intensity and thickness in the collagen + EV group compared with all other groups (P < .001). Histological evaluation demonstrated superior collagen continuity, arrangement, and density, and significantly higher histological scores in the collagen + EV group (P < .001). Immunofluorescence revealed reduced iNOS and increased CD206, Arg-1, and FOXP3 expression, indicating anti-inflammatory and regulatory immune modulation. CONCLUSION: Local delivery of MSC-EVs embedded within an injectable collagen scaffold enhanced tendon regeneration in a rat model of collagenase-induced tendinopathy. The collagen matrix provided sustained retention and bioactivity of the EVs, resulting in superior structural and histological recovery compared to either treatment alone. These findings support the therapeutic synergy between EVs and collagen and offer preclinical validation for a translatable, cell-free therapeutic strategy for tendinopathy. CLINICAL RELEVANCE: Combining EVs with collagen carriers is a promising strategy for biological augmentation of tendinopathy.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Lipid nanoparticle-assisted miR29a delivery based on core-shell nanofibers improves tendon healing by cross-regulation of the immune response and matrix remodeling.",
+      "journal": "Biomaterials",
+      "year": "2022",
+      "pmid": "36403324",
+      "doi": "10.1016/j.biomaterials.2022.121888",
+      "abstract": "Inferior healing and peritendinous adhesions are the major clinical problems following Achilles tendon injury, leading to impaired motor function and an increased risk of re-rupture. These complications are presumed to be inextricably linked to inflammation and fibroscar formation. Here, microRNA29a is identified as a promising therapeutic target for tendon injury through the cross-regulation of the immune response and matrix remodeling. MiR29a-LNPs were successfully prepared by microfluidic technology. They are then loaded into the core-shell nanofibers to achieve local delivery in the injured tendon, where the shell layer is composed of PELA for anti-adhesion. Our studies reveal that miR29a regulates collagen synthesis and NF-κB activation in tenocytes, and promotes macrophage polarization by inhibiting the inflammasome pathway. In vivo studies of the Achilles tendon-rupture model indicate the best repair in the miR29a group, as evidenced by superior collagen composition and alignment, higher mechanical strength, and better functional recovery. In conclusion, a functionalized anti-adhesive membrane that promotes nascent tendon matrix remodeling and improves the regenerative immune microenvironment is developed for the treatment of tendon injury.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Morphological changes of macrophages and their potential contribution to tendon healing.",
+      "journal": "Colloids and surfaces. B, Biointerfaces",
+      "year": "2022",
+      "pmid": "34637957",
+      "doi": "10.1016/j.colsurfb.2021.112145",
+      "abstract": "Poor healing ability and adhesion formation greatly hinder the recovery of injured tendon function. Previously, our local sustained gene delivery system by using cyclooxygenases (COX-1 and COX-2)-engineered miRNA plasmid/nanoparticles loaded hydrogel significantly inhibited adhesion formation and promoted tendon healing. The present study aims to study morphological changes of the macrophages in the healing tendons after above treatment with the hydrogel. Firstly, we assessed the therapeutic effect of localized delivery of the hydrogel on cyclooxygenases in the injured rat Achilles tendon model. We found ultimate strengths of the healing tendons were significantly increased at week 2 and 3. We then studied the distribution of macrophages before and after tendon injury, and found macrophages were rapidly recruited into injured sites of tendons. After being isolated and cultured, macrophages were transfected with 6-Carboxyfluorescein (FAM) labeled siRNA/nanoparticles and presented a high transfection efficiency (>70%). We further compared the change of iNOS/CD206 in macrophages between negative control siRNA/nanoparticle group and COX siRNA/nanoparticle group. The major finding is that the morphology of the macrophages changed from type I macrophages to type II macrophages after transfection of COX siRNA/nanoparticles in vitro. Subsequently, rat Achilles tendon cells were cultured with supernatant collected from macrophages transfected with negative control siRNA/nanoparticles and COX siRNA/nanoparticles, and the proliferation of tendon cells was significantly increased in COX siRNA/nanoparticle supernatant group. Because type II macrophages are responsible for tissue repair, the changes in macrophage polarization from M1 to M2 may be one of the important events in promoting the tendon healing.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Green synthesis of",
+      "journal": "Journal of biosciences",
+      "year": "2021",
+      "pmid": "33737496",
+      "doi": "Not available",
+      "abstract": "Current treatment systems for tendon injuries are very few and do not ensure complete cure. This is a serious health concern for sports persons and the aged population. It is known that the nano- or microsized particles of natural products such as jeera/cumin seed (Cuminum cyminum) has been used traditionally as a home remedy for the treatment of tendon injuries. Nevertheless, these particles are likely to perform better due to their smaller size, increased absorption and local delivery in conjunction with nanotechnology. In this context, the major objective of this study was to synthesize silver-capped nanoparticles using aqueous extract of Cuminum cyminum (CCE) and to assess their in vitro non-cytotoxic effect with the perspective of clinical application to enhance tendon tissue regeneration. The presence of phytochemicals in CCE was studied by qualitative and quantitative methods. Cuminum cyminum nanoparticles (CCNP) were synthesized by the bioreduction method using silver nitrate and the particles were characterized by X-ray diffraction analysis (XRD), Fourier Transform Infra Red Spectroscopy (FTIR), Zeta potential measurement and scanning electron microscopy (SEM). The antioxidant effect of the particles was studied using total antioxidant activity and reducing power assay. Simultaneously, primary Tenocytes were isolated from rabbit Achilles tendon by collagenase and dispase digestion/treatment and characterized for Type 1 collagen. Further, in vitro non-cytotoxicity of the CCNP in direct contact with L929 mouse fibroblast cells and primary Tenocytes, respectively, was evaluated by MTT assay. Physico-chemical characterizations confirmed the formation and stability of the nanosize of CCNP with antioxidant property. Again, MTT assay confirmed the non-cytotoxicity of CCNP with L929 fibroblasts and primary Tenocytes. CCNP may be attributed as an ideal candidate for therapeutic application towards a faster restoration of worn-out/injured tendon tissue confronted by the geriatric and athlete communities.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Partial Articular Supraspinatus Tendon Avulsion (PASTA) Repair: Transtendinous Technique.",
+      "journal": "Video journal of sports medicine",
+      "year": "2026",
+      "pmid": "42137045",
+      "doi": "10.1177/26350254251408069",
+      "abstract": "BACKGROUND: Partial articular supraspinatus tendon avulsion (PASTA) lesions are a common cause of shoulder pain and dysfunction. Transtendinous repair is a surgical technique used to restore tendon integrity while preserving intact tendon and minimizing iatrogenic tendon damage. INDICATIONS: This technique is indicated in patients with symptomatic, partial-thickness rotator cuff tears who have failed conservative management. TECHNIQUE DESCRIPTION: The PASTA transtendinous technique repair is performed in the beach-chair position. The articular-sided tear is visualized, debrided, and 2 suture anchors are placed percutaneously through the tendon into the rotator cuff footprint. The sutures are passed in a boxed mattress configuration, and knot-tying is performed arthroscopically on the bursal side of the cuff, securing the tendon back to its footprint and preserving intact tendon fibers. RESULTS: This construct demonstrates stable fixation of the tendon to its native footprint, with preservation of tendon integrity. Postoperatively, patients undergo a structured rehabilitation protocol. Return to full activity/sport is expected at approximately 4 to 6 months. DISCUSSION/CONCLUSION: Transtendinous repair of PASTA lesions provides a reliable method for restoring native tendon integrity, while preserving intact tendon fibers. This technique minimizes tendon trauma compared with traditional \"take-down\" rotator cuff repair techniques, maintains native anatomy, and facilitates anatomic healing with good functional recovery. PATIENT CONSENT DISCLOSURE STATEMENT: The author(s) attests that consent has been obtained from any patient(s) appearing in this publication. If the individual may be identifiable, the author(s) has included a statement of release or other written form of approval from the patient(s) with this submission for publication.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

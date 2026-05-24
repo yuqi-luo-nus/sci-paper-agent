@@ -1,0 +1,113 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Abstract below minimum word count: 207 < 300"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Introduction below minimum word count: 273 < 1200"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Materials and Methods below minimum word count: 345 < 2200"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Results below minimum word count: 482 < 1800"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Discussion below minimum word count: 669 < 2200"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Conclusion below minimum word count: 79 < 150"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "References below minimum count: 12 < 40"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 2055 < 8000"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: input-derived (2)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: target disease or condition (2)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: studied intervention (2)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: comparator/control group (2)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: according to the input materials (1)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: source-supported findings (1)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: evidence-supported findings (1)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: modality-specific assessment (1)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: where applicable (1)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: this input-derived medical study (1)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: the provided materials (1)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: source text (3)"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: not detected in the source caption (10)"
+    },
+    {
+      "gate": "methods_subsections",
+      "reason": "Methods subsection too short: study_design 61 < 80"
+    },
+    {
+      "gate": "methods_subsections",
+      "reason": "Methods subsection too short: surgical_procedure 33 < 250"
+    },
+    {
+      "gate": "methods_subsections",
+      "reason": "Methods subsection too short: mri_assessment 27 < 80"
+    },
+    {
+      "gate": "methods_subsections",
+      "reason": "Methods subsection too short: biomechanical_testing 28 < 180"
+    },
+    {
+      "gate": "methods_subsections",
+      "reason": "Methods subsection too short: histological_assessment 39 < 250"
+    },
+    {
+      "gate": "methods_subsections",
+      "reason": "Methods subsection too short: immunohistochemical_assessment 27 < 80"
+    }
+  ]
+}

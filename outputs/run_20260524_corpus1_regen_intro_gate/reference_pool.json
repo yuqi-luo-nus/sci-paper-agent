@@ -1,0 +1,3493 @@
+{
+  "pubmed_query": "((\"rotator cuff repair\"[Title/Abstract]) AND (\"tendon-to-bone\"[Title/Abstract] OR \"tendon to bone\"[Title/Abstract])) OR ((\"rotator cuff repair\"[Title/Abstract]) AND (biomechanical[Title/Abstract] OR biomechanics[Title/Abstract] OR \"load to failure\"[Title/Abstract])) OR ((\"suture bridge\"[Title/Abstract]) AND (\"rotator cuff repair\"[Title/Abstract] OR supraspinatus[Title/Abstract])) OR ((\"double-row\"[Title/Abstract] OR \"double row\"[Title/Abstract]) AND (\"rotator cuff repair\"[Title/Abstract])) OR ((knotless[Title/Abstract]) AND (\"rotator cuff repair\"[Title/Abstract] OR supraspinatus[Title/Abstract])) OR ((rabbit[Title/Abstract]) AND (\"rotator cuff\"[Title/Abstract] OR supraspinatus[Title/Abstract]) AND repair[Title/Abstract]) OR ((\"supraspinatus tendon\"[Title/Abstract]) AND (repair[Title/Abstract] OR healing[Title/Abstract])) OR ((fibrocartilage[Title/Abstract]) AND (\"rotator cuff\"[Title/Abstract] OR \"tendon-to-bone\"[Title/Abstract])) OR ((CD31[Title/Abstract] OR vascularity[Title/Abstract]) AND (\"rotator cuff\"[Title/Abstract] OR \"tendon-to-bone\"[Title/Abstract])) OR ((MRI[Title/Abstract] OR \"signal-to-noise quotient\"[Title/Abstract] OR SNQ[Title/Abstract]) AND (\"rotator cuff repair\"[Title/Abstract]))",
+  "queries": [
+    {
+      "query": "(\"rotator cuff repair\"[Title/Abstract]) AND (\"tendon-to-bone\"[Title/Abstract] OR \"tendon to bone\"[Title/Abstract])",
+      "retrieved_count": 250
+    },
+    {
+      "query": "(\"rotator cuff repair\"[Title/Abstract]) AND (biomechanical[Title/Abstract] OR biomechanics[Title/Abstract] OR \"load to failure\"[Title/Abstract])",
+      "retrieved_count": 250
+    },
+    {
+      "query": "(\"suture bridge\"[Title/Abstract]) AND (\"rotator cuff repair\"[Title/Abstract] OR supraspinatus[Title/Abstract])",
+      "retrieved_count": 250
+    },
+    {
+      "query": "(\"double-row\"[Title/Abstract] OR \"double row\"[Title/Abstract]) AND (\"rotator cuff repair\"[Title/Abstract])",
+      "retrieved_count": 250
+    },
+    {
+      "query": "(knotless[Title/Abstract]) AND (\"rotator cuff repair\"[Title/Abstract] OR supraspinatus[Title/Abstract])",
+      "retrieved_count": 188
+    },
+    {
+      "query": "(rabbit[Title/Abstract]) AND (\"rotator cuff\"[Title/Abstract] OR supraspinatus[Title/Abstract]) AND repair[Title/Abstract]",
+      "retrieved_count": 172
+    },
+    {
+      "query": "(\"supraspinatus tendon\"[Title/Abstract]) AND (repair[Title/Abstract] OR healing[Title/Abstract])",
+      "retrieved_count": 250
+    },
+    {
+      "query": "(fibrocartilage[Title/Abstract]) AND (\"rotator cuff\"[Title/Abstract] OR \"tendon-to-bone\"[Title/Abstract])",
+      "retrieved_count": 250
+    },
+    {
+      "query": "(CD31[Title/Abstract] OR vascularity[Title/Abstract]) AND (\"rotator cuff\"[Title/Abstract] OR \"tendon-to-bone\"[Title/Abstract])",
+      "retrieved_count": 151
+    },
+    {
+      "query": "(MRI[Title/Abstract] OR \"signal-to-noise quotient\"[Title/Abstract] OR SNQ[Title/Abstract]) AND (\"rotator cuff repair\"[Title/Abstract])",
+      "retrieved_count": 250
+    }
+  ],
+  "retrieved_count": 1740,
+  "accepted_references": [
+    {
+      "authors": "Liu JX, An LP, Zhang GR, Zhou JP, Wu D, Jia YF, et al",
+      "title": "[Progress on improving tendon-to-bone healing for the enthesis of rotator cuff]",
+      "journal": "Zhongguo gu shang = China journal of orthopaedics and traumatology",
+      "year": "2020",
+      "pmid": "32700497",
+      "doi": "10.12200/j.issn.1003-0034.2020.07.019",
+      "relevance_score": 52
+    },
+    {
+      "authors": "Karimi A, Steuer F, McMahon S, Marcaccio S, Reddy RP, Njoku-Austin C, et al",
+      "title": "Arthroscopic Repair With Side-to-Side Sutures for Full-Thickness Transtendinous Supraspinatus Tears Versus Traditional Tendon to Bone Fixation: Outcomes and Retear Rates at 4-Year Follow-up",
+      "journal": "Orthopaedic journal of sports medicine",
+      "year": "2025",
+      "pmid": "40078593",
+      "doi": "10.1177/23259671251321470",
+      "relevance_score": 52
+    },
+    {
+      "authors": "Loeffler BJ, Scannell BP, Peindl RD, Connor P, Davis DE, Hoelscher GL, et al",
+      "title": "Cell-based tissue engineering augments tendon-to-bone healing in a rat supraspinatus model",
+      "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+      "year": "2013",
+      "pmid": "23070709",
+      "doi": "10.1002/jor.22234",
+      "relevance_score": 52
+    },
+    {
+      "authors": "Du H, Guo X, Liu J, Xu Y, Wan M, Xiao W, et al",
+      "title": "Knotless Versus Knotted Suture Bridge for Rotator Cuff Tears: A Biomechanical and Histological Study in an Animal Model",
+      "journal": "The American journal of sports medicine",
+      "year": "2026",
+      "pmid": "41947489",
+      "doi": "10.1177/03635465261430931",
+      "relevance_score": 49
+    },
+    {
+      "authors": "Guo J, Long Y, Zhou M, He ZH, Zeng WK, Yu ML, et al",
+      "title": "H-loop Knotless Double-Row Repair Versus Knotted Suture Bridge for Rotator Cuff Tears: A Biomechanical and Histological Study in an Animal Model",
+      "journal": "The American journal of sports medicine",
+      "year": "2022",
+      "pmid": "35536125",
+      "doi": "10.1177/03635465221090605",
+      "relevance_score": 48
+    },
+    {
+      "authors": "Yamakado K",
+      "title": "Two Techniques for Treating Medium-Sized Supraspinatus Tears: The Medially Based Single-Row Technique and the Suture Bridge Technique",
+      "journal": "JBJS essential surgical techniques",
+      "year": "2021",
+      "pmid": "34277130",
+      "doi": "10.2106/JBJS.ST.20.00004",
+      "relevance_score": 46
+    },
+    {
+      "authors": "Ficklscherer A, Loitsch T, Serr M, Gülecyüz MF, Niethammer TR, Müller HH, et al",
+      "title": "Does footprint preparation influence tendon-to-bone healing after rotator cuff repair in an animal model?",
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "year": "2014",
+      "pmid": "24485111",
+      "doi": "10.1016/j.arthro.2013.11.016",
+      "relevance_score": 45
+    },
+    {
+      "authors": "Tokunaga T, Ide J, Arimura H, Nakamura T, Uehara Y, Sakamoto H, et al",
+      "title": "Local Application of Gelatin Hydrogel Sheets Impregnated With Platelet-Derived Growth Factor BB Promotes Tendon-to-Bone Healing After Rotator Cuff Repair in Rats",
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "year": "2015",
+      "pmid": "25911389",
+      "doi": "10.1016/j.arthro.2015.03.008",
+      "relevance_score": 45
+    },
+    {
+      "authors": "Gulotta LV, Kovacevic D, Cordasco F, Rodeo SA",
+      "title": "Evaluation of tumor necrosis factor α blockade on early tendon-to-bone healing in a rat rotator cuff repair model",
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "year": "2011",
+      "pmid": "21705172",
+      "doi": "10.1016/j.arthro.2011.03.076",
+      "relevance_score": 45
+    },
+    {
+      "authors": "Kovacevic D, Gulotta LV, Ying L, Ehteshami JR, Deng XH, Rodeo SA",
+      "title": "rhPDGF-BB promotes early healing in a rat rotator cuff repair model",
+      "journal": "Clinical orthopaedics and related research",
+      "year": "2015",
+      "pmid": "25349036",
+      "doi": "10.1007/s11999-014-4020-0",
+      "relevance_score": 45
+    },
+    {
+      "authors": "Sun Y, Kwak JM, Kholinne E, Zhou Y, Tan J, Koh KH, et al",
+      "title": "Small Subchondral Drill Holes Improve Marrow Stimulation of Rotator Cuff Repair in a Rabbit Model of Chronic Rotator Cuff Tear",
+      "journal": "The American journal of sports medicine",
+      "year": "2020",
+      "pmid": "31928410",
+      "doi": "10.1177/0363546519896350",
+      "relevance_score": 45
+    },
+    {
+      "authors": "Chung SW, Song BW, Kim YH, Park KU, Oh JH",
+      "title": "Effect of platelet-rich plasma and porcine dermal collagen graft augmentation for rotator cuff healing in a rabbit model",
+      "journal": "The American journal of sports medicine",
+      "year": "2013",
+      "pmid": "24047553",
+      "doi": "10.1177/0363546513503810",
+      "relevance_score": 45
+    },
+    {
+      "authors": "Zhao S, Peng L, Xie G, Li D, Zhao J, Ning C",
+      "title": "Effect of the Interposition of Calcium Phosphate Materials on Tendon-Bone Healing During Repair of Chronic Rotator Cuff Tear",
+      "journal": "The American journal of sports medicine",
+      "year": "2014",
+      "pmid": "24853168",
+      "doi": "10.1177/0363546514532781",
+      "relevance_score": 45
+    },
+    {
+      "authors": "Bedi A, Fox AJ, Harris PE, Deng XH, Ying L, Warren RF, et al",
+      "title": "Diabetes mellitus impairs tendon-bone healing after rotator cuff repair",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2010",
+      "pmid": "20303293",
+      "doi": "10.1016/j.jse.2009.11.045",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Rhee SM, Kim YH, Park JH, Jeong HJ, Han J, Jeon S, et al",
+      "title": "Allogeneic Dermal Fibroblasts Improve Tendon-to-Bone Healing in a Rabbit Model of Chronic Rotator Cuff Tear Compared With Platelet-Rich Plasma",
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "year": "2022",
+      "pmid": "34968652",
+      "doi": "10.1016/j.arthro.2021.12.029",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Han J, Han SC, Kim YK, Tarafder S, Jeong HJ, Jeong HJ, et al",
+      "title": "Bioactive Scaffold With Spatially Embedded Growth Factors Promotes Bone-to-Tendon Interface Healing of Chronic Rotator Cuff Tear in Rabbit Model",
+      "journal": "The American journal of sports medicine",
+      "year": "2023",
+      "pmid": "37345646",
+      "doi": "10.1177/03635465231180289",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Bedi A, Kovacevic D, Hettrich C, Gulotta LV, Ehteshami JR, Warren RF, et al",
+      "title": "The effect of matrix metalloproteinase inhibition on tendon-to-bone healing in a rotator cuff repair model",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2010",
+      "pmid": "19800260",
+      "doi": "10.1016/j.jse.2009.07.010",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Rhee SM, Min YK, Park JH, Jeong HJ, Lee KH, Park SH, et al",
+      "title": "Localized vitamin D delivery via 3D-printed nanofiber sheets combined with systemic supplementation enhances tendon-to-bone healing in a rabbit rotator cuff tear model: a preclinical study",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2026",
+      "pmid": "41482071",
+      "doi": "10.1016/j.jse.2025.12.003",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Chen CH, Chang CH, Wang KC, Su CI, Liu HT, Yu CM, et al",
+      "title": "Enhancement of rotator cuff tendon-bone healing with injectable periosteum progenitor cells-BMP-2 hydrogel in vivo",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "year": "2011",
+      "pmid": "21327764",
+      "doi": "10.1007/s00167-010-1373-0",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Nakagawa H, Morihara T, Fujiwara H, Kabuto Y, Sukenari T, Kida Y, et al",
+      "title": "Effect of Footprint Preparation on Tendon-to-Bone Healing: A Histologic and Biomechanical Study in a Rat Rotator Cuff Repair Model",
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "year": "2017",
+      "pmid": "28606577",
+      "doi": "10.1016/j.arthro.2017.03.031",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Nakazawa K, Toyoda H, Manaka T, Orita K, Hirakawa Y, Ito Y, et al",
+      "title": "Non-thermal atmospheric pressure gas discharge plasma enhances tendon-to-bone junction repair in a rabbit model",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2025",
+      "pmid": "39299643",
+      "doi": "10.1016/j.jse.2024.07.039",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Galatz LM, Silva MJ, Rothermich SY, Zaegel MA, Havlioglu N, Thomopoulos S",
+      "title": "Nicotine delays tendon-to-bone healing in a rat shoulder model",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "year": "2006",
+      "pmid": "16951120",
+      "doi": "10.2106/JBJS.E.00899",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Yoon JP, Kim DH, Min SG, Kim HM, Choi JH, Lee HJ, et al",
+      "title": "Effects of a graphene oxide-alginate sheet scaffold on rotator cuff tendon healing in a rat model",
+      "journal": "Journal of orthopaedic surgery (Hong Kong)",
+      "year": "2022",
+      "pmid": "36121787",
+      "doi": "10.1177/10225536221125950",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Zhang AZ, Ficklscherer A, Niethammer TR, Woiczinski M, Davies-Knorr P, Holzapfel BM, et al",
+      "title": "Comparison of Biological Augmentation in Rotator Cuff Repair Using Inflamed Versus Noninflamed Bursal Tissue in Rats",
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "year": "2025",
+      "pmid": "39173688",
+      "doi": "10.1016/j.arthro.2024.07.036",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Tanimura S, Tokunaga T, Fukuma Y, Kawakami J, Tian X, Ideo K, et al",
+      "title": "Aging negatively affects postoperative recovery of biomechanical strength through decreased recruitment of scleraxis+/SRY-box-containing gene 9+ enthesis-related progenitors after rotator cuff repair in rats",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2025",
+      "pmid": "39638113",
+      "doi": "10.1016/j.jse.2024.10.005",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Suh DS, Lee JK, Yoo JC, Woo SH, Kim GR, Kim JW, et al",
+      "title": "Atelocollagen Enhances the Healing of Rotator Cuff Tendon in Rabbit Model",
+      "journal": "The American journal of sports medicine",
+      "year": "2017",
+      "pmid": "28586622",
+      "doi": "10.1177/0363546517703336",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Zhang X, Han K, Fang Z, Cho E, Huangfu X, Zhao J",
+      "title": "Enhancement of Tendon-to-Bone Healing: Choose a Monophasic or Hierarchical Scaffold?",
+      "journal": "The American journal of sports medicine",
+      "year": "2023",
+      "pmid": "37470279",
+      "doi": "10.1177/03635465231182976",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Kwon J, Kim YH, Rhee SM, Kim TI, Lee J, Jeon S, et al",
+      "title": "Effects of Allogenic Dermal Fibroblasts on Rotator Cuff Healing in a Rabbit Model of Chronic Tear",
+      "journal": "The American journal of sports medicine",
+      "year": "2018",
+      "pmid": "29746144",
+      "doi": "10.1177/0363546518770428",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Yoon JP, Lee CH, Jung JW, Lee HJ, Lee YS, Kim JY, et al",
+      "title": "Sustained Delivery of Transforming Growth Factor β1 by Use of Absorbable Alginate Scaffold Enhances Rotator Cuff Healing in a Rabbit Model",
+      "journal": "The American journal of sports medicine",
+      "year": "2018",
+      "pmid": "29543511",
+      "doi": "10.1177/0363546518757759",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Gimbel JA, Van Kleunen JP, Lake SP, Williams GR, Soslowsky LJ",
+      "title": "The role of repair tension on tendon to bone healing in an animal model of chronic rotator cuff tears",
+      "journal": "Journal of biomechanics",
+      "year": "2007",
+      "pmid": "16600252",
+      "doi": "10.1016/j.jbiomech.2006.02.010",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Manning CN, Kim HM, Sakiyama-Elbert S, Galatz LM, Havlioglu N, Thomopoulos S",
+      "title": "Sustained delivery of transforming growth factor beta three enhances tendon-to-bone healing in a rat model",
+      "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+      "year": "2011",
+      "pmid": "21246611",
+      "doi": "10.1002/jor.21301",
+      "relevance_score": 44
+    },
+    {
+      "authors": "Golman M, Li X, Skouteris D, Abraham AA, Song L, Abu-Amer Y, et al",
+      "title": "Enhanced Tendon-to-Bone Healing via IKKβ Inhibition in a Rat Rotator Cuff Model",
+      "journal": "The American journal of sports medicine",
+      "year": "2021",
+      "pmid": "33507808",
+      "doi": "10.1177/0363546520985203",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Lee WY, Kim YM, Hwang DS, Shin HD, Joo YB, Cha SM, et al",
+      "title": "Does Demineralized Bone Matrix Enhance Tendon-to-Bone Healing after Rotator Cuff Repair in a Rabbit Model?",
+      "journal": "Clinics in orthopedic surgery",
+      "year": "2021",
+      "pmid": "34094012",
+      "doi": "10.4055/cios20099",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Wang H, Guo Y, Zhao Y, Chen Q, Gong Y, Jeon IH, et al",
+      "title": "Microfracture Lateral to the Greater Tuberosity of the Humerus Enhances Tendon-to-Bone Healing in a Rat Rotator Cuff Model",
+      "journal": "The American journal of sports medicine",
+      "year": "2023",
+      "pmid": "37551676",
+      "doi": "10.1177/03635465231188117",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Gurger M, Once G, Yilmaz E, Demir S, Calik I, Say Y, et al",
+      "title": "The effect of the platelet-rich plasma and ozone therapy on tendon-to-bone healing in the rabbit rotator cuff repair model",
+      "journal": "Journal of orthopaedic surgery and research",
+      "year": "2021",
+      "pmid": "33740995",
+      "doi": "10.1186/s13018-021-02320-w",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Easley J, Puttlitz C, Hackett E, Broomfield C, Nakamura L, Hawes M, et al",
+      "title": "A prospective study comparing tendon-to-bone interface healing using an interposition bioresorbable scaffold with a vented anchor for primary rotator cuff repair in sheep",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2020",
+      "pmid": "31401128",
+      "doi": "10.1016/j.jse.2019.05.024",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Plate JF, Brown PJ, Walters J, Clark JA, Smith TL, Freehill MT, et al",
+      "title": "Advanced age diminishes tendon-to-bone healing in a rat model of rotator cuff repair",
+      "journal": "The American journal of sports medicine",
+      "year": "2014",
+      "pmid": "24500915",
+      "doi": "10.1177/0363546513518418",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Ficklscherer A, Scharf M, Hartl TK, Schröder C, Milz S, Roßbach BP, et al",
+      "title": "Tissue characteristics in tendon-to-bone healing change after rotator cuff repair using botulinumneurotoxin A for temporary paralysis of the supraspinatus muscle in rats",
+      "journal": "Connective tissue research",
+      "year": "2014",
+      "pmid": "24409812",
+      "doi": "10.3109/03008207.2013.878337",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Ficklscherer A, Zhang AZ, Beer T, Gülecyüz MF, Klar RM, Safi E, et al",
+      "title": "The effect of autologous Achilles bursal tissue implants in tendon-to-bone healing of rotator cuff tears in rats",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2020",
+      "pmid": "32299772",
+      "doi": "10.1016/j.jse.2020.01.078",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Tanimura S, Tokunaga T, Kawakami J, Tian X, Goshogawa H, Tsuyama T, et al",
+      "title": "Enthesis-related progenitors recruited from the subacromial bursa contribute to rotator cuff healing in rats",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2026",
+      "pmid": "41072716",
+      "doi": "10.1016/j.jse.2025.08.016",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Eliasberg CD, Carballo CB, Piacentini A, Caughey S, Havasy J, Khan M, et al",
+      "title": "Effect of CCR2 Knockout on Tendon Biomechanical Properties in a Mouse Model of Delayed Rotator Cuff Repair",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "year": "2023",
+      "pmid": "36947666",
+      "doi": "10.2106/JBJS.22.01160",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Rhee SM, Jeon S, Han J, Kim YH, Jeong HJ, Park JH, et al",
+      "title": "The Effect of Combining Hyaluronic Acid and Human Dermal Fibroblasts on Tendon Healing",
+      "journal": "The American journal of sports medicine",
+      "year": "2023",
+      "pmid": "37681499",
+      "doi": "10.1177/03635465231191779",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Killian ML, Cavinatto LM, Ward SR, Havlioglu N, Thomopoulos S, Galatz LM",
+      "title": "Chronic Degeneration Leads to Poor Healing of Repaired Massive Rotator Cuff Tears in Rats",
+      "journal": "The American journal of sports medicine",
+      "year": "2015",
+      "pmid": "26297522",
+      "doi": "10.1177/0363546515596408",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Burr R, Schneider A, Krob J, Eikani C, Shivdasani K, Chen A, et al",
+      "title": "The effect of ethanol on rotator cuff repairs in a rodent model",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2025",
+      "pmid": "39396611",
+      "doi": "10.1016/j.jse.2024.08.028",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Bedi A, Fox AJ, Kovacevic D, Deng XH, Warren RF, Rodeo SA",
+      "title": "Doxycycline-mediated inhibition of matrix metalloproteinases improves healing after rotator cuff repair",
+      "journal": "The American journal of sports medicine",
+      "year": "2010",
+      "pmid": "19826139",
+      "doi": "10.1177/0363546509347366",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Beck J, Evans D, Tonino PM, Yong S, Callaci JJ",
+      "title": "The biomechanical and histologic effects of platelet-rich plasma on rat rotator cuff repairs",
+      "journal": "The American journal of sports medicine",
+      "year": "2012",
+      "pmid": "22822177",
+      "doi": "10.1177/0363546512453300",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Tian J, Chen Z, Liu Z, Kang Y, Jiang J, Fan Y, et al",
+      "title": "In Vitro and In Vivo Evaluation of a Bovine Collagen Matrix for Acute Rotator Cuff Tear Repair",
+      "journal": "Tissue engineering. Part A",
+      "year": "2026",
+      "pmid": "41194618",
+      "doi": "10.1177/19373341251389019",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Hettrich CM, Rodeo SA, Hannafin JA, Ehteshami J, Shubin Stein BE",
+      "title": "The effect of muscle paralysis using Botox on the healing of tendon to bone in a rat model",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2011",
+      "pmid": "21194973",
+      "doi": "10.1016/j.jse.2010.09.016",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Liu XN, Yang CJ, Kim JE, Du ZW, Ren M, Zhang W, et al",
+      "title": "Enhanced Tendon-to-Bone Healing of Chronic Rotator Cuff Tears by Bone Marrow Aspirate Concentrate in a Rabbit Model",
+      "journal": "Clinics in orthopedic surgery",
+      "year": "2018",
+      "pmid": "29564054",
+      "doi": "10.4055/cios.2018.10.1.99",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Su W, Wang Z, Jiang J, Liu X, Zhao J, Zhang Z",
+      "title": "Promoting tendon to bone integration using graphene oxide-doped electrospun poly(lactic-co-glycolic acid) nanofibrous membrane",
+      "journal": "International journal of nanomedicine",
+      "year": "2019",
+      "pmid": "30880983",
+      "doi": "10.2147/IJN.S183842",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Peng C, Li H, Wang K, Chen G, Kong L, Ning R",
+      "title": "Superior fulcrum reconstruction improve tendon-to-bone healing in irreparable massive rotator cuff tears compared with superior capsule reconstruction",
+      "journal": "Scientific reports",
+      "year": "2025",
+      "pmid": "40595372",
+      "doi": "10.1038/s41598-025-09329-9",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Kurdziel MD, Davidson A, Ross D, Seta J, Doshi S, Baker KC, et al",
+      "title": "Biomechanical properties of the repaired and non-repaired rat supraspinatus tendon in the acute postoperative period",
+      "journal": "Connective tissue research",
+      "year": "2019",
+      "pmid": "29929403",
+      "doi": "10.1080/03008207.2018.1488970",
+      "relevance_score": 43
+    },
+    {
+      "authors": "Lu H, Li S, Zhang T, Wang Z, Chen C, Chen H, et al",
+      "title": "Treadmill running initiation times and bone-tendon interface repair in a murine rotator cuff repair model",
+      "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+      "year": "2021",
+      "pmid": "32936496",
+      "doi": "10.1002/jor.24863",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Yin H, Ding Y, Feng Z, Yan Z, Guo A",
+      "title": "Quantitative computed tomography analysis of bone microarchitecture is associated with rotator cuff healing",
+      "journal": "Journal of orthopaedic surgery and research",
+      "year": "2025",
+      "pmid": "40676668",
+      "doi": "10.1186/s13018-025-06102-6",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Lui P, Zhang P, Chan K, Qin L",
+      "title": "Biology and augmentation of tendon-bone insertion repair",
+      "journal": "Journal of orthopaedic surgery and research",
+      "year": "2010",
+      "pmid": "20727196",
+      "doi": "10.1186/1749-799X-5-59",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Yoon JY, Park JH, Rhee SM, Jeong HJ, Han J, Lee JH, et al",
+      "title": "Safety and Efficacy of Autologous Dermal Fibroblast Injection to Enhance Healing After Full-Thickness Rotator Cuff Repair: First-in-Human Pilot Study",
+      "journal": "Orthopaedic journal of sports medicine",
+      "year": "2021",
+      "pmid": "34778485",
+      "doi": "10.1177/23259671211052996",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Cavallo M, Solaro L, Tortorella F, Brunello V, Melandri D, Pagani S, et al",
+      "title": "Acellular dermal matrix alone or in combination with subacromial bursa and humeral bone marrow concentrate for augmentation of massive rotator cuff tear repair: a double-blind randomized controlled trial protocol (MODA)",
+      "journal": "Frontiers in medicine",
+      "year": "2026",
+      "pmid": "41868235",
+      "doi": "10.3389/fmed.2026.1724038",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Galatz LM, Sandell LJ, Rothermich SY, Das R, Mastny A, Havlioglu N, et al",
+      "title": "Characteristics of the rat supraspinatus tendon during tendon-to-bone healing after acute injury",
+      "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+      "year": "2006",
+      "pmid": "16456829",
+      "doi": "10.1002/jor.20067",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Zhang T, Chen Y, Chen C, Li S, Xiao H, Wang L, et al",
+      "title": "Treadmill exercise facilitated rotator cuff healing is coupled with regulating periphery neuropeptides expression in a murine model",
+      "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+      "year": "2021",
+      "pmid": "32239544",
+      "doi": "10.1002/jor.24678",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Yoon JP, Kim HM, Choi JH, Kang HR, Kim DH, Choi YS, et al",
+      "title": "Effect of a Porous Suture Containing Transforming Growth Factor Beta 1 on Healing After Rotator Cuff Repair in a Rat Model",
+      "journal": "The American journal of sports medicine",
+      "year": "2021",
+      "pmid": "34288794",
+      "doi": "10.1177/03635465211028547",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Zhang X, Chen D, Babich JW, Green SJE, Deng XH, Rodeo SA",
+      "title": "In Vivo Imaging of Fibroblast Activity Using a 68Ga-Labeled Fibroblast Activation Protein Alpha (FAP-α) Inhibitor: Study in a Mouse Rotator Cuff Repair Model",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "year": "2021",
+      "pmid": "33587512",
+      "doi": "10.2106/JBJS.20.00831",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Itoigawa Y, Suzuki O, Sano H, Anada T, Handa T, Hatta T, et al",
+      "title": "The role of an octacalcium phosphate in the re-formation of infraspinatus tendon insertion",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2015",
+      "pmid": "25825137",
+      "doi": "10.1016/j.jse.2015.01.011",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Arvinius C, Civantos A, Rodríguez-Bobada C, Rojo FJ, Pérez-Gallego D, Lopiz Y, et al",
+      "title": "Enhancement of in vivo supraspinatus tendon-to-bone healing with an alginate-chitin scaffold and rhBMP-2",
+      "journal": "Injury",
+      "year": "2021",
+      "pmid": "33223258",
+      "doi": "10.1016/j.injury.2020.11.019",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Würgler-Hauri CC, Dourte LM, Baradet TC, Williams GR, Soslowsky LJ",
+      "title": "Temporal expression of 8 growth factors in tendon-to-bone healing in a rat supraspinatus model",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2007",
+      "pmid": "17903711",
+      "doi": "10.1016/j.jse.2007.04.003",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Thomopoulos S, Williams GR, Soslowsky LJ",
+      "title": "Tendon to bone healing: differences in biomechanical, structural, and compositional properties due to a range of activity levels",
+      "journal": "Journal of biomechanical engineering",
+      "year": "2003",
+      "pmid": "12661203",
+      "doi": "10.1115/1.1536660",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Demirtaş U, Demirtaş EM, Özcan M, Puyan FÖ",
+      "title": "Comparative effects of bone marrow stimulation and shockwave therapy on rotator cuff healing in chronic massive rotator cuff tears: A rat model study",
+      "journal": "Journal of experimental orthopaedics",
+      "year": "2026",
+      "pmid": "41531477",
+      "doi": "10.1002/jeo2.70622",
+      "relevance_score": 42
+    },
+    {
+      "authors": "Wada S, Lebaschi AH, Nakagawa Y, Carballo CB, Uppstrom TJ, Cong GT, et al",
+      "title": "Postoperative Tendon Loading With Treadmill Running Delays Tendon-to-Bone Healing: Immunohistochemical Evaluation in a Murine Rotator Cuff Repair Model",
+      "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+      "year": "2019",
+      "pmid": "30977544",
+      "doi": "10.1002/jor.24300",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Yeo MHX, Seah SJS, Tay HW, Lie D",
+      "title": "Preoperative serum vitamin D deficiency is associated with increased rotator cuff fatty degeneration but is unlikely to influence post repair outcomes: a systematic review and meta-analysis of correlation coefficients",
+      "journal": "JSES reviews, reports, and techniques",
+      "year": "2025",
+      "pmid": "40697287",
+      "doi": "10.1016/j.xrrt.2025.02.006",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Huegel J, Kim DH, Cirone JM, Pardes AM, Morris TR, Nuss CA, et al",
+      "title": "Autologous tendon-derived cell-seeded nanofibrous scaffolds improve rotator cuff repair in an age-dependent fashion",
+      "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+      "year": "2017",
+      "pmid": "27500782",
+      "doi": "10.1002/jor.23381",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Kuechly HA, Kurkowski SC, Taleghani ER, Shah NS, Kloby MA, Foster TS, et al",
+      "title": "Ultrasound and patient-reported outcomes of rotator cuff repair with new acellular human allograft at 6 months and 1 year post surgery",
+      "journal": "JSES reviews, reports, and techniques",
+      "year": "2024",
+      "pmid": "39157255",
+      "doi": "10.1016/j.xrrt.2024.03.012",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Kabuto Y, Morihara T, Sukenari T, Kida Y, Oda R, Arai Y, et al",
+      "title": "Stimulation of Rotator Cuff Repair by Sustained Release of Bone Morphogenetic Protein-7 Using a Gelatin Hydrogel Sheet",
+      "journal": "Tissue engineering. Part A",
+      "year": "2015",
+      "pmid": "25819324",
+      "doi": "10.1089/ten.TEA.2014.0541",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Tarafder S, Brito JA, Minhas S, Effiong L, Thomopoulos S, Lee CH",
+      "title": "In situ tissue engineering of the tendon-to-bone interface by endogenous stem/progenitor cells",
+      "journal": "Biofabrication",
+      "year": "2019",
+      "pmid": "31561236",
+      "doi": "10.1088/1758-5090/ab48ca",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Ide J, Kikukawa K, Hirose J, Iyama K, Sakamoto H, Fujimoto T, et al",
+      "title": "The effect of a local application of fibroblast growth factor-2 on tendon-to-bone remodeling in rats with acute injury and repair of the supraspinatus tendon",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2009",
+      "pmid": "19393930",
+      "doi": "10.1016/j.jse.2009.01.013",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Park MC, Pirolo JM, Park CJ, Tibone JE, McGarry MH, Lee TQ",
+      "title": "The effect of abduction and rotation on footprint contact for single-row, double-row, and modified double-row rotator cuff repair techniques",
+      "journal": "The American journal of sports medicine",
+      "year": "2009",
+      "pmid": "19417121",
+      "doi": "10.1177/0363546509332506",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Meyer M, Klouche S, Rousselin B, Boru B, Bauer T, Hardy P",
+      "title": "Does arthroscopic rotator cuff repair actually heal? Anatomic evaluation with magnetic resonance arthrography at minimum 2 years follow-up",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2012",
+      "pmid": "21600793",
+      "doi": "10.1016/j.jse.2011.02.009",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Kamiyama M, Shitara H, Ichinose T, Sasaki T, Miyamoto R, Ino F, et al",
+      "title": "Histological and genetic changes induced by extracorporeal shockwave therapy after rotator cuff repair in a rat model with tears",
+      "journal": "Scientific reports",
+      "year": "2026",
+      "pmid": "41526482",
+      "doi": "10.1038/s41598-026-35072-w",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Avram GM, Neculau DC, Obada B, Pomenta Bastidas MV, Popescu D, Fiodorovas M, et al",
+      "title": "Partial Articular Supraspinatus Tendon Avulsion Repair and Patch: A Technical Note for Augmenting the Supraspinatus Reinsertion with the Long Head of the Biceps Tendon",
+      "journal": "Orthopaedic surgery",
+      "year": "2023",
+      "pmid": "37587547",
+      "doi": "10.1111/os.13856",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Tucker JJ, Gordon JA, Zanes RC, Zuskov A, Vinciguerra JD, Bloebaum RD, et al",
+      "title": "P2 porous titanium implants improve tendon healing in an acute rat supraspinatus repair model",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2017",
+      "pmid": "27751717",
+      "doi": "10.1016/j.jse.2016.09.006",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Tauber M, Koller H, Resch H",
+      "title": "Transosseous arthroscopic repair of partial articular-surface supraspinatus tendon tears",
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "year": "2008",
+      "pmid": "18418574",
+      "doi": "10.1007/s00167-008-0532-z",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Boileau P, Brassart N, Watkinson DJ, Carles M, Hatzidakis AM, Krishnan SG",
+      "title": "Arthroscopic repair of full-thickness tears of the supraspinatus: does the tendon really heal?",
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "year": "2005",
+      "pmid": "15930531",
+      "doi": "10.2106/JBJS.D.02035",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Schwartz AG, Pasteris JD, Genin GM, Daulton TL, Thomopoulos S",
+      "title": "Mineral distributions at the developing tendon enthesis",
+      "journal": "PloS one",
+      "year": "2012",
+      "pmid": "23152788",
+      "doi": "10.1371/journal.pone.0048630",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Gimbel JA, Mehta S, Van Kleunen JP, Williams GR, Soslowsky LJ",
+      "title": "The tension required at repair to reappose the supraspinatus tendon to bone rapidly increases after injury",
+      "journal": "Clinical orthopaedics and related research",
+      "year": "2004",
+      "pmid": "15346083",
+      "doi": "10.1097/01.blo.0000136831.17696.80",
+      "relevance_score": 41
+    },
+    {
+      "authors": "Zeng S, Sun J, Qin B, Liu Y, Liu G, Deng K, et al",
+      "title": "Semi-Bone Tunnel Technique Using Double-Row Suture Bridge Combined With Platelet-Rich Plasma Hydrogel for Rotator Cuff Repair in a Rabbit Model",
+      "journal": "The American journal of sports medicine",
+      "year": "2024",
+      "pmid": "38523475",
+      "doi": "10.1177/03635465241235146",
+      "relevance_score": 37
+    },
+    {
+      "authors": "Feichtinger X, Heimel P, Tangl S, Keibl C, Nürnberger S, Schanda JE, et al",
+      "title": "Improved biomechanics in experimental chronic rotator cuff repair after shockwaves is not reflected by bone microarchitecture",
+      "journal": "PloS one",
+      "year": "2022",
+      "pmid": "34986173",
+      "doi": "10.1371/journal.pone.0262294",
+      "relevance_score": 36
+    },
+    {
+      "authors": "Lu HY, Yang YX, Li WJ, Du M, Lin SL, Sun QJ, et al",
+      "title": "SCOI Row Technique Versus Double-Row Suture Bridge Technique for Repairing Rotator Cuff Tears: A Biomechanical and Histological Study in Rabbits",
+      "journal": "The American journal of sports medicine",
+      "year": "2025",
+      "pmid": "40123098",
+      "doi": "10.1177/03635465251326529",
+      "relevance_score": 36
+    },
+    {
+      "authors": "Mijares MR, Hiller A, Alhandi A, Kaimrajh D, Milne T, Latta L, et al",
+      "title": "Is it necessary to tie the medial row in rotator cuff repair double-row constructs when using suture tape?",
+      "journal": "Journal of clinical orthopaedics and trauma",
+      "year": "2020",
+      "pmid": "32523297",
+      "doi": "10.1016/j.jcot.2020.02.007",
+      "relevance_score": 36
+    },
+    {
+      "authors": "Su W, Qi W, Li X, Zhao S, Jiang J, Zhao J",
+      "title": "Effect of Suture Absorbability on Rotator Cuff Healing in a Rabbit Rotator Cuff Repair Model",
+      "journal": "The American journal of sports medicine",
+      "year": "2018",
+      "pmid": "30074817",
+      "doi": "10.1177/0363546518787181",
+      "relevance_score": 36
+    },
+    {
+      "authors": "Lacheta L, Gao X, Miles JW, Murata Y, Fukase N, Utsunomiya H, et al",
+      "title": "Losartan in Combination With Bone Marrow Stimulation Showed Synergistic Effects on Load to Failure and Tendon Matrix Organization in a Rabbit Model",
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "year": "2023",
+      "pmid": "37270113",
+      "doi": "10.1016/j.arthro.2023.05.020",
+      "relevance_score": 36
+    },
+    {
+      "authors": "Angeline ME, Ma R, Pascual-Garrido C, Voigt C, Deng XH, Warren RF, et al",
+      "title": "Effect of diet-induced vitamin D deficiency on rotator cuff healing in a rat model",
+      "journal": "The American journal of sports medicine",
+      "year": "2014",
+      "pmid": "24131579",
+      "doi": "10.1177/0363546513505421",
+      "relevance_score": 36
+    },
+    {
+      "authors": "Hwang ST, Horinek JL, Ardebol J, Menendez ME, Denard PJ",
+      "title": "Rip-Stop Fixation Constructs for Rotator Cuff Repair",
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "year": "2023",
+      "pmid": "37866869",
+      "doi": "10.1016/j.arthro.2023.06.013",
+      "relevance_score": 35
+    }
+  ],
+  "accepted_count": 90,
+  "rejected_references": [
+    {
+      "pmid": "39040569",
+      "title": "Exosomes derived from tendon stem/progenitor cells enhance tendon-bone interface healing after rotator cuff repair in a rat model",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "39120049",
+      "title": "Circadian Rhythm-Regulated ADSC-Derived sEVs and a Triphasic Microneedle Delivery System to Enhance Tendon-to-Bone Healing",
+      "reason": "off-topic keyword: stem cell, extracellular vesicle"
+    },
+    {
+      "pmid": "29427745",
+      "title": "Enhanced tendon-to-bone repair through adhesive films",
+      "reason": "off-topic keyword: film, films"
+    },
+    {
+      "pmid": "30477699",
+      "title": "Technologies to Augment Rotator Cuff Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "40325895",
+      "title": "Remodeling the Senescent Microenvironment for Promoting Osteoporotic Tendon-to-Bone Healing via Synergizing Senolytic Quercetin and Aligned Nanowire-Structured Hydrogels",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "30583662",
+      "title": "[Progress on tendon-to-bone healing after rotator cuff repair]",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "37897335",
+      "title": "Hedgehog Activation for Enhanced Rotator Cuff Tendon-to-Bone Healing",
+      "reason": "off-topic keyword: hedgehog"
+    },
+    {
+      "pmid": "28872895",
+      "title": "Hyaluronic Acid Accelerates Tendon-to-Bone Healing After Rotator Cuff Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "40549875",
+      "title": "An Injectable BMP-2-Releasing Porous Hydrogel Regulating the Paracrine Effects of ADSCs Promotes Tendon-to-Bone Healing in Rotator Cuff Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "31395164",
+      "title": "Editorial Commentary: Aging and Rotator Cuff Tears",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "38767289",
+      "title": "Hierarchical Chiral Calcium Silicate Hydrate Films Promote Vascularization for Tendon-to-Bone Healing",
+      "reason": "off-topic keyword: chiral, silicate, film, films"
+    },
+    {
+      "pmid": "30954100",
+      "title": "Editorial Commentary: Teriparatide and Rotator Cuff Healing-Maybe Hormones Can Help Tendons to Heal",
+      "reason": "off-topic keyword: hormone, parathyroid"
+    },
+    {
+      "pmid": "35386329",
+      "title": "Crimped nanofiber scaffold mimicking tendon-to-bone interface for fatty-infiltrated massive rotator cuff repair",
+      "reason": "off-topic keyword: stem cell, fatty infiltration"
+    },
+    {
+      "pmid": "25573661",
+      "title": "Advances in biology and mechanics of rotator cuff repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "32139045",
+      "title": "Editorial Commentary: Rotator Cuff Tendon Healing May Be Enhanced With a Blanket",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "18264850",
+      "title": "Biological augmentation of rotator cuff tendon repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "40766973",
+      "title": "ZIF-8-loaded decellularized porcine annulus fibrosus bioadhesive enhances rotator cuff tendon-to-bone healing in a rat model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "41209066",
+      "title": "The impact of osteoporosis on arthroscopic rotator cuff repair and postoperative tendon-to-bone healing",
+      "reason": "off-topic keyword: hormone"
+    },
+    {
+      "pmid": "22244065",
+      "title": "Cytokines in rotator cuff degeneration and repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "40977708",
+      "title": "The interplay between mesenchymal stem cells and the immune microenvironment in rotator cuff tendon-to-bone healing: current progress and future directions",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "38295015",
+      "title": "Aging-Related Rotator Cuff Tears: Molecular Mechanisms and Implications for Clinical Management",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "35324992",
+      "title": "Stem cell sheet interpositioned between the tendon and bone would be better for healing than stem cell sheet overlaid above the tendon-to-bone junction in rotator cuff repair of rats",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "27750374",
+      "title": "Advances in biologic augmentation for rotator cuff repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35196571",
+      "title": "The recombinant human fibroblast growth factor-18 (sprifermin) improves tendon-to-bone healing by promoting chondrogenesis in a rat rotator cuff repair model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "31588948",
+      "title": "Pro-chondrogenic and immunomodulatory melatonin-loaded electrospun membranes for tendon-to-bone healing",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "21980023",
+      "title": "Biologic and pharmacologic augmentation of rotator cuff repairs",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "40021067",
+      "title": "Editorial Commentary: Tension of the Repair During Rotator Cuff Surgery Appears to Matter More Than Medial-Lateral Footprint Coverage",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "32682057",
+      "title": "Regeneration of the rotator cuff tendon-to-bone interface using umbilical cord-derived mesenchymal stem cells and gradient extracellular matrix scaffolds from adipose tissue in a rat model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "16958439",
+      "title": "Arthroscopic approach to massive rotator cuff tears",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "31038985",
+      "title": "Fibroblast Growth Factor 2 Enhances Tendon-to-Bone Healing in a Rat Rotator Cuff Repair of Chronic Tears",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "38219093",
+      "title": "Editorial Commentary: Biocomposite Implant Combined With Local Human Recombinant Parathyroid Hormone Enhances the Histological Quality and Biomechanical Strength of Rotator Cuff Repairs",
+      "reason": "off-topic keyword: drug delivery, fatty infiltration, hormone, parathyroid"
+    },
+    {
+      "pmid": "31441073",
+      "title": "Is a Local Administration of Parathyroid Hormone Effective to Tendon-to-Bone Healing in a Rat Rotator Cuff Repair Model?",
+      "reason": "off-topic keyword: hormone, parathyroid"
+    },
+    {
+      "pmid": "38225847",
+      "title": "[Study on injectable chitosan hydrogel with tendon-derived stem cells for enhancing rotator cuff tendon-to-bone healing]",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "16000662",
+      "title": "Tendon-to-bone pressure distributions at a repaired rotator cuff footprint using transosseous suture and suture anchor fixation techniques",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "32574070",
+      "title": "A Combination Treatment of Raloxifene and Vitamin D Enhances Bone-to-Tendon Healing of the Rotator Cuff in a Rat Model",
+      "reason": "off-topic keyword: estrogen"
+    },
+    {
+      "pmid": "27768610",
+      "title": "Biologic and Synthetic Grafts in the Reconstruction of Large to Massive Rotator Cuff Tears",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "31966965",
+      "title": "Double-row repair of rotator cuff tears: Comparing tendon contact area between techniques",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "22244071",
+      "title": "Cell- and gene-based approaches to tendon regeneration",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "41664889",
+      "title": "Antiosteoporotic treatment promotes tendon-to-bone healing after rotator cuff repair : a systematic review of animal studies",
+      "reason": "off-topic keyword: hormone, parathyroid"
+    },
+    {
+      "pmid": "37545569",
+      "title": "Bi-lineage inducible and immunoregulatory electrospun fibers scaffolds for synchronous regeneration of tendon-to-bone interface",
+      "reason": "off-topic keyword: stem cell, nanoparticle, nanoparticles"
+    },
+    {
+      "pmid": "37867219",
+      "title": "Macroporous Granular Hydrogels Functionalized with Aligned Architecture and Small Extracellular Vesicles Stimulate Osteoporotic Tendon-To-Bone Healing",
+      "reason": "off-topic keyword: stem cell, extracellular vesicle"
+    },
+    {
+      "pmid": "26912283",
+      "title": "Effect of Hypercholesterolemia on Fatty Infiltration and Quality of Tendon-to-Bone Healing in a Rabbit Model of a Chronic Rotator Cuff Tear: Electrophysiological, Biomechanical, and Histological Analyses",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "41660541",
+      "title": "Optimizing tendon-to-bone healing: a comparative study of intratunnel and anatomical repairs in rotator cuff tears",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "31536372",
+      "title": "Changes of Supraspinatus Muscle Volume and Fat Fraction After Successful or Failed Arthroscopic Rotator Cuff Repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "30453215",
+      "title": "Engineered tendon-fibrocartilage-bone composite and bone marrow-derived mesenchymal stem cell sheet augmentation promotes rotator cuff healing in a non-weight-bearing canine model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "11694920",
+      "title": "Arthroscopic rotator cuff repair: Analysis of results by tear size and by repair technique-margin convergence versus direct tendon-to-bone repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "17210431",
+      "title": "Arthroscopic rotator cuff repair with and without subacromial decompression: a prospective randomized study",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "38538703",
+      "title": "Acellular porcine Achilles tendon patch encapsulating tendon-derived stem cells for rotator cuff repair in a rabbit model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "24279017",
+      "title": "[Rotator cuff repair with decellularized tendon slices for enhancing tendon-bone healing in rabbits]",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "26851271",
+      "title": "Outcomes of Combined Bone Marrow Stimulation and Patch Augmentation for Massive Rotator Cuff Tears",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "21146445",
+      "title": "Current evidence for effectiveness of interventions to treat rotator cuff tears",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "34116193",
+      "title": "Does statin-treated hyperlipidemia affect rotator cuff healing or muscle fatty infiltration after rotator cuff repair?",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "31413684",
+      "title": "The Effect of Non-Steroidal Anti-Inflammatory Drugs on Tendon-to-Bone Healing: A Systematic Review with Subgroup Meta-Analysis",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "33897889",
+      "title": "Synergistic enhancement of tendon-to-bone healing via anti-inflammatory and pro-differentiation effects caused by sustained release of Mg2+/curcumin from injectable self-healing hydrogels",
+      "reason": "off-topic keyword: stem cell, drug delivery"
+    },
+    {
+      "pmid": "37499368",
+      "title": "Potential function of Scx+/Sox9+ cells as progenitor cells in rotator cuff tear repair in rats",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "41785459",
+      "title": "Mechanically Preconditioned Biomimetic Gradient Scaffold for Tendon-to-Bone Regeneration in a Rabbit Rotator Cuff Tear Model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "15650666",
+      "title": "Arthroscopic rotator cuff repair in patients older than 60 years",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "30625277",
+      "title": "Effects of Estrogen-Deficient State on Rotator Cuff Healing",
+      "reason": "off-topic keyword: estrogen"
+    },
+    {
+      "pmid": "31485401",
+      "title": "Biological Augmentation With Subacromial Bursa in Arthroscopic Rotator Cuff Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35835300",
+      "title": "Electrospun hydroxyapatite loaded L-polylactic acid aligned nanofibrous membrane patch for rotator cuff repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "41720247",
+      "title": "Isotretinoin improves tendon-bone interface healing and inhibits muscle-fatty infiltration through GATA6 activation in a rat model of rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "9571405",
+      "title": "The treatment of failed rotator cuff repairs",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "24913770",
+      "title": "Biologic augmentation of rotator cuff repair with mesenchymal stem cells during arthroscopy improves healing and prevents further tears: a case-controlled study",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "19684297",
+      "title": "Application of bone marrow-derived mesenchymal stem cells in a rotator cuff repair model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "30234999",
+      "title": "Clinical and Structural Evaluations of Rotator Cuff Repair With and Without Added Platelet-Rich Plasma at 5-Year Follow-up: A Prospective Randomized Study",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "25622985",
+      "title": "The influence of diabetes mellitus on clinical and structural outcomes after arthroscopic rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "12070491",
+      "title": "Structural factors affecting the outcome of rotator cuff repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "28778532",
+      "title": "Flexible bipolar nanofibrous membranes for improving gradient microstructure in tendon-to-bone healing",
+      "reason": "off-topic keyword: nanoparticle"
+    },
+    {
+      "pmid": "24578118",
+      "title": "[Therapy of degenerative and posttraumatic rotator cuff lesions]",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "23972267",
+      "title": "The future role of mesenchymal stem cells in the management of shoulder disorders",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35253991",
+      "title": "Pegylated insulin-like growth factor-1 biotherapeutic delivery promotes rotator cuff regeneration in a rat model",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "33136454",
+      "title": "Engineered Cell Sheets for the Effective Delivery of Adipose-Derived Stem Cells for Tendon-to-Bone Healing",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "32650072",
+      "title": "Effect of kartogenin-loaded gelatin methacryloyl hydrogel scaffold with bone marrow stimulation for enthesis healing in rotator cuff repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "40321851",
+      "title": "The role of injections of mesenchymal stem cells as an augmentation tool in rotator cuff repair: a systematic review",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "30857903",
+      "title": "Effect of Recombinant Human Parathyroid Hormone on Rotator Cuff Healing After Arthroscopic Repair",
+      "reason": "off-topic keyword: hormone, parathyroid"
+    },
+    {
+      "pmid": "36917828",
+      "title": "Exosomes Derived From Kartogenin-Preconditioned Mesenchymal Stem Cells Promote Cartilage Formation and Collagen Maturation for Enthesis Regeneration in a Rat Model of Chronic Rotator Cuff Tear",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "39150417",
+      "title": "Paracrine signals influence patterns of fibrocartilage differentiation in a lyophilized gelatin hydrogel for applications in rotator cuff repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "26697304",
+      "title": "Modified Margin Convergence: Over-Under Lacing Suture Technique",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "36272687",
+      "title": "Growth and differentiation factor-7 immobilized, mechanically strong quadrol-hexamethylene diisocyanate-methacrylic anhydride polyurethane polymer for tendon repair and regeneration",
+      "reason": "off-topic keyword: stem cell, drug delivery"
+    },
+    {
+      "pmid": "32226738",
+      "title": "The Chinese Knot Stitch Technique Using a Footprint Ultrasuture Anchor for Rotator Cuff Repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "12016083",
+      "title": "Supplementation of rotator cuff repair with a bioresorbable scaffold",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "27887870",
+      "title": "Involvement of Indian hedgehog signaling in mesenchymal stem cell-augmented rotator cuff tendon repair in an athymic rat model",
+      "reason": "off-topic keyword: stem cell, hedgehog"
+    },
+    {
+      "pmid": "41660538",
+      "title": "Risk factors for retear of arthroscopic rotator cuff repair using triple-row technique",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "20434655",
+      "title": "Biomechanical evaluation of arthroscopic rotator cuff repairs over time",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "22959250",
+      "title": "Reoperation for failed rotator cuff repair: Analysis of fifty cases",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "38433822",
+      "title": "Novel bisphosphonate-based cathepsin K-triggered compound targets the enthesis without impairing soft tissue-to-bone healing",
+      "reason": "off-topic keyword: drug delivery"
+    },
+    {
+      "pmid": "33715366",
+      "title": "Macroporous 3D Scaffold with Self-Fitting Capability for Effectively Repairing Massive Rotator Cuff Tear",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "41588846",
+      "title": "Electrical Stimulation and Its Role in Offsetting the Detrimental Effects of Immobilization After Rotator Cuff Repair in a Rat Model",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "25384471",
+      "title": "Application of adipose tissue-derived stem cells in a rat rotator cuff repair model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "40712973",
+      "title": "Decrease in cystathionine-β-synthase in tendon tissue is an independent risk factor for rotator cuff retear following arthroscopic repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "22068696",
+      "title": "The effect of rhPTH on the healing of tendon to bone in a rat model",
+      "reason": "off-topic keyword: hormone, parathyroid"
+    },
+    {
+      "pmid": "41451438",
+      "title": "Advanced Hydrogel/Electrospun Nanofiber Composite Scaffold With Sequential Bioactive Factor Release for Rotator Cuff Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "8175836",
+      "title": "Mechanical strength of repairs of the rotator cuff",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "41675681",
+      "title": "Orchestrating the immuno-chondrogenic microenvironment via a bio-inorganic hybrid microsphere system for tendon-to-bone healing",
+      "reason": "off-topic keyword: stem cell, extracellular vesicle, nanoparticle, nanoparticles"
+    },
+    {
+      "pmid": "19213574",
+      "title": "Long-term functional and structural outcome in patients with intact repairs 1 year after open transosseous rotator cuff repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "27036202",
+      "title": "Characterization of progenitor cells derived from torn human rotator cuff tendons by gene expression patterns of chondrogenesis, osteogenesis, and adipogenesis",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "28586631",
+      "title": "TGF-β1 Improves Biomechanical Strength by Extracellular Matrix Accumulation Without Increasing the Number of Tenogenic Lineage Cells in a Rat Rotator Cuff Repair Model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "26866316",
+      "title": "Subpectoral Biceps Tenodesis",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "29435813",
+      "title": "Expectations Following Rotator Cuff Surgery",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "24806015",
+      "title": "Factors affecting rotator cuff healing",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "27916191",
+      "title": "The Rotator Cuff and the Superior Capsule: Why We Need Both",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "39323815",
+      "title": "Rotator cuff repair with all-suture anchor enhances biomechanical properties and tendon-bone integration in a rabbit model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35809976",
+      "title": "Editorial Commentary: Stem Cell Exosomes Can Promote Healing and Muscle Function After Rotator Cuff Repair",
+      "reason": "off-topic keyword: stem cell, exosome, extracellular vesicle, fatty infiltration"
+    },
+    {
+      "pmid": "29264234",
+      "title": "Rotator cuff tear: A detailed update",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "31324512",
+      "title": "Shoulder complex kinematics pre- and post- rotator cuff repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "35694228",
+      "title": "Advances in Stem Cell Therapies for Rotator Cuff Injuries",
+      "reason": "off-topic keyword: stem cell, extracellular vesicle, fatty infiltration"
+    },
+    {
+      "pmid": "40925854",
+      "title": "Repair of rotator cuff injuries using transosseous tunnels. Introduction to the technique, devices and other relevant points",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "40639566",
+      "title": "A biomechanical evaluation of rotator cuff footprint contact mechanics after rotator cuff repair with and without the augmentation of a subacromial balloon",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "37756152",
+      "title": "Estrogen and testosterone supplementation improves tendon healing and functional recovery after rotator cuff repair",
+      "reason": "off-topic keyword: estrogen, testosterone, hormone"
+    },
+    {
+      "pmid": "29059116",
+      "title": "Management of Failed Rotator Cuff Repair in Young Patients",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "29099894",
+      "title": "Effects of Platelet-Rich Plasma and Indomethacin on Biomechanics of Rotator Cuff Repair",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "31411408",
+      "title": "Management of Failed Rotator Cuff Repair in Young Patients",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "19440695",
+      "title": "Rotator cuff repair with periosteum for enhancing tendon-bone healing: a biomechanical and histological study in rabbits",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35188803",
+      "title": "Novel Growth Factor Combination for Improving Rotator Cuff Repair: A Rat In Vivo Study",
+      "reason": "off-topic keyword: hormone, parathyroid"
+    },
+    {
+      "pmid": "39232106",
+      "title": "Effect of polydeoxyribonucleotide and polynucleotide on rotator cuff healing and fatty infiltration in a diabetic rat model",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "39314362",
+      "title": "Tenascin C Deletion Impairs Tendon Healing and Functional Recovery After Rotator Cuff Repair",
+      "reason": "off-topic keyword: hormone"
+    },
+    {
+      "pmid": "41476411",
+      "title": "Purified Exosome Product Enhances Tendon-Bone Healing in a Rat Rotator Cuff Repair Model",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "39580676",
+      "title": "Electrohydrodynamic-Printed Dual-Triphase Microfibrous Scaffolds Reshaping the Lipidomic Profile for Enthesis Healing in a Rat Rotator Cuff Repair Model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "19826786",
+      "title": "Tendon-bone contact pressure and biomechanical evaluation of a modified suture-bridge technique for rotator cuff repair",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "9571401",
+      "title": "Biomechanics of rotator cuff repair: converting the ritual to a science",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "18657744",
+      "title": "Single-row modified mason-allen versus double-row arthroscopic rotator cuff repair: a biomechanical and surface area comparison",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "33244907",
+      "title": "Biomechanical comparison of conventional double-row repair versus double row repair with the parachute configuration",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "36756167",
+      "title": "Evidence for Utilization of Injectable Biologic Augmentation in Primary Rotator Cuff Repair: A Systematic Review of Data From 2010 to 2022",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "16558644",
+      "title": "Management of rotator cuff and impingement injuries in the athlete",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "40939906",
+      "title": "High-Dose Statins Preserve Tendon-Bone Interface Healing Without Adversely Affecting Fatty Infiltration in a Rotator Cuff Repair Rat Model",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "29271383",
+      "title": "Magnetic Resonance Imaging and Biomechanical Analysis of Adipose-derived Stromal Vascular Fraction Applied on Rotator Cuff Repair in Rabbits",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "23730471",
+      "title": "Current biomechanical concepts for rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "37171123",
+      "title": "Combined Growth Factor Hydrogel Enhances Rotator Cuff Enthesis Healing in Rat But Not Sheep Model",
+      "reason": "off-topic keyword: hormone, parathyroid"
+    },
+    {
+      "pmid": "39601211",
+      "title": "Tenascin C deletion impairs tendon healing and functional recovery after rotator cuff repair",
+      "reason": "off-topic keyword: hormone"
+    },
+    {
+      "pmid": "40136829",
+      "title": "Comparing Biomechanical Properties of Bioabsorbable Suture Anchors: A Comprehensive Review",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "38702986",
+      "title": "Magnetic Seeding of SPIO-BMSCs Into a Biphasic Scaffold Can Promote Tendon-Bone Healing After Rotator Cuff Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35688652",
+      "title": "Clinical outcome and repair integrity after arthroscopic full-thickness rotator cuff repair: Triple-row versus suture-bridge techniques",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "37236874",
+      "title": "Comparison of clinical outcome and repair integrity after arthroscopic suture-bridge and triple-row rotator cuff repairs of Fosbury flop tears",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "40486799",
+      "title": "Clinical outcomes of arthroscopic suture-bridge repair for rotator cuff with subscapularis tendon tear",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "40361184",
+      "title": "Suture tape anchors for enhancing healing in rotator cuff tears: a retrospective cohort study",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "31147110",
+      "title": "Arthroscopic Rotator Cuff Repair With a Knotless Suture Bridge Technique: Functional and Radiological Outcomes After a Minimum Follow-Up of 5 Years",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "21468618",
+      "title": "Contact area and pressure in suture bridge rotator cuff repair using knotless lateral anchors",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "24792075",
+      "title": "Arthroscopic knotless-anchor rotator cuff repair: a clinical and radiological evaluation",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "33581302",
+      "title": "Greater Tuberosity Bone Mineral Density and Rotator Cuff Tear Size Are Independent Factors Associated With Cutting-Through in Arthroscopic Suture-Bridge Rotator Cuff Repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "30879458",
+      "title": "Clinical and radiologic outcomes after arthroscopic rotator cuff repair: Single-row versus Speed-Bridge technique",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "30224178",
+      "title": "The use of suture-tape and suture-wire in arthroscopic rotator cuff repair: A comparative biomechanics study",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "18058114",
+      "title": "Arthroscopic double-pulley suture-bridge technique for rotator cuff repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "30908350",
+      "title": "Biocomposite Suture Anchors Remain Visible Two Years After Rotator Cuff Repair",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "26646515",
+      "title": "Surgical Results of Delaminated Rotator Cuff Repair Using Suture-Bridge Technique With All-Layers or Bursal Layer-Only Repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "31062044",
+      "title": "The knotless cinch-bridge technique for delaminated rotator cuff tears leads to a high healing rate and a more favorable short-term clinical outcome than suture-bridge repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "17478294",
+      "title": "A modified suture-bridge technique for a marginal dog-ear deformity caused during rotator cuff repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "22307079",
+      "title": "Clinical and radiographic outcomes after arthroscopic repair of massive rotator cuff tears using a suture bridge technique: assessment of repair integrity on magnetic resonance imaging",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "22305920",
+      "title": "Evaluation of footprint contact area and pressure using a triple-row modification of the suture-bridge technique for rotator cuff repair",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "39764214",
+      "title": "Rethinking rotator cuff repair: a critical opinion on the \"double pulley-triple row\" technique",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "28101634",
+      "title": "Is the arthroscopic suture bridge technique suitable for full-thickness rotator cuff tears of any size?",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "37625694",
+      "title": "Re-tear after arthroscopic rotator cuff tear surgery: risk analysis using machine learning",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "37402494",
+      "title": "[Clinical results in arthroscopic rotator cuff repair with the modified Mason-Allen technique]",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "26727791",
+      "title": "[Arthroscopic rotator cuff repair using a suture-bridge technique in late middle-aged adults]",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "28073283",
+      "title": "Corrigendum",
+      "reason": "missing metadata: authors"
+    },
+    {
+      "pmid": "26837222",
+      "title": "Serial MRI evaluation following arthroscopic rotator cuff repair in double-row technique",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "36911774",
+      "title": "Effect of arthroscopic subacromial decompression during arthroscopic repair of small to medium-sized rotator cuff tears",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "19681543",
+      "title": "Arthroscopic triple-row rotator cuff repair: a modified suture-bridge technique",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "32799556",
+      "title": "Ultrasound evaluation of postsurgical shoulder after rotator cuff repair: comparison of clinical results",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "20675153",
+      "title": "Repair results of 2-tendon rotator cuff tears utilizing the transosseous equivalent technique",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "30450360",
+      "title": "Healing Rates and Functional Outcomes After Triple-Loaded Single-Row Versus Transosseous-Equivalent Double-Row Rotator Cuff Tendon Repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "40309388",
+      "title": "Arthroscopic Repair of the Bankart Lesion Using Dual-Row Labral Repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "38441199",
+      "title": "Anatomic restoration of the articular deep layer is a definitive factor for repair status in delaminated rotator cuff tear",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "35247512",
+      "title": "Injection of Leukocyte-Poor Platelet-Rich Plasma for Moderate-to-Large Rotator Cuff Tears Does Not Improve Clinical Outcomes but Reduces Retear Rates and Fatty Infiltration: A Prospective, Single-Blinded Randomized Study",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "20345359",
+      "title": "A novel method to determine suture anchor loading after rotator cuff repair--a study of two double-row techniques",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "27403515",
+      "title": "[Comparative study of the repair of full thickness tear of the supraspinatus by means of \"single row\" or \"suture bridge\" techniques]",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "26516996",
+      "title": "The Importance of Tear Edge Fixation in Modified Transosseous-Equivalent Rotator Cuff Repair: A Biomechanical Study",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "18657746",
+      "title": "Arthroscopic reduction and fixation with suture-bridge technique for displaced or comminuted greater tuberosity fractures",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "23104608",
+      "title": "Arthroscopic single-row modified mason-allen repair versus double-row suture bridge reconstruction for supraspinatus tendon tears: a matched-pair analysis",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "31899699",
+      "title": "Rotator Cuff Retears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "27049183",
+      "title": "Arthroscopic Rotator Cuff Repair: Indication and Technique",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "24753240",
+      "title": "Rotator cuff repair: published evidence on factors associated with repair integrity and clinical outcome",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "34488293",
+      "title": "Rotator cuff retear after repair surgery: comparison between experienced and inexperienced surgeons",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "31019557",
+      "title": "Evaluating strategies and outcomes following rotator cuff tears",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "34628088",
+      "title": "Arthroscopic rotator cuff repair: Is healing enough?",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "39280155",
+      "title": "Patient, imaging, and surgical factors associated with supraspinatus re-tear pattern after rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "26055023",
+      "title": "Efficacy of Different Rotator Cuff Repair Techniques",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "25793161",
+      "title": "Factors affecting healing after arthroscopic rotator cuff repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "42130859",
+      "title": "Subacromial bursa augmentation in arthroscopic rotator cuff repair: Clinical and doppler ultrasound assessment-A preliminary study",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "23604175",
+      "title": "Arthroscopic double-row repair of the rotator cuff: a comparison of bio-absorbable and non-resorbable anchors regarding osseous reaction",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "32017750",
+      "title": "Arthroscopic Rotator Cuff Repair: A General Instructional Course Lecture",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "28400878",
+      "title": "The Impact of Re-tear on the Clinical Outcome after Rotator Cuff Repair Using Open or Arthroscopic Techniques - A Systematic Review",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "25600261",
+      "title": "Ultrasonic evaluation of the repair integrity can predict functional outcomes after arthroscopic double-row rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "37719828",
+      "title": "Clinical outcomes of rotator cuff repair with subacromial bursa reimplantation: a retrospective cohort study",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "26382638",
+      "title": "Footprint Contact Area and Interface Pressure Comparison Between the Knotless and Knot-Tying Transosseous-Equivalent Technique for Rotator Cuff Repair",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "35037092",
+      "title": "[Arthroscopic augmentation techniques for superior capsule reconstruction]",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "30167358",
+      "title": "All Knot-less Arthroscopic Superior Capsular Reconstruction",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "41646147",
+      "title": "Biceps Anterior Cable Reconstruction for Massive Rotator Cuff Tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "40081318",
+      "title": "Arthroscopic Upper Third Subscapularis Tendon Repair Using H-Loop Technique: A Case Series",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "40320220",
+      "title": "Editorial Commentary: Rotator Cuff Repairs Augmented With Exosomes in a Rabbit Model Are Stronger and Histologically Superior to Repairs Performed in Isolation",
+      "reason": "off-topic keyword: exosome, extracellular vesicle"
+    },
+    {
+      "pmid": "40979147",
+      "title": "Animal models for study on rotator cuff healing",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "40470504",
+      "title": "Bioinspired piezoelectric patch design for sonodynamic therapy: a preclinical mechanistic evaluation of rotator cuff repair and functional regeneration",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "25592085",
+      "title": "EGR1 induces tenogenic differentiation of tendon stem cells and promotes rabbit rotator cuff repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "41162979",
+      "title": "The effects of N-acetylcysteine and adipose-derived stem cells on tendon healing in chronic rotator cuff tears: a rabbit model study",
+      "reason": "off-topic keyword: stem cell, fatty infiltration"
+    },
+    {
+      "pmid": "37898418",
+      "title": "The effect of platelet-rich fibrin, platelet-rich plasma, and concentrated growth factor in the repair of full thickness rotator cuff tears",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "41243437",
+      "title": "The Independent Effect of Nerve Injury and Tendon Injury on Rotator Cuff Fatty Infiltration",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "22836785",
+      "title": "Rabbit supraspinatus motor endplates are unaffected by a rotator cuff tear",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "38698918",
+      "title": "Facile and rapid fabrication of a novel 3D-printable, visible light-crosslinkable and bioactive polythiourethane for large-to-massive rotator cuff tendon repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "21625052",
+      "title": "Rotator cuff tears: what have we learned from animal models?",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "41431730",
+      "title": "Turmeric-derived extracellular vesicles loaded microneedle system attenuates rotator cuff degeneration by orchestrating energetic metabolism",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "37984013",
+      "title": "Platelet-rich plasma-derived exosomes promote rotator cuff tendon-bone healing",
+      "reason": "off-topic keyword: stem cell, exosome, nanoparticle"
+    },
+    {
+      "pmid": "35726973",
+      "title": "In Situ-Forming Fibrin Gel Encapsulation of MSC-Exosomes for Partial-Thickness Rotator Cuff Tears in a Rabbit Model: Effectiveness Shown in Preventing Tear Progression and Promoting Healing",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "18657743",
+      "title": "Fatty infiltration does not progress after rotator cuff repair in a rabbit model",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "38000485",
+      "title": "Recombinant Human Parathyroid Hormone Biocomposite Promotes Bone-to-Tendon Interface Healing by Enhancing Tenogenesis, Chondrogenesis, and Osteogenesis in a Rabbit Model of Chronic Rotator Cuff Tears",
+      "reason": "off-topic keyword: hormone, parathyroid"
+    },
+    {
+      "pmid": "32272021",
+      "title": "Adipose Stem Cell-Derived Exosomes Decrease Fatty Infiltration and Enhance Rotator Cuff Healing in a Rabbit Model of Chronic Tears",
+      "reason": "off-topic keyword: stem cell, exosome, fatty infiltration"
+    },
+    {
+      "pmid": "34421646",
+      "title": "Transcriptional Time Course After Rotator Cuff Tear",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "28705694",
+      "title": "Rotator cuff bridging repair using acellular dermal matrix in large to massive rotator cuff tears: histologic and clinical analysis",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "25626677",
+      "title": "Botulinum toxin is detrimental to repair of a chronic rotator cuff tear in a rabbit model",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "31295489",
+      "title": "The application of BMP-12-overexpressing mesenchymal stem cells loaded 3D-printed PLGA scaffolds in rabbit rotator cuff repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "41239461",
+      "title": "RNA-sequencing-based elucidation of the mechanism underlying aFGF mediated regulation of BMSCs via the PI3K-AKT pathway and its implications for rotator cuff injury repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "36864250",
+      "title": "Nicotinamide Phosphoribosyltransferase-elevated NAD+ biosynthesis prevents muscle disuse atrophy by reversing mitochondrial dysfunction",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "35633872",
+      "title": "Nano-calcium silicate mineralized fish scale scaffolds for enhancing tendon-bone healing",
+      "reason": "off-topic keyword: stem cell, nanoparticle, nanoparticles, silicate"
+    },
+    {
+      "pmid": "36684112",
+      "title": "Tissue-engineered tendon nano-constructs for repair of chronic rotator cuff tears in large animal models",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "24129058",
+      "title": "2013 Neer Award: Effect of the adipose-derived stem cell for the improvement of fatty degeneration and rotator cuff healing in rabbit model",
+      "reason": "off-topic keyword: stem cell, fatty infiltration"
+    },
+    {
+      "pmid": "26969960",
+      "title": "Role of anti-adhesive barriers following rotator cuff repair surgery: an experimental study",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "37184028",
+      "title": "Menstrual Blood-Derived Mesenchymal Stem Cells Encapsulated in Autologous Platelet-Rich Gel Facilitate Rotator Cuff Healing in a Rabbit Model of Chronic Tears",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "26586911",
+      "title": "A method to test contractility of the supraspinatus muscle in mouse, rat, and rabbit",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "37227145",
+      "title": "Cryopreserved Adipose-Derived Stem Cell Sheets: An Off-the-Shelf Scaffold for Augmenting Tendon-to-Bone Healing in a Rabbit Model of Chronic Rotator Cuff Tear",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35736557",
+      "title": "Loading Mesenchymal Stem Cell-Derived Exosomes Into a Traditionally Designed Rotator Cuff Patch: A Potential Strategy to Enhance the Repair of Chronic Rotator Cuff Tear Associated With Degenerative Changes",
+      "reason": "off-topic keyword: stem cell, exosome, fatty infiltration"
+    },
+    {
+      "pmid": "23736255",
+      "title": "Expression of insulin-like growth factor type 1 receptor and myosin heavy chain in rabbit's rotator cuff muscle after injection of adipose-derived stem cell",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35647785",
+      "title": "Mesenchymal Stem Cell Delivery via Topographically Tenoinductive Collagen Biotextile Enhances Regeneration of Segmental Tendon Defects",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "40226422",
+      "title": "Engineered Decellularized Tendon Matrix Putty Preserves Native Tendon Bioactivity to Promote Cell Proliferation and Enthesis Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "39914613",
+      "title": "Dermal Fibroblast-Derived Exosomes Promotes Bone-to-Tendon Interface Healing of Chronic Rotator Cuff Tear in Rabbit Model",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "33165033",
+      "title": "Volumetric MicroCT Intensity Histograms of Fatty Infiltration Correlate with the Mechanical Strength of Rotator Cuff Repairs: An Ex Vivo Rabbit Model",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "38481565",
+      "title": "Engineering an extracellular matrix-functionalized, load-bearing tendon substitute for effective repair of large-to-massive tendon defects",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "34484806",
+      "title": "Combination of graphene oxide and platelet-rich plasma improves tendon-bone healing in a rabbit model of supraspinatus tendon reconstruction",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "32167836",
+      "title": "A 3-Dimensional Bioprinted Scaffold With Human Umbilical Cord Blood-Mesenchymal Stem Cells Improves Regeneration of Chronic Full-Thickness Rotator Cuff Tear in a Rabbit Model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "33300392",
+      "title": "The 3D-Printed PLGA Scaffolds Loaded with Bone Marrow-Derived Mesenchymal Stem Cells Augment the Healing of Rotator Cuff Repair in the Rabbits",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "38904220",
+      "title": "3-Dimensional Bioprinting of a Tendon Stem Cell-Derived Exosomes Loaded Scaffold to Bridge the Unrepairable Massive Rotator Cuff Tear",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "41974952",
+      "title": "Photosensitive and extracellular matrix-mimicking hydrogels promote the tendon-bone healing in rotator cuff injury",
+      "reason": "off-topic keyword: stem cell, nanoparticle, nanoparticles"
+    },
+    {
+      "pmid": "39077836",
+      "title": "The addition of mesenchymal stem cells in a bioabsorbable scaffold does not enhance tendon healing after a repair of rotator cuff tear",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "14689169",
+      "title": "Boundary conditions at the tendon-bone interface",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "30622234",
+      "title": "A Collagen and Silk Scaffold for Improved Healing of the Tendon and Bone Interface in a Rabbit Model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "36328126",
+      "title": "Bioprinted living tissue constructs with layer-specific, growth factor-loaded microspheres for improved enthesis healing of a rotator cuff",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "33667131",
+      "title": "Hierarchically Demineralized Cortical Bone Combined With Stem Cell-Derived Extracellular Matrix for Regeneration of the Tendon-Bone Interface",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "36674753",
+      "title": "Effect of Octacalcium Phosphate Crystals on the Osteogenic Differentiation of Tendon Stem/Progenitor Cells In Vitro",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "31090359",
+      "title": "[Electrospun polycaprolactone/collagen type Ⅰnanofibers oriented patch for rotator cuff repairing]",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "33854552",
+      "title": "Fibrin Glue-Kartogenin Complex Promotes the Regeneration of the Tendon-Bone Interface in Rotator Cuff Injury",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "26371340",
+      "title": "Regeneration of Full-Thickness Rotator Cuff Tendon Tear After Ultrasound-Guided Injection With Umbilical Cord Blood-Derived Mesenchymal Stem Cells in a Rabbit Model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "22405331",
+      "title": "Allogenous tendon stem/progenitor cells in silk scaffold for functional shoulder repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "41827980",
+      "title": "Validation of Three-Dimensional Magnetic Resonance Imaging-Based Volumetric Quantification for Fatty Infiltration in a Rabbit Model of Chronic Rotator Cuff Tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "41838567",
+      "title": "Low-Intensity Pulsed Ultrasound Combined With Mild Hyperthermia Can Promote the Healing of Rotator Cuff Injuries in a Rabbit Model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "37027927",
+      "title": "Radial extracorporeal shockwave therapy reduces pain and promotes proximal tendon healing after rotator cuff repair: Randomized clinical trial",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "16148361",
+      "title": "Subscapularis tendon tears",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "38657023",
+      "title": "The subacromial bursa modulates tendon healing after rotator cuff injury in rats",
+      "reason": "off-topic keyword: drug delivery"
+    },
+    {
+      "pmid": "28910993",
+      "title": "Transtendon repair in partial articular supraspinatus tendon tear",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "30269221",
+      "title": "Functional outcomes and repair integrity after arthroscopic repair of partial articular supraspinatus tendon avulsion",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "22926748",
+      "title": "Retraction of supraspinatus muscle and tendon as predictors of success of rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "37596153",
+      "title": "Contrast-Enhanced Ultrasound-Assessed Supraspinatus Muscle Perfusion Indicates Better Tissue Vitality and Outcome After Supraspinatus Tendon Repair and Subacromial Decompression",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "38521207",
+      "title": "Fascia Lata Autografts Achieve Interface Healing With the Supraspinatus Muscle Histologically and Mechanically in a Rat Supraspinatus Tendon Reconstruction Model for Massive Irreparable Rotator Cuff Tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "30322753",
+      "title": "Clinical and structural outcome twenty years after repair of isolated supraspinatus tendon tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "39189009",
+      "title": "Exosomes derived from bone marrow mesenchymal stem cell preconditioned by low-intensity pulsed ultrasound stimulation promote bone-tendon interface fibrocartilage regeneration and ameliorate rotator cuff fatty infiltration",
+      "reason": "off-topic keyword: stem cell, exosome, fatty infiltration"
+    },
+    {
+      "pmid": "35638644",
+      "title": "Tendon transfers for massive rotator cuff tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "19499278",
+      "title": "Long-term clinical and MRI results of open repair of the supraspinatus tendon",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "35931330",
+      "title": "Review of human supraspinatus tendon mechanics. Part I: fatigue damage accumulation and failure",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "36105656",
+      "title": "Comparison of Open Versus Arthroscopic Repair for Subscapularis Tendon Tears With or Without Concomitant Supraspinatus Tendon Tears",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "38641016",
+      "title": "Editorial Commentary: Collagen Bridging of Massive Rotator Cuff Tears Using Fascia Lata Autograft Could Provide a Lasting Solution",
+      "reason": "off-topic keyword: stem cell, fatty infiltration"
+    },
+    {
+      "pmid": "39007033",
+      "title": "Comparative effect of skeletal stem cells versus bone marrow mesenchymal stem cells on rotator cuff tendon-bone healing",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "26796791",
+      "title": "[PASTA-lesions--debridement versus repair]",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "36111482",
+      "title": "[Evaluation methods of postoperative healing of supraspinatus tendon tear]",
+      "reason": "off-topic keyword: film, films"
+    },
+    {
+      "pmid": "21277807",
+      "title": "Partial repair of irreparable supraspinatus tendon tears: clinical and radiographic evaluations at long-term follow-up",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "30534473",
+      "title": "SUPRASPINATUS TENDON PATHOMECHANICS: A CURRENT CONCEPTS REVIEW",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "36113007",
+      "title": "Compound betamethasone in the treatment of pain after supraspinatus tendon repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "7590588",
+      "title": "[Arthroscopic shoulder surgery]",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "20458629",
+      "title": "Infraspinatus and supraspinatus tendon strain explained using multiple regression models",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "39137415",
+      "title": "Supraspinatus Tendon Reconstruction Versus the Bridging Technique in a Rat Model: Histological, Biomechanical, and Functional Outcomes",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "35948188",
+      "title": "All-inside technique versus in situ transtendon repair for Ellman Ⅲ partial articular supraspinatus tendon avulsion",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "16691385",
+      "title": "Repair of large supraspinatus rotator-cuff defects by infraspinatus and subscapularis tendon transfers in a cadaver model",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "15525937",
+      "title": "Arthroscopic supraspinatus tendon repair using suture anchors and a modified Mason-Allen technique: an intra-articular approach",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "37323778",
+      "title": "Arthroscopic Repair of a High-Grade Partial Articular-Sided Subscapularis Tendon Tear Without Bursal-Sided Tendon Overtension",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "32324303",
+      "title": "Ultrasound Findings Aid Decisions to Repair Partial Articular Supraspinatus Tendon Avulsion",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "27106924",
+      "title": "Arthroscopic transtendon repair of partial articular-sided supraspinatus tendon avulsion",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "17478283",
+      "title": "Clinical outcome and tendon integrity of arthroscopic versus mini-open supraspinatus tendon repair: a magnetic resonance imaging-controlled matched-pair analysis",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "41730690",
+      "title": "Developmental, but not Homeostatic, Collagen V Expression Regulates Mature Murine Supraspinatus Tendon Structure, Function, and Gene Expression",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "36048528",
+      "title": "Manufacture of Soft-Hard Implants from Electrospun Filaments Embedded in 3D Printed Structures",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "37178969",
+      "title": "Factors associated with healing failure after early repair of acute, trauma-related rotator cuff tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "20851817",
+      "title": "Tissue engineered biological augmentation for tendon healing: a systematic review",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "15098375",
+      "title": "[Rotator cuff rupture]",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "35880149",
+      "title": "Growth Factor Expression During Healing in 3 Distinct Tendons",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "25950535",
+      "title": "Enhancement of acute tendon repair using chitosan matrix",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "17671017",
+      "title": "Magnetic resonance imaging of arthroscopic supraspinatus tendon repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "26268217",
+      "title": "Efficacy of supraspinatus tendon repair using mesenchymal stem cells along with a collagen I scaffold",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "36812065",
+      "title": "CORR Insights®: High Acromial Slope and Low Acromiohumeral Distance Increase the Risk of Retear of the Supraspinatus Tendon After Repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "29354473",
+      "title": "Aquarium Portal Technique for PASTA Lesion Repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "12382955",
+      "title": "Expression and enzymatic activity of MMP-2 during healing process of the acute supraspinatus tendon tear in rabbits",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "37864720",
+      "title": "The effect of medial shift of supraspinatus tendon on the glenohumeral joint motion-a cadaveric study",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "34325337",
+      "title": "Effects of purified exosome product on rotator cuff tendon-bone healing in vitro and in vivo",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "15726090",
+      "title": "Supraspinatus tendon composition remains altered long after tendon detachment",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "25784979",
+      "title": "Arthroscopic transtendinous repair of articular-sided pasta (partial articular supraspinatus tendon avulsion) injury",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "38527620",
+      "title": "Rapamycin facilitates healing of the tendon-bone interface in an aging rat model of chronic rotator cuff injury",
+      "reason": "off-topic keyword: rapamycin"
+    },
+    {
+      "pmid": "38357866",
+      "title": "A Combined Treatment of BMP2 and Soluble VEGFR1 for the Enhancement of Tendon-Bone Healing by Regulating Injury-Activated Skeletal Stem Cell Lineage",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "34141560",
+      "title": "Arthroscopic Repair of a PASTA of the Shoulder Using a Bursal Split",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "29552474",
+      "title": "All-Extra-articular Repair of Anterosuperior Rotator Cuff Tears",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "41456954",
+      "title": "Temporal Gene Expression Changes in Rotator Cuff Tendon Injury and Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "25733010",
+      "title": "The effect of granulocyte-colony stimulating factor on rotator cuff healing after injury and repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "38969983",
+      "title": "Comparison of the clinical efficacy and prognosis of the two techniques for treating partial articular-sided supraspinatus tendon tears under arthroscopy",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "23052118",
+      "title": "Increased levels of apoptosis and p53 in partial-thickness supraspinatus tendon tears",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "33546788",
+      "title": "Editorial Commentary: Shoulder Superior Capsular Reconstruction With Dermal Allograft Is Useful for Active Patients With Massive Irreparable Rotator Cuff Tear",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "21704473",
+      "title": "Why repair the subscapularis? A logical rationale",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "35438571",
+      "title": "Mesenchymal Stem Cells From a Hypoxic Culture Can Improve Rotator Cuff Tear Repair",
+      "reason": "off-topic keyword: stem cell, nanoparticle, nanoparticles"
+    },
+    {
+      "pmid": "17721701",
+      "title": "Light microscopic histology of supraspinatus tendon ruptures",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "23561483",
+      "title": "Long-term outcome for arthroscopic repair of partial articular-sided supraspinatus tendon avulsion",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "35387360",
+      "title": "In Vivo Static Retraction and Dynamic Elongation of Rotator Cuff Repair Tissue After Surgical Repair: A Preliminary Analysis at 3 Months",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "31042318",
+      "title": "Ultrasound-Guided Dry Needling of the Healthy Rat Supraspinatus Tendon Elicits Early Healing Without Causing Permanent Damage",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "38196879",
+      "title": "Arthroscopic \"Mini-Incision\" Transtendon Repair of Shoulder Partial Articular-Sided Supraspinatus Tendon Avulsion",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "30084210",
+      "title": "Genetic lineage tracing of targeted cell populations during enthesis healing",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35860441",
+      "title": "Comparison of two arthroscopic repair techniques for small-medium supraspinatus tendon tear: 1 triple-loaded vs 2 double-loaded metallic sutures anchors",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "19280209",
+      "title": "Perivascular cells of the supraspinatus tendon express both tendon- and stem cell-related markers",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "32818281",
+      "title": "Clinical Outcome of Transtendon Repair of Partial Articular Supraspinatus Tendon Avulsion Tear",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "37353825",
+      "title": "Intact revision rotator cuff repair stabilizes muscle atrophy and fatty infiltration after minimum follow up of two years",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "33738311",
+      "title": "Outcomes and Tendon Integrity After Arthroscopic Treatment for Articular-Sided Partial-Thickness Tears of the Supraspinatus Tendon: Results at Minimum 2-Year Follow-Up",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "32642826",
+      "title": "Autologous microfragmented adipose tissue reduces inflammatory and catabolic markers in supraspinatus tendon cells derived from patients affected by rotator cuff tears",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "16157853",
+      "title": "Contact area, contact pressure, and pressure patterns of the tendon-bone interface after rotator cuff repair",
+      "reason": "off-topic keyword: film"
+    },
+    {
+      "pmid": "36481456",
+      "title": "Fibrillar matrix, Echogenicity, Contour, Thickness, and Suture (FECTS) vs. Global: A comparison of 2 scales developed to assess ultrasound images post rotator cuff repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "37592455",
+      "title": "Assessment of a Synergistic Effect of Platelet-Rich Plasma and Stem Cell-Seeded Hydrogel for Healing of Rat Chronic Rotator Cuff Injuries",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "37698466",
+      "title": "Single-cell RNA sequencing reveals cellular and molecular heterogeneity in fibrocartilaginous enthesis formation",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "37981385",
+      "title": "Editorial Commentary: Bone Marrow Stimulation and Losartan Augmentation of Shoulder Rotator Cuff Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "39565093",
+      "title": "Kartogenin-Loaded Exosomes Derived From Bone Marrow Mesenchymal Stem Cells Enhance Chondrogenesis and Expedite Tendon Enthesis Healing in a Rat Model of Rotator Cuff Injury",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "39741471",
+      "title": "Injectable Fibrocartilage-Forming Cores Enhance Bone-Tendon Healing in a Rat Rotator Cuff Model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "39526494",
+      "title": "Inflammation-Responsive Functional Core-Shell Micro-Hydrogels Promote Rotator Cuff Tendon-To-Bone Healing by Recruiting MSCs and Immuno-Modulating Macrophages in Rats",
+      "reason": "off-topic keyword: stem cell, drug delivery"
+    },
+    {
+      "pmid": "40901255",
+      "title": "Research advances in mesenchymal stem cells and related therapies for rotator cuff tendon-to-bone healing",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "29763517",
+      "title": "Novel engineered tendon-fibrocartilage-bone composite with cyclic tension for rotator cuff repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "36777256",
+      "title": "Strategies for promoting tendon-bone healing: Current status and prospects",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "40847364",
+      "title": "Leptin receptor signaling mediates the distinct tendon-bone interface reconstruction in rotator cuff tears and osteoporosis-comorbid rotator cuff tears",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "34954379",
+      "title": "Hedgehog signaling underlying tendon and enthesis development and pathology",
+      "reason": "off-topic keyword: hedgehog"
+    },
+    {
+      "pmid": "39370691",
+      "title": "Engineered Tendon-Fibrocartilage-Bone Composite With Mechanical Stimulation for Augmentation of Rotator Cuff Repair: A Study Using an In Vivo Canine Model With a 6-Month Follow-up",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "18971048",
+      "title": "Keeping up with the literature: knee ligament, wrist triangular fibrocartilage tear, and suture bridge rotator cuff technique questions",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "35514830",
+      "title": "Enhancement of rotator cuff tendon-bone healing using combined aligned electrospun fibrous membranes and kartogenin",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "29195923",
+      "title": "Calcific tendonitis of the rotator cuff: From formation to resorption",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "37088163",
+      "title": "Structural and functional heterogeneity of mineralized fibrocartilage at the Achilles tendon-bone insertion",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "40548746",
+      "title": "Compressive Graft Fit Promotes Tendon-to-Bone Integration After Anterior Cruciate Ligament Reconstruction",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "40259663",
+      "title": "Porous Se@SiO2 nanoparticle composite hydrogels loaded with adipose stem cells improves the local microenvironment to promote rotator cuff tendon-bone healing in rats",
+      "reason": "off-topic keyword: stem cell, nanoparticle, nanoparticles"
+    },
+    {
+      "pmid": "41281634",
+      "title": "Multidimensional biomimetic strategy integrating structural, functional and biological cues for enhanced tendon-to-bone interface regeneration",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "37146960",
+      "title": "Targeting the hedgehog signaling pathway to improve tendon-to-bone integration",
+      "reason": "off-topic keyword: hedgehog"
+    },
+    {
+      "pmid": "20190378",
+      "title": "The development and morphogenesis of the tendon-to-bone insertion - what development can teach us about healing -",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "37979948",
+      "title": "Age-different BMSCs-derived exosomes accelerate tendon-bone interface healing in rotator cuff tears model",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "34400706",
+      "title": "Local anisotropy in mineralized fibrocartilage and subchondral bone beneath the tendon-bone interface",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "39326562",
+      "title": "M2 Macrophage-Derived Exosomes Promote Tendon-to-Bone Healing by Alleviating Cellular Senescence in Aged Rats",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "33888287",
+      "title": "Negative impact of disuse and unloading on tendon enthesis structure and function",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "37330074",
+      "title": "Cocktail-like gradient gelatin/hyaluronic acid bioimplant for enhancing tendon-bone healing in fatty-infiltrated rotator cuff injury models",
+      "reason": "off-topic keyword: stem cell, fatty infiltration"
+    },
+    {
+      "pmid": "40115882",
+      "title": "3D bioprinted multi-layered cell constructs with gradient core-shell interface for tendon-to-bone tissue regeneration",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35859385",
+      "title": "[Research progress of graft application in promoting rotator cuff tendon-bone healing]",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "12235350",
+      "title": "Special focus session. MR arthrography",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "37343332",
+      "title": "Fibrocartilage extracellular matrix augmented demineralized bone matrix graft repairs tendon-to-bone interface in a rabbit tendon reconstruction model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "41913328",
+      "title": "Localized Delivery of a Small Molecule Hedgehog Agonist via Poly(ε-caprolactone) Scaffolds Enhances Tendon-to-Bone Integration",
+      "reason": "off-topic keyword: hedgehog"
+    },
+    {
+      "pmid": "40703334",
+      "title": "Mesenchymal stem cell activity across a graded scaffold-hydrogel composite biomaterial for tendon-to-bone enthesis repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35355444",
+      "title": "Multiscale Hierarchical Architecture-Based Bioactive Scaffolds for Versatile Tissue Engineering",
+      "reason": "off-topic keyword: stem cell, silicate"
+    },
+    {
+      "pmid": "36474592",
+      "title": "Mesenchymal stem cells and their application to rotator cuff pathology: A meta-analysis of pre-clinical studies",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "31464099",
+      "title": "Preparation of Decellularized Triphasic Hierarchical Bone-Fibrocartilage-Tendon Composite Extracellular Matrix for Enthesis Regeneration",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "38370180",
+      "title": "Tendon stem cells seeded on dynamic chondroitin sulfate and chitosan hydrogel scaffold with BMP2 enhance tendon-to-bone healing",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "38364326",
+      "title": "Dual cross-linked COL1/HAp bionic gradient scaffolds containing human amniotic mesenchymal stem cells promote rotator cuff tendon-bone interface healing",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "36121701",
+      "title": "Effects of hindlimb unloading and subsequent reloading on the structure and mechanical properties of Achilles tendon-to-bone attachment",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "3693113",
+      "title": "The histology of tendon attachments to bone in man",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "28502669",
+      "title": "Biomimetic tendon extracellular matrix composite gradient scaffold enhances ligament-to-bone junction reconstruction",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "42108374",
+      "title": "Priming of Mesenchymal Stem Cells for Tendon Regeneration: Mechanisms and Clinical Translation",
+      "reason": "off-topic keyword: stem cell, extracellular vesicle"
+    },
+    {
+      "pmid": "38456645",
+      "title": "Effects of adipose-derived cell supplementation on tendon-bone healing in a rat model of chronic rotator cuff tear with suprascapular nerve injury",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "37068637",
+      "title": "Activating Mitochondrial Sirtuin 3 in Chondrocytes Alleviates Aging-Induced Fibrocartilage Layer Degeneration and Promotes Healing of Degenerative Rotator Cuff Injury",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "41773418",
+      "title": "ROS-Responsive Spatiotemporal Delivery System Targeting Tendon-Bone Interface for Rotator Cuff Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "25611186",
+      "title": "Effects of trypsinization and mineralization on intrasynovial tendon allograft healing to bone",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "7617385",
+      "title": "[Calcific tendinitis of the shoulder]",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "10966151",
+      "title": "Upper extremity injuries in the paediatric athlete",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "33533088",
+      "title": "The effect of estrogen-like compound on rotator cuff tendon healing in a murine model",
+      "reason": "off-topic keyword: estrogen"
+    },
+    {
+      "pmid": "24327550",
+      "title": "Human collagen-based multilayer scaffolds for tendon-to-bone interface tissue engineering",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "38522021",
+      "title": "A role for TGFβ signaling in Gli1+ tendon and enthesis cells",
+      "reason": "off-topic keyword: stem cell, hedgehog"
+    },
+    {
+      "pmid": "39833191",
+      "title": "Hedgehog signaling directs cell differentiation and plays a critical role in tendon enthesis healing",
+      "reason": "off-topic keyword: hedgehog"
+    },
+    {
+      "pmid": "30747435",
+      "title": "Augmentation of chronic rotator cuff healing using adipose-derived stem cell-seeded human tendon-derived hydrogel",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "26029341",
+      "title": "Stem cell therapy in the management of shoulder rotator cuff disorders",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "36563131",
+      "title": "Are the Pathologic Features of Enthesopathy, Tendinopathy, and Labral and Articular Disc Disease Related to Mucoid Degeneration? A Systematic Review",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "28736687",
+      "title": "Tissue-Engineered Tendon for Enthesis Regeneration in a Rat Rotator Cuff Model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "32227614",
+      "title": "Connexin 43 Is Necessary for Murine Tendon Enthesis Formation and Response to Loading",
+      "reason": "off-topic keyword: hedgehog"
+    },
+    {
+      "pmid": "21094406",
+      "title": "Imaging pediatric sports injuries: upper extremity",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "30979627",
+      "title": "Effect of Autologous Platelet-Rich Plasma and Gelatin Sponge for Tendon-to-Bone Healing After Rabbit Anterior Cruciate Ligament Reconstruction",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "18941736",
+      "title": "The effects of bone marrow or periosteum on tendon-to-bone tunnel healing in a rabbit model",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "27606597",
+      "title": "Tendon Reattachment to Bone in an Ovine Tendon Defect Model of Retraction Using Allogenic and Xenogenic Demineralised Bone Matrix Incorporated with Mesenchymal Stem Cells",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "28758368",
+      "title": "Composition and structure of porcine digital flexor tendon-bone insertion tissues",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "32369458",
+      "title": "Exosomes Derived from Bone Marrow Stromal Cells (BMSCs) Enhance Tendon-Bone Healing by Regulating Macrophage Polarization",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "40993702",
+      "title": "Optimal timing of bone marrow aspiration concentrate injection for tendon-bone healing in a chronic rat rotator cuff tear model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "36969698",
+      "title": "Development of three-layer collagen scaffolds to spatially direct tissue-specific cell differentiation for enthesis repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "34336835",
+      "title": "Type II Collagen Sponges Facilitate Tendon Stem/Progenitor Cells to Adopt More Chondrogenic Phenotypes and Promote the Regeneration of Fibrocartilage-Like Tissues in a Rabbit Partial Patellectomy Model",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "35757032",
+      "title": "Exosomes derived from magnetically actuated bone mesenchymal stem cells promote tendon-bone healing through the miR-21-5p/SMAD7 pathway",
+      "reason": "off-topic keyword: stem cell, exosome, nanoparticle, nanoparticles"
+    },
+    {
+      "pmid": "36943262",
+      "title": "Dynamic Superior Capsular Reconstruction for Irreparable Massive Rotator Cuff Tears: Histologic Analysis in a Rat Model and Short-term Clinical Evaluation",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "33715375",
+      "title": "Gradient Biomineralized Silk Fibroin Nanofibrous Scaffold with Osteochondral Inductivity for Integration of Tendon to Bone",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "36879794",
+      "title": "Exosomes from CD133+ human urine-derived stem cells combined adhesive hydrogel facilitate rotator cuff healing by mediating bone marrow mesenchymal stem cells",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "2323148",
+      "title": "Acromial enthesopathy and rotator cuff tear. A radiologic and histologic postmortem investigation of the coracoacromial arch",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "27282111",
+      "title": "The Effect of Purified Human Bone Marrow-Derived Mesenchymal Stem Cells on Rotator Cuff Tendon Healing in an Athymic Rat",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35386315",
+      "title": "Engineering an enthesis-like graft for rotator cuff repair: An approach to fabricate highly biomimetic scaffold capable of zone-specifically releasing stem cell differentiation inducers",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "26824451",
+      "title": "TOB1 Deficiency Enhances the Effect of Bone Marrow-Derived Mesenchymal Stem Cells on Tendon-Bone Healing in a Rat Rotator Cuff Repair Model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "25245131",
+      "title": "Inhibition of 5-LOX, COX-1, and COX-2 increases tendon healing and reduces muscle fibrosis and lipid accumulation after rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "32514393",
+      "title": "Three-dimensional printed multiphasic scaffolds with stratified cell-laden gelatin methacrylate hydrogels for biomimetic tendon-to-bone interface engineering",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "39589737",
+      "title": "The 2024 Kappa Delta Young Investigator Award: Leveraging Insights From Development to Improve Adult Repair: Hedgehog Signaling as a Master Regulator of Enthesis Fibrocartilage Formation",
+      "reason": "off-topic keyword: drug delivery, hedgehog"
+    },
+    {
+      "pmid": "22491821",
+      "title": "Rotator cuff regeneration using a bioabsorbable material with bone marrow-derived mesenchymal stem cells in a rabbit model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "26599628",
+      "title": "TGIF1 Gene Silencing in Tendon-Derived Stem Cells Improves the Tendon-to-Bone Insertion Site Regeneration",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "15111904",
+      "title": "Fibrous cartilage in the rotator cuff: A pathogenetic mechanism of tendon tear?",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "35960057",
+      "title": "Expression and distribution pattern of aggrecanases and miR-140s in the thickened synovia of shoulder joints in rotator cuff tears: A retrospective observational study",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "16464555",
+      "title": "An overview of MR arthrography with emphasis on the current technique and applicational hints and tips",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "26141957",
+      "title": "Gdf5 progenitors give rise to fibrocartilage cells that mineralize via hedgehog signaling to form the zonal enthesis",
+      "reason": "off-topic keyword: hedgehog"
+    },
+    {
+      "pmid": "41761976",
+      "title": "Insulin-Like Growth Factor 1 in Exosomes Derived from Adipose-Derived Stem Cells Promotes Tendon-Bone Healing in Rotator Cuff Injuries",
+      "reason": "off-topic keyword: stem cell, exosome"
+    },
+    {
+      "pmid": "19772670",
+      "title": "Graft healing in anterior cruciate ligament reconstruction",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "8997905",
+      "title": "Structure and ultrastructure of the bone/ligament junction",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "33437635",
+      "title": "Effect of book-shaped acellular tendon scaffold with bone marrow mesenchymal stem cells sheets on bone-tendon interface healing",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "21335341",
+      "title": "Bone marrow-derived mesenchymal stem cells transduced with scleraxis improve rotator cuff healing in a rat model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "26443819",
+      "title": "Scleraxis is required for the development of a functional tendon enthesis",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "18449120",
+      "title": "Crystal-associated synovitis- ultrasonographic feature and clinical correlation",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "20882636",
+      "title": "Mesenchymal stem cell-dependent formation of heterotopic tendon-bone insertions (osteotendinous junctions)",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "40728262",
+      "title": "Histological Study of the Normal Proximal Third Interosseus Muscle Enthesis in the Equine Pelvic Limb",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "33801860",
+      "title": "Effect of Freshly Isolated Bone Marrow Mononuclear Cells and Cultured Bone Marrow Stromal Cells in Graft Cell Repopulation and Tendon-Bone Healing after Allograft Anterior Cruciate Ligament Reconstruction",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "32334201",
+      "title": "Functional decellularized fibrocartilaginous matrix graft for rotator cuff enthesis regeneration: A novel technique to avoid in-vitro loading of cells",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "33136424",
+      "title": "Application of Autogenous Urine-Derived Stem Cell Sheet Enhances Rotator Cuff Healing in a Canine Model",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "36802867",
+      "title": "A Knitted PET Patch Enhances the Maturation of Regenerated Tendons in Bridging Reconstruction of Massive Rotator Cuff Tears in a Rabbit Model",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "41695772",
+      "title": "ROS-triggered smart hydrogel adhesives for modulating the inflammatory microenvironment and promoting tendon-bone interface regeneration",
+      "reason": "off-topic keyword: nanoparticle, nanoparticles"
+    },
+    {
+      "pmid": "26636672",
+      "title": "Preparation and Characterization of a Novel Decellularized Fibrocartilage \"Book\" Scaffold for Use in Tissue Engineering",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "11895112",
+      "title": "Three-dimensional reconstructions of the Achilles tendon insertion in man",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "20400753",
+      "title": "Stem cells genetically modified with the developmental gene MT1-MMP improve regeneration of the supraspinatus tendon-to-bone insertion site",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "28688825",
+      "title": "Three-Dimensional Bio-Printed Scaffold Sleeves With Mesenchymal Stem Cells for Enhancement of Tendon-to-Bone Healing in Anterior Cruciate Ligament Reconstruction Using Soft-Tissue Tendon Graft",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "20846766",
+      "title": "Mechanisms of rotator cuff tendinopathy: intrinsic, extrinsic, or both?",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "40809349",
+      "title": "SHED-derived exosome-mimetics promotes rotator cuff tendon-bone healing via macrophage immunomodulation through NF-κB suppression and autophagy activation",
+      "reason": "off-topic keyword: stem cell, exosome, nanoparticle"
+    },
+    {
+      "pmid": "19293165",
+      "title": "Vascularity and tendon pathology in the rotator cuff: a review of literature and implications for rehabilitation and surgery",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "1934098",
+      "title": "The vascularity of the rotator cuff",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "27535257",
+      "title": "Tendon Homeostasis in Hypercholesterolemia",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "31093655",
+      "title": "Immunohistochemical features of rotator cuff tendinopathy",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "32010194",
+      "title": "Biology of Tendon Stem Cells and Tendon in Aging",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "34042553",
+      "title": "Characterization of murine subacromial bursal-derived cells",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "27554609",
+      "title": "Rotator cuff repair: a review of surgical techniques, animal models, and new technologies under development",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "40088076",
+      "title": "Mitochondria Isolated From Bone Mesenchymal Stem Cells Restrain Muscle Disuse Atrophy and Fatty Infiltration After Rotator Cuff Tears",
+      "reason": "off-topic keyword: stem cell, fatty infiltration"
+    },
+    {
+      "pmid": "38599194",
+      "title": "Considering the Cellular Landscape in Marrow Stimulation Techniques for Cartilage Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "35815483",
+      "title": "[Arthroscopic Transosseous Rotator Cuff Repair: First Experience]",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "42119938",
+      "title": "An Icariin-Loaded PCL Electrospun Scaffold for Enhanced Tendon-Bone Healing in Rotator Cuff Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "33418763",
+      "title": "Regenerative Engineering of the Rotator Cuff of the Shoulder",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "34754735",
+      "title": "Arthroscopic Biological Augmentation for Massive Rotator Cuff Tears: The Biceps-Cuff-Bursa Composite Repair",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "31808573",
+      "title": "Beige FAPs Transplantation Improves Muscle Quality and Shoulder Function After Massive Rotator Cuff Tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "22091372",
+      "title": "Correlation between Rotator Cuff Tears and Systemic Atherosclerotic Disease",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "38576016",
+      "title": "Investigation of the pressure value while performing biceps tenodesis for superior capsuler reconstruction",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "26036250",
+      "title": "Characterization of bursa subacromialis-derived mesenchymal stem cells",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "31799698",
+      "title": "Rotator Cuff Fibro-Adipogenic Progenitors Demonstrate Highest Concentration, Proliferative Capacity, and Adipogenic Potential Across Muscle Groups",
+      "reason": "off-topic keyword: stem cell, fatty infiltration"
+    },
+    {
+      "pmid": "34141532",
+      "title": "Arthroscopic Bursa-Augmented Rotator Cuff Repair: A Vasculature-preserving Technique for Subacromial Bursal Harvest and Tendon Augmentation",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "32305423",
+      "title": "Intraoperative and In Vitro Classification of Subacromial Bursal Tissue",
+      "reason": "off-topic keyword: stem cell, fatty infiltration"
+    },
+    {
+      "pmid": "17361872",
+      "title": "[Shoulder arthroscopy. Partial thickness tears of the rotator cuff]",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "38180714",
+      "title": "Human umbilical cord mesenchymal stem cells overexpressing RUNX1 promote tendon-bone healing by inhibiting osteolysis, enhancing osteogenesis and promoting angiogenesis",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "27872990",
+      "title": "Blood supply of the subacromial bursa and rotator cuff tendons on the bursal side",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "26775747",
+      "title": "Association of synovial inflammation and inflammatory mediators with glenohumeral rotator cuff pathology",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "39156865",
+      "title": "A significant difference of synovial mast cells in synovium from rotator cuff arthropathy compared to rotator cuff tears: A histological pilot study",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "26776943",
+      "title": "Advanced glycation end products in idiopathic frozen shoulders",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "20962189",
+      "title": "Effect of early and delayed mechanical loading on tendon-to-bone healing after anterior cruciate ligament reconstruction",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "26670924",
+      "title": "Angiopoietin-like 4 promotes angiogenesis in the tendon and is increased in cyclically loaded tendon fibroblasts",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "41353067",
+      "title": "The Use of Diagnostic Ultrasound for the Assessment of Rotator Cuff Tendinopathy: A Systematic Review",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "28145949",
+      "title": "Histological Evidence of Muscle Degeneration in Advanced Human Rotator Cuff Disease",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "31784382",
+      "title": "Beige fibro-adipogenic progenitor transplantation reduces muscle degeneration and improves function in a mouse model of delayed repair of rotator cuff tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "33080333",
+      "title": "Superior Capsular Reconstruction Using Dermal Allograft Is a Safe and Effective Treatment for Massive Irreparable Rotator Cuff Tears: 2-Year Clinical Outcomes",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "2323147",
+      "title": "The microvascular pattern of the supraspinatus tendon",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "28786534",
+      "title": "Muscle stem cell activation in a mouse model of rotator cuff injury",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "15999280",
+      "title": "Adhesive capsulitis: sonographic changes in the rotator cuff interval with arthroscopic correlation",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "2323150",
+      "title": "Pathology and pathogenesis of bursal-side rotator cuff tears viewed from en bloc histologic sections",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "31129749",
+      "title": "Histological incorporation of acellular dermal matrix in the failed superior capsule reconstruction of the shoulder",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "23396883",
+      "title": "Bedside ultrasonography of musculoskeletal complications in brain injured patients",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "33708369",
+      "title": "Relationship between long head of the biceps tendon histopathology and long-term functional results in smokers. A time to reevaluate the Bonar score?",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "35288845",
+      "title": "Intra-femoral tunnel graft lengths less than 20 mm do not predispose to early graft failure, inferior outcomes or poor function. A prospective clinico-radiological comparative study",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "20829415",
+      "title": "In vivo visualization of vascular patterns of rotator cuff tears using contrast-enhanced ultrasound",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "32939486",
+      "title": "The unstable os acromiale: a cause of pain in the young athlete",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "21792342",
+      "title": "Effect of angiogenesis-related cytokines on rotator cuff disease: the search for sensitive biomarkers of early tendon degeneration",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "11883540",
+      "title": "Evaluation of calcific tendonitis of the rotator cuff: role of color Doppler ultrasonography",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "18786837",
+      "title": "Biceps tendinitis in chronic rotator cuff tears: a histologic perspective",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "35572442",
+      "title": "Evaluation of hypervascularity in synovitis of the shoulder using ultrasound: comparison of preoperative ultrasound findings and intraoperative arthroscopic findings",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "41007187",
+      "title": "Superior Capsule Reconstruction Graft Selection: The Influence of Biological Properties of Grafts on Healing and Re-Tearing",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "28196035",
+      "title": "Perivascular Stem Cells Diminish Muscle Atrophy Following Massive Rotator Cuff Tears in a Small Animal Model",
+      "reason": "off-topic keyword: stem cell, fatty infiltration"
+    },
+    {
+      "pmid": "37213978",
+      "title": "Underlying Subclavian Artery Occlusion Initially Misdiagnosed in Weightlifter Using Anabolic Steroids: A Case Report and Review of Literature",
+      "reason": "off-topic keyword: testosterone"
+    },
+    {
+      "pmid": "20920836",
+      "title": "A biomechanical comparison of the pullout strength of No. 2 FiberWire suture and 2-mm FiberWire tape in bovine rotator cuff tendons",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "12637434",
+      "title": "Microcirculation associated with degenerative rotator cuff lesions. In vivo assessment with orthogonal polarization spectral imaging during arthroscopy of the shoulder",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "11398859",
+      "title": "Vascular endothelial growth factor (VEGF) expression in the subacromial bursa is increased in patients with impingement syndrome",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "28002923",
+      "title": "Tendinopathic supraspinatus tenocytes may have a neuroendocrine-like function, secreting CGRP, SP and VEGF: a pilot immunohistochemistry study",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "9830547",
+      "title": "Operative treatment of displaced proximal humeral fractures: two-year results in 99 cases",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "29637083",
+      "title": "Osseous Vascularity of the Medial Elbow After Ulnar Collateral Ligament Reconstruction: A Comparison of the Docking and Modified Jobe Techniques",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "12678373",
+      "title": "Involvement of the subacromial bursa in impingement syndrome of the shoulder as judged by expression of tenascin-C and histopathology",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "15244320",
+      "title": "Power Doppler analysis of tendon vascularization",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "29064550",
+      "title": "Process of neovascularisation compared with pain intensity in tendinopathy of the long head of the biceps brachii tendon associated with concomitant shoulder disorders, after arthroscopic treatment. Microscopic evaluation supported by immunohistochemical",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "39175656",
+      "title": "Intramedullary Nailing Technique for Proximal Humeral Fractures Using a Straight Antegrade Nail with Locking Tuberosity Fixation",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "9883421",
+      "title": "Transacromial approach to obtain fusion of unstable os acromiale",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "9297242",
+      "title": "[4-fragment fractures of the proximal humerus. Alternative strategies for surgical treatment]",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "36874651",
+      "title": "Re-Tear Rates Following Rotator Cuff Repair Surgery",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "36567014",
+      "title": "Clinical outcomes and tendon lengthening after arthroscopic rotator cuff repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "24084435",
+      "title": "Fatty infiltration and rotator cuff atrophy",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "25137495",
+      "title": "Tears of the rotator cuff. Causes--diagnosis--treatment",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "39420970",
+      "title": "Arthroscopic Repair of Rotator Cuff Tears in Older Adults: A Retrospective Case-Series Study",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "34988632",
+      "title": "Biceps-incorporating rotator cuff repair with footprint medialization in large-to-massive rotator cuff tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "40454124",
+      "title": "Antegrade Supraspinatus Advancement Yields Promising Clinical and Structural Outcomes for Retracted Irreducible Rotator Cuff Tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "39914736",
+      "title": "Predicting rotator cuff retear after arthroscopic repair: a lipoprotein-based model",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "28255656",
+      "title": "Influence of patient and diagnostic parameters on reported retear rates after arthroscopic rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "37736603",
+      "title": "Structural Musculotendinous Parameters That Predict Failed Tendon Healing After Rotator Cuff Repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "31658873",
+      "title": "Long-term clinical and imaging outcomes after primary repair of small- to medium-sized rotator cuff tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "38681467",
+      "title": "Dermal Allograft Augmentation for Large and Massive Rotator Cuff Tears and Revisions: A Case Series",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "31204180",
+      "title": "Clinical and radiological outcomes of osteoarthritis twenty years after rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "28194577",
+      "title": "What can be seen after rotator cuff repair: a brief review of diagnostic imaging findings",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "37469501",
+      "title": "REASSESSMENT OF FATTY INFILTRATION BY MAGNETIC RESONANCE TEN YEARS AFTER ROTATOR CUFF INJURY REPAIR",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "39733975",
+      "title": "Global Fatty Degeneration Index on Preoperative Magnetic Resonance Imaging Predicts Early Postoperative Shoulder Stiffness at 3 Months After Primary Rotator Cuff Repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "28153683",
+      "title": "Supraspinatus muscle occupation ratio predicts rotator cuff reparability",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "34136861",
+      "title": "Ultrasound shear wave elastography and its association with rotator cuff tear characteristics",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "30885179",
+      "title": "Pre-operative factors correlated with arthroscopic reparability of large-to-massive rotator cuff tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "40486797",
+      "title": "The association between tendon quality and clinical outcomes in rotator cuff repair",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "35775586",
+      "title": "Quantitative Magnetic Resonance Imaging measurement of muscle atrophy and fatty degeneration after arthroscopic rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "24496508",
+      "title": "Preoperative factors affecting footprint coverage in rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "31012813",
+      "title": "Preoperative MRI Shoulder Findings Associated with Clinical Outcome 1 Year after Rotator Cuff Repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "39222249",
+      "title": "Influence of statin use on progression of postoperative fatty infiltration in the arthroscopic rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "38113300",
+      "title": "Longitudinal Changes in Overall 3D Supraspinatus Muscle Volume and Intramuscular Fatty Infiltration After Arthroscopic Rotator Cuff Repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "41938885",
+      "title": "Type III Sugaya Classification after Rotator Cuff Repair: Preoperative Risk Factors and Progression to Retear",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "31243524",
+      "title": "Arthroscopic rotator cuff repair with or without suprascapular nerve decompression in posterosuperior massive rotator cuff tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "39101731",
+      "title": "Effects of Quality of Integrity on Clinical and Structural Outcomes of Rotator Cuff Repair: A Retrospective Cohort Study of 504 Cases",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "27453346",
+      "title": "Use of grafts in rotator cuff re-rupture",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "35399092",
+      "title": "Clinical effect of arthroscopic long head of biceps transfer and tenodesis on irreparable rotator cuff tear",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "21773831",
+      "title": "Conventional rotator cuff repair complemented by the aid of mononuclear autologous stem cells",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "36317346",
+      "title": "Arthroscopic biceps augmentation does not improve clinical outcomes during incomplete repair of large to massive rotator cuff tears",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "32555097",
+      "title": "Two rotator cuff tear repair techniques for sovraspinatus tendon tear: transosseous sharc-ft vs single row repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "39588316",
+      "title": "Risk factors for healing failure after arthroscopic rotator cuff repair in small to medium-sized tears: a retrospective cohort study",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "35007748",
+      "title": "Functional and radiologic results of the crimson duvet procedure in rotator cuff treatment: a randomized controlled clinical trial",
+      "reason": "off-topic keyword: stem cell"
+    },
+    {
+      "pmid": "38323991",
+      "title": "Is 3D Quantitative MRI the Next Tool to Evaluate Rotator Cuff Musculature and Other Muscle Pathology?: Commentary on an article by Junjie Xu, MD, PhD, et al.: \"Longitudinal Changes in Overall 3D Supraspinatus Muscle Volume and Intramuscular Fatty Infiltration After Arthroscopic Rotator Cuff Repair\"",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "26189808",
+      "title": "Comparing surgical repair with conservative treatment for degenerative rotator cuff tears: a randomized controlled trial",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "33248273",
+      "title": "Surgical rotator cuff muscle biopsies: are they representative of overall muscle quality?",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "34636949",
+      "title": "Preoperative rotator cuff tendon integrity, tear size, and muscle atrophy and fatty infiltration are associated with structural outcomes of arthroscopic revision rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "32850028",
+      "title": "Clinical and Imaging Outcomes After Revision Open Rotator Cuff Repair: A Retrospective Review of a Midterm Follow-Up Study",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "22707747",
+      "title": "Magnetic resonance imaging identification of rotator cuff retears after repair: interobserver and intraobserver agreement",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "38989344",
+      "title": "Accuracy of Clinical Suspicion for Rotator Cuff Tears by Orthopedic Surgeons When MRI Was Ordered on Initial Visits: Should Physical Therapy Be Mandated by Insurance Before MRI?",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "35141678",
+      "title": "Presurgical tear characteristics and estimated shear modulus as predictors of repair integrity and shoulder function one year after rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "35043666",
+      "title": "Utility of Preoperative Shear-Wave Elastography of the Supraspinatus Muscle for Predicting Successful Rotator Cuff Repair: A Prospective Observational Study With MRI Correlation",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "28339286",
+      "title": "Advantages of Arthroscopic Rotator Cuff Repair With a Transosseous Suture Technique: A Prospective Randomized Controlled Trial",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    },
+    {
+      "pmid": "26865396",
+      "title": "Reversibility of Supraspinatus Muscle Atrophy in Tendon-Bone Healing After Arthroscopic Rotator Cuff Repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "36276423",
+      "title": "Association of Preoperative Vitamin D Deficiency With Retear Rate and Early Pain After Arthroscopic Rotator Cuff Repair: A Retrospective Cohort Study",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "27545050",
+      "title": "A randomized clinical trial to compare the effectiveness of rotator cuff repair with or without augmentation using porcine small intestine submucosa for patients with moderate to large rotator cuff tears: a pilot study",
+      "reason": "insufficient rotator cuff/tendon-to-bone relevance"
+    }
+  ],
+  "rejected_count": 524,
+  "minimum_required": 40,
+  "target_count": 55,
+  "maximum_allowed": 90,
+  "article_type": "biomechanical_study",
+  "passed": true,
+  "minimum_met": true,
+  "cache_used": true,
+  "cache_path": "D:\\AI_engineer\\ai_prompt\\sci5 (4)\\sci5\\outputs\\reference_cache\\reference_pool_biomechanical_study_e8a41b0138e8e770f059.json",
+  "cache_similarity": 1.0,
+  "pubmed_retrieval_count": 0,
+  "duplicate_count": 0
+}

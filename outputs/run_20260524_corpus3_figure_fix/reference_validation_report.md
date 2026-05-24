@@ -1,0 +1,391 @@
+# Reference Validation Report
+
+- Status: PASS
+- Article type: biomechanical_study
+- Retrieved count: 1220
+- Accepted references: 90
+- Required minimum: 40
+- Target count: 55
+- Cache used: yes
+- PubMed retrieval count: 0
+- Cache path: D:\AI_engineer\ai_prompt\sci5 (4)\sci5\outputs\reference_cache\reference_pool_biomechanical_study_b0a005d0d0d8897eec0c.json
+- Rejected references: 281
+
+## PubMed Query
+
+(("rotator cuff"[Title/Abstract]) AND ("fatty infiltration"[Title/Abstract]) AND (rapamycin[Title/Abstract] OR mTOR[Title/Abstract])) OR ((rapamycin[Title/Abstract]) AND (nanoparticle[Title/Abstract] OR nanoparticles[Title/Abstract] OR delivery[Title/Abstract]) AND tendon[Title/Abstract]) OR (("rotator cuff tear"[Title/Abstract]) AND ("fatty infiltration"[Title/Abstract] OR "muscle atrophy"[Title/Abstract])) OR (("rotator cuff"[Title/Abstract]) AND (PCL[Title/Abstract] OR PEG[Title/Abstract] OR polycaprolactone[Title/Abstract])) OR (("tendon-to-bone"[Title/Abstract] OR "tendon to bone"[Title/Abstract]) AND (rapamycin[Title/Abstract] OR nanoparticle[Title/Abstract])) OR (("rotator cuff"[Title/Abstract]) AND (MRI[Title/Abstract] OR "signal-to-noise quotient"[Title/Abstract] OR SNQ[Title/Abstract])) OR (("rotator cuff"[Title/Abstract]) AND (biomechanical[Title/Abstract] OR stiffness[Title/Abstract] OR "maximum load"[Title/Abstract])) OR ((adipogenesis[Title/Abstract] OR PPAR[Title/Abstract] OR "C/EBP"[Title/Abstract]) AND (rapamycin[Title/Abstract] OR mTOR[Title/Abstract])) OR ((supraspinatus[Title/Abstract]) AND ("fatty infiltration"[Title/Abstract] OR atrophy[Title/Abstract])) OR ((rapamycin[Title/Abstract]) AND ("controlled release"[Title/Abstract] OR sustained-release[Title/Abstract]) AND nanoparticle[Title/Abstract])
+
+## Accepted References
+- PMID 39732387: Metformin inhibits muscle atrophy through the PI3K/AKT/mTOR pathway in a rat model of acute rotator cuff tears
+- PMID 23239524: mTOR regulates fatty infiltration through SREBP-1 and PPARγ after a combined massive rotator cuff tear and suprascapular nerve injury in rats
+- PMID 39704218: NEDD4 enhances bone‑tendon healing in rotator cuff tears by reducing fatty infiltration
+- PMID 25974842: Rat rotator cuff muscle responds differently from hindlimb muscle to a combined tendon-nerve injury
+- PMID 34421646: Transcriptional Time Course After Rotator Cuff Tear
+- PMID 25232080: Muscle gene expression patterns in human rotator cuff pathology
+- PMID 37626040: Suppressed Akt/GSK-3β/β-catenin signaling contributes to excessive adipogenesis of fibro-adipogenic progenitors after rotator cuff tears
+- PMID 37931903: Local Injection of Rapamycin-Loaded Pcl-Peg Nanoparticles for Enhanced Tendon Healing in Rotator Cuff Tears via Simultaneously Reducing Fatty Infiltration and Drug Toxicity
+- PMID 35430367: Evaluating the role of subacromial impingement in rotator cuff tendinopathy: development and analysis of a novel rat model
+- PMID 28470887: Rotator cuff muscle degeneration and tear severity related to myogenic, adipogenic, and atrophy genes in human muscle
+- PMID 26912283: Effect of Hypercholesterolemia on Fatty Infiltration and Quality of Tendon-to-Bone Healing in a Rabbit Model of a Chronic Rotator Cuff Tear: Electrophysiological, Biomechanical, and Histological Analyses
+- PMID 37027927: Radial extracorporeal shockwave therapy reduces pain and promotes proximal tendon healing after rotator cuff repair: Randomized clinical trial
+- PMID 39741475: Ezetimibe/Atorvastatin, a Treatment for Hyperlipidemia, Inhibits Supraspinatus Fatty Infiltration and Improves Bone-Tendon Interface Healing in a Rotator Cuff Tear Rat Model
+- PMID 39147270: Qualitative analysis of the supraspinatus muscle fatty infiltration on MRI: correlation of the tangent sign with Goutallier grade at the Y view and medial scapular border in large retracted rotator cuff tears
+- PMID 22733186: Does open repair of anterosuperior rotator cuff tear prevent muscular atrophy and fatty infiltration?
+- PMID 23642348: A comparative analysis of fatty infiltration and muscle atrophy in patients with chronic rotator cuff tears and suprascapular neuropathy
+- PMID 41162979: The effects of N-acetylcysteine and adipose-derived stem cells on tendon healing in chronic rotator cuff tears: a rabbit model study
+- PMID 36199502: Fatty infiltration in the intact supraspinatus tendon; a normal physiological response with increasing age and female gender
+- PMID 37524338: High-intensity interval training improves fatty infiltration in the rotator cuff through the β3 adrenergic receptor in mice
+- PMID 41644032: GLP-1 receptor agonist suppresses fatty infiltration while improving range of motion and electromyographic function in a chronic rotator cuff tear rat model
+- PMID 35079844: Ultrasound shear wave elastography-derived tissue stiffness is positively correlated with rotator cuff tear size and muscular degeneration
+- PMID 39101731: Effects of Quality of Integrity on Clinical and Structural Outcomes of Rotator Cuff Repair: A Retrospective Cohort Study of 504 Cases
+- PMID 37353825: Intact revision rotator cuff repair stabilizes muscle atrophy and fatty infiltration after minimum follow up of two years
+- PMID 34551499: Predicting the surgical reparability of large-to-massive rotator cuff tears by B-mode ultrasonography: a cross-sectional study
+- PMID 33930556: Inter-rater agreement of rotator cuff tendon and muscle magnetic resonance imaging parameters evaluated preoperatively and during the first postoperative year following rotator cuff repair
+- PMID 35101606: MRI-based 3-dimensional volumetric assessment of fatty infiltration and muscle atrophy in rotator cuff tears
+- PMID 27370531: Muscle atrophy and fatty infiltration in rotator cuff tears: Can surgery stop muscular degenerative changes?
+- PMID 34636949: Preoperative rotator cuff tendon integrity, tear size, and muscle atrophy and fatty infiltration are associated with structural outcomes of arthroscopic revision rotator cuff repair
+- PMID 36797741: Histological, radiological and clinical analysis of the supraspinatus tendon and muscle in rotator cuff tears
+- PMID 33888115: Atrophy patterns in isolated subscapularis lesions
+- PMID 35940739: Editorial Commentary: Rotator Cuff Repairs Fail at an Alarmingly High Rate During Long-Term Follow-Up: Graft Augmentation and Biologics May Improve Future Outcomes
+- PMID 39399772: The Suprascapular Artery as a Reference for the Evaluation of Supraspinatus Fatty Infiltration on Magnetic Resonance Imaging
+- PMID 36748092: Correlation of defect size with fatty infiltration on MRIs of rotator cuff tendinopathy
+- PMID 31536372: Changes of Supraspinatus Muscle Volume and Fat Fraction After Successful or Failed Arthroscopic Rotator Cuff Repair
+- PMID 28816895: Ten-Year Multicenter Clinical and MRI Evaluation of Isolated Supraspinatus Repairs
+- PMID 30885179: Pre-operative factors correlated with arthroscopic reparability of large-to-massive rotator cuff tears
+- PMID 26865396: Reversibility of Supraspinatus Muscle Atrophy in Tendon-Bone Healing After Arthroscopic Rotator Cuff Repair
+- PMID 32629749: Use sonoelastography to predict the reparability of large-to-massive rotator cuff tears
+- PMID 39137415: Supraspinatus Tendon Reconstruction Versus the Bridging Technique in a Rat Model: Histological, Biomechanical, and Functional Outcomes
+- PMID 18941855: Expression of atrophy mRNA relates to tendon tear size in supraspinatus muscle
+- PMID 24875732: Upregulation of transforming growth factor-β signaling in a rat model of rotator cuff tears
+- PMID 41123109: Fenofibrate Attenuates Rotator Cuff Muscle Fatty Infiltration via Modulation of the PPARα-FABP4 Pathway
+- PMID 39239471: Associations between fatty infiltration of rotator cuff muscles and tear size or location of rotator cuff tendon
+- PMID 32603896: Relationship between fatty infiltration and gene expression in patients with medium rotator cuff tear
+- PMID 38707576: Quantitative evaluation of natural progression of fatty infiltration and muscle atrophy in chronic rotator cuff tears without tear extension using magnetic resonance imaging
+- PMID 29750541: Fatty Infiltration Is a Prognostic Marker of Muscle Function After Rotator Cuff Tear
+- PMID 29264329: Knocking-out matrix metalloproteinase-13 exacerbates rotator cuff muscle fatty infiltration
+- PMID 40900878: Effect of alpha-tocopherol and OTR-4131 on muscle degeneration after rotator cuff tear in rats: An experimental protocol
+- PMID 19586809: Muscle fatty infiltration in rotator cuff tears: descriptive analysis of 1688 cases
+- PMID 28495576: Quantitative assessment of fatty infiltration and muscle volume of the rotator cuff muscles using 3-dimensional 2-point Dixon magnetic resonance imaging
+- PMID 20094853: Natural history of fatty infiltration and atrophy of the supraspinatus muscle in rotator cuff tears
+- PMID 32282238: Intramuscular Brown Fat Activation Decreases Muscle Atrophy and Fatty Infiltration and Improves Gait After Delayed Rotator Cuff Repair in Mice
+- PMID 30198747: A Mouse Model of Delayed Rotator Cuff Repair Results in Persistent Muscle Atrophy and Fatty Infiltration
+- PMID 38944373: Medial scapular body (MSB) Goutallier classification: MRI-based reliability and validity of evaluation of the Goutallier classification for grading fatty infiltration of the rotator cuff
+- PMID 28214172: Does successful rotator cuff repair improve muscle atrophy and fatty infiltration of the rotator cuff? A retrospective magnetic resonance imaging study performed shortly after surgery as a reference
+- PMID 29880227: Histological analysis and biomechanical evaluation of fatty infiltration after rotator cuff tear and suprascapular nerve injury in a rat model
+- PMID 29659428: Rotator Cuff Tear Morphologic Parameters at Magnetic Resonance Imaging: Relationship With Muscle Atrophy and Fatty Infiltration and Patient-Reported Function and Health-Related Quality of Life
+- PMID 31518157: Effect of Fatty Acid-Binding Protein 4 Inhibition on Rotator Cuff Muscle Quality: Histological, Biomechanical, and Biomolecular Analysis
+- PMID 40600994: Can radiologists and orthopaedic surgeons distinguish between traumatic and degenerative rotator cuff tears on MRI?
+- PMID 24981552: Chronic massive rotator cuff tear in rats: in vivo evaluation of muscle force and three-dimensional histologic analysis
+- PMID 39965725: Shear wave elastography can predict stiffness of supraspinatus musculotendinous unit earlier than fatty infiltration in a rat chronic rotator cuff tear model
+- PMID 38681467: Dermal Allograft Augmentation for Large and Massive Rotator Cuff Tears and Revisions: A Case Series
+- PMID 38810298: Double tendon transfer for massive rotator cuff tear: A case report
+- PMID 34136861: Ultrasound shear wave elastography and its association with rotator cuff tear characteristics
+- PMID 40301927: A new section of shoulder magnetic resonance imaging (MRI) used to assess the fat infiltration of the rotator cuff muscles
+- PMID 24211129: Rotator cuff tear imaging in patients over 70 years: specific MRI findings?
+- PMID 40361184: Suture tape anchors for enhancing healing in rotator cuff tears: a retrospective cohort study
+- PMID 17637406: Fatty infiltration of the torn rotator cuff worsens over time in a rabbit model
+- PMID 37223073: Effect of High-Intensity Interval Training on Fatty Infiltration After Delayed Rotator Cuff Repair in a Mouse Model
+- PMID 19818700: Musculotendinous infraspinatus ruptures: an overview
+- PMID 36745049: Effect of PARP-1 Inhibition on Rotator Cuff Healing: A Feasibility Study Using Veliparib in a Rat Model of Acute Rotator Cuff Repair
+- PMID 37449678: Influence of Vitamin D Deficiency on the Expression of Genes and Proteins in Patients With Medium Rotator Cuff Tears
+- PMID 27424252: Macroscopic and histologic evaluation of a rat model of chronic rotator cuff tear
+- PMID 29757693: A Rotator Cuff Tear Concomitant With Shoulder Stiffness Is Associated With a Lower Retear Rate After 1-Stage Arthroscopic Surgery
+- PMID 30403531: Supraspinatus Myotendinous Junction Injuries: MRI Findings and Prevalence
+- PMID 37770594: Superior humeral head osteophytes are associated with rotator cuff insufficiency in glenohumeral osteoarthritis: a retrospective analysis
+- PMID 40938084: GLP-1RA Reduces Supraspinatus Fatty Infiltration and Promotes Functional Recovery in a Rat Model of Rotator Cuff Repair
+- PMID 40088076: Mitochondria Isolated From Bone Mesenchymal Stem Cells Restrain Muscle Disuse Atrophy and Fatty Infiltration After Rotator Cuff Tears
+- PMID 39989144: The Glycogen Synthase Kinase-3 Inhibitor CHIR99021 Reduces Fatty Infiltration and Muscle Atrophy After Rotator Cuff Tears: An In Vitro Experiment and In Vivo Mouse Model
+- PMID 33330198: Evaluation of Muscular Atrophy and Fatty Infiltration Using Time-zero Magnetic Resonance Imaging as Baseline Data, After Rotator Cuff Repair
+- PMID 29765879: Quantitative Measurement of Muscle Atrophy and Fat Infiltration of the Supraspinatus Muscle Using Ultrasonography After Arthroscopic Rotator Cuff Repair
+- PMID 17337727: Fatty infiltration and atrophy of the rotator cuff do not improve after rotator cuff repair and correlate with poor functional outcome
+- PMID 17931904: Correlation of atrophy and fatty infiltration on strength and integrity of rotator cuff repairs: a study in thirteen patients
+- PMID 32654835: Correlation of Quantitative Versus Semiquantitative Measures of Supraspinatus Intramuscular Fatty Infiltration to Shoulder Range of Motion and Strength: A Pilot Study
+- PMID 39032686: Overexpression of PRDM16 improves muscle function after rotator cuff tears
+- PMID 37849244: Arthroscopic Repair of Large Subscapularis Tear Over the First Facet
+- PMID 37736603: Structural Musculotendinous Parameters That Predict Failed Tendon Healing After Rotator Cuff Repair
+- PMID 28781978: A Prospective, Quantitative Evaluation of Fatty Infiltration Before and After Rotator Cuff Repair
+- PMID 30080421: Contrast-Enhanced Ultrasound Determines Supraspinatus Muscle Atrophy After Cuff Repair and Correlates to Functional Shoulder Outcome
+- PMID 40022564: 3D Muscle Volume and 3D Fat Fraction After Successful and Failed Arthroscopic Rotator Cuff Repair at 5-Year Follow-up
+
+## Rejected References and Reasons
+- PMID 27160936: insufficient rapamycin/nanoparticle rotator cuff relevance (Immunobiological factors aggravating the fatty infiltration on tendons and muscles in rotator cuff lesions)
+- PMID 38586878: insufficient rapamycin/nanoparticle rotator cuff relevance (Metformin mitigates adipogenesis of fibro-adipogenic progenitors after rotator cuff tears via activating mTOR/ULK1-mediated autophagy)
+- PMID 30485753: insufficient rapamycin/nanoparticle rotator cuff relevance (The Rotator Cuff Healing Index: A New Scoring System to Predict Rotator Cuff Healing After Surgical Repair)
+- PMID 23040548: insufficient rapamycin/nanoparticle rotator cuff relevance (Epidemiology, natural history, and indications for treatment of rotator cuff tears)
+- PMID 24433628: insufficient rapamycin/nanoparticle rotator cuff relevance (Relationship between massive chronic rotator cuff tear pattern and loss of active shoulder range of motion)
+- PMID 20926731: insufficient rapamycin/nanoparticle rotator cuff relevance (Suprascapular neuropathy)
+- PMID 32241656: insufficient rapamycin/nanoparticle rotator cuff relevance (MR Imaging of the Rotator Cuff)
+- PMID 41243437: insufficient rapamycin/nanoparticle rotator cuff relevance (The Independent Effect of Nerve Injury and Tendon Injury on Rotator Cuff Fatty Infiltration)
+- PMID 37621014: off-topic keyword: hormone, parathyroid (Parathyroid Hormone Inhibits Fatty Infiltration and Muscle Atrophy After Rotator Cuff Tear by Browning of Fibroadipogenic Progenitors in a Rodent Model)
+- PMID 37588948: insufficient rapamycin/nanoparticle rotator cuff relevance (Muscle stem cells and rotator cuff injury)
+- PMID 32725671: insufficient rapamycin/nanoparticle rotator cuff relevance (Rotator cuff tear degeneration and the role of fibro-adipogenic progenitors)
+- PMID 26261789: missing metadata: doi (Muscle atrophy and fatty infiltration after an acute rotator cuff repair in a sheep model)
+- PMID 35099310: insufficient rapamycin/nanoparticle rotator cuff relevance (Monitoring Rotator Cuff Muscle Fatty Infiltration Progression by Magnetic Resonance Imaging T1 Mapping: Correlation With Direct Evaluation Findings in Rats)
+- PMID 40379125: insufficient rapamycin/nanoparticle rotator cuff relevance (Glycyrrhizin suppresses fatty infiltration following rotator cuff tear in mice)
+- PMID 27916191: insufficient rapamycin/nanoparticle rotator cuff relevance (The Rotator Cuff and the Superior Capsule: Why We Need Both)
+- PMID 37008964: insufficient rapamycin/nanoparticle rotator cuff relevance (Posterior Rotator Cuff Tears: Is Extracorporeal Shockwave Therapy a Risk Factor?)
+- PMID 32747057: insufficient rapamycin/nanoparticle rotator cuff relevance (Editorial Commentary: Rotator Cuff Tear: Know When Not to Operate So You Don't Make It Worse)
+- PMID 26261790: missing metadata: doi (Bone morphogenetic protein signaling in rotator cuff muscle atrophy and fatty infiltration)
+- PMID 39232106: insufficient rapamycin/nanoparticle rotator cuff relevance (Effect of polydeoxyribonucleotide and polynucleotide on rotator cuff healing and fatty infiltration in a diabetic rat model)
+- PMID 35638644: insufficient rapamycin/nanoparticle rotator cuff relevance (Tendon transfers for massive rotator cuff tears)
+- PMID 36341723: insufficient rapamycin/nanoparticle rotator cuff relevance (Effect of Fatty Infiltration of the Infraspinatus Muscle on Outcomes and Graft Failure After Arthroscopic Superior Capsule Reconstruction for Irreparable Posterosuperior Rotator Cuff Tears)
+- PMID 28139720: insufficient rapamycin/nanoparticle rotator cuff relevance (Inhibition of PDGFR signaling prevents muscular fatty infiltration after rotator cuff tear in mice)
+- PMID 39274280: insufficient rapamycin/nanoparticle rotator cuff relevance (Patch Augmentation in Arthroscopic Rotator Cuff Surgery-Review of Current Evidence and Newest Trends)
+- PMID 15887585: insufficient rapamycin/nanoparticle rotator cuff relevance (Management of irreparable rotator cuff tears and glenohumeral arthritis)
+- PMID 28461921: insufficient rapamycin/nanoparticle rotator cuff relevance (Classification of full-thickness rotator cuff lesions: a review)
+- PMID 25213828: insufficient rapamycin/nanoparticle rotator cuff relevance (Simvastatin reduces fibrosis and protects against muscle weakness after massive rotator cuff tear)
+- PMID 27554609: insufficient rapamycin/nanoparticle rotator cuff relevance (Rotator cuff repair: a review of surgical techniques, animal models, and new technologies under development)
+- PMID 32681307: insufficient rapamycin/nanoparticle rotator cuff relevance (Factors Influencing the Reparability and Healing Rates of Rotator Cuff Tears)
+- PMID 35042006: off-topic keyword: extracellular vesicle (Extracellular Vesicles Delivered by Injectable Collagen Promote Bone-Tendon Interface Healing and Prevent Fatty Degeneration of Rotator Cuff Muscle)
+- PMID 35150831: insufficient rapamycin/nanoparticle rotator cuff relevance (Early-stage inflammation changes in supraspinatus muscle after rotator cuff tear)
+- PMID 33428447: insufficient rapamycin/nanoparticle rotator cuff relevance (Retinoic Acid Receptor Agonists Suppress Muscle Fatty Infiltration in Mice)
+- PMID 38294674: insufficient rapamycin/nanoparticle rotator cuff relevance (Lower Trapezius Transfer for Irreparable Posterosuperior Rotator Cuff Tears)
+- PMID 27417738: insufficient rapamycin/nanoparticle rotator cuff relevance (Sonographic Visualization of the Rotator Cable in Patients With Symptomatic Full-Thickness Rotator Cuff Tears: Correlation With Tear Size, Muscular Fatty Infiltration and Atrophy, and Functional Outcome)
+- PMID 38810913: off-topic keyword: hormone, parathyroid (Parathyroid hormone promotes induction of beige adipocytes and reversibly ameliorates muscle quality and atrophy following chronic rotator cuff tear in a rat model)
+- PMID 38066535: insufficient rapamycin/nanoparticle rotator cuff relevance (Definition of irreparable rotator cuff tear: a scoping review of prospective surgical therapeutic trials to evaluate current practice)
+- PMID 26121952: off-topic keyword: estrogen (Effect of tamoxifen on fatty degeneration and atrophy of rotator cuff muscles in chronic rotator cuff tear: An animal model study)
+- PMID 6825349: missing metadata: doi (Rotator cuff tear. Diagnosis and treatment)
+- PMID 24947497: insufficient rapamycin/nanoparticle rotator cuff relevance (Does preoperative subscapularis fatty muscle infiltration really matter in anterosuperior rotator cuff tears repair outcomes? A prospective multicentric study)
+- PMID 32272021: off-topic keyword: exosome (Adipose Stem Cell-Derived Exosomes Decrease Fatty Infiltration and Enhance Rotator Cuff Healing in a Rabbit Model of Chronic Tears)
+- PMID 7552205: missing metadata: doi (Fatty infiltration of disrupted rotator cuff muscles)
+- PMID 38871046: insufficient rapamycin/nanoparticle rotator cuff relevance (Defining pseudoparalysis and pseudoparesis: a consensus study)
+- PMID 34571183: insufficient rapamycin/nanoparticle rotator cuff relevance (Aging Aggravates the Progression of Muscle Degeneration After Rotator Cuff Tears in Mice)
+- PMID 34757960: insufficient rapamycin/nanoparticle rotator cuff relevance (Immunologic Contributions Following Rotator Cuff Injury and Development of Cuff Tear Arthropathy)
+- PMID 37700364: insufficient rapamycin/nanoparticle rotator cuff relevance (Metformin increases the expression of proinflammatory cytokines and inhibits supraspinatus fatty infiltration)
+- PMID 39381410: missing metadata: authors (Correction: Obesity is associated with muscle atrophy in rotator cuff tear)
+- PMID 34779676: insufficient rapamycin/nanoparticle rotator cuff relevance (Rotator Cuff Tear Size Regulates Fibroadipogenic Progenitor Number and Gene Expression Profile in the Supraspinatus Independent of Patient Age)
+- PMID 36648900: insufficient rapamycin/nanoparticle rotator cuff relevance (Age- and Gender-Related Differences in the Morphology of Cuff Tear Arthropathy: A Cross Sectional Analysis)
+- PMID 28751092: insufficient rapamycin/nanoparticle rotator cuff relevance (The incidence and effect of fatty atrophy, positive tangent sign, and rotator cuff tears on outcomes after total shoulder arthroplasty)
+- PMID 29516107: insufficient rapamycin/nanoparticle rotator cuff relevance ([Reversed total shoulder arthroplasty in rotator cuff defect arthropathy])
+- PMID 36072503: off-topic keyword: estrogen, testosterone, hormone (Pharmacologic Enhancement of Rotator Cuff Repair: A Narrative Review)
+- PMID 40154759: insufficient rapamycin/nanoparticle rotator cuff relevance (Deteriorated Quality and Medial Retraction of Tendon After Acute Traumatic Rotator Cuff Tear Are Predictors of Retear After Arthroscopic Repair)
+- PMID 31138249: insufficient rapamycin/nanoparticle rotator cuff relevance (Identify differential gene expressions in fatty infiltration process in rotator cuff)
+- PMID 36375863: insufficient rapamycin/nanoparticle rotator cuff relevance (Surgery and Rotator Cuff Disease: A Review of the Natural History, Indications, and Outcomes of Nonoperative and Operative Treatment of Rotator Cuff Tears)
+- PMID 32919047: insufficient rapamycin/nanoparticle rotator cuff relevance (The inflammatory response of the supraspinatus muscle in rotator cuff tear conditions)
+- PMID 27129377: insufficient rapamycin/nanoparticle rotator cuff relevance (Morphologic Risk Factors in Predicting Symptomatic Structural Failure of Arthroscopic Rotator Cuff Repairs: Tear Size, Location, and Atrophy Matter)
+- PMID 36252788: insufficient rapamycin/nanoparticle rotator cuff relevance (The relationship between preoperative Goutallier stage and retear rates following posterosuperior rotator cuff repair: a systematic review)
+- PMID 27708737: insufficient rapamycin/nanoparticle rotator cuff relevance (Non-Operative Management of Rotator Cuff Tears)
+- PMID 28606641: insufficient rapamycin/nanoparticle rotator cuff relevance (Fatty infiltration of stage 1 or higher significantly compromises long-term healing of supraspinatus repairs)
+- PMID 34223409: insufficient rapamycin/nanoparticle rotator cuff relevance (Long-term results of partial repair for irreparable rotator cuff tear)
+- PMID 41907388: insufficient rapamycin/nanoparticle rotator cuff relevance (Risk factors for progression of supraspinatus tear size and fatty infiltration in nonsurgically treated rotator cuff tears)
+- PMID 26821958: insufficient rapamycin/nanoparticle rotator cuff relevance (Effect of Teres Minor Fatty Infiltration on Rotator Cuff Repair Outcomes)
+- PMID 18657743: insufficient rapamycin/nanoparticle rotator cuff relevance (Fatty infiltration does not progress after rotator cuff repair in a rabbit model)
+- PMID 24659197: insufficient rapamycin/nanoparticle rotator cuff relevance (Irreparable rotator cuff tears: a novel classification system)
+- PMID 30939247: insufficient rapamycin/nanoparticle rotator cuff relevance (Reduced mitochondrial lipid oxidation leads to fat accumulation in myosteatosis)
+- PMID 29955569: insufficient rapamycin/nanoparticle rotator cuff relevance (Arthroscopic Massive Rotator Cuff Repair and Techniques for Mobilization)
+- PMID 30890086: insufficient rapamycin/nanoparticle rotator cuff relevance ([Rotator Cuff Rupture: When Is Conservative and When Is Surgical Therapy Indicated?])
+- PMID 26328240: insufficient rapamycin/nanoparticle rotator cuff relevance (Rotator Cuff Tears in the Elderly Patients)
+- PMID 25416674: insufficient rapamycin/nanoparticle rotator cuff relevance (Animal model for chronic massive rotator cuff tear: behavioural and histologic analysis)
+- PMID 23104500: insufficient rapamycin/nanoparticle rotator cuff relevance ([Footprint and augmented anchorage])
+- PMID 32055877: insufficient rapamycin/nanoparticle rotator cuff relevance (Anterior rotator cable disruption does not affect outcomes in rotator cuff tear with subscapularis involvement)
+- PMID 37481105: insufficient rapamycin/nanoparticle rotator cuff relevance (Pseudoparesis and pseudoparalysis in the setting of massive irreparable rotator cuff tear: demographic, anatomic, and radiographic risk factors)
+- PMID 28574610: insufficient rapamycin/nanoparticle rotator cuff relevance (Costamere protein expression and tissue composition of rotator cuff muscle after tendon release in sheep)
+- PMID 17768188: insufficient rapamycin/nanoparticle rotator cuff relevance (Clinical and structural outcomes of nonoperative management of massive rotator cuff tears)
+- PMID 37482248: insufficient rapamycin/nanoparticle rotator cuff relevance (Midterm outcomes of autologous bridging of rotator cuff tears with an autologous tendon patch (TEAR patch))
+- PMID 28237073: insufficient rapamycin/nanoparticle rotator cuff relevance (Predictors of outcomes after rotator cuff repair-A meta-analysis)
+- PMID 38182019: insufficient rapamycin/nanoparticle rotator cuff relevance (Outcomes of initial nonoperative treatment of traumatic full-thickness rotator cuff tears)
+- PMID 34419023: insufficient rapamycin/nanoparticle rotator cuff relevance (Surgical outcome following rotator cuff tear repair in a low-income population. Impact of obesity and smoking)
+- PMID 35604307: off-topic keyword: exosome, extracellular vesicle (Muscle-Derived Beige Adipose Precursors Secrete Promyogenic Exosomes That Treat Rotator Cuff Muscle Degeneration in Mice and Are Identified in Humans by Single-Cell RNA Sequencing)
+- PMID 34777027: insufficient rapamycin/nanoparticle rotator cuff relevance (Corrigendum: Transcriptional Time Course After Rotator Cuff Tear)
+- PMID 37593843: insufficient rapamycin/nanoparticle rotator cuff relevance (Effect of Anterior Acromial Coverage on Functional and Radiological Outcomes After Arthroscopic Repair of Anteroposterior Massive Rotator Cuff Tears)
+- PMID 39711606: insufficient rapamycin/nanoparticle rotator cuff relevance (Factors Associated With Supraspinatus Atrophy in Patients 50 Years and Older With Atraumatic Shoulder Pain)
+- PMID 37596153: insufficient rapamycin/nanoparticle rotator cuff relevance (Contrast-Enhanced Ultrasound-Assessed Supraspinatus Muscle Perfusion Indicates Better Tissue Vitality and Outcome After Supraspinatus Tendon Repair and Subacromial Decompression)
+- PMID 38880490: insufficient rapamycin/nanoparticle rotator cuff relevance (The Subscapularis Healing Index: A New Scoring System for Predicting Subscapularis Healing After Arthroscopic Repair)
+- PMID 30029643: off-topic keyword: hedgehog (Interleukin-15 facilitates muscle regeneration through modulation of fibro/adipogenic progenitors)
+- PMID 22108771: insufficient rapamycin/nanoparticle rotator cuff relevance ([Humeral head fracture and cuff])
+- PMID 19423421: insufficient rapamycin/nanoparticle rotator cuff relevance (Massive rotator cuff tears in patients younger than 65 years. Epidemiology and characteristics)
+- PMID 36399192: insufficient rapamycin/nanoparticle rotator cuff relevance (Older age and higher body mass index are independent risk factors for tendon healing in small- to medium-sized rotator cuff tears)
+- PMID 24090983: insufficient rapamycin/nanoparticle rotator cuff relevance (Neuropathy of the suprascapular nerve and massive rotator cuff tears: a prospective electromyographic study)
+- PMID 38441199: insufficient rapamycin/nanoparticle rotator cuff relevance (Anatomic restoration of the articular deep layer is a definitive factor for repair status in delaminated rotator cuff tear)
+- PMID 35536232: insufficient rapamycin/nanoparticle rotator cuff relevance (Superior Capsular Reconstruction Versus Lower Trapezius Transfer for Posterosuperior Irreparable Rotator Cuff Tears With High-Grade Fatty Infiltration in the Infraspinatus)
+- PMID 27682278: missing metadata: doi (Histological and biochemical evidence related to the collagen quality in torn rotator cuff tendons)
+- PMID 30129777: insufficient rapamycin/nanoparticle rotator cuff relevance (Effect of Smoking on Healing Failure After Rotator Cuff Repair)
+- PMID 27900313: insufficient rapamycin/nanoparticle rotator cuff relevance (Semitendinosus and gracilis free muscle-tendon graft for repair of massive rotator cuff tears: surgical technique)
+- PMID 31829074: insufficient rapamycin/nanoparticle rotator cuff relevance (Reduced acromiohumeral distance and increased critical shoulder angle: implications for primary care clinicians)
+- PMID 38219093: off-topic keyword: hormone, parathyroid (Editorial Commentary: Biocomposite Implant Combined With Local Human Recombinant Parathyroid Hormone Enhances the Histological Quality and Biomechanical Strength of Rotator Cuff Repairs)
+- PMID 33974735: off-topic keyword: film (Kinetic degradation and biocompatibility evaluation of polycaprolactone-based biologics delivery matrices for regenerative engineering of the rotator cuff)
+- PMID 31441908: off-topic keyword: film, films (Bioactive LbL-assembled multilayer nanofilms upregulate tenogenesis and angiogenesis enabling robust healing of degenerative rotator cuff tendons in vivo)
+- PMID 38904220: off-topic keyword: exosome (3-Dimensional Bioprinting of a Tendon Stem Cell-Derived Exosomes Loaded Scaffold to Bridge the Unrepairable Massive Rotator Cuff Tear)
+- PMID 40959045: off-topic keyword: hormone (Local estradiol deposition in a rat rotator cuff repair model: proof of concept)
+- PMID 25258496: insufficient rapamycin/nanoparticle rotator cuff relevance (Decreased scapular notching with lateralization and inferior baseplate placement in reverse shoulder arthroplasty with high humeral inclination)
+- PMID 40809349: off-topic keyword: exosome (SHED-derived exosome-mimetics promotes rotator cuff tendon-bone healing via macrophage immunomodulation through NF-κB suppression and autophagy activation)
+- PMID 36645050: off-topic keyword: extracellular vesicle (Evaluation of the Potential of Umbilical Cord Mesenchymal Stromal Cell-Derived Small Extracellular Vesicles to Improve Rotator Cuff Healing: A Pilot Ovine Study)
+- PMID 38529236: insufficient rapamycin/nanoparticle rotator cuff relevance (Partial rotator cuff tears: algorithmic approach to treatment)
+- PMID 33996457: insufficient rapamycin/nanoparticle rotator cuff relevance (Rotator cuff assessment on imaging)
+- PMID 36874651: insufficient rapamycin/nanoparticle rotator cuff relevance (Re-Tear Rates Following Rotator Cuff Repair Surgery)
+- PMID 31745584: insufficient rapamycin/nanoparticle rotator cuff relevance (Critical shoulder angle: what do radiologists need to know?)
+- PMID 37368826: missing metadata: doi (Subacromial Balloon Spacers for Massive Irreparable Rotator Cuff Tears)
+- PMID 1812516: missing metadata: doi ([Contribution of MRI to the preoperative evaluation of rotator cuff tears])
+- PMID 1421996: missing metadata: doi (MRI of the shoulder)
+- PMID 8024688: missing metadata: doi (MRI of trauma and sports-related injuries of tendons and ligaments. Part I: Spine and upper extremities)
+- PMID 30863192: missing metadata: doi (Rotator cuff troublemakers: pitfalls of MRI and ultrasound)
+- PMID 34020520: missing metadata: doi ([Supraspinatus tendon ruptures: correlation between MRI and surgical findings])
+- PMID 8940792: missing metadata: doi (MR imaging of rotator cuff impingement: correlation with full-thickness rotator cuff tear)
+- PMID 16822450: missing metadata: doi (Clinical inquiries. What is the best way to diagnose a suspected rotator cuff tear?)
+- PMID 27200392: missing metadata: doi (MRI-Arthroscopic Correlation in Rotator Cuff Tendon Pathologies; A Comparison between Various Centers)
+- PMID 8483150: missing metadata: doi ([MRI in the pre-operative evaluation of lesions of the rotator cuff])
+- PMID 7912584: missing metadata: doi (Correlation between MRI and operative findings of the rotator cuff tear)
+- PMID 39586317: missing metadata: doi ([Correlation and diagnostic agreement between magnetic resonance imaging and arthroscopy in rotator cuff rupture: a 10-year study at the Naval Medical Center])
+- PMID 22346366: insufficient rapamycin/nanoparticle rotator cuff relevance (Anterosuperior glenoid impingement syndrome)
+- PMID 31608595: insufficient rapamycin/nanoparticle rotator cuff relevance (Calcific tendinosis of rotator cuff with intraosseous extension)
+- PMID 36375868: insufficient rapamycin/nanoparticle rotator cuff relevance (Rehabilitation and Return to Work and Sport After Rotator Cuff)
+- PMID 21880187: missing metadata: doi (Rotator cuff lesions with shoulder stiffness: updated pathomechanisms and management)
+- PMID 32315143: missing metadata: doi (Shoulder Conditions: Rotator Cuff Injuries and Bursitis)
+- PMID 40185430: off-topic keyword: exosome (GelMA/HA-NB hydrogel encapsulating adipose-derived chondrogenic exosomes enhances enthesis regeneration in chronic rotator cuff tears)
+- PMID 37756152: off-topic keyword: estrogen, testosterone, hormone (Estrogen and testosterone supplementation improves tendon healing and functional recovery after rotator cuff repair)
+- PMID 38090922: missing metadata: doi (Common Complication From Routine Shoulder Surgery: Postoperative Stiffness After Rotator Cuff Repair)
+- PMID 19714274: missing metadata: doi (Pain and stiffness in partial-thickness rotator cuff tears)
+- PMID 1934099: missing metadata: doi (The relationship of acromial architecture to rotator cuff disease)
+- PMID 30625277: off-topic keyword: estrogen (Effects of Estrogen-Deficient State on Rotator Cuff Healing)
+- PMID 38707564: insufficient rapamycin/nanoparticle rotator cuff relevance (A biomechanical study to optimize superior capsular reconstruction operative technique)
+- PMID 2044292: missing metadata: doi (Arthroscopic treatment of massive rotator cuff tears. Clinical results and biomechanical rationale)
+- PMID 8421604: missing metadata: doi (Arthroscopic debridement and decompression for selected rotator cuff tears. Clinical results, pathomechanics, and patient selection based on biomechanical parameters)
+- PMID 19826786: off-topic keyword: film (Tendon-bone contact pressure and biomechanical evaluation of a modified suture-bridge technique for rotator cuff repair)
+- PMID 40925854: missing metadata: doi (Repair of rotator cuff injuries using transosseous tunnels. Introduction to the technique, devices and other relevant points)
+- PMID 39672241: off-topic keyword: hormone (Growth Hormone-Releasing Peptide 2 May Be Associated With Decreased M1 Macrophage Production and Increased Histologic and Biomechanical Tendon-Bone Healing Properties in a Rat Rotator Cuff Tear Model)
+- PMID 33244907: missing metadata: doi (Biomechanical comparison of conventional double-row repair versus double row repair with the parachute configuration)
+- PMID 32296030: off-topic keyword: exosome, hedgehog (Targeting cancer stem cell pathways for cancer therapy)
+- PMID 35903083: off-topic keyword: hormone (Pathobiology of the Klotho Antiaging Protein and Therapeutic Considerations)
+- PMID 31983283: off-topic keyword: testosterone (m6A mRNA methylation regulates testosterone synthesis through modulating autophagy in Leydig cells)
+- PMID 30420624: off-topic keyword: hormone (Metabolic reprogramming of natural killer cells in obesity limits antitumor responses)
+- PMID 27974395: insufficient rapamycin/nanoparticle rotator cuff relevance (Lamins and metabolism)
+- PMID 32780446: insufficient rapamycin/nanoparticle rotator cuff relevance (Immunometabolism of Leishmania granulomas)
+- PMID 39287853: insufficient rapamycin/nanoparticle rotator cuff relevance (Protein Kinases in Obesity, and the Kinase-Targeted Therapy)
+- PMID 38091839: off-topic keyword: exosome (The current and emerging Klotho-enhancement strategies)
+- PMID 41327233: insufficient rapamycin/nanoparticle rotator cuff relevance (Sirolimus for the treatment of Graves' orbitopathy)
+- PMID 28585197: insufficient rapamycin/nanoparticle rotator cuff relevance (Human Protein Kinases and Obesity)
+- PMID 40338053: insufficient rapamycin/nanoparticle rotator cuff relevance (Role of Branched-Chain Amino Acid Catabolism in the Regulation of Adipocyte Metabolism)
+- PMID 24236459: insufficient rapamycin/nanoparticle rotator cuff relevance (Hypothalamic mTOR: the rookie energy sensor)
+- PMID 26700098: insufficient rapamycin/nanoparticle rotator cuff relevance (Recent Advances in Adipose mTOR Signaling and Function: Therapeutic Prospects)
+- PMID 28585194: insufficient rapamycin/nanoparticle rotator cuff relevance (Circadian Rhythms in Diet-Induced Obesity)
+- PMID 26185979: insufficient rapamycin/nanoparticle rotator cuff relevance (The Roles of mTOR Complexes in Lipid Metabolism)
+- PMID 26241026: insufficient rapamycin/nanoparticle rotator cuff relevance (The role of mTOR in lipid homeostasis and diabetes progression)
+- PMID 36580373: insufficient rapamycin/nanoparticle rotator cuff relevance (Rapamycin improves Graves' orbitopathy by suppressing CD4+ cytotoxic T lymphocytes)
+- PMID 36501200: insufficient rapamycin/nanoparticle rotator cuff relevance (Targeting mTOR Signaling by Dietary Polyphenols in Obesity Prevention)
+- PMID 37793000: insufficient rapamycin/nanoparticle rotator cuff relevance (Senescence-associated inflammation and inhibition of adipogenesis in subcutaneous fat in Werner syndrome)
+- PMID 39287857: insufficient rapamycin/nanoparticle rotator cuff relevance (Adipose Tissue Hypoxia in Obesity: Clinical Reappraisal of Hypoxia Hypothesis)
+- PMID 37438882: insufficient rapamycin/nanoparticle rotator cuff relevance (AMPK/mTOR pathway significance in healthy liver and non-alcoholic fatty liver disease and its progression)
+- PMID 21642276: insufficient rapamycin/nanoparticle rotator cuff relevance (mTOR and the differentiation of mesenchymal stem cells)
+- PMID 25109278: off-topic keyword: hormone (Influence of mTOR in energy and metabolic homeostasis)
+- PMID 28875487: insufficient rapamycin/nanoparticle rotator cuff relevance (Metabolic Regulation of T Cell Immunity)
+- PMID 38347131: insufficient rapamycin/nanoparticle rotator cuff relevance (Enhancing Fat Graft Survival via Upregulating Autophagy of Adipocytes)
+- PMID 40218884: insufficient rapamycin/nanoparticle rotator cuff relevance (Critical Review on Anti-Obesity Effects of Anthocyanins Through PI3K/Akt Signaling Pathways)
+- PMID 23820265: insufficient rapamycin/nanoparticle rotator cuff relevance (Oncogenic functions of the transcription factor Nrf2)
+- PMID 38960265: insufficient rapamycin/nanoparticle rotator cuff relevance (SERPINE1AS2 regulates intramuscular adipogenesis by inhibiting PAI1 protein expression)
+- PMID 36963490: insufficient rapamycin/nanoparticle rotator cuff relevance (Inhibition of nucleotide biosynthesis disrupts lipid accumulation and adipogenesis)
+- PMID 30803496: off-topic keyword: hormone (Mammalian Target of Rapamycin: A Metabolic Rheostat for Regulating Adipose Tissue Function and Cardiovascular Health)
+- PMID 38666481: insufficient rapamycin/nanoparticle rotator cuff relevance (IRX5 suppresses osteogenic differentiation of hBMSCs by inhibiting protein synthesis)
+- PMID 31265860: insufficient rapamycin/nanoparticle rotator cuff relevance (Targeting TOR signaling for enhanced lipid productivity in algae)
+- PMID 24792485: insufficient rapamycin/nanoparticle rotator cuff relevance (Perspectives of drug-based neuroprotection targeting mitochondria)
+- PMID 36535626: insufficient rapamycin/nanoparticle rotator cuff relevance (DEPTOR loss impairs brown adipocyte development in vitro but has limited impacts in mice)
+- PMID 34791817: off-topic keyword: hedgehog (Emerging agents that target signaling pathways to eradicate colorectal cancer stem cells)
+- PMID 31733185: insufficient rapamycin/nanoparticle rotator cuff relevance (Role of Mechanistic Target of Rapamycin and Autophagy in Alcohol-Induced Adipose Atrophy and Liver Injury)
+- PMID 36735684: insufficient rapamycin/nanoparticle rotator cuff relevance (Differential effects of temperature and mTOR and Wnt-planar cell polarity pathways on syndecan-4 and CD44 expression in growth-selected turkey satellite cell populations)
+- PMID 31565875: insufficient rapamycin/nanoparticle rotator cuff relevance (Recent Progress on Branched-Chain Amino Acids in Obesity, Diabetes, and Beyond)
+- PMID 39592195: insufficient rapamycin/nanoparticle rotator cuff relevance (Lipophagy Enhances Fat Graft Retention by Stimulating Dedifferentiation of Mature Adipocytes and Modulating Inflammation)
+- PMID 39947052: insufficient rapamycin/nanoparticle rotator cuff relevance (Vitexin alleviates lipid metabolism disorders and hepatic injury in obese mice through the PI3K/AKT/mTOR/SREBP-1c pathway)
+- PMID 31631974: off-topic keyword: estrogen (The Osteoprotective Effects Of Kaempferol: The Evidence From In Vivo And In Vitro Studies)
+- PMID 35046889: insufficient rapamycin/nanoparticle rotator cuff relevance (Adipocyte-Specific Inhibition of Mir221/222 Ameliorates Diet-Induced Obesity Through Targeting Ddit4)
+- PMID 36380131: insufficient rapamycin/nanoparticle rotator cuff relevance (Lipin-1 stability and its adipogenesis functions are regulated in contrasting ways by AKT1 and LKB1)
+- PMID 38070403: off-topic keyword: hormone (Osteocalcin activates lipophagy via the ADPN-AMPK/PPARα-mTOR signaling pathway in chicken embryonic hepatocyte)
+- PMID 23671028: insufficient rapamycin/nanoparticle rotator cuff relevance (Role of energy- and nutrient-sensing kinases AMP-activated protein kinase (AMPK) and mammalian target of rapamycin (mTOR) in adipocyte differentiation)
+- PMID 30296594: insufficient rapamycin/nanoparticle rotator cuff relevance (AMPK promotes survival and adipogenesis of ischemia-challenged ADSCs in an autophagy-dependent manner)
+- PMID 25605807: insufficient rapamycin/nanoparticle rotator cuff relevance (Endostatin Prevents Dietary-Induced Obesity by Inhibiting Adipogenesis and Angiogenesis)
+- PMID 33304380: insufficient rapamycin/nanoparticle rotator cuff relevance (FTO - A Common Genetic Basis for Obesity and Cancer)
+- PMID 38690514: insufficient rapamycin/nanoparticle rotator cuff relevance (Unveiling the role of hypoxia-inducible factor 2alpha in osteoporosis: Implications for bone health)
+- PMID 33196296: insufficient rapamycin/nanoparticle rotator cuff relevance (Control of adipogenic commitment by a STAT3-VSTM2A axis)
+- PMID 38646789: insufficient rapamycin/nanoparticle rotator cuff relevance (Sodium-glucose cotransporter 1 promotes the biofunctions of perivascular preadipocytes mediated by Akt/mTOR/p70S6K signaling pathway)
+- PMID 26722507: missing metadata: doi (The role of C/EBP-α expression in human liver and liver fibrosis and its relationship with autophagy)
+- PMID 28911171: insufficient rapamycin/nanoparticle rotator cuff relevance (Sirtuin-3 Promotes Adipogenesis, Osteoclastogenesis, and Bone Loss in Aging Male Mice)
+- PMID 33723227: off-topic keyword: estrogen (Sirt1 coordinates with ERα to regulate autophagy and adiposity)
+- PMID 35268062: insufficient rapamycin/nanoparticle rotator cuff relevance (Neohesperidin Dihydrochalcone and Neohesperidin Dihydrochalcone-O-Glycoside Attenuate Subcutaneous Fat and Lipid Accumulation by Regulating PI3K/AKT/mTOR Pathway In Vivo and In Vitro)
+- PMID 41462496: insufficient rapamycin/nanoparticle rotator cuff relevance (The downregulation of RIZ1 activates the AKT/mTOR in pregnant women with obesity)
+- PMID 24758182: insufficient rapamycin/nanoparticle rotator cuff relevance (Possible targets for nonimmunosuppressive therapy of Graves' orbitopathy)
+- PMID 34801515: insufficient rapamycin/nanoparticle rotator cuff relevance (Endrin potentiates early-stage adipogenesis in 3T3-L1 cells by activating the mammalian target of rapamycin)
+- PMID 33716201: off-topic keyword: hedgehog (Cell signaling pathways as molecular targets to eliminate AML stem cells)
+- PMID 23517912: insufficient rapamycin/nanoparticle rotator cuff relevance (Fisetin regulates obesity by targeting mTORC1 signaling)
+- PMID 34626080: insufficient rapamycin/nanoparticle rotator cuff relevance (GPX7 Facilitates BMSCs Osteoblastogenesis via ER Stress and mTOR Pathway)
+- PMID 36682027: insufficient rapamycin/nanoparticle rotator cuff relevance (Chordin Like-1 Regulates Osteoblast and Adipocyte Differentiation Through Stabilizing Insulin-Like Growth Factor Binding Protein 3)
+- PMID 26567024: insufficient rapamycin/nanoparticle rotator cuff relevance (Pathogenesis of thyroid eye disease: review and update on molecular mechanisms)
+- PMID 28585205: insufficient rapamycin/nanoparticle rotator cuff relevance (Adipose Tissue Hypoxia in Obesity and Its Impact on Preadipocytes and Macrophages: Hypoxia Hypothesis)
+- PMID 39862425: insufficient rapamycin/nanoparticle rotator cuff relevance (Epiregulin ameliorates ovariectomy-induced bone loss through orchestrating the differentiation of osteoblasts and osteoclasts)
+- PMID 23973332: insufficient rapamycin/nanoparticle rotator cuff relevance (A Central role for mTOR in lipid homeostasis)
+- PMID 32469097: insufficient rapamycin/nanoparticle rotator cuff relevance (miR-196b-5p controls adipocyte differentiation and lipogenesis through regulating mTORC1 and TGF-β signaling)
+- PMID 37282950: insufficient rapamycin/nanoparticle rotator cuff relevance ([Effect of diosgenin on mTOR/FASN/HIF-1α/VEGFA expression in rats with non-alcoholic fatty liver disease])
+- PMID 29753771: insufficient rapamycin/nanoparticle rotator cuff relevance (miR-199a-3p regulates brown adipocyte differentiation through mTOR signaling pathway)
+- PMID 29472585: off-topic keyword: estrogen (Estradiol signaling mediates gender difference in visceral adiposity via autophagy)
+- PMID 36219823: insufficient rapamycin/nanoparticle rotator cuff relevance (Human T2D-Associated Gene IMP2/IGF2BP2 Promotes the Commitment of Mesenchymal Stem Cells Into Adipogenic Lineage)
+- PMID 32637997: insufficient rapamycin/nanoparticle rotator cuff relevance (β -Cypermethrin promotes the adipogenesis of 3T3-L1 cells via inducing autophagy and shaping an adipogenesis-friendly microenvironment)
+- PMID 14970836: insufficient rapamycin/nanoparticle rotator cuff relevance (Inhibition of insulin signaling and adipogenesis by rapamycin: effect on phosphorylation of p70 S6 kinase vs eIF4E-BP1)
+- PMID 37741475: insufficient rapamycin/nanoparticle rotator cuff relevance (Black mulberry extract inhibits hepatic adipogenesis through AMPK/mTOR signaling pathway in T2DM mice)
+- PMID 35290761: insufficient rapamycin/nanoparticle rotator cuff relevance (Small integral membrane protein 10 like 1 downregulation enhances differentiation of adipose progenitor cells)
+- PMID 35609371: insufficient rapamycin/nanoparticle rotator cuff relevance (DEPTOR exacerbates bone-fat imbalance in osteoporosis by transcriptionally modulating BMSC differentiation)
+- PMID 26502358: insufficient rapamycin/nanoparticle rotator cuff relevance (Reversal of Pathological Features of Graves' Orbitopathy by Activation of Forkhead Transcription Factors, FOXOs)
+- PMID 41096910: insufficient rapamycin/nanoparticle rotator cuff relevance (T-Cadherin Finetunes Proliferation-Differentiation During Adipogenesis via PI3K-AKT Signaling Pathway)
+- PMID 25523618: insufficient rapamycin/nanoparticle rotator cuff relevance (Human mesenchymal stem cells/multipotent stromal cells consume accumulated autophagosomes early in differentiation)
+- PMID 37683589: insufficient rapamycin/nanoparticle rotator cuff relevance (Pharmacological effects of mTORC1/C2 inhibitor in a preclinical model of NASH progression)
+- PMID 35672290: insufficient rapamycin/nanoparticle rotator cuff relevance (High glutamine suppresses osteogenesis through mTORC1-mediated inhibition of the mTORC2/AKT-473/RUNX2 axis)
+- PMID 22053892: insufficient rapamycin/nanoparticle rotator cuff relevance (Unmasking the janus faces of autophagy in obesity-associated insulin resistance and cardiac dysfunction)
+- PMID 30469030: insufficient rapamycin/nanoparticle rotator cuff relevance (Selenium-binding protein 1 (SELENBP1) is a marker of mature adipocytes)
+- PMID 28243204: off-topic keyword: hormone (Icariin Inhibits AMPK-Dependent Autophagy and Adipogenesis in Adipocytes In vitro and in a Model of Graves' Orbitopathy In vivo)
+- PMID 32227763: missing metadata: doi (Bushen Kangshuai tablet inhibits progression of atherosclerosis by intervening in macrophage autophagy and polarization)
+- PMID 31003790: insufficient rapamycin/nanoparticle rotator cuff relevance (Differential circulating and visceral fat microRNA expression of non-obese and obese subjects)
+- PMID 23525347: insufficient rapamycin/nanoparticle rotator cuff relevance (Small‑molecule COH-SR4 inhibits adipocyte differentiation via AMPK activation)
+- PMID 28326537: insufficient rapamycin/nanoparticle rotator cuff relevance (Gax suppresses chemerin/CMKLR1-induced preadipocyte biofunctions through the inhibition of Akt/mTOR and ERK signaling pathways)
+- PMID 40429638: insufficient rapamycin/nanoparticle rotator cuff relevance (White Adipocyte Stem Cell Expansion Through Infant Formula Feeding: New Insights into Epigenetic Programming Explaining the Early Protein Hypothesis of Obesity)
+- PMID 31109074: insufficient rapamycin/nanoparticle rotator cuff relevance (A Novel lnc-RNA, Named lnc-ORA, Is Identified by RNA-Seq Analysis, and Its Knockdown Inhibits Adipogenesis by Regulating the PI3K/AKT/mTOR Signaling Pathway)
+- PMID 23444145: insufficient rapamycin/nanoparticle rotator cuff relevance (Rapamycin inhibits BMP-7-induced osteogenic and lipogenic marker expressions in fetal rat calvarial cells)
+- PMID 33462219: off-topic keyword: estrogen (MEDAG enhances breast cancer progression and reduces epirubicin sensitivity through the AKT/AMPK/mTOR pathway)
+- PMID 35409099: insufficient rapamycin/nanoparticle rotator cuff relevance (Sirt3 Pharmacologically Promotes Insulin Sensitivity through PI3/AKT/mTOR and Their Downstream Pathway in Adipocytes)
+- PMID 37587272: insufficient rapamycin/nanoparticle rotator cuff relevance (Interference of a mammalian circRNA regulates lipid metabolism reprogramming by targeting miR-24-3p/Igf2/PI3K-AKT-mTOR and Igf2bp2/Ucp1 axis)
+- PMID 39104411: insufficient rapamycin/nanoparticle rotator cuff relevance (PIK3CA mutations enhance the adipogenesis of ADSCs in facial infiltrating lipomatosis through TRPV1)
+- PMID 36120582: insufficient rapamycin/nanoparticle rotator cuff relevance (Inhibiting DNA methylation as a strategy to enhance adipose-derived stem cells differentiation: Focus on the role of Akt/mTOR and Wnt/β-catenin pathways on adipogenesis)
+- PMID 26391585: insufficient rapamycin/nanoparticle rotator cuff relevance (Energy restriction and potential energy restriction mimetics)
+- PMID 36726589: off-topic keyword: hormone, parathyroid (Skeletal diseases caused by mutations in PTH1R show aberrant differentiation of skeletal progenitors due to dysregulation of DEPTOR)
+- PMID 27382182: insufficient rapamycin/nanoparticle rotator cuff relevance (In situ characterization of the mTORC1 during adipogenesis of human adult stem cells on chip)
+- PMID 30404729: insufficient rapamycin/nanoparticle rotator cuff relevance (GLP-1RA promotes brown adipogenesis of C3H10T1/2 mesenchymal stem cells via the PI3K-AKT-mTOR signaling pathway)
+- PMID 25776557: insufficient rapamycin/nanoparticle rotator cuff relevance (Sam68 Regulates S6K1 Alternative Splicing during Adipogenesis)
+- PMID 18451386: insufficient rapamycin/nanoparticle rotator cuff relevance (Humeral insertion of the supraspinatus and infraspinatus. New anatomical findings regarding the footprint of the rotator cuff)
+- PMID 8677829: missing metadata: doi (Rotator cuff disorders)
+- PMID 31924516: insufficient rapamycin/nanoparticle rotator cuff relevance (Surgery and physiotherapy were both successful in the treatment of small, acute, traumatic rotator cuff tears: a prospective randomized trial)
+- PMID 37936229: off-topic keyword: exosome (Polarized macrophages regulate fibro/adipogenic progenitor (FAP) adipogenesis through exosomes)
+- PMID 39891033: insufficient rapamycin/nanoparticle rotator cuff relevance (A Quantitative Fatty Infiltration Evaluation of the Supraspinatus Muscle: Enhanced Clinical Relevance and Improved Diagnostic Value on Predicting Retear Compared With the Goutallier Classification)
+- PMID 39189009: off-topic keyword: exosome (Exosomes derived from bone marrow mesenchymal stem cell preconditioned by low-intensity pulsed ultrasound stimulation promote bone-tendon interface fibrocartilage regeneration and ameliorate rotator cuff fatty infiltration)
+- PMID 30565434: insufficient rapamycin/nanoparticle rotator cuff relevance (Isolated atrophy and fatty infiltration of supraspinatus: A rare finding)
+- PMID 39697518: insufficient rapamycin/nanoparticle rotator cuff relevance (Supraspinous Fossa: Anatomy and Pathology)
+- PMID 36917780: insufficient rapamycin/nanoparticle rotator cuff relevance (The Modified Assessment Tool Based on Scapular Y-View for Global Fatty Infiltration in the Supraspinatus Muscle: Correlation, Predictive Performance, and Reliability Analyses)
+- PMID 40119431: insufficient rapamycin/nanoparticle rotator cuff relevance (Fatty infiltration predicts retear and functional impairment following rotator cuff repair: systematic review and meta-analysis)
+- PMID 38641016: insufficient rapamycin/nanoparticle rotator cuff relevance (Editorial Commentary: Collagen Bridging of Massive Rotator Cuff Tears Using Fascia Lata Autograft Could Provide a Lasting Solution)
+- PMID 29380001: insufficient rapamycin/nanoparticle rotator cuff relevance (Joint-preserving treatment options for irreparable rotator cuff tears)
+- PMID 34647843: insufficient rapamycin/nanoparticle rotator cuff relevance (Supraspinatus muscle architecture and physiology in a rabbit model of tenotomy and repair)
+- PMID 34522269: insufficient rapamycin/nanoparticle rotator cuff relevance (The eccentric mechanotransduction, neuro-muscular transmission, and structural reversibility of muscle fatty infiltration. An experimental advanced disuse muscle-wasting model of rabbit supraspinatus)
+- PMID 37587967: insufficient rapamycin/nanoparticle rotator cuff relevance (Impact of fatty infiltration of the rotator cuff on reverse total shoulder arthroplasty outcomes: a systematic review)
+- PMID 30591872: insufficient rapamycin/nanoparticle rotator cuff relevance (Transcapsular Decompression of Shoulder Ganglion Cysts)
+- PMID 40147598: off-topic keyword: extracellular vesicle (Mitochondria-Rich Extracellular Vesicles From Bone Marrow Stem Cells Mitigate Muscle Degeneration in Rotator Cuff Tears in a Rat Model Through Macrophage M2 Phenotype Conversion)
+- PMID 27571286: insufficient rapamycin/nanoparticle rotator cuff relevance (Fibrosis, low vascularity, and fewer slow fibers after rotator-cuff injury)
+- PMID 34628088: insufficient rapamycin/nanoparticle rotator cuff relevance (Arthroscopic rotator cuff repair: Is healing enough?)
+- PMID 32970360: insufficient rapamycin/nanoparticle rotator cuff relevance (Trichostatin A regulates fibro/adipogenic progenitor adipogenesis epigenetically and reduces rotator cuff muscle fatty infiltration)
+- PMID 28937490: insufficient rapamycin/nanoparticle rotator cuff relevance (The Relationship Between Body Mass Index and Fatty Infiltration in the Shoulder Musculature)
+- PMID 29509615: insufficient rapamycin/nanoparticle rotator cuff relevance (The Association Between Rotator Cuff Muscle Fatty Infiltration and Glenoid Morphology in Glenohumeral Osteoarthritis)
+- PMID 37228812: off-topic keyword: hormone (Transcriptional time course after rotator cuff repair in 6 month old female rabbits)
+- PMID 37178969: insufficient rapamycin/nanoparticle rotator cuff relevance (Factors associated with healing failure after early repair of acute, trauma-related rotator cuff tears)
+- PMID 22152220: insufficient rapamycin/nanoparticle rotator cuff relevance (Effect of age on fatty infiltration of supraspinatus muscle after experimental tendon release in rats)
+- PMID 29789254: insufficient rapamycin/nanoparticle rotator cuff relevance (Prediction of the Irreparability of Rotator Cuff Tears)
+- PMID 17728983: insufficient rapamycin/nanoparticle rotator cuff relevance (Arthroscopic repair of rotator cuff tears)
+- PMID 24022826: insufficient rapamycin/nanoparticle rotator cuff relevance (Relationship between muscle fatty infiltration and the biological characteristics and stimulation potential of tenocytes from rotator cuff tears)
+- PMID 35685974: insufficient rapamycin/nanoparticle rotator cuff relevance (Importance of Initial Peak Torque of the Supraspinatus Muscle during Shoulder Flexion)
+- PMID 38967130: insufficient rapamycin/nanoparticle rotator cuff relevance (Transcriptional evidence for transient regulation of muscle regeneration by brown adipose transplant in the rotator cuff)
+- PMID 33248273: insufficient rapamycin/nanoparticle rotator cuff relevance (Surgical rotator cuff muscle biopsies: are they representative of overall muscle quality?)
+- PMID 35239216: insufficient rapamycin/nanoparticle rotator cuff relevance (Fibroadipogenic progenitor cell response peaks prior to progressive fatty infiltration after rotator cuff tendon tear)
+- PMID 2663290: missing metadata: doi (Magnetic resonance imaging of the shoulder)
+- PMID 40472956: insufficient rapamycin/nanoparticle rotator cuff relevance (Arthroscopic-assisted lower trapezius transfer vs. superior capsular reconstruction for treatment of massive irreparable rotator cuff tears)
+- PMID 33282660: insufficient rapamycin/nanoparticle rotator cuff relevance (The Correlation of Quantitative Ultrasound Measures and Supraspinatus Tendon Quality: A Pilot Study)
+- PMID 38035215: insufficient rapamycin/nanoparticle rotator cuff relevance (The Posterosuperior Tetralogy Scoring System as a Practical Tool to Predict Shoulder Function After Posterosuperior Large-to-Massive Rotator Cuff Repairs)
+- PMID 32070650: insufficient rapamycin/nanoparticle rotator cuff relevance (New quantified measurement of fatty infiltration of the rotator cuff muscles using magnetic resonance imaging)
+- PMID 35044262: insufficient rapamycin/nanoparticle rotator cuff relevance (Advantages of 3-dimensional Measurements for Supraspinatus Intramuscular Fatty Evaluation in Patients With Medium to Massive Rotator Cuff Tears: Comparison With a Single Sagittal Slice)
+- PMID 25746906: insufficient rapamycin/nanoparticle rotator cuff relevance (A pilot study to assess Fatty infiltration of the supraspinatus in patients with rotator cuff tears: comparison with magnetic resonance imaging)
+- PMID 24681856: insufficient rapamycin/nanoparticle rotator cuff relevance (Good correlation of goutallier rating of supraspinatus fatty changes on axial and reformatted parasagittal computed tomographic images)
+- PMID 9372778: missing metadata: doi (Prediction of rotator cuff repair results by magnetic resonance imaging)
+- PMID 25940380: insufficient rapamycin/nanoparticle rotator cuff relevance (Intraobserver and interobserver agreement of Goutallier classification applied to magnetic resonance images)
+- PMID 26586911: insufficient rapamycin/nanoparticle rotator cuff relevance (A method to test contractility of the supraspinatus muscle in mouse, rat, and rabbit)
+- PMID 32284947: insufficient rapamycin/nanoparticle rotator cuff relevance (Do Outcomes of Arthroscopic Subscapularis Tendon Repairs Depend on Rotator Cuff Fatty Infiltration?)

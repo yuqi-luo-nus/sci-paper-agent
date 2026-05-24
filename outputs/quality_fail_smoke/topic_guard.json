@@ -1,0 +1,44 @@
+{
+  "expected_topic": "Demo example: rapamycin-loaded nanoparticle strategy for rotator cuff-related healing",
+  "topic_profile": {
+    "name": "Demo example: rapamycin-loaded nanoparticle strategy for rotator cuff-related healing",
+    "anchors": [
+      "fatty infiltration",
+      "model",
+      "nanoparticle",
+      "nanoparticles",
+      "pcl-peg",
+      "preclinical",
+      "rapamycin",
+      "rapamycin-loaded",
+      "rat",
+      "rotator cuff",
+      "待医生补充"
+    ],
+    "key": "rapamycin_nanoparticle_rotator_cuff"
+  },
+  "input_ok": true,
+  "manuscript_ok": true,
+  "passed": true,
+  "topic_hits": {
+    "fatty infiltration": false,
+    "model": false,
+    "nanoparticle": false,
+    "nanoparticles": false,
+    "pcl-peg": true,
+    "preclinical": false,
+    "rapamycin": false,
+    "rapamycin-loaded": false,
+    "rat": false,
+    "rotator cuff": false,
+    "待医生补充": false
+  },
+  "source_anchor_count": 1,
+  "manuscript_anchor_count": 10,
+  "expected_entities_ok": true,
+  "forbidden_in_source": [],
+  "forbidden_in_manuscript": [],
+  "issues": [
+    "Topic guard passed."
+  ]
+}

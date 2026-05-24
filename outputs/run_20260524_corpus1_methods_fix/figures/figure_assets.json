@@ -1,0 +1,62 @@
+{
+  "original_figure_source": "data\\#U8bed#U65991.docx",
+  "extracted_image_count": 8,
+  "assets": [
+    {
+      "number": "1",
+      "figure_number": "Figure 1",
+      "source_name": "figure1.png",
+      "path": "outputs\\run_20260524_corpus1_methods_fix\\figures\\figure1.png",
+      "markdown_path": "figures/figure1.png"
+    },
+    {
+      "number": "2",
+      "figure_number": "Figure 2",
+      "source_name": "figure2.png",
+      "path": "outputs\\run_20260524_corpus1_methods_fix\\figures\\figure2.png",
+      "markdown_path": "figures/figure2.png"
+    },
+    {
+      "number": "3",
+      "figure_number": "Figure 3",
+      "source_name": "figure3.png",
+      "path": "outputs\\run_20260524_corpus1_methods_fix\\figures\\figure3.png",
+      "markdown_path": "figures/figure3.png"
+    },
+    {
+      "number": "4",
+      "figure_number": "Figure 4",
+      "source_name": "figure4.png",
+      "path": "outputs\\run_20260524_corpus1_methods_fix\\figures\\figure4.png",
+      "markdown_path": "figures/figure4.png"
+    },
+    {
+      "number": "5",
+      "figure_number": "Figure 5",
+      "source_name": "figure5.png",
+      "path": "outputs\\run_20260524_corpus1_methods_fix\\figures\\figure5.png",
+      "markdown_path": "figures/figure5.png"
+    },
+    {
+      "number": "6",
+      "figure_number": "Figure 6",
+      "source_name": "figure6.png",
+      "path": "outputs\\run_20260524_corpus1_methods_fix\\figures\\figure6.png",
+      "markdown_path": "figures/figure6.png"
+    },
+    {
+      "number": "7",
+      "figure_number": "Figure 7",
+      "source_name": "figure7.png",
+      "path": "outputs\\run_20260524_corpus1_methods_fix\\figures\\figure7.png",
+      "markdown_path": "figures/figure7.png"
+    },
+    {
+      "number": "8",
+      "figure_number": "Figure 8",
+      "source_name": "figure8.png",
+      "path": "outputs\\run_20260524_corpus1_methods_fix\\figures\\figure8.png",
+      "markdown_path": "figures/figure8.png"
+    }
+  ]
+}

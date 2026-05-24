@@ -1,0 +1,232 @@
+{
+  "disclaimer": "This report is a local originality and similarity risk screen. It does not prove plagiarism or academic misconduct. Formal checks should still be performed with iThenticate, Turnitin, or Crossref Similarity Check when required.",
+  "summary": {
+    "manuscript_source": "session manuscript",
+    "paragraphs_checked": 1,
+    "high_risk": 0,
+    "moderate_risk": 0,
+    "low_risk": 1,
+    "pubmed_preflight_status": "Success",
+    "pubmed_status": "Success",
+    "external_pubmed_search": "Success",
+    "pubmed_esearch_status": "Success",
+    "pubmed_efetch_status": "Success",
+    "embedding_status": "Skipped",
+    "external_similarity_mode": "PubMed online lexical fallback",
+    "report_mode": "PubMed online lexical fallback",
+    "uploaded_report_entries": 0,
+    "embedding_mode": "local-token-cosine"
+  },
+  "section_summary": [
+    {
+      "section": "Introduction",
+      "paragraphs": 1,
+      "average_final_score": 21.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    }
+  ],
+  "metadata": {
+    "pubmed_status": "Success",
+    "pubmed_esearch_status": "Success",
+    "pubmed_efetch_status": "Success",
+    "embedding_status": "Skipped",
+    "external_similarity_mode": "PubMed online lexical fallback",
+    "report_mode": "PubMed online lexical fallback",
+    "embedding_mode": "local-token-cosine",
+    "embedding_note": "embedding model loading disabled; using local token cosine.",
+    "embedding_errors": [
+      "embedding model loading disabled; using local token cosine."
+    ],
+    "pubmed_successful_paragraphs": 1,
+    "pubmed_partial_paragraphs": 0,
+    "pubmed_attempted_paragraphs": 1,
+    "pubmed_downstream_failed_paragraphs": 0,
+    "pubmed_failures": [],
+    "retrieval_logs": [
+      {
+        "queries": [
+          "rotator cuff repair tendon healing tendon-to-bone fibrocartilage regeneration biomechanical remains challenging integration recovery surgery",
+          "rotator cuff repair tendon healing tendon-to-bone fibrocartilage regeneration",
+          "rotator cuff repair tendon healing tendon-to-bone",
+          "rotator cuff repair tendon healing",
+          "rotator cuff repair",
+          "tendon-to-bone healing"
+        ],
+        "records": [
+          {
+            "pmid": "41952447",
+            "title": "Pressed Long Head of the Biceps Tendon Autograft Augmentation Enhances Tendon-to-Bone Healing in a Rat Model of Rotator Cuff Repair.",
+            "has_abstract": true
+          },
+          {
+            "pmid": "41947489",
+            "title": "Knotless Versus Knotted Suture Bridge for Rotator Cuff Tears: A Biomechanical and Histological Study in an Animal Model.",
+            "has_abstract": true
+          },
+          {
+            "pmid": "41838567",
+            "title": "Low-Intensity Pulsed Ultrasound Combined With Mild Hyperthermia Can Promote the Healing of Rotator Cuff Injuries in a Rabbit Model.",
+            "has_abstract": true
+          }
+        ],
+        "pmid_count": 6,
+        "abstract_count": 3,
+        "status": "Success",
+        "esearch_status": "Success",
+        "efetch_status": "Success",
+        "stage": "retrieval_success",
+        "retrieval_succeeded": true,
+        "downstream_failed": false,
+        "empty_result": false,
+        "failure_stage": "",
+        "exception_type": "",
+        "exception_message": "",
+        "traceback": "",
+        "fallback_reason": "",
+        "error": "",
+        "successful_query": "rotator cuff repair tendon healing tendon-to-bone",
+        "request_logs": [
+          {
+            "stage": "retrieval",
+            "query": "rotator cuff repair tendon healing tendon-to-bone fibrocartilage regeneration biomechanical remains challenging integration recovery surgery",
+            "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=rotator+cuff+repair+tendon+healing+tendon-to-bone+fibrocartilage+regeneration+biomechanical+remains+challenging+integration+recovery+surgery&retmode=json&retmax=3",
+            "params": {
+              "db": "pubmed",
+              "term": "rotator cuff repair tendon healing tendon-to-bone fibrocartilage regeneration biomechanical remains challenging integration recovery surgery",
+              "retmode": "json",
+              "retmax": "3"
+            },
+            "status": 200,
+            "attempt": 1,
+            "raw_response_preview": "{\"header\":{\"type\":\"esearch\",\"version\":\"0.3\"},\"esearchresult\":{\"count\":\"0\",\"retmax\":\"0\",\"retstart\":\"0\",\"idlist\":[],\"translationset\":[{\"from\":\"rotator cuff\",\"to\":\"\\\"rotator cuff\\\"[MeSH Terms] OR (\\\"rotator\\\"[All Fields] AND \\\"cuff\\\"[All Fields]) OR \\\"rotator cuff\\\"[All Fields]\"},{\"from\":\"repair\",\"to\":\"\\\"repairability\\\"[All Fields] OR \\\"repairable\\\"[All Fields] OR \\\"repaire\\\"[All Fields] OR \\\"repaired\\\"[All Fields] OR \\\"repairment\\\"[All Fields] OR \\\"wound healing\\\"[MeSH Terms] OR (\\\"wound\\\"[All Fields] AND \\\"healing\\\"[All Fields]) OR \\\"wound healing\\\"[All Fields] OR \\\"repair\\\"[All Fields] OR \\\"repairing\\\"[All Fields] OR \\\"repairs\\\"[All Fields]\"},{\"from\":\"tendon\",\"to\":\"\\\"tendinopathy\\\"[MeSH Terms] OR \\\"tendinopathy\\\"[All Fields] OR \\\"tendonitis\\\"[All Fields] OR \\\"tendon's\\\"[All Fields] OR \\\"tendonous\\\"[All Fields] OR \\\"tendons\\\"[MeSH Terms] OR \\\"tendons\\\"[All Fields] OR \\\"tendon\\\"[All Fields]\"},{\"from\":\"healing\",\"to\":\"\\\"healed\\\"[All Fields] OR \\\"wound healing\\\"[MeSH Terms] OR (\\\"wound\\\"[Al",
+            "error": "",
+            "pmid_count": 0
+          },
+          {
+            "stage": "retrieval",
+            "query": "rotator cuff repair tendon healing tendon-to-bone fibrocartilage regeneration",
+            "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=rotator+cuff+repair+tendon+healing+tendon-to-bone+fibrocartilage+regeneration&retmode=json&retmax=3",
+            "params": {
+              "db": "pubmed",
+              "term": "rotator cuff repair tendon healing tendon-to-bone fibrocartilage regeneration",
+              "retmode": "json",
+              "retmax": "3"
+            },
+            "status": 200,
+            "attempt": 1,
+            "raw_response_preview": "{\"header\":{\"type\":\"esearch\",\"version\":\"0.3\"},\"esearchresult\":{\"count\":\"72\",\"retmax\":\"3\",\"retstart\":\"0\",\"idlist\":[\"41952447\",\"41947489\",\"41838567\"],\"translationset\":[{\"from\":\"rotator cuff\",\"to\":\"\\\"rotator cuff\\\"[MeSH Terms] OR (\\\"rotator\\\"[All Fields] AND \\\"cuff\\\"[All Fields]) OR \\\"rotator cuff\\\"[All Fields]\"},{\"from\":\"repair\",\"to\":\"\\\"repairability\\\"[All Fields] OR \\\"repairable\\\"[All Fields] OR \\\"repaire\\\"[All Fields] OR \\\"repaired\\\"[All Fields] OR \\\"repairment\\\"[All Fields] OR \\\"wound healing\\\"[MeSH Terms] OR (\\\"wound\\\"[All Fields] AND \\\"healing\\\"[All Fields]) OR \\\"wound healing\\\"[All Fields] OR \\\"repair\\\"[All Fields] OR \\\"repairing\\\"[All Fields] OR \\\"repairs\\\"[All Fields]\"},{\"from\":\"tendon\",\"to\":\"\\\"tendinopathy\\\"[MeSH Terms] OR \\\"tendinopathy\\\"[All Fields] OR \\\"tendonitis\\\"[All Fields] OR \\\"tendon's\\\"[All Fields] OR \\\"tendonous\\\"[All Fields] OR \\\"tendons\\\"[MeSH Terms] OR \\\"tendons\\\"[All Fields] OR \\\"tendon\\\"[All Fields]\"},{\"from\":\"healing\",\"to\":\"\\\"healed\\\"[All Fields] OR \\\"wound heali",
+            "error": "",
+            "pmid_count": 3
+          },
+          {
+            "query": "rotator cuff repair tendon healing tendon-to-bone",
+            "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=rotator+cuff+repair+tendon+healing+tendon-to-bone&retmode=json&retmax=3",
+            "status": "CACHE",
+            "pmid_count": 3,
+            "attempt": 0,
+            "error": ""
+          }
+        ],
+        "paragraph_index": 1,
+        "section": "Introduction"
+      }
+    ],
+    "pubmed_debug_log_path": "output\\pubmed_debug_log.txt",
+    "similarity_mode": "PubMed online lexical fallback",
+    "use_local_library": false,
+    "online_pubmed_enabled": true,
+    "pubmed_preflight_status": "Success",
+    "pubmed_preflight_error": {}
+  },
+  "risks": [
+    {
+      "index": 1,
+      "section": "Introduction",
+      "text": "Rotator cuff repair tendon healing remains challenging because tendon-to-bone integration depends on fibrocartilage regeneration and biomechanical recovery after surgery.",
+      "final_score": 21,
+      "level": "Low",
+      "internal_repetition_score": 0,
+      "external_similarity_score": 38,
+      "sentence_order_score": 12,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": false,
+      "reasons": [
+        "no obvious local lexical/internal risk signal"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [
+        "biomechanical",
+        "cuff",
+        "fibrocartilage",
+        "healing",
+        "repair",
+        "rotator",
+        "tendon",
+        "tendon-to-bone"
+      ],
+      "similarity_evidence_explanation": "Top PubMed match scored 38/100. Overlapping concepts: biomechanical, cuff, healing, repair, rotator, tendon-to-bone. Sentence-order proxy combines sequence similarity (0.01) and ordered concept continuity.",
+      "suggested_revision_direction": "Rebuild the paragraph around the manuscript's own data and citations rather than the source article's wording. Change sentence order, separate shared background concepts from novel findings, keep numeric results unchanged, and replace generic claims with precise study-specific interpretation.",
+      "most_similar_literature": [
+        {
+          "title": "Knotless Versus Knotted Suture Bridge for Rotator Cuff Tears: A Biomechanical and Histological Study in an Animal Model.",
+          "journal": "The American journal of sports medicine",
+          "year": "2026",
+          "pmid": "41947489",
+          "doi": "10.1177/03635465261430931",
+          "abstract": "BACKGROUND: Knotted suture bridge repair (KSB) has been widely demonstrated as an effective method for rotator cuff tears. However, it is associated with high retear rates, primarily attributed to medial row failure resulting from knot-induced stress concentration and compromised tendon perfusion. Knotless suture bridge repair (KLSB) has recently gained considerable attention as a promising alternative technique. Currently, no consensus exists regarding the necessity of medial row knot tying in suture bridge repair for rotator cuff tears. This study aimed to compare the histological and biomechanical outcomes between KLSB and KSB for rotator cuff repair. HYPOTHESIS/PURPOSE: KLSB will yield superior histological tendon-to-bone healing as compared with KSB. The purpose was to compare the biomechanical and histological outcomes of KLSB and KSB for rotator cuff tears in a rabbit model. STUDY DESIGN: Controlled laboratory study. METHODS: Acute bilateral supraspinatus tears were created in the shoulders of 56 New Zealand White rabbits. KLSB and KSB procedures were randomly assigned to the left or right shoulder. Sixteen animals were euthanized at 2, 4, and 8 weeks postoperatively, with 8 rabbits allocated to histological evaluation and the remaining 8 to biomechanical testing. An additional 8 animals were utilized exclusively for initial biomechanical evaluation at week 0. RESULTS: Macroscopic examination revealed secure reattachment of all repaired tendons to the footprint on the greater tuberosity, with no evident postoperative complications observed at 8 weeks. The KLSB group exhibited significantly enhanced histological tendon-to-bone integration as compared with the KSB group, particularly in fibrocartilage regeneration, collagen composition, and fiber organization at 4 and 8 weeks. Biomechanically, the KSB group demonstrated superior performance in ultimate load to failure and stiffness at 0, 2, and 4 weeks. By 8 weeks, however, no significant differences were detected between the groups. CONCLUSION: Both repair techniques are effective. KSB provides superior early biomechanical performance, whereas KLSB demonstrates distinct advantages in histological healing. Over time, the enhanced healing achieved with KLSB compensates for initial biomechanical deficits, ultimately matching the biomechanical performance of KSB. CLINICAL RELEVANCE: This animal study suggested that KLSB could serve as an alternative option for treating rotator cuff tears in humans, with the possibility of enhancing tendon-to-bone healing. Further research is needed to confirm its applicability.",
+          "similarity_score": 38,
+          "matched_concepts": [
+            "biomechanical",
+            "cuff",
+            "healing",
+            "repair",
+            "rotator",
+            "tendon-to-bone"
+          ],
+          "evidence_explanation": "low semantic proximity to the PubMed title/abstract based on shared concepts (biomechanical, cuff, healing, repair, rotator, tendon-to-bone). This is a source-tracing signal, not proof of copied text."
+        },
+        {
+          "title": "Low-Intensity Pulsed Ultrasound Combined With Mild Hyperthermia Can Promote the Healing of Rotator Cuff Injuries in a Rabbit Model.",
+          "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+          "year": "2026",
+          "pmid": "41838567",
+          "doi": "10.1002/arj.70060",
+          "abstract": "PURPOSE: To investigate the synergistic effects of low-intensity pulsed ultrasound (LIPUS) and mild hyperthermia (MH) on tendon-to-bone healing in a rabbit rotator cuff repair model and to explore underlying cellular mechanisms using bone marrow-derived mesenchymal stem cells (BMSCs). METHODS: In vitro, BMSCs were exposed to various LIPUS intensities and MH temperatures to determine optimal conditions based on proliferation, migration, and chondrogenic differentiation assessed by multiple assays. In vivo, rabbits with infraspinatus tendon detachment and repair were randomly assigned to control, LIPUS, MH, or combined treatment groups. Interventions were applied daily beginning shortly after surgery, and tendon-bone healing was evaluated at defined postoperative intervals using histological, immunohistochemical, micro-CT, and biomechanical analyses. RESULTS: Optimal LIPUS and MH conditions significantly enhanced BMSC proliferation compared with other settings. Combined LIPUS and MH treatment further promoted BMSC proliferation, migration, and chondrogenic differentiation relative to either treatment alone. In vivo, the combined group showed the most organized collagen alignment, robust fibrocartilage regeneration, highest bone volume fraction, and significantly improved biomechanical strength at both time points (P < .01). Micro-CT and histological analyses confirmed superior osteochondral integration in the combined group. CONCLUSIONS: The combination of LIPUS and MH significantly enhanced BMSCs proliferation, chondrogenic differentiation, and tendon-bone healing in a rabbit rotator cuff repair model. Compared with single interventions, the combined treatment led to improved histological organization, increased COL-II expression, and higher biomechanical strength at the tendon-bone interface. CLINICAL RELEVANCE: The combination of LIPUS and MH significantly enhances tendon-to-bone healing in rotator cuff injuries, offering a promising non-invasive therapeutic strategy for improving repair quality and functional recovery.",
+          "similarity_score": 35,
+          "matched_concepts": [
+            "biomechanical",
+            "cuff",
+            "healing",
+            "repair",
+            "rotator",
+            "tendon-to-bone"
+          ],
+          "evidence_explanation": "low semantic proximity to the PubMed title/abstract based on shared concepts (biomechanical, cuff, healing, repair, rotator, tendon-to-bone). This is a source-tracing signal, not proof of copied text."
+        },
+        {
+          "title": "Pressed Long Head of the Biceps Tendon Autograft Augmentation Enhances Tendon-to-Bone Healing in a Rat Model of Rotator Cuff Repair.",
+          "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+          "year": "2026",
+          "pmid": "41952447",
+          "doi": "10.1002/arj.70123",
+          "abstract": "PURPOSE: To investigate the underlying regeneration mechanisms of biological augmentation using pressed long head biceps tendon (LHBT) in a rat model. METHODS: Bilateral infraspinatus tendons were torn and repaired 1 week later in 32 Sprague-Dawley rats. In the biologic augmentation (BA) group, the LHBT was extracted, pressed, and augmented on the repair site. Histological evaluation was performed at 3 and 6 weeks to measure the thickness of the repaired tendon, number of chondrocytes and non-chondrocytes, percentage of aligned chondrocytes, areas of fibrocartilage and collagen fiber, and COL1/COL3 ratio. Genetic expression of collagen types 1 and 3 (COL1 and COL3, respectively); matrix metalloproteinases-1, 3, and 13; and transforming growth factor beta were measured at 3 and 6 weeks. Mechanical testing was performed at 3 and 6 weeks. RESULTS: Tendon thickness (3.72 mm vs 2.83 mm; P = .01), number of chondrocytes (73.8 vs 39.7; P = .01), fibrocartilage area (0.35 vs 0.22 mm2; P = .03), and collagen fiber area (0.20 vs 0.11 mm2; P = .03) at 6 weeks were significantly higher in the BA group than in the control group. COL1/COL3 ratio at 3 and 6 weeks was significantly higher in the BA group than in the control group (3 weeks, 1.01 vs 0.51; P = .01 and 6 weeks, 0.68 vs 0.27; P = .04). COL3 expression at 6 weeks was significantly lower in the BA group (P = .02). Matrix metalloproteinase-1 expression at 3 weeks was significantly higher in the BA group (P = .005). The ultimate load to failure at 6 weeks was significantly higher in the BA group (51.5 N vs 31.5 N; P = .03). CONCLUSIONS: Biological augmentation using pressed autologous LHBT promoted tendon-to-bone healing and enhanced mechanical strength. CLINICAL RELEVANCE: Augmentation with pressed LHBT may improve the biology and mechanical strength of rotator cuff repair.",
+          "similarity_score": 28,
+          "matched_concepts": [
+            "cuff",
+            "fibrocartilage",
+            "healing",
+            "repair",
+            "rotator",
+            "tendon",
+            "tendon-to-bone"
+          ],
+          "evidence_explanation": "low semantic proximity to the PubMed title/abstract based on shared concepts (cuff, fibrocartilage, healing, repair, rotator, tendon, tendon-to-bone). This is a source-tracing signal, not proof of copied text."
+        }
+      ],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 21
+    }
+  ]
+}

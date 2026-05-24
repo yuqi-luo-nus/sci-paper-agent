@@ -1,0 +1,391 @@
+{
+  "disclaimer": "This report is a local originality and similarity risk screen. It does not prove plagiarism or academic misconduct. Formal checks should still be performed with iThenticate, Turnitin, or Crossref Similarity Check when required.",
+  "summary": {
+    "manuscript_source": "outputs\\run_20260517_132917_837262\\full_paper_en.md",
+    "paragraphs_checked": 12,
+    "high_risk": 0,
+    "moderate_risk": 0,
+    "low_risk": 12,
+    "external_pubmed_search": "Local-only",
+    "report_mode": "Local-only estimate",
+    "uploaded_report_entries": 0,
+    "embedding_mode": "local-token-cosine"
+  },
+  "section_summary": [
+    {
+      "section": "Structured Abstract",
+      "paragraphs": 1,
+      "average_final_score": 36.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    },
+    {
+      "section": "Introduction",
+      "paragraphs": 1,
+      "average_final_score": 38.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    },
+    {
+      "section": "Study Design",
+      "paragraphs": 1,
+      "average_final_score": 20.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    },
+    {
+      "section": "Study Population Or Model",
+      "paragraphs": 1,
+      "average_final_score": 0.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    },
+    {
+      "section": "Surgical Procedure",
+      "paragraphs": 1,
+      "average_final_score": 0.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    },
+    {
+      "section": "Postoperative Time Points",
+      "paragraphs": 1,
+      "average_final_score": 20.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    },
+    {
+      "section": "Mri Assessment",
+      "paragraphs": 1,
+      "average_final_score": 0.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    },
+    {
+      "section": "Biomechanical Testing",
+      "paragraphs": 1,
+      "average_final_score": 0.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    },
+    {
+      "section": "Histological Staining",
+      "paragraphs": 1,
+      "average_final_score": 0.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    },
+    {
+      "section": "Immunohistochemistry",
+      "paragraphs": 1,
+      "average_final_score": 0.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    },
+    {
+      "section": "Outcome Measures",
+      "paragraphs": 1,
+      "average_final_score": 20.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    },
+    {
+      "section": "Results",
+      "paragraphs": 1,
+      "average_final_score": 38.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    }
+  ],
+  "metadata": {
+    "pubmed_status": "Local-only",
+    "report_mode": "Local-only estimate",
+    "embedding_mode": "local-token-cosine",
+    "embedding_note": "sentence-transformers is not installed; using local token cosine.",
+    "pubmed_successful_paragraphs": 0,
+    "pubmed_failures": []
+  },
+  "risks": [
+    {
+      "index": 1,
+      "section": "Structured Abstract",
+      "text": "**Background:** The target disease or condition is [TO BE CONFIRMED]. The manuscript should be framed around the studied intervention, comparator/control group, primary and secondary outcomes, and biological or clinical mechanism explicitly described in the input materials. **Study Design:** Animal preclinical study. **Methods:** This input-derived medical study assessed the studied intervention and comparator/control group using the outcome domains reported in the source materials. Assessments were performed at 0 weeks, 2 weeks, 4 weeks, 8 weeks, with outcomes including ultimate load to failure, stiffness, MRI SNQ, modified Watkins score, Safranin O fibrocartilage area, Masson staining, picrosirius red type I collagen, CD31 vascularity. Missing protocol details are marked [TO BE CONFIRMED]. **Results:** Group differences became most apparent during later healing. By 8 weeks, HLDR showed a lower MRI signal-to-noise quotient, higher modified Watkins tendon maturity score, greater Safranin O-positive fibrocartilage formation, stronger CD31-positive vascularity, and improved load-related behavior compared with KSBR, linking tissue maturation with biomechanical recovery. **Conclusion:** Based on the provided materials, H-loop knotless double-row repair (HLDR) showed evidence-supported findings compared with knotted suture bridge repair (KSBR) across the reported outcome domains. Any disease type, sample size, statistical result, mechanism, or clinical conclusion not present in the source materials remains [TO BE CONFIRMED].",
+      "final_score": 36,
+      "level": "Low",
+      "internal_repetition_score": 60,
+      "external_similarity_score": 0,
+      "sentence_order_score": 30,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "high internal repeated wording (50% 5-gram overlap)",
+        "long paragraph may preserve source sentence order"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 36
+    },
+    {
+      "index": 2,
+      "section": "Introduction",
+      "text": "The clinical or experimental background should be introduced from the target disease or condition: [TO BE CONFIRMED]. The rationale should describe why H-loop knotless double-row repair (HLDR) is being evaluated, how it differs from knotted suture bridge repair (KSBR), and which primary or secondary outcomes are used to judge its effect. The introduction must not import demo-specific disease models, interventions, or mechanisms. Instead, it should preserve only verified details from the uploaded materials and selected literature. If disease prevalence, mechanism, sample size, or prior evidence is not explicitly provided, the relevant claim should be written as [TO BE CONFIRMED]. Tendon-to-bone healing after rotator cuff repair depends on both fixation mechanics and biological maturation at the repaired interface. In rabbit acute rotator cuff tear model, this interface provides a focused setting for evaluating how repair design influences early structural recovery. Existing approaches include double-row repair, suture bridge constructs, and biological or material strategies designed to improve the healing environment. Previous studies demonstrated that construct configuration and tissue response can influence imaging, histology, and biomechanical outcomes. However, prior approaches were limited by heterogeneous animal models, inconsistent time points, incomplete linkage between histological maturation and mechanical strength, and variable relevance to the repaired rotator cuff interface. The rationale for the present study was that H-loop knotless double-row repair (HLDR) may affect ultimate load to failure, stiffness, MRI SNQ, modified Watkins score, Safranin O fibrocartilage area, Masson staining, picrosirius red type I collagen, CD31 vascularity compared with knotted suture bridge repair (KSBR) in rabbit acute rotator cuff tear model. Mechanistic interpretation should refer only to the biological or clinical mechanism described in the input materials.",
+      "final_score": 38,
+      "level": "Low",
+      "internal_repetition_score": 60,
+      "external_similarity_score": 0,
+      "sentence_order_score": 35,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "common academic phrasing detected but down-weighted: biomechanical outcomes; animal model",
+        "high internal repeated wording (50% 5-gram overlap)",
+        "long paragraph may preserve source sentence order",
+        "common academic phrase filter lowered risk because external/order signals were not high"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 38
+    },
+    {
+      "index": 3,
+      "section": "Study Design",
+      "text": "This was an input-derived medical study evaluating ultimate load to failure, stiffness, MRI SNQ, modified Watkins score, Safranin O fibrocartilage area, Masson staining, picrosirius red type I collagen, CD31 vascularity in rabbit acute rotator cuff tear model. The study compared H-loop knotless double-row repair (HLDR) with knotted suture bridge repair (KSBR) at 0 weeks, 2 weeks, 4 weeks, 8 weeks.",
+      "final_score": 20,
+      "level": "Low",
+      "internal_repetition_score": 45,
+      "external_similarity_score": 0,
+      "sentence_order_score": 0,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "high internal repeated wording (50% 5-gram overlap)"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 20
+    },
+    {
+      "index": 4,
+      "section": "Study Population Or Model",
+      "text": "[TO BE CONFIRMED: sample size, allocation unit, and population/model details]. [TO BE CONFIRMED: disease/condition definition, population/model characteristics, sex/age/weight or eligibility criteria, setting, housing if applicable, and ethics approval number].",
+      "final_score": 0,
+      "level": "Low",
+      "internal_repetition_score": 0,
+      "external_similarity_score": 0,
+      "sentence_order_score": 0,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "no obvious local lexical/internal risk signal"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 0
+    },
+    {
+      "index": 5,
+      "section": "Surgical Procedure",
+      "text": "The input-specified procedure, exposure, intervention, or treatment protocol was applied according to the assigned group. [TO BE CONFIRMED: procedural workflow, dose/device/material details, timing, route, postoperative or follow-up protocol, and safety monitoring].",
+      "final_score": 0,
+      "level": "Low",
+      "internal_repetition_score": 0,
+      "external_similarity_score": 0,
+      "sentence_order_score": 0,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "no obvious local lexical/internal risk signal"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 0
+    },
+    {
+      "index": 6,
+      "section": "Postoperative Time Points",
+      "text": "Postoperative assessments were performed at 0 weeks, 2 weeks, 4 weeks, 8 weeks. These time points were used to assess temporal changes in the repair interface.",
+      "final_score": 20,
+      "level": "Low",
+      "internal_repetition_score": 45,
+      "external_similarity_score": 0,
+      "sentence_order_score": 0,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "high internal repeated wording (37% 5-gram overlap)"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 20
+    },
+    {
+      "index": 7,
+      "section": "Mri Assessment",
+      "text": "Imaging or modality-specific assessment was described according to the input materials. [TO BE CONFIRMED: imaging modality, equipment, sequence/acquisition parameters, region of interest definition, and assessor blinding].",
+      "final_score": 0,
+      "level": "Low",
+      "internal_repetition_score": 0,
+      "external_similarity_score": 0,
+      "sentence_order_score": 0,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "no obvious local lexical/internal risk signal"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 0
+    },
+    {
+      "index": 8,
+      "section": "Biomechanical Testing",
+      "text": "Mechanical, functional, laboratory, or clinical testing evaluated the reported outcome domains where applicable. [TO BE CONFIRMED: specimen/sample preparation, measurement protocol, device/system, endpoint definition, and testing conditions].",
+      "final_score": 0,
+      "level": "Low",
+      "internal_repetition_score": 0,
+      "external_similarity_score": 0,
+      "sentence_order_score": 0,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "no obvious local lexical/internal risk signal"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 0
+    },
+    {
+      "index": 9,
+      "section": "Histological Staining",
+      "text": "Histological, molecular, imaging, laboratory, or clinical assessment methods should be listed only when reported. Microscope magnifications included 40x, 100x, 200x. [TO BE CONFIRMED: sample processing, assay/staining/scoring protocol, section or acquisition details, and scoring rubric].",
+      "final_score": 0,
+      "level": "Low",
+      "internal_repetition_score": 0,
+      "external_similarity_score": 0,
+      "sentence_order_score": 0,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "no obvious local lexical/internal risk signal"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 0
+    },
+    {
+      "index": 10,
+      "section": "Immunohistochemistry",
+      "text": "Immunohistochemical, biomarker, or mechanism-related assessment should be included only if explicitly provided. [TO BE CONFIRMED: marker identity, reagent source/dilution, detection system, quantification method, and assessor blinding].",
+      "final_score": 0,
+      "level": "Low",
+      "internal_repetition_score": 0,
+      "external_similarity_score": 0,
+      "sentence_order_score": 0,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "no obvious local lexical/internal risk signal"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 0
+    },
+    {
+      "index": 11,
+      "section": "Outcome Measures",
+      "text": "The principal outcome domains were ultimate load to failure, stiffness, MRI SNQ, modified Watkins score, Safranin O fibrocartilage area, Masson staining, picrosirius red type I collagen, CD31 vascularity. Outcomes were interpreted across imaging, histological, immunohistochemical, collagen-related, and biomechanical domains.",
+      "final_score": 20,
+      "level": "Low",
+      "internal_repetition_score": 45,
+      "external_similarity_score": 0,
+      "sentence_order_score": 0,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "high internal repeated wording (50% 5-gram overlap)"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 20
+    },
+    {
+      "index": 12,
+      "section": "Results",
+      "text": "The healing pattern differed between the 2 repair constructs over the postoperative course rather than separating uniformly at every observation point. Assessments were performed at 0 weeks, 2 weeks, 4 weeks, 8 weeks, allowing early repair appearance to be distinguished from later tendon-to-bone maturation. Early comparisons were limited, whereas the clearest between-group separation emerged by 8 weeks, when imaging, histological, vascular, and mechanical domains converged. Biomechanical testing showed that repair strength and construct stiffness increased over time in both groups. The HLDR group demonstrated higher ultimate load to failure than the KSBR group at 0 and 8 weeks (P = .007 and P   .05; Tables 2 and 3 / Figure 3 source text), indicating that the mechanical advantage became most evident at the immediate repair condition and later healing stage rather than during the early postoperative interval. MRI findings suggested that the repair interface continued to remodel over time. By 8 weeks, the signal-to-noise quotient differed between the HLDR and KSBR groups (P   .05) (Tables 2 and 3) Data are presented as mean +/- SD. *P   .05) (Tables 2 and 3) Data are presented as mean +/- SD. *P < .05 P < .01 *P < .001 P < .0001. Abbreviations: HLDR, H-loop knotless double-row repair; KSBR, knotted suture bridge repair; MRI, magnetic resonance imaging; SNQ, signal-to-noise quotient. Figure 4. Histological assessment of tendon-to-bone healing. (A) Representative hematoxylin and eosin staining (40x magnification) of the tendon-to-bone interface formation in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) The healing of the repaired tendon-to-bone insertion was quantified by the modified Watkins Tendon Maturity Scoring System. P < .01, *P < .001. B, bone; I, tendon-to-bone interface; T, tendon; W, weeks Data are presented as mean +/- SD. Magnification: 40x. Scale bars were not detected in the source caption. *P < .05 P < .01 *P < .001. Abbreviations: HLDR, H-loop knotless double-row repair; KSBR, knotted suture bridge repair. Figure 5. Histological assessment of tendon-to-bone healing. (A) Representative Safranin O/fast green staining (40x magnification) of the tendon-to-bone healing in the H-loop knot less double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) The meta chromasia was stained red and represented the newly formed fibrocartilage. P < .0001. B, bone; I, tendon-to bone-interface; T, tendon; W, weeks Data are presented as mean +/- SD. Magnification: 40x. Scale bars were not detected in the source caption. *P < .05 P < .01 *P < .001 P < .0001. Abbreviations: HLDR, H-loop knotless double-row repair; KSBR, knotted suture bridge repair. Figure 6. Histological assessment of tendon-to-bone healing. Representative Masson trichrome staining (40x magnification) of the tendon-to-bone healing in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. B, bone; I, tendon-to bone-interface; T, tendon; W, weeks Magnification: 40x. Scale bars were not detected in the source caption. Abbreviations: HLDR, H-loop knotless double-row repair; KSBR, knotted suture bridge repair. Figure 7. Histological assessment of tendon-to-bone healing. (A) Representative picrosirius red staining (100x magnification) of the tendon-to-bone healing in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) Semiquan titative analysis of the collagen type 1 composition across the tendon-to-bone interface based on the brightness. P < .0001. B, bone; I, tendon-to bone-interface; T, tendon; W, weeks Data are presented as mean +/- SD. Magnification: 100x. Scale bars were not detected in the source caption. *P < .05 P < .01 *P < .001 P < .0001. Abbreviations: HLDR, H-loop knotless double-row repair; KSBR, knotted suture bridge repair. Figure 8. Histological assessment of tendon-to-bone healing. (A) Representative CD31 immunohistochemical staining (200x magnification) of repaired site near the suture in the H-loop knotless double-row repair (HLDR) and knotted suture bridge repair (KSBR) groups at 2, 4, and 8 weeks postoperatively. (B) Quantitative analysis of CD31+ cell counts. P < .0001. Dark arrows identify the CD31+ vessels. W, weeks Data are presented as mean +/- SD. Magnification: 200x. Scale bars were not detected in the source caption. *P < .05 P < .01 *P < .001 P < .0001. Abbreviations: HLDR, H-loop knotless double-row repair; KSBR, knotted suture bridge repair; CD31, cluster of differentiation 31.",
+      "final_score": 38,
+      "level": "Low",
+      "internal_repetition_score": 60,
+      "external_similarity_score": 0,
+      "sentence_order_score": 35,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "high internal repeated wording (37% 5-gram overlap)",
+        "long paragraph may preserve source sentence order"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 38
+    }
+  ]
+}

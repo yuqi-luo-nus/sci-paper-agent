@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "pmids": [
+    "41947489",
+    "41785459",
+    "41660541"
+  ],
+  "records": [
+    {
+      "title": "Knotless Versus Knotted Suture Bridge for Rotator Cuff Tears: A Biomechanical and Histological Study in an Animal Model.",
+      "journal": "The American journal of sports medicine",
+      "year": "2026",
+      "pmid": "41947489",
+      "doi": "10.1177/03635465261430931",
+      "abstract": "BACKGROUND: Knotted suture bridge repair (KSB) has been widely demonstrated as an effective method for rotator cuff tears. However, it is associated with high retear rates, primarily attributed to medial row failure resulting from knot-induced stress concentration and compromised tendon perfusion. Knotless suture bridge repair (KLSB) has recently gained considerable attention as a promising alternative technique. Currently, no consensus exists regarding the necessity of medial row knot tying in suture bridge repair for rotator cuff tears. This study aimed to compare the histological and biomechanical outcomes between KLSB and KSB for rotator cuff repair. HYPOTHESIS/PURPOSE: KLSB will yield superior histological tendon-to-bone healing as compared with KSB. The purpose was to compare the biomechanical and histological outcomes of KLSB and KSB for rotator cuff tears in a rabbit model. STUDY DESIGN: Controlled laboratory study. METHODS: Acute bilateral supraspinatus tears were created in the shoulders of 56 New Zealand White rabbits. KLSB and KSB procedures were randomly assigned to the left or right shoulder. Sixteen animals were euthanized at 2, 4, and 8 weeks postoperatively, with 8 rabbits allocated to histological evaluation and the remaining 8 to biomechanical testing. An additional 8 animals were utilized exclusively for initial biomechanical evaluation at week 0. RESULTS: Macroscopic examination revealed secure reattachment of all repaired tendons to the footprint on the greater tuberosity, with no evident postoperative complications observed at 8 weeks. The KLSB group exhibited significantly enhanced histological tendon-to-bone integration as compared with the KSB group, particularly in fibrocartilage regeneration, collagen composition, and fiber organization at 4 and 8 weeks. Biomechanically, the KSB group demonstrated superior performance in ultimate load to failure and stiffness at 0, 2, and 4 weeks. By 8 weeks, however, no significant differences were detected between the groups. CONCLUSION: Both repair techniques are effective. KSB provides superior early biomechanical performance, whereas KLSB demonstrates distinct advantages in histological healing. Over time, the enhanced healing achieved with KLSB compensates for initial biomechanical deficits, ultimately matching the biomechanical performance of KSB. CLINICAL RELEVANCE: This animal study suggested that KLSB could serve as an alternative option for treating rotator cuff tears in humans, with the possibility of enhancing tendon-to-bone healing. Further research is needed to confirm its applicability.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Mechanically Preconditioned Biomimetic Gradient Scaffold for Tendon-to-Bone Regeneration in a Rabbit Rotator Cuff Tear Model.",
+      "journal": "The American journal of sports medicine",
+      "year": "2026",
+      "pmid": "41785459",
+      "doi": "10.1177/03635465261428684",
+      "abstract": "BACKGROUND: Healing of the tendon-bone interface (TBI) after rotator cuff injury is limited, often leading to scar-mediated repair. Decellularized tendon fibrocartilage-bone composite (dTFBC) and bone marrow mesenchymal stem cell sheets (BMSCS) improve repair in preclinical models, but full scaffold encapsulation with mechanical preconditioning remains unexplored. PURPOSE: To evaluate TBI regeneration using mechanically preconditioned, BMSCS-encapsulated dTFBC scaffolds in a rabbit model. STUDY DESIGN: Controlled laboratory study. METHODS: A total of 48 male New Zealand White rabbits were randomized into 4 groups (n = 12 each): (1) standard repair (control); (2) repair with dTFBC; (3) repair with dTFBC-BMSCS; and (4) repair with mechanically preconditioned dTFBC-BMSCS (mdTFBC-BMSCS). Healing at 12 weeks was assessed via gross observation, histomorphological and immunohistochemical analyses, and biomechanical testing. RESULTS: The mdTFBC-BMSCS group demonstrated a higher ultimate failure load (mean, 203.9 ± 65.6 N) than both the control (118 ± 37.4 N; P = .003) and dTFBC groups (127 ± 44.1 N; P = .008), with no significant difference between the 2 BMSCS-treated groups. Histological analysis revealed enhanced fibrocartilage formation, improved collagen fiber organization, and reduced inflammation infiltration at the TBI in the mdTFBC-BMSCS group. Immunohistochemical analysis showed greater collagen type 2 alpha 1 chain-, interleukin 10-, and arginase 1-positive areas in the mdTFBC-BMSCS group than in the control and dTFBC groups. CONCLUSION: Mechanically preconditioned, fully BMSCS-encapsulated dTFBC scaffolds promoted TBI regeneration, with enhanced cellular integration, fibrocartilage formation, and favorable biomechanical performance. CLINICAL RELEVANCE: This biomimetic scaffold strategy may enhance biological healing and reduce the risk of retear after rotator cuff repair.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Optimizing tendon-to-bone healing: a comparative study of intratunnel and anatomical repairs in rotator cuff tears.",
+      "journal": "JSES international",
+      "year": "2026",
+      "pmid": "41660541",
+      "doi": "10.1016/j.jseint.2025.101425",
+      "abstract": "BACKGROUND: Rotator cuff tears are a leading cause of shoulder pain, with high rerupture rates despite advancements in surgical techniques. Tendon-to-bone healing failure is often attributed to insufficient fibrocartilage regeneration at the repair site. Intratunnel repair (TR) has been proposed as an alternative approach to enhance healing by increasing tendon-bone contact and exposure to marrow-derived stem cells. However, its effectiveness in chronic rotator cuff tears remains unclear. This study aims to compare the biomechanical and histological outcomes of TR and surface repair (SR) in a rabbit model. We hypothesized that TR might offer advantages in tendon-to-bone healing compared to SR, particularly through enhanced contact area and marrow exposure. METHODS: A chronic rotator cuff tear model was created in 36 New Zealand White rabbits by tenotomizing the subscapularis tendon and preventing spontaneous healing for 8 weeks. The right shoulders underwent TR, while the left shoulders received SR. Biomechanical and histological evaluations were performed at 4, 8, and 12 weeks postrepair. Biomechanical testing assessed failure load, stiffness, and elongation. Histological assessments included collagen fiber organization, fibrocartilage formation, vascularity, and tendon maturation using Modified Watson tendon maturation scoring. Statistical analyses were conducted using nonparametric tests with a significance level of P < .05. RESULTS: Biomechanical results showed no significant differences in failure load between TR and SR at any time point (P = .423, P = .423, P = .631). However, at 12 weeks, the stiffness of TR was significantly higher than SR (P = .005). Early histological findings showed similar tendon maturation, collagen alignment, and vascularity in both groups. By 12 weeks, the SR group exhibited significantly better collagen organization (P = .006), vascularity (P = .002), and Modified Watson tendon maturation score (P = .004) compared to TR. The tidemark line, a key indicator of fibrocartilage development, was observed in all SR samples at 12 weeks but was absent in most TR specimens. DISCUSSION: Contrary to our hypothesis, TR did not demonstrate superior healing outcomes compared to SR. While TR provided similar biomechanical properties, its histological outcomes were inferior over time. We speculate that increased inflammatory response and tendon micromotion within the tunnel may have contributed to the inferior histological healing observed in the TR group. CONCLUSION: These findings suggest that TR does not offer significant advantages over SR in chronic rotator cuff tears. Further studies are needed to optimize healing strategies within the bone tunnel.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

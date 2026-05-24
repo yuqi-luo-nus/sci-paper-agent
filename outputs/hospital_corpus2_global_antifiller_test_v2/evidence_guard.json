@@ -1,0 +1,134 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "section": "Title",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "biomaterial",
+        "for",
+        "tendon",
+        "repair",
+        "healing"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Structured / Narrative Abstract",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "biomaterial",
+        "collagen",
+        "for",
+        "immunomodulation",
+        "macrophage",
+        "review",
+        "scaffold",
+        "stiffness",
+        "tendon",
+        "tenogenesis",
+        "repair",
+        "healing",
+        "regeneration",
+        "inflammation"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Tendon Structure and Extracellular Matrix Organization",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "collagen",
+        "for",
+        "tendon",
+        "tendon repair",
+        "repair"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Inflammation and Macrophage Polarization",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "for",
+        "immunomodulation",
+        "macrophage",
+        "tendon",
+        "tenogenesis",
+        "healing",
+        "inflammation"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Fibroblast–Macrophage Interaction in Tendon Repair",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "collagen",
+        "growth factor",
+        "macrophage",
+        "not",
+        "tendon",
+        "repair",
+        "regeneration"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Biomaterial Strategies for Tendon Regeneration",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "biomaterial",
+        "for",
+        "scaffold",
+        "tendon",
+        "healing",
+        "regeneration"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Translational Challenges and Future Directions",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "biomaterial",
+        "collagen",
+        "immunomodulation",
+        "not",
+        "scaffold",
+        "stiffness",
+        "tendon",
+        "tenogenesis",
+        "inflammation"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Figure Legends",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "for",
+        "macrophage",
+        "not",
+        "scaffold",
+        "tendon",
+        "tendon repair",
+        "repair",
+        "healing",
+        "inflammation"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    }
+  ],
+  "issues": [
+    "Evidence guard passed for required manuscript sections."
+  ]
+}

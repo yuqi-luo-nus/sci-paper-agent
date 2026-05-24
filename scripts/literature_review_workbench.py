@@ -13,12 +13,12 @@ import html
 import os
 import re
 import time
-import urllib.parse
-import urllib.request
-from urllib.error import HTTPError
 import xml.etree.ElementTree as ET
 from dataclasses import asdict, dataclass
 from typing import Dict, List, Tuple
+
+import certifi
+import requests
 
 try:
     from literature_synthesis import (
@@ -114,28 +114,33 @@ def build_pubmed_queries(corpus: str) -> List[str]:
     return list(dict.fromkeys(queries))
 
 
-def fetch_url(url: str, timeout: int = 20, retries: int = 3) -> str:
+def fetch_url(url: str, params: dict[str, str] | None = None, timeout: int = 20, retries: int = 3) -> str:
     """Fetch NCBI URLs politely with throttling and retry for 429."""
     global LAST_REQUEST_AT
     elapsed = time.time() - LAST_REQUEST_AT
     if elapsed < 0.8:
         time.sleep(0.8 - elapsed)
-    req = urllib.request.Request(
-        url,
-        headers={"User-Agent": "sci-literature-workbench/0.1 (local research tool)"},
-    )
     for attempt in range(retries):
         try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                LAST_REQUEST_AT = time.time()
-                return resp.read().decode("utf-8", errors="replace")
-        except HTTPError as exc:
-            if exc.code != 429 or attempt == retries - 1:
+            response = requests.get(
+                url,
+                params=params,
+                headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json,application/xml,text/xml,*/*"},
+                timeout=timeout,
+                verify=certifi.where(),
+            )
+            LAST_REQUEST_AT = time.time()
+            response.raise_for_status()
+            return response.text
+        except requests.HTTPError as exc:
+            response = exc.response
+            status_code = response.status_code if response is not None else 0
+            if status_code != 429 or attempt == retries - 1:
                 raise
-            retry_after = exc.headers.get("Retry-After")
+            retry_after = response.headers.get("Retry-After") if response is not None else ""
             wait_seconds = int(retry_after) if retry_after and retry_after.isdigit() else 3 * (attempt + 1)
             time.sleep(wait_seconds)
-        except TimeoutError:
+        except requests.Timeout:
             if attempt == retries - 1:
                 raise
             time.sleep(2 * (attempt + 1))
@@ -153,8 +158,7 @@ def pubmed_search(query: str, retmax: int = 10) -> List[str]:
     }
     if NCBI_EMAIL:
         payload["email"] = NCBI_EMAIL
-    params = urllib.parse.urlencode(payload)
-    xml_text = fetch_url(f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?{params}")
+    xml_text = fetch_url("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi", params=payload)
     root = ET.fromstring(xml_text)
     return [node.text for node in root.findall(".//Id") if node.text]
 
@@ -165,8 +169,7 @@ def pubmed_fetch_details(pmids: List[str]) -> List[LiteratureItem]:
     payload = {"db": "pubmed", "id": ",".join(pmids), "retmode": "xml", "tool": NCBI_TOOL}
     if NCBI_EMAIL:
         payload["email"] = NCBI_EMAIL
-    params = urllib.parse.urlencode(payload)
-    xml_text = fetch_url(f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?{params}")
+    xml_text = fetch_url("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi", params=payload)
     root = ET.fromstring(xml_text)
     items: List[LiteratureItem] = []
     for article in root.findall(".//PubmedArticle"):

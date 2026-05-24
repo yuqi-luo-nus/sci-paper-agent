@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "query": "rotator cuff repair tendon healing tendon-to-bone",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=rotator+cuff+repair+tendon+healing+tendon-to-bone&retmode=json&retmax=3",
+  "pmids": [
+    "42134569",
+    "42087306",
+    "41981828"
+  ]
+}

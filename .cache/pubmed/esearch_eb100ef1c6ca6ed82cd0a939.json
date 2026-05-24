@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "query": "repair",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=repair&retmode=json&retmax=5",
+  "pmids": [
+    "42144485",
+    "42144484",
+    "42144479",
+    "42144475",
+    "42144176"
+  ]
+}

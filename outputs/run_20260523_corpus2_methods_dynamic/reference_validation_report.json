@@ -1,0 +1,642 @@
+{
+  "pubmed_query": "((tendon[Title/Abstract]) AND (repair[Title/Abstract] OR healing[Title/Abstract]) AND (biomaterial[Title/Abstract] OR scaffold[Title/Abstract])) OR ((tendon[Title/Abstract]) AND (macrophage[Title/Abstract] OR immunomodulation[Title/Abstract]) AND (healing[Title/Abstract] OR regeneration[Title/Abstract])) OR ((tendon[Title/Abstract]) AND (scaffold[Title/Abstract]) AND (tenogenic[Title/Abstract] OR tenogenesis[Title/Abstract] OR collagen[Title/Abstract])) OR ((tendon[Title/Abstract]) AND (\"growth factor\"[Title/Abstract] OR PDGF[Title/Abstract] OR GDF-5[Title/Abstract]) AND repair[Title/Abstract]) OR ((tendon[Title/Abstract]) AND (nanoparticle[Title/Abstract] OR microparticle[Title/Abstract] OR delivery[Title/Abstract]) AND repair[Title/Abstract]) OR ((tendon[Title/Abstract]) AND (\"mesenchymal stem cell\"[Title/Abstract] OR tenocyte[Title/Abstract] OR fibroblast[Title/Abstract]) AND regeneration[Title/Abstract]) OR ((tendon[Title/Abstract]) AND (\"extracellular matrix\"[Title/Abstract] OR ECM[Title/Abstract]) AND scaffold[Title/Abstract]) OR ((tendon[Title/Abstract]) AND (inflammation[Title/Abstract]) AND (regeneration[Title/Abstract] OR healing[Title/Abstract])) OR ((tendon[Title/Abstract]) AND (mechanical[Title/Abstract] OR biomechanical[Title/Abstract]) AND scaffold[Title/Abstract]) OR ((tendon[Title/Abstract]) AND (biomaterial[Title/Abstract]) AND (\"Acta biomaterialia\"[Journal]))",
+  "queries": [
+    {
+      "query": "(tendon[Title/Abstract]) AND (repair[Title/Abstract] OR healing[Title/Abstract]) AND (biomaterial[Title/Abstract] OR scaffold[Title/Abstract])",
+      "retrieved_count": 60
+    },
+    {
+      "query": "(tendon[Title/Abstract]) AND (macrophage[Title/Abstract] OR immunomodulation[Title/Abstract]) AND (healing[Title/Abstract] OR regeneration[Title/Abstract])",
+      "retrieved_count": 60
+    },
+    {
+      "query": "(tendon[Title/Abstract]) AND (scaffold[Title/Abstract]) AND (tenogenic[Title/Abstract] OR tenogenesis[Title/Abstract] OR collagen[Title/Abstract])",
+      "retrieved_count": 60
+    },
+    {
+      "query": "(tendon[Title/Abstract]) AND (\"growth factor\"[Title/Abstract] OR PDGF[Title/Abstract] OR GDF-5[Title/Abstract]) AND repair[Title/Abstract]",
+      "retrieved_count": 60
+    },
+    {
+      "query": "(tendon[Title/Abstract]) AND (nanoparticle[Title/Abstract] OR microparticle[Title/Abstract] OR delivery[Title/Abstract]) AND repair[Title/Abstract]",
+      "retrieved_count": 60
+    },
+    {
+      "query": "(tendon[Title/Abstract]) AND (\"mesenchymal stem cell\"[Title/Abstract] OR tenocyte[Title/Abstract] OR fibroblast[Title/Abstract]) AND regeneration[Title/Abstract]",
+      "retrieved_count": 60
+    },
+    {
+      "query": "(tendon[Title/Abstract]) AND (\"extracellular matrix\"[Title/Abstract] OR ECM[Title/Abstract]) AND scaffold[Title/Abstract]",
+      "retrieved_count": 60
+    },
+    {
+      "query": "(tendon[Title/Abstract]) AND (inflammation[Title/Abstract]) AND (regeneration[Title/Abstract] OR healing[Title/Abstract])",
+      "retrieved_count": 60
+    },
+    {
+      "query": "(tendon[Title/Abstract]) AND (mechanical[Title/Abstract] OR biomechanical[Title/Abstract]) AND scaffold[Title/Abstract]",
+      "retrieved_count": 60
+    },
+    {
+      "query": "(tendon[Title/Abstract]) AND (biomaterial[Title/Abstract]) AND (\"Acta biomaterialia\"[Journal])",
+      "retrieved_count": 20
+    }
+  ],
+  "retrieved_count": 422,
+  "accepted_references": [
+    {
+      "authors": "Mozdzen LC, Rodgers R, Banks JM, Bailey RC, Harley BA",
+      "title": "Increasing the strength and bioactivity of collagen scaffolds using customizable arrays of 3D-printed polymer fibers",
+      "journal": "Acta biomaterialia",
+      "year": "2016",
+      "pmid": "26850145",
+      "doi": "10.1016/j.actbio.2016.02.004",
+      "relevance_score": 50
+    },
+    {
+      "authors": "Hou J, Yang R, Vuong I, Li F, Kong J, Mao HQ",
+      "title": "Biomaterials strategies to balance inflammation and tenogenesis for tendon repair",
+      "journal": "Acta biomaterialia",
+      "year": "2021",
+      "pmid": "34082095",
+      "doi": "10.1016/j.actbio.2021.05.043",
+      "relevance_score": 49
+    },
+    {
+      "authors": "Dang J, Zhang Z, Fu J, Sun L, Shi Y, Wang L, et al",
+      "title": "Regulating inflammation microenvironment and tenogenic differentiation as sequential therapy promotes tendon healing in diabetic rats",
+      "journal": "Journal of orthopaedic translation",
+      "year": "2025",
+      "pmid": "40529900",
+      "doi": "10.1016/j.jot.2025.04.015",
+      "relevance_score": 48
+    },
+    {
+      "authors": "Dong Y, Li J, Jiang Q, He S, Wang B, Yi Q, et al",
+      "title": "Structure, ingredient, and function-based biomimetic scaffolds for accelerated healing of tendon-bone interface",
+      "journal": "Journal of orthopaedic translation",
+      "year": "2024",
+      "pmid": "39185339",
+      "doi": "10.1016/j.jot.2024.07.007",
+      "relevance_score": 47
+    },
+    {
+      "authors": "McClellan P, Ina JG, Knapik DM, Isali I, Learn G, Valente A, et al",
+      "title": "Mesenchymal Stem Cell Delivery via Topographically Tenoinductive Collagen Biotextile Enhances Regeneration of Segmental Tendon Defects",
+      "journal": "The American journal of sports medicine",
+      "year": "2022",
+      "pmid": "35647785",
+      "doi": "10.1177/03635465221097939",
+      "relevance_score": 47
+    },
+    {
+      "authors": "Ivanisova D, Bevizova K, Vach Agocsova S, Danisovic L, Culenova M",
+      "title": "Implications of Tissue Engineering for Tendon Repair and Regeneration",
+      "journal": "Journal of functional biomaterials",
+      "year": "2025",
+      "pmid": "41295058",
+      "doi": "10.3390/jfb16110403",
+      "relevance_score": 46
+    },
+    {
+      "authors": "Matsui T, Tanaka Y",
+      "title": "Pathophysiology and healing of insertional Achilles tendinopathy: Current concepts",
+      "journal": "Journal of ISAKOS : joint disorders & orthopaedic sports medicine",
+      "year": "2025",
+      "pmid": "40316256",
+      "doi": "10.1016/j.jisako.2025.100867",
+      "relevance_score": 46
+    },
+    {
+      "authors": "Wei Y, Yun X, Guan Y, Cao S, Li X, Wang Y, et al",
+      "title": "Wnt3a-Modified Nanofiber Scaffolds Facilitate Tendon Healing by Driving Macrophage Polarization during Repair",
+      "journal": "ACS applied materials & interfaces",
+      "year": "2023",
+      "pmid": "36758166",
+      "doi": "10.1021/acsami.2c20386",
+      "relevance_score": 46
+    },
+    {
+      "authors": "Benayahu D, Pomeraniec L, Shemesh S, Heller S, Rosenthal Y, Rath-Wolfson L, et al",
+      "title": "Biocompatibility of a Marine Collagen-Based Scaffold In Vitro and In Vivo",
+      "journal": "Marine drugs",
+      "year": "2020",
+      "pmid": "32796603",
+      "doi": "10.3390/md18080420",
+      "relevance_score": 46
+    },
+    {
+      "authors": "Yang M, Zhang C, Lu BY, Zhu YC, Fu XR, Wu Y, et al",
+      "title": "Injectable composite microspheres/hydrogel membranes for Achilles tendon regeneration",
+      "journal": "Materials today. Bio",
+      "year": "2025",
+      "pmid": "40755897",
+      "doi": "10.1016/j.mtbio.2025.102129",
+      "relevance_score": 46
+    },
+    {
+      "authors": "Faustini B, Lettner T, Wagner A, Tempfer H, Cesur NP, Lehner C, et al",
+      "title": "Improved tendon repair with optimized chemically modified mRNAs: Combined delivery of Pdgf-BB and IL-1Ra using injectable nanoparticles",
+      "journal": "Acta biomaterialia",
+      "year": "2025",
+      "pmid": "39938707",
+      "doi": "10.1016/j.actbio.2025.02.025",
+      "relevance_score": 46
+    },
+    {
+      "authors": "Zulkifli A, Ahmad RE, Krishnan S, Kong P, Nam HY, Kamarul T",
+      "title": "The potential mechanism of hypoxia-induced tenogenic differentiation of mesenchymal stem cell for tendon regeneration",
+      "journal": "Tissue & cell",
+      "year": "2023",
+      "pmid": "37004269",
+      "doi": "10.1016/j.tice.2023.102075",
+      "relevance_score": 46
+    }
+  ],
+  "accepted_count": 12,
+  "rejected_references": [
+    {
+      "pmid": "33540895",
+      "title": "Silk Fibroin as a Functional Biomaterial for Tissue Engineering",
+      "reason": "off-topic keyword: film, films"
+    },
+    {
+      "pmid": "39120049",
+      "title": "Circadian Rhythm-Regulated ADSC-Derived sEVs and a Triphasic Microneedle Delivery System to Enhance Tendon-to-Bone Healing",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "41370401",
+      "title": "A bioinspired mineralized collagen scaffold promotes enthesis healing and activates Gli1 expression in preclinical models",
+      "reason": "off-topic keyword: hedgehog"
+    },
+    {
+      "pmid": "40343165",
+      "title": "CBD-conjugated BMP-inhibiting exosomes on collagen scaffold dual-target Achilles tendon repair: Synergistic regeneration and heterotopic ossification prevention",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "41859647",
+      "title": "Grafts in tendon repair",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "41410245",
+      "title": "Exosome-Infused DTM-MPs Hydrogel Scaffold: A Smart Platform for Tendon Repair with Sustained Bioactivity and Anti-Inflammatory Benefits",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "37972886",
+      "title": "Engineered exosomes: a promising strategy for tendon-bone healing",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "40091692",
+      "title": "Biomimetic Microstructured Scaffold with Release of Re-Modified Teriparatide for Osteoporotic Tendon-to-Bone Regeneration via Balancing Bone Homeostasis",
+      "reason": "off-topic keyword: hormone, parathyroid"
+    },
+    {
+      "pmid": "35694228",
+      "title": "Advances in Stem Cell Therapies for Rotator Cuff Injuries",
+      "reason": "off-topic keyword: extracellular vesicle, fatty infiltration"
+    },
+    {
+      "pmid": "40809349",
+      "title": "SHED-derived exosome-mimetics promotes rotator cuff tendon-bone healing via macrophage immunomodulation through NF-κB suppression and autophagy activation",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "38459643",
+      "title": "Healthy Tendon Stem Cell-Derived Exosomes Promote Tendon-To-Bone Healing of Aged Chronic Rotator Cuff Tears by Breaking the Positive-Feedback Cross-Talk between Senescent Tendon Stem Cells and Macrophages through the Modulation of Macrophage Polarization",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "34816470",
+      "title": "Self-Healing Hydrogel Embodied with Macrophage-Regulation and Responsive-Gene-Silencing Properties for Synergistic Prevention of Peritendinous Adhesion",
+      "reason": "off-topic keyword: film, films"
+    },
+    {
+      "pmid": "39906648",
+      "title": "Restoring tendon microenvironment in tendinopathy: Macrophage modulation and tendon regeneration with injectable tendon hydrogel and tendon-derived stem cells exosomes",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "39558915",
+      "title": "Dendritic Cell-Derived Exosomes Promote Tendon Healing and Regulate Macrophage Polarization in Preventing Tendinopathy",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "35841008",
+      "title": "BMSC-derived exosomes promote tendon-bone healing after anterior cruciate ligament reconstruction by regulating M1/M2 macrophage polarization in rats",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "41226837",
+      "title": "Platelet-Rich Plasma (PRP): Molecular Mechanisms, Actions and Clinical Applications in Human Body",
+      "reason": "off-topic keyword: exosome, extracellular vesicle"
+    },
+    {
+      "pmid": "39040569",
+      "title": "Exosomes derived from tendon stem/progenitor cells enhance tendon-bone interface healing after rotator cuff repair in a rat model",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "31809738",
+      "title": "Hic1 Defines Quiescent Mesenchymal Progenitor Subpopulations with Distinct Functions and Fates in Skeletal Muscle Regeneration",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "37936229",
+      "title": "Polarized macrophages regulate fibro/adipogenic progenitor (FAP) adipogenesis through exosomes",
+      "reason": "off-topic keyword: exosome, fatty infiltration"
+    },
+    {
+      "pmid": "39982019",
+      "title": "Leptin Enhances M1 Macrophage Polarization and Impairs Tendon-Bone Healing in Rotator Cuff Repair: A Rat Model",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "29534011",
+      "title": "Immunology Guides Skeletal Muscle Regeneration",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "37204068",
+      "title": "NLRP3-Dependent Crosstalk between Pyroptotic Macrophage and Senescent Cell Orchestrates Trauma-Induced Heterotopic Ossification During Aberrant Wound Healing",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "39761039",
+      "title": "Primary Human Macrophage and Tenocyte Tendon Healing Phenotypes Changed by Exosomes Per Cell Origin",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "38457502",
+      "title": "Immunomodulatory multicellular scaffolds for tendon-to-bone regeneration",
+      "reason": "off-topic keyword: silicate"
+    },
+    {
+      "pmid": "39326562",
+      "title": "M2 Macrophage-Derived Exosomes Promote Tendon-to-Bone Healing by Alleviating Cellular Senescence in Aged Rats",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "41111094",
+      "title": "Pak4-mediated crosstalk between necroptotic macrophages and tendon stem/progenitor cells contributes to traumatic heterotopic ossification formation",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "42108374",
+      "title": "Priming of Mesenchymal Stem Cells for Tendon Regeneration: Mechanisms and Clinical Translation",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "37367263",
+      "title": "Therapeutic Potential of Exosomes in Tendon and Tendon-Bone Healing: A Systematic Review of Preclinical Studies",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "36641814",
+      "title": "Bioactive glass-elicited stem cell-derived extracellular vesicles regulate M2 macrophage polarization and angiogenesis to improve tendon regeneration and functional recovery",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "36753437",
+      "title": "Collagen Nanoyarns: Hierarchical Three-Dimensional Biomaterial Constructs",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "38015033",
+      "title": "Regulation of Tendon Stem Cell Behavior by Designed Nanoporous Topography of Microfibers",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "30979136",
+      "title": "Application of Collagen Scaffold in Tissue Engineering: Recent Advances and New Perspectives",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "40896985",
+      "title": "Collagen scaffold anisotropy and static tension maintain human tendon cell phenotype in culture",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "38641016",
+      "title": "Editorial Commentary: Collagen Bridging of Massive Rotator Cuff Tears Using Fascia Lata Autograft Could Provide a Lasting Solution",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "37457943",
+      "title": "Multimaterial and multiscale scaffold for engineering enthesis organ",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "25372082",
+      "title": "Protein-based materials in load-bearing tissue-engineering applications",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "38664570",
+      "title": "Characterization of TGFβ1-induced tendon-like structure in the scaffold-free three-dimensional tendon cell culture system",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "37021102",
+      "title": "Fabrication and compatibility evaluation of polycaprolactone/hydroxyapatite/collagen-based fiber scaffold for anterior cruciate ligament injury",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "35596907",
+      "title": "Assessing the biocompatibility of bovine tendon scaffold, a step forward in tendon tissue engineering",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "18295915",
+      "title": "Tendon tissue engineering using scaffold enhancing strategies",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "39479042",
+      "title": "Endoscopic Application of a Collagen Scaffold for Treatment of Achilles Tendinopathy",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "30520436",
+      "title": "Knitted silk mesh-like scaffold incorporated with sponge-like regenerated silk fibroin/collagen I and seeded with mesenchymal stem cells for repairing Achilles tendon in rabbits",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "36304447",
+      "title": "Impact of the host response and osteoblast lineage cells on periodontal disease",
+      "reason": "off-topic keyword: hedgehog"
+    },
+    {
+      "pmid": "38767289",
+      "title": "Hierarchical Chiral Calcium Silicate Hydrate Films Promote Vascularization for Tendon-to-Bone Healing",
+      "reason": "off-topic keyword: chiral, silicate, film, films"
+    },
+    {
+      "pmid": "34288082",
+      "title": "Retraction",
+      "reason": "missing metadata: authors"
+    },
+    {
+      "pmid": "29090349",
+      "title": "Bone Disease in Axial Spondyloarthritis",
+      "reason": "off-topic keyword: hedgehog"
+    },
+    {
+      "pmid": "34807418",
+      "title": "Growth Factor Roles in Soft Tissue Physiology and Pathophysiology",
+      "reason": "off-topic keyword: hormone"
+    },
+    {
+      "pmid": "35188803",
+      "title": "Novel Growth Factor Combination for Improving Rotator Cuff Repair: A Rat In Vivo Study",
+      "reason": "off-topic keyword: hormone, parathyroid"
+    },
+    {
+      "pmid": "38219093",
+      "title": "Editorial Commentary: Biocomposite Implant Combined With Local Human Recombinant Parathyroid Hormone Enhances the Histological Quality and Biomechanical Strength of Rotator Cuff Repairs",
+      "reason": "off-topic keyword: fatty infiltration, hormone, parathyroid"
+    },
+    {
+      "pmid": "36642728",
+      "title": "Therapeutic potential and mechanisms of mesenchymal stem cell-derived exosomes as bioactive materials in tendon-bone healing",
+      "reason": "off-topic keyword: exosome, extracellular vesicle"
+    },
+    {
+      "pmid": "36779444",
+      "title": "Young Exosome Bio-Nanoparticles Restore Aging-Impaired Tendon Stem/Progenitor Cell Function and Reparative Capacity",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "39351162",
+      "title": "Exosome-loaded biomaterials for tendon/ligament repair",
+      "reason": "off-topic keyword: exosome, extracellular vesicle"
+    },
+    {
+      "pmid": "40741088",
+      "title": "A Novel Bi-Directional and Bi-Temporal Delivery System for Enhancing Intrasynovial Tendon Repair",
+      "reason": "off-topic keyword: film, films"
+    },
+    {
+      "pmid": "39720215",
+      "title": "Adipose Mesenchymal Stem Cell-Derived Exosomes as Nanocarriers for Treating Musculoskeletal Disorders",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "38543220",
+      "title": "Research Progress of Extracellular Vesicles-Loaded Microneedle Technology",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "39800717",
+      "title": "Regenerative properties of bone marrow mesenchymal stem cell derived exosomes in rotator cuff tears",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "39189009",
+      "title": "Exosomes derived from bone marrow mesenchymal stem cell preconditioned by low-intensity pulsed ultrasound stimulation promote bone-tendon interface fibrocartilage regeneration and ameliorate rotator cuff fatty infiltration",
+      "reason": "off-topic keyword: exosome, fatty infiltration"
+    },
+    {
+      "pmid": "42121916",
+      "title": "Mesenchymal Stem Cell Secretome in Tendon Regeneration: Therapeutic Potential, Mechanisms of Action, and Future Perspectives",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "39170747",
+      "title": "Mesenchymal stem cell-derived extracellular vesicles in joint diseases: Therapeutic effects and underlying mechanisms",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "34685532",
+      "title": "Mesenchymal Stem Cell-Derived Extracellular Vesicles in Tendon and Ligament Repair-A Systematic Review of In Vivo Studies",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "41484803",
+      "title": "Mesenchymal stem cell-derived extracellular vesicles in musculoskeletal regeneration: mechanisms, applications, and future prospects",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "37387410",
+      "title": "Mesenchymal stem cells: An efficient cell therapy for tendon repair (Review)",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "41025103",
+      "title": "Bone marrow mesenchymal stem cell-derived exosomal lactate dehydrogenase A promotes tendon-bone healing via histone lactylation-mediated cartilage regeneration",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "41932412",
+      "title": "Bone marrow mesenchymal stem cell-derived exosomes enhance tendon regeneration and promote TDSC migration and differentiation",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "23671814",
+      "title": "Mesenchymal stem cell and regenerative medicine: regeneration versus immunomodulatory challenges",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "12708651",
+      "title": "Mesenchymal stem cell therapy in joint disease",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "27612948",
+      "title": "Secreted trophic factors of mesenchymal stem cells support neurovascular and musculoskeletal therapies",
+      "reason": "off-topic keyword: exosome, extracellular vesicle"
+    },
+    {
+      "pmid": "32027991",
+      "title": "Bone marrow mesenchymal stem cell-derived exosomes promote tendon regeneration by facilitating the proliferation and migration of endogenous tendon stem/progenitor cells",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "37967180",
+      "title": "Single-cell analysis reveals distinct fibroblast plasticity during tenocyte regeneration in zebrafish",
+      "reason": "off-topic keyword: hedgehog"
+    },
+    {
+      "pmid": "34074136",
+      "title": "\"Smart Exosomes\": A Smart Approach for Tendon Regeneration",
+      "reason": "off-topic keyword: exosome, extracellular vesicle"
+    },
+    {
+      "pmid": "35178155",
+      "title": "Eugenol-Preconditioned Mesenchymal Stem Cell-Derived Extracellular Vesicles Promote Antioxidant Capacity of Tendon Stem Cells In Vitro and In Vivo",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "40722604",
+      "title": "Plantar Fasciitis Pathophysiology and the Potential Role of Mesenchymal Stem Cell-Derived Extracellular Vesicles as Therapy",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "40412508",
+      "title": "Exoskeletal cuticle proteins enable Drosophila locomotion",
+      "reason": "off-topic keyword: film, films"
+    },
+    {
+      "pmid": "38537375",
+      "title": "Magnetic biocomposite scaffold based on decellularized tendon ECM and MNP-deposited halloysite nanotubes: physicochemical, thermal, rheological, mechanical andin vitrobiological evaluations",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "40837830",
+      "title": "In-vitro evaluation of multicomponent scaffold with kappa carrageenan, tendon extracellular matrix and calcium-magnesium silicate for periodontal bone regeneration",
+      "reason": "off-topic keyword: silicate"
+    },
+    {
+      "pmid": "39451395",
+      "title": "Diseased Tendon Models Demonstrate Influence of Extracellular Matrix Alterations on Extracellular Vesicle Profile",
+      "reason": "off-topic keyword: extracellular vesicle"
+    },
+    {
+      "pmid": "37406920",
+      "title": "Evolution of biomimetic ECM scaffolds from decellularized tissue matrix for tissue engineering: A comprehensive review",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "24417915",
+      "title": "Decellularized tissue and cell-derived extracellular matrices as scaffolds for orthopaedic tissue engineering",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "38260745",
+      "title": "Biocompatibility of hydrogel derived from equine tendon extracellular matrix in horses subcutaneous tissue",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "35386329",
+      "title": "Crimped nanofiber scaffold mimicking tendon-to-bone interface for fatty-infiltrated massive rotator cuff repair",
+      "reason": "off-topic keyword: fatty infiltration"
+    },
+    {
+      "pmid": "23184771",
+      "title": "Silk fibroin in tissue engineering",
+      "reason": "off-topic keyword: film, films"
+    },
+    {
+      "pmid": "28380688",
+      "title": "Fabrication and characterization of a decellularized bovine tendon sheet for tendon reconstruction",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "16849830",
+      "title": "Biology of tendon injury: healing, modeling and remodeling",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "33239091",
+      "title": "Bone marrow mesenchymal stem cell-derived exosomes promote rotator cuff tendon-bone healing by promoting angiogenesis and regulating M1 macrophages in rats",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "26958533",
+      "title": "Hyaluronic acid and tendon lesions",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "37671630",
+      "title": "From fetal tendon regeneration to adult therapeutic modalities: TGF-β3 in scarless healing",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "32943109",
+      "title": "Tendon stem cell-derived exosomes regulate inflammation and promote the high-quality healing of injured tendon",
+      "reason": "off-topic keyword: exosome"
+    },
+    {
+      "pmid": "31361101",
+      "title": "Management of Chronic Tendon Injuries",
+      "reason": "missing metadata: doi"
+    },
+    {
+      "pmid": "26445979",
+      "title": "Silk scaffolds for musculoskeletal tissue engineering",
+      "reason": "off-topic keyword: film, films"
+    },
+    {
+      "pmid": "33537704",
+      "title": "Mechanobiology in Tendon, Ligament, and Skeletal Muscle Tissue Engineering",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "27109607",
+      "title": "Novel fiber-based pure chitosan scaffold for tendon augmentation: biomechanical and cell biological evaluation",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "26661573",
+      "title": "Mechanical Actuation Systems for the Phenotype Commitment of Stem Cell-Based Tendon and Ligament Tissue Substitutes",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "36669548",
+      "title": "Mechanochemistry of collagen",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "41101613",
+      "title": "Designing biomaterials with oriented organic nanocrystals for tissue engineering applications",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    },
+    {
+      "pmid": "28132919",
+      "title": "TGF-β1 activation in human hamstring cells through growth factor binding peptides on polycaprolactone surfaces",
+      "reason": "off-topic keyword: film, films"
+    },
+    {
+      "pmid": "28159718",
+      "title": "Mechanical function near defects in an aligned nanofiber composite is preserved by inclusion of disorganized layers: Insight into meniscus structure and function",
+      "reason": "insufficient tendon biomaterial/immunomodulation relevance"
+    }
+  ],
+  "rejected_count": 96,
+  "minimum_required": 10,
+  "passed": true
+}

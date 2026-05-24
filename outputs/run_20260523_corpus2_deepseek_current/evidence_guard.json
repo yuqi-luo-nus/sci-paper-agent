@@ -1,0 +1,107 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "section": "Title",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "biomaterial",
+        "for",
+        "review",
+        "tendon",
+        "tenogenesis",
+        "regeneration",
+        "inflammation"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Structured / Narrative Abstract",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "biomaterial",
+        "collagen",
+        "for",
+        "growth factor",
+        "immunomodulation",
+        "literature",
+        "macrophage",
+        "nanoparticle",
+        "not",
+        "review",
+        "reviewed",
+        "scaffold",
+        "stiffness",
+        "tendon",
+        "tendon repair",
+        "tenogenesis",
+        "repair",
+        "healing",
+        "regeneration",
+        "inflammation"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    },
+    {
+      "section": "Tendon Structure and Extracellular Matrix Organization",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    },
+    {
+      "section": "Inflammation and Macrophage Polarization",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    },
+    {
+      "section": "Fibroblast–Macrophage Interaction in Tendon Repair",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    },
+    {
+      "section": "Biomaterial Strategies for Tendon Regeneration",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    },
+    {
+      "section": "Translational Challenges and Future Directions",
+      "has_evidence_anchor": false,
+      "anchors": [],
+      "forbidden_terms": [],
+      "passed": false
+    },
+    {
+      "section": "Figure Legends",
+      "has_evidence_anchor": true,
+      "anchors": [
+        "for",
+        "macrophage",
+        "not",
+        "scaffold",
+        "tendon",
+        "tendon repair",
+        "repair",
+        "healing",
+        "inflammation"
+      ],
+      "forbidden_terms": [],
+      "passed": true
+    }
+  ],
+  "issues": [
+    "Tendon Structure and Extracellular Matrix Organization failed evidence guard; no input-derived evidence anchor found",
+    "Inflammation and Macrophage Polarization failed evidence guard; no input-derived evidence anchor found",
+    "Fibroblast–Macrophage Interaction in Tendon Repair failed evidence guard; no input-derived evidence anchor found",
+    "Biomaterial Strategies for Tendon Regeneration failed evidence guard; no input-derived evidence anchor found",
+    "Translational Challenges and Future Directions failed evidence guard; no input-derived evidence anchor found"
+  ]
+}

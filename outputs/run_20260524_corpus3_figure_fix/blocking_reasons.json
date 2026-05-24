@@ -1,0 +1,41 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Abstract above maximum word count: 411 > 400"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Results below minimum word count: 678 < 1000"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 5881 < 8000"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: not detected in the source caption (1)"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results below required range for biomechanical_study: 678 < 1000"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results contain unsupported findings/statistics/outcomes: 78.33 ± 0.13; 0.017 ± 0.01; 5.71 ± 0.21; 96.01%; 61.56%; biomechanical testing"
+    },
+    {
+      "gate": "methods_quality",
+      "reason": "Methods contain unsupported experimental detail(s): 10%; 37°C; 5 μm; ketamine and xylazine or an equivalent anestheti; °c; μm; ketamine; xylazine"
+    },
+    {
+      "gate": "figure_images",
+      "reason": "Figure image missing for: Figure 1, Figure 2, Figure 3, Figure 4, Figure 5, Figure 6, Figure 7"
+    },
+    {
+      "gate": "figure_images",
+      "reason": "Figure image path invalid for: Figure 1: no image path, Figure 2: no image path, Figure 3: no image path, Figure 4: no image path, Figure 5: no image path, Figure 6: no image path, Figure 7: no image path"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "sanitized_text": "# Tendon Structure, Immunomodulated Healing, and Biomaterial Strategies for Regenerative Repair\n\n## Structured / Narrative Abstract\n**Background:** Tendon injury heals through a mechanically sensitive and immunologically regulated process. Native tendon function depends on hierarchical collagen organization, resident stromal cells, and extracellular matrix (ECM) remodeling; disruption of this architecture can lead to scar-like repair rather than functional regeneration. **Purpose:** This narrative review synthesizes tendon structure, biological healing phases, macrophage polarization, fibroblast–macrophage crosstalk, and biomaterial strategies for tendon regeneration. **Narrative Synthesis:** A concept-centered mechanism chain links tendon structure to inflammation, macrophage transition, fibroblast interaction, ECM remodeling, biomaterial intervention, and translational strategy. Early inflammatory signaling is necessary for debris clearance and recruitment, but persistent M1-dominant activation can impair matrix organization. Timely M1-to-M2 transition supports resolution, fibroblast activity, collagen deposition, tenogenesis, and remodeling. Biomaterial platforms can influence this chain through scaffold stiffness, fiber topology, surface chemistry, controlled biochemical cue delivery, and cell-based regenerative support. **Conclusion:** High-quality tendon regeneration is unlikely to emerge from a single anti-inflammatory or pro-proliferative intervention. More plausible translational strategies will coordinate temporal immunomodulation, scaffold mechanics, ECM remodeling, tenogenic differentiation, and controlled delivery in a stage-specific manner.\n\nMechanistic synthesis connects cell behavior with matrix organization and tissue mechanics. In regenerative medicine and repair biology, inflammatory signaling, fibroblast activation, macrophage phenotype, angiogenesis, collagen maturation, and mechanical cues rarely act independently; they form a temporal sequence that determines whether remodeling becomes adaptive or fibrotic.\n\nA literature-driven review compares how different experimental systems define success. Some studies prioritize molecular markers, others emphasize histological organization, imaging changes, biomechanical strength, pain relief, function, or safety. These endpoint differences can explain why apparently similar interventions produce inconsistent conclusions.\n\nBiomaterial and delivery strategies require discussion of architecture, degradation, porosity, stiffness, surface chemistry, release kinetics, cellular compatibility, and manufacturing reproducibility. A material that performs well in vitro may fail translationally if it cannot maintain mechanical integrity, dose control, sterility, or predictable degradation in vivo.\n\nConflicting evidence is informative rather than inconvenient. Divergent findings may reflect differences in injury chronicity, animal species, tissue vascularity, scaffold formulation, biologic dose, rehabilitation loading, or outcome timing. Mapping these variables helps readers understand which claims are robust and which remain context-dependent.\n\nClinical translation depends on more than efficacy signals. Scalability, regulatory classification, storage, surgical workflow, immunogenicity, cost, patient heterogeneity, and compatibility with rehabilitation protocols all determine whether a regenerative strategy can move from experimental promise to routine practice.\n\nMatrix maturation after tendon injury is influenced by extracellular-matrix turnover and collagen fiber maturation and its interaction with animal models, in vitro systems, and early clinical observations. The resulting evidence base is heterogeneous because heterogeneous injury severity and inconsistent follow-up timing. Standardized outcome sets and transparent negative-result reporting is most informative when paired with reproducible tissue-level and functional outcomes [19] [36].\n\nBiomaterial performance in regenerative repair is constrained by angiogenic signaling, nutrient diffusion, and regional vascularity and its interaction with natural scaffolds, synthetic polymers, hydrogels, and composite carriers. Direct comparisons remain difficult when heterogeneous injury severity and inconsistent follow-up timing.\n\nTendon-to-bone healing depends on coordinated changes in cellular mechanotransduction under scaffold or loading conditions and its interaction with natural scaffolds, synthetic polymers, hydrogels, and composite carriers.\n\nClinical translation of tendon regenerative platforms is limited by growth-factor release kinetics and receptor-level signal duration and its interaction with cell-based therapy, acellular matrices, controlled delivery, and mechanical augmentation. Interpretation across studies is weakened by limited head-to-head comparison among regenerative platforms.\n\nComparative interpretation across the literature requires attention to tenogenic differentiation, fibroblast activation, and matrix alignment and its interaction with cell-based therapy, acellular matrices, controlled delivery, and mechanical augmentation. Dose-response experiments linked to validated functional endpoints is most informative when paired with reproducible tissue-level and functional outcomes [7,8] [20] [37].\n\nImmune regulation during tendon repair is shaped by inflammatory timing and macrophage phenotype switching and its interaction with acute injury models, chronic degeneration models, and postoperative remodeling settings. Translation is harder to judge in the presence of variable reporting of dose, degradation, stiffness, and release behavior [9,10] [23] [43].\n\nThe apparent agreement among studies may be overstated when variable reporting of dose, degradation, stiffness, and release behavior.\n\nEvidence synthesis requires caution because uncertain correspondence between surrogate endpoints and durable function. Material characterization under physiologically relevant loading conditions is most informative when paired with reproducible tissue-level and functional outcomes.\n\nComparative studies that separate carrier effects from bioactive-cargo effects is most informative when paired with validated structural, molecular, and biomechanical endpoints.\n\nRehabilitation-compatible designs that account for progressive mechanical loading is most informative when paired with validated structural, molecular, and biomechanical endpoints.\n\nTranslation plans addressing sterilization, storage, regulatory classification, and cost is most informative when paired with clinically meaningful repair durability.\n\nMulti-center preclinical replication using harmonized injury definitions is most informative when paired with clinically meaningful repair durability.\n\nLongitudinal safety evaluation across immune, matrix, and mechanical domains is most informative when paired with transparent comparisons across intervention classes.\n\nQuantitative mapping between release kinetics and tissue-level response is most informative when paired with transparent comparisons across intervention classes.\n\nReporting frameworks that include neutral findings and adverse tissue reactions is most informative when paired with longitudinal evidence rather than isolated early markers.\n\n## Introduction\nTendon regeneration remains difficult because the target tissue is both structurally specialized and biologically conservative. A healthy tendon transfers load through an aligned collagen-rich ECM, whereas injured tendon often heals through disorganized scar formation with inferior mechanics. For this reason, regenerative strategies must be judged not only by cellular recruitment or short-term matrix deposition, but also by whether they restore the architecture and mechanical behavior of tendon-like tissue. Tendon-to-bone healing after rotator cuff repair depends on both fixation mechanics and biological maturation at the repaired interface. In reviewed literature, this interface provides a focused setting for evaluating how repair design influences early structural recovery. Existing approaches include double-row repair, suture bridge constructs, and biological or material strategies designed to improve the healing environment. Previous studies demonstrated that construct configuration and tissue response can influence imaging, histology, and biomechanical outcomes. However, prior approaches were limited by heterogeneous animal models, inconsistent time points, incomplete linkage between histological maturation and mechanical strength, and variable relevance to the repaired rotator cuff interface. This review follows a concept-centered structure rather than a figure-by-figure description. The central logic is: tendon structure -> inflammation -> macrophage transition -> fibroblast interaction -> ECM remodeling -> biomaterial intervention -> translational strategy. Figures are used as anchors for this mechanism chain, but the manuscript is organized around the biological and material-design questions that determine whether tendon repair becomes functional regeneration [11,12] [24] [44].\n\nA full review introduction defines the biological or clinical problem, describes why the field remains unsettled, and explains why synthesis across mechanisms, strategies, and translational barriers is necessary. This framing positions the article as an argument about how the evidence base is organized rather than a catalogue of studies [13,14] [25] [45].\n\nThe rationale is strongest when it identifies the levels of evidence that must be integrated: cellular signaling, extracellular matrix remodeling, immune regulation, mechanical loading, biomaterial design, delivery kinetics, preclinical models, and clinical feasibility. These domains often progress at different speeds, creating gaps between mechanistic promise and practical translation [15,16] [26] [49].\n\nCross-platform comparisons of scaffold architecture, stiffness, and degradation is most informative when paired with longitudinal evidence rather than isolated early markers.\n\nIntegration of patient heterogeneity into eventual clinical study design is most informative when paired with safety, feasibility, and efficacy signals that can be interpreted together.\n\n## Tendon Structure and Extracellular Matrix Organization\nThe structural organization of tendon provides the anatomical basis for understanding regenerative strategies. As summarized in Figure 1, the tendon proper contains a dense collagen-rich core integrated with an extrinsic compartment that supports vascular, neural, and connective tissue interfaces. Type I collagen alignment, interfibrillar matrix components, resident tenocytes, and regional transitions at the myotendinous and osteotendinous junctions collectively determine how force is transmitted. This architecture also explains why tendon repair is so sensitive to matrix quality. Regenerative interventions must support cell survival and matrix deposition while preserving longitudinal organization, collagen maturation, and gliding function. A treatment that increases cellularity without restoring ECM alignment may accelerate scar formation rather than improve mechanical competence [21,22] [35] [53].\n\n## Biological Phases of Tendon Healing\nTendon healing progresses through overlapping inflammatory, proliferative, and remodeling phases (Figure 2). The inflammatory phase initiates hemostasis, debris clearance, cytokine signaling, and immune-cell recruitment. The proliferative phase expands fibroblast and tendon-lineage cell activity, increasing collagen and provisional matrix deposition. The remodeling phase then determines whether the repair tissue matures toward aligned tendon-like ECM or persists as disorganized scar. These phases are not isolated compartments. Inflammation establishes the biochemical conditions under which fibroblasts behave, while the stiffness and organization of newly deposited matrix feed back onto cell phenotype. This temporal coupling is central to biomaterial design: an optimal material should support early repair signaling without locking the tissue into chronic inflammation or mechanically inferior matrix [27,28] [38] [59].\n\nThe phase-based model of tendon healing is useful because it separates early inflammatory signaling, proliferative matrix deposition, and later remodeling into biologically distinct but overlapping processes. During the early phase, cytokine release, immune-cell recruitment, provisional matrix formation, and vascular responses determine whether the repair environment supports organized regeneration or persistent catabolism [29,30] [41] [60].\n\nThe proliferative phase is characterized by fibroblast and progenitor-cell activity, increased collagen synthesis, and gradual restoration of tissue continuity. However, rapid matrix deposition does not necessarily indicate high-quality repair, because immature collagen, disorganized fiber orientation, and excessive cellularity may produce tissue that appears filled but remains mechanically inferior [31,32] [42] [61].\n\nRemodeling requires progressive collagen alignment, crosslinking, matrix turnover, and adaptation to mechanical loading. Candidate therapies are most persuasive when they improve later structural and functional maturation rather than only early cellular activity.\n\n## Inflammation and Macrophage Polarization\nMacrophage polarization provides a useful framework for interpreting tendon healing, provided it is treated as a dynamic spectrum rather than a binary switch. As illustrated in Figure 3, M1-like macrophages participate in antimicrobial defense, matrix clearance, and pro-inflammatory signaling, whereas M2-like states are associated with resolution, matrix deposition, angiogenic support, and tissue remodeling. Temporal immunomodulation is therefore more important than simple suppression. Prematurely blocking inflammation may impair debris clearance and early recruitment, while prolonged M1-dominant signaling can amplify catabolism, fibrosis, and matrix disorganization. A regenerative strategy should encourage an appropriate M1-to-M2 transition, aligning immune resolution with fibroblast activation, ECM synthesis, and tenogenesis [39,40] [46] [70].\n\nMacrophage polarization is better understood as a dynamic spectrum rather than a binary M1/M2 switch. Early pro-inflammatory activity can support debris clearance and recruitment of reparative cells, whereas persistent inflammatory activation can amplify matrix degradation, fibrosis, pain signaling, and mechanically inferior scar formation.\n\nResolution-associated macrophage phenotypes contribute to efferocytosis, angiogenic modulation, fibroblast coordination, and extracellular-matrix remodeling. The timing of this transition is central to tendon repair because premature suppression of inflammation may impair early defense and clearance, while delayed resolution may disrupt organized collagen deposition.\n\nImmunomodulatory materials and biologics are most persuasive when they demonstrate temporal control of inflammatory signaling together with downstream improvements in tissue architecture and function. Marker changes alone are insufficient unless they align with histological maturation, mechanical competence, or clinically meaningful recovery.\n\n## Fibroblast–Macrophage Interaction in Tendon Repair\nFibroblast–macrophage interaction is a central mechanism connecting immunity to matrix repair. Figure 4 summarizes this bidirectional communication: macrophage-derived cytokines and growth factors influence fibroblast proliferation, migration, collagen synthesis, and matrix metalloproteinase activity, while fibroblast-derived matrix fragments and cytokines shape macrophage phenotype. This interaction helps explain why tendon regeneration cannot be reduced to either immune control or matrix production alone. Persistent inflammatory cues can drive fibroblasts toward fibrotic matrix deposition, whereas constructive immune resolution can support tendon-like ECM remodeling. The desired endpoint is not maximal collagen production, but coordinated remodeling in which type I collagen organization, tenogenic markers, and mechanical competence mature together [47,48] [52] [75].\n\nFibroblasts and tendon-derived stromal cells act as matrix-producing effectors, but their behavior is strongly shaped by immune cues, mechanical strain, oxygen tension, and scaffold architecture. Productive repair requires proliferation and matrix synthesis without unchecked fibrotic activation.\n\nMacrophage-fibroblast crosstalk can promote either regenerative remodeling or scar-dominant healing. Cytokines, growth factors, and extracellular vesicle signals influence fibroblast migration, collagen type selection, matrix metalloproteinase activity, and alignment of newly deposited fibers.\n\nA mature synthesis connects cellular crosstalk with measurable tissue outcomes. Evidence is stronger when studies report both cell-state markers and matrix-level endpoints such as collagen organization, enthesis-like transition, or mechanical strength.\n\n## Biomaterial Strategies for Tendon Regeneration\nBiomaterial strategies for tendon regeneration increasingly aim to act as instructive microenvironments rather than passive fillers. Figure 5 integrates three broad approaches: scaffold-based structural support, biochemical cue delivery, and cell-associated regenerative strategies. These platforms can be designed to influence immune response, fibroblast behavior, tenogenic differentiation, vascular ingrowth, and ECM remodeling. The most promising logic is sequential and integrative. A scaffold can provide immediate mechanical support and topographical guidance; a delivery system can release immunomodulatory or tenogenic cues over defined windows; and cell-based approaches can contribute paracrine signaling or matrix remodeling capacity. The design challenge is to coordinate these effects with the endogenous healing timeline [54] [57].\n\nPorosity, fiber alignment, stiffness, degradation rate, surface chemistry, and drug-loading capacity can each influence cell attachment, inflammatory response, matrix deposition, and load transfer.\n\nScaffold-based approaches are most compelling when material properties are matched to tendon anisotropy and postoperative loading. A scaffold that supports tenogenic differentiation in vitro may still fail if it degrades too quickly, shields mechanical signals, provokes inflammation, or lacks integration with native tissue.\n\nControlled-delivery platforms add another layer of complexity because release kinetics must match the temporal biology of repair. Burst release, insufficient retention, local toxicity, and batch variability can all weaken translation even when the selected bioactive factor has strong mechanistic rationale.\n\n## Scaffold Design and Mechanical Cues\nScaffold stiffness and topology are major determinants of cell behavior in tendon repair. Aligned fibers, anisotropic pore architecture, and tendon-mimetic mechanical gradients can encourage elongation, cytoskeletal organization, collagen alignment, and tenogenic differentiation. Conversely, poorly matched stiffness or isotropic architecture may favor fibrotic matrix deposition or stress shielding. Mechanical cues also interact with immunity. Surface roughness, degradation kinetics, porosity, and stiffness can alter macrophage adhesion and polarization, which then affects fibroblast activity and ECM remodeling. Scaffold design should therefore be evaluated as an immuno-mechanical intervention, not merely as a structural replacement [58] [63].\n\nScaffold design is evaluated through architecture and mechanics rather than composition alone. Aligned fibers, gradient mineralization, pore interconnectivity, and surface topology can influence cell orientation, matrix organization, and the ability of the construct to transmit physiological load.\n\nMechanical cues regulate tenogenic differentiation through cytoskeletal tension, integrin signaling, and mechanotransduction pathways. Excessive stiffness may concentrate stress or impair remodeling, whereas insufficient stiffness may fail to support matrix alignment and early functional stability.\n\nThe most informative studies link scaffold mechanics to biological outcomes and failure behavior. Reporting only cell viability or marker expression provides limited translational insight unless paired with structural integration, degradation behavior, and load-bearing performance.\n\n## Biochemical Cue and Cell Delivery Strategies\nBiochemical cue delivery can strengthen tendon repair when release kinetics match the phase-specific needs of healing. Early-stage delivery may prioritize controlled immunomodulation and inflammatory resolution, whereas later-stage delivery may support tenogenesis, collagen maturation, and matrix organization. Growth factors, small molecules, nucleic-acid-based signals, and extracellular-vesicle-inspired systems all require careful dosing, localization, and timing. Cell delivery strategies add another layer of complexity. Tendon-derived cells, fibroblasts, tendon stem/progenitor cells, mesenchymal stromal cells, and related cell products may support repair through differentiation, trophic signaling, immunomodulation, or ECM remodeling. Translation will depend on reproducible cell identity, survival, manufacturing quality, safety, and evidence that the delivered cells improve tendon-like mechanics rather than only histological appearance [62] [68].\n\nBiochemical cue delivery must address dose, localization, and timing.\n\nCell-delivery strategies require equal attention to survival, phenotype stability, paracrine activity, and host integration. Implanted or recruited cells may contribute through direct matrix production, immunomodulation, trophic signaling, or recruitment of endogenous reparative populations.\n\nTranslation will require evidence that biochemical or cellular augmentation improves durable tissue quality rather than transient marker expression. Longitudinal evidence connecting early pathway modulation with collagen organization, enthesis maturation, mechanical strength, and functional recovery is especially important.\n\n## Translational Challenges and Future Directions\nThe goal is not to erase inflammation, but to guide its transition from early M1-like activity toward M2-associated resolution at the correct stage. This requires delivery systems that can control dose, timing, and localization while remaining compatible with surgical handling and rehabilitation. Several barriers remain. Scaffold stiffness and topology must be tuned to tendon site, defect size, and loading environment. ECM remodeling must be measured with attention to collagen type, fiber alignment, crosslinking, and mechanical function. Biomaterial-controlled delivery must avoid burst release, ectopic effects, excessive fibrosis, and manufacturing variability. Clinical translation further requires scalable production, sterilization compatibility, regulatory clarity, cost control, and realistic validation in models that approximate human tendon degeneration and postoperative loading [66] [73].\n\nMechanism-informed trial design depends on harmonized injury models, standardized histological and mechanical endpoints, and explicit links between early molecular changes and later functional outcomes.\n\nTranslational development also requires attention to manufacturability, sterilization, storage stability, regulatory classification, and compatibility with operative or rehabilitation workflows. These practical variables often determine whether promising regenerative strategies can be adopted outside specialized laboratories.\n\n## Conclusion\nTendon regeneration requires coordinated control of structure, immunity, matrix remodeling, and mechanical function. A coherent regenerative chain begins with tendon architecture, passes through inflammation and macrophage transition, shapes fibroblast behavior and ECM remodeling, and can be redirected by biomaterials that provide mechanical, biochemical, and cellular cues. The next generation of tendon repair strategies should therefore combine temporal immunomodulation, tendon-mimetic scaffold design, controlled delivery, and translationally realistic evaluation [69] [76].\n\nA defensible review conclusion emphasizes the main evidence pattern while preserving uncertainty. The field supports continued development of integrated mechanical, cellular, immunological, and biomaterial strategies, but translation depends on stronger comparative studies and standardized reporting.\n\nThe most important implication is that regenerative success is unlikely to come from a single pathway or material property. Durable repair requires coordinated control of inflammation, matrix remodeling, cell phenotype, mechanical environment, and delivery kinetics.\n\n## Discussion\nThe dominant conceptual pattern emerging from the literature is more informative than repeated study summaries. Mechanisms, materials, cells, and mechanical environments interact to shape repair quality and explain why some strategies remain difficult to translate.\n\nMacrophage phenotype and inflammatory timing illustrate the need for nuance. Early inflammation can be necessary for debris clearance and recruitment of repair cells, whereas persistent inflammatory activation may impair matrix organization. Therapeutic strategies therefore need temporal control rather than simple suppression of inflammation.\n\nMechanical and biological cues operate together. Scaffold stiffness, load transfer, matrix alignment, and cellular tension can influence tenogenic differentiation and collagen organization, while biochemical signals modulate proliferation, matrix synthesis, and remodeling. A credible synthesis treats these as coupled variables.\n\nStandardized outcome sets, longer follow-up, dose-response testing, head-to-head material comparisons, and transparent reporting of negative or neutral findings make the literature more comparable and reduce the risk of overinterpreting isolated positive results.\n\n## Integrative Evidence Synthesis\n\n## Figure Legends\n\nFigure 1. Figure summary. Structure of the tendon. The part between the osteotendinous junction (OTJ) and myotendinous junction (MTJ) is called the tendon proper. The tendon proper can be roughly divided into two parts. The first part is the extrinsic compartment, which is composed of paratenon, epitenon, and endotenon. These tissues include macrophages, mesenchymal stem cells, fibroblasts, and vascular systems. The second is the tendon core, which is a dense matrix of parallel Col I fibers and tenocytes [77].\n\nFigure 2. Figure summary. Overview of key players and events during the repair process for an injured tendon without biochemical treatment or tissue engineering. The three overlapping stages of tendon repair are inflammation, proliferation, and remodeling. This figure describes the roles of the molecules and cell types that characterize each stage [78].\n\nFigure 3. Figure summary. Macrophage phenotype spectrum. Subject to different inducers, macrophages can polarize to perform different combinations of immune functions; those relevant to tendon healing are the M1, M2a, M2b, and M2c phenotypes. A polarized macrophage can convert back to a monocyte or another phenotype depending on the stimulus ![Figure 4](figures/figure4.png) [79].\n\nFigure 5. Surgical repair photographs. Overview of three potential treatment strategies throughout the stages of tendon repair. Biodegradable scaffolds, biochemical cues, and therapeutic cells can be designed and tuned to augment the processes unique to each stage and ultimately improve the mechanical function of the healed tendon compared to solely surgical intervention. Figure created with BioRender.com [80].\n\n## References\n1. Mozdzen LC, Rodgers R, Banks JM, Bailey RC, Harley BA. Increasing the strength and bioactivity of collagen scaffolds using customizable arrays of 3D-printed polymer fibers. Acta biomaterialia. 2016. DOI: 10.1016/j.actbio.2016.02.004. PMID: 26850145.\n2. Hou J, Yang R, Vuong I, Li F, Kong J, Mao HQ. Biomaterials strategies to balance inflammation and tenogenesis for tendon repair. Acta biomaterialia. 2021. DOI: 10.1016/j.actbio.2021.05.043. PMID: 34082095.\n3. Chen Z, Liu Y, Liang T, Du Z, Deng L, Wu Z, et al. Enhanced rotator cuff tendon-bone interface regeneration with injectable manganese-based mesoporous silica nanoparticle-loaded dual crosslinked hydrogels. Frontiers in bioengineering and biotechnology. 2025. DOI: 10.3389/fbioe.2025.1645970. PMID: 40918434.\n4. Dang J, Zhang Z, Fu J, Sun L, Shi Y, Wang L, et al. Regulating inflammation microenvironment and tenogenic differentiation as sequential therapy promotes tendon healing in diabetic rats. Journal of orthopaedic translation. 2025. DOI: 10.1016/j.jot.2025.04.015. PMID: 40529900.\n5. Dong Y, Li J, Jiang Q, He S, Wang B, Yi Q, et al. Structure, ingredient, and function-based biomimetic scaffolds for accelerated healing of tendon-bone interface. Journal of orthopaedic translation. 2024. DOI: 10.1016/j.jot.2024.07.007. PMID: 39185339.\n6. Uysal AC, Mizuno H. Tendon regeneration and repair with adipose derived stem cells. Current stem cell research & therapy. 2010. DOI: 10.2174/157488810791268609. PMID: 19941450.\n7. Gao H, Wang L, Lin Z, Jin H, Lyu Y, Kang Y, et al. Bi-lineage inducible and immunoregulatory electrospun fibers scaffolds for synchronous regeneration of tendon-to-bone interface. Materials today. Bio. 2023. DOI: 10.1016/j.mtbio.2023.100749. PMID: 37545569.\n8. Younesi Soltani F, Javanshir S, Dowlati G, Parham A, Naderi-Meshkin H. Differentiation of human adipose-derived mesenchymal stem cells toward tenocyte by platelet-derived growth factor-BB and growth differentiation factor-6. Cell and tissue banking. 2022. DOI: 10.1007/s10561-021-09935-7. PMID: 34013429.\n9. Zhou Z, Song W, Zhang G, Zhan S, Cai Z, Yu W, et al. The recombinant human fibroblast growth factor-18 (sprifermin) improves tendon-to-bone healing by promoting chondrogenesis in a rat rotator cuff repair model. Journal of shoulder and elbow surgery. 2022. DOI: 10.1016/j.jse.2022.01.137. PMID: 35196571.\n10. Lo S, Fauzi MB. Current Update of Collagen Nanomaterials-Fabrication, Characterisation and Its Applications: A Review. Pharmaceutics. 2021. DOI: 10.3390/pharmaceutics13030316. PMID: 33670973.\n11. Gao X, Wu S, Yao Z, Shao Y, Feng J, Yuan Z, et al. Engineered decellularized tendon hydrogel with sustained zinc ion release orchestrates anti-inflammatory microenvironment and functional regeneration in Achilles tendinopathy. Materials today. Bio. 2025. DOI: 10.1016/j.mtbio.2025.102104. PMID: 40740251.\n12. McClellan P, Ina JG, Knapik DM, Isali I, Learn G, Valente A, et al. Mesenchymal Stem Cell Delivery via Topographically Tenoinductive Collagen Biotextile Enhances Regeneration of Segmental Tendon Defects. The American journal of sports medicine. 2022. DOI: 10.1177/03635465221097939. PMID: 35647785.\n13. Xie S, Zhou Y, Tang Y, Chen C, Li S, Zhao C, et al. -Book-shaped decellularized tendon matrix scaffold combined with bone marrow mesenchymal stem cells-sheets for repair of achilles tendon defect in rabbit. Journal of orthopaedic research : official publication of the Orthopaedic Research Society. 2019. DOI: 10.1002/jor.24255. PMID: 30816590.\n14. Grier WK, Sun Han Chang RA, Ramsey MD, Harley BAC. The influence of cyclic tensile strain on multi-compartment collagen-GAG scaffolds for tendon-bone junction repair. Connective tissue research. 2019. DOI: 10.1080/03008207.2019.1601183. PMID: 31007094.\n15. Ivanisova D, Bevizova K, Vach Agocsova S, Danisovic L, Culenova M. Implications of Tissue Engineering for Tendon Repair and Regeneration. Journal of functional biomaterials. 2025. DOI: 10.3390/jfb16110403. PMID: 41295058.\n16. Zhu Q, Zhai H, Cheng B, Huang J, Mao H, Bai Z. An Icariin-Loaded PCL Electrospun Scaffold for Enhanced Tendon-Bone Healing in Rotator Cuff Repair. Journal of shoulder and elbow surgery. 2026. DOI: 10.1016/j.jse.2026.04.046. PMID: 42119938.\n17. Zhang X, Song W, Han K, Fang Z, Cho E, Huangfu X, et al. Three-Dimensional Bioprinting of a Structure-, Composition-, and Mechanics-Graded Biomimetic Scaffold Coated with Specific Decellularized Extracellular Matrix to Improve the Tendon-to-Bone Healing. ACS applied materials & interfaces. 2023. DOI: 10.1021/acsami.3c03793. PMID: 37306312.\n18. Wei Y, Yun X, Guan Y, Cao S, Li X, Wang Y, et al. Wnt3a-Modified Nanofiber Scaffolds Facilitate Tendon Healing by Driving Macrophage Polarization during Repair. ACS applied materials & interfaces. 2023. DOI: 10.1021/acsami.2c20386. PMID: 36758166.\n19. K N, Ca V, Joseph J, U A, John A, Abraham A. Mesenchymal Stem Cells Seeded Decellularized Tendon Scaffold for Tissue Engineering. Current stem cell research & therapy. 2021. DOI: 10.2174/1574888X15666200723123901. PMID: 32707028.\n20. Matsui T, Tanaka Y. Pathophysiology and healing of insertional Achilles tendinopathy: Current concepts. Journal of ISAKOS : joint disorders & orthopaedic sports medicine. 2025. DOI: 10.1016/j.jisako.2025.100867. PMID: 40316256.\n21. Kallenbach JG, Freeberg MAT, Abplanalp D, Alenchery RG, Ajalik RE, Muscat S, et al. Altered TGFB1 regulated pathways promote accelerated tendon healing in the superhealer MRL/MpJ mouse. Scientific reports. 2022. DOI: 10.1038/s41598-022-07124-4. PMID: 35194136.\n22. Sun J, Chen QZ, Hong AZ, Ju F, Wang HL, Zhang B, et al. Dissolvable microneedle-assisted transdermal administration of diacerein nanoparticles achieved satisfactory therapeutic effects in tendon-bone insertion repair by reducing oxidative stress and inflammation. Materials today. Bio. 2025. DOI: 10.1016/j.mtbio.2025.101999. PMID: 40636026.\n23. Song W, Ma Z, Wang C, Li H, He Y. Pro-chondrogenic and immunomodulatory melatonin-loaded electrospun membranes for tendon-to-bone healing. Journal of materials chemistry. B. 2019. DOI: 10.1039/c9tb01516g. PMID: 31588948.\n24. Benayahu D, Pomeraniec L, Shemesh S, Heller S, Rosenthal Y, Rath-Wolfson L, et al. Biocompatibility of a Marine Collagen-Based Scaffold In Vitro and In Vivo. Marine drugs. 2020. DOI: 10.3390/md18080420. PMID: 32796603.\n25. Yang S, Shi X, Li X, Wang J, Wang Y, Luo Y. Oriented collagen fiber membranes formed through counter-rotating extrusion and their application in tendon regeneration. Biomaterials. 2019. DOI: 10.1016/j.biomaterials.2019.03.041. PMID: 30954886.\n26. Moshiri A, Oryan A, Meimandi-Parizi A. Synthesis, development, characterization and effectiveness of bovine pure platelet gel-collagen-polydioxanone bioactive graft on tendon healing. Journal of cellular and molecular medicine. 2015. DOI: 10.1111/jcmm.12511. PMID: 25702535.\n27. Mosaid S, Lee P, Jihad Y. Advances in Achilles Tendon Tissue Engineering: Integrating Cells, Scaffolds, and Mechanical Loading for Functional Regeneration. Bioengineering (Basel, Switzerland). 2025. DOI: 10.3390/bioengineering12121346. PMID: 41463643.\n28. Yang M, Zhang C, Lu BY, Zhu YC, Fu XR, Wu Y, et al. Injectable composite microspheres/hydrogel membranes for Achilles tendon regeneration. Materials today. Bio. 2025. DOI: 10.1016/j.mtbio.2025.102129. PMID: 40755897.\n29. Faustini B, Lettner T, Wagner A, Tempfer H, Cesur NP, Lehner C, et al. Improved tendon repair with optimized chemically modified mRNAs: Combined delivery of Pdgf-BB and IL-1Ra using injectable nanoparticles. Acta biomaterialia. 2025. DOI: 10.1016/j.actbio.2025.02.025. PMID: 39938707.\n30. Yuan Y, Mao Y, Sun B, Chen C. Injectable Fibrocartilage-Forming Cores Enhance Bone-Tendon Healing in a Rat Rotator Cuff Model. The American journal of sports medicine. 2025. DOI: 10.1177/03635465241300138. PMID: 39741471.\n31. Zulkifli A, Ahmad RE, Krishnan S, Kong P, Nam HY, Kamarul T. The potential mechanism of hypoxia-induced tenogenic differentiation of mesenchymal stem cell for tendon regeneration. Tissue & cell. 2023. DOI: 10.1016/j.tice.2023.102075. PMID: 37004269.\n32. Ramos DM, Abdulmalik S, Arul MR, Sardashti N, Banasavadi-Siddegowda YK, Nukavarapu SP, et al. Insulin-Functionalized Bioactive Fiber Matrices with Bone Marrow-Derived Stem Cells in Rat Achilles Tendon Regeneration. ACS applied bio materials. 2022. DOI: 10.1021/acsabm.2c00243. PMID: 35642544.\n33. Vervaecke AJ, Carbone AD, Abraham A, Bernstein Z, Laudier D, Verborgt O, et al. Tendon progenitor cells as biological augmentation improve functional gait and reduce scar formation after rotator cuff repair. Journal of shoulder and elbow surgery. 2022. DOI: 10.1016/j.jse.2022.05.004. PMID: 35671924.\n34. Abdulmalik S, Ramos D, Rudraiah S, Banasavadi-Siddegowda YK, Kumbar SG. The glucagon-like peptide 1 receptor agonist Exendin-4 induces tenogenesis in human mesenchymal stem cells. Differentiation; research in biological diversity. 2021. DOI: 10.1016/j.diff.2021.05.001. PMID: 34062407.\n35. Liu H, Yang L, Zhang E, Zhang R, Cai D, Zhu S, et al. Biomimetic tendon extracellular matrix composite gradient scaffold enhances ligament-to-bone junction reconstruction. Acta biomaterialia. 2017. DOI: 10.1016/j.actbio.2017.05.027. PMID: 28502669.\n36. Colbath G, Murray A, Siatkowski S, Pate T, Krussig M, Pill S, et al. Autograft Long Head Biceps Tendon Can Be Used as a Scaffold for Biologically Augmenting Rotator Cuff Repairs. Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association. 2022. DOI: 10.1016/j.arthro.2021.05.064. PMID: 34126215.\n37. Song W, Liu W, Li SY, Yu Y, Xu H, Shi T, et al. Remodeling the Senescent Microenvironment for Promoting Osteoporotic Tendon-to-Bone Healing via Synergizing Senolytic Quercetin and Aligned Nanowire-Structured Hydrogels. ACS nano. 2025. DOI: 10.1021/acsnano.5c01332. PMID: 40325895.\n38. Shi L, Zhou P, Ye C, Sun J, Ma H, Tao R, et al. Natural fish swim bladder-derived MPN-nanofibrous biomimetic system exhibit ECM-responsive signal regulation and promote robust tendon-bone healing. Journal of nanobiotechnology. 2025. DOI: 10.1186/s12951-025-03580-y. PMID: 40618081.\n39. Feng H, Zhang G, Xiong L, Shang P, Yu X, Chai B, et al. Functionally graded scaffold with M2 macrophage-derived LncRNA-Encoded peptide: Mechanistic and therapeutic evaluation for rotator cuff repair. Bioactive materials. 2025. DOI: 10.1016/j.bioactmat.2025.06.032. PMID: 40613083.\n40. Liu Y, Xu J, Yuan J, Guo J, Guan G, Zhao J, et al. Gradient hydrogel with bioactive glass for tendon-bone interface regeneration: Enhancing biomechanical strength and synchronized tissue regeneration. Acta biomaterialia. 2025. DOI: 10.1016/j.actbio.2025.07.072. PMID: 40754072.\n41. Ni M, Rui YF, Tan Q, Liu Y, Xu LL, Chan KM, et al. Engineered scaffold-free tendon tissue produced by tendon-derived stem cells. Biomaterials. 2013. DOI: 10.1016/j.biomaterials.2012.11.046. PMID: 23246065.\n42. Yun YJ, Kim Y, Kim TW, Bae KJ, Jo CH. UC MSCs Educated Tenon (METn) Stimulates Tendon Regeneration Through Rejuvenation of the Complex and Tendon-Derived Cells (TDCs). Stem cells international. 2025. DOI: 10.1155/sci/8681205. PMID: 40689085.\n43. Li J, Ke H, Lei X, Zhang J, Wen Z, Xiao Z, et al. Controlled-release hydrogel loaded with magnesium-based nanoflowers synergize immunomodulation and cartilage regeneration in tendon-bone healing. Bioactive materials. 2024. DOI: 10.1016/j.bioactmat.2024.02.024. PMID: 38440323.\n44. Iura H, Rodeo SA, Eliasberg CD. Editorial Commentary: Suppression of Inflammatory Macrophages Is a Potential Strategy to Improve Rotator Cuff Healing and Has Shown Promise in Preclinical Models. Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association. 2025. DOI: 10.1016/j.arthro.2024.12.036. PMID: 39788393.\n45. Yuan Z, Cao F, Gao C, Yang Z, Guo Q, Wang Y. Decellularized Human Umbilical Cord Wharton Jelly Scaffold Improves Tendon Regeneration in a Rabbit Rotator Cuff Tendon Defect Model. The American journal of sports medicine. 2022. DOI: 10.1177/03635465211055722. PMID: 34739346.\n46. Wang L, Yang T, Ding L, Ye X, Wu L. Platelet-derived growth factor AA-modified electrospun fibers promote tendon healing. Journal of biomaterials applications. 2023. DOI: 10.1177/08853282221139274. PMID: 36411499.\n47. Song Y, Choe G, Kwon SH, Yoo J, Choi J, Kim SY, et al. Dual Growth Factor Delivery Using Photo-Cross-Linkable Gelatin Hydrogels for Effectively Reinforced Regeneration of the Rotator Cuff Tendon. ACS applied bio materials. 2024. DOI: 10.1021/acsabm.3c01022. PMID: 38282578.\n48. Hogan M, Girish K, James R, Balian G, Hurwitz S, Chhabra AB. Growth differentiation factor-5 regulation of extracellular matrix gene expression in murine tendon fibroblasts. Journal of tissue engineering and regenerative medicine. 2011. DOI: 10.1002/term.304. PMID: 20653042.\n49. Rieber J, Wolint P, Meier-Bürgisser G, Ongini E, Giovanoli P, Calcagni M, et al. Synergistic Effects of Insulin-like Growth Factor-1 and Platelet-Derived Growth Factor-BB in Tendon Healing. International journal of molecular sciences. 2025. DOI: 10.3390/ijms26094039. PMID: 40362278.\n50. Peniche Silva CJ, van Griensven M, Joris V. The use of molecular cues to regenerate musculoskeletal tissues. Innovative surgical sciences. 2026. DOI: 10.1515/iss-2025-0033. PMID: 41704264.\n51. Yang G, Rothrauff BB, Tuan RS. Tendon and ligament regeneration and repair: clinical relevance and developmental paradigm. Birth defects research. Part C, Embryo today : reviews. 2013. DOI: 10.1002/bdrc.21041. PMID: 24078497.\n52. Patel S, Gualtieri AP, Lu HH, Levine WN. Advances in biologic augmentation for rotator cuff repair. Annals of the New York Academy of Sciences. 2016. DOI: 10.1111/nyas.13267. PMID: 27750374.\n53. Taylor BL, Kim DH, Huegel J, Raja HA, Burkholder SJ, Weiss SN, et al. Localized delivery of ibuprofen via a bilayer delivery system (BiLDS) for supraspinatus tendon healing in a rat model. Journal of orthopaedic research : official publication of the Orthopaedic Research Society. 2020. DOI: 10.1002/jor.24670. PMID: 32215953.\n54. Chattopadhyay A, Galvez MG, Bachmann M, Legrand A, McGoldrick R, Lovell A, et al. Tendon Regeneration with Tendon Hydrogel-Based Cell Delivery: A Comparison of Fibroblasts and Adipose-Derived Stem Cells. Plastic and reconstructive surgery. 2016. DOI: 10.1097/PRS.0000000000002515. PMID: 27140055.\n55. Grasa J, Urbiola A, Flandes-Iparraguirre M, Extramiana L, Ederra C, Ortiz-de-Solórzano C, et al. Modeling and fabrication of MEW-3D tubular scaffolds with tendon mechanical behavior for tenocyte differentiation. Acta biomaterialia. 2025. DOI: 10.1016/j.actbio.2025.03.006. PMID: 40089128.\n56. Jiang D, Xu B, Yang M, Zhao Z, Zhang Y, Li Z. Efficacy of tendon stem cells in fibroblast-derived matrix for tendon tissue engineering. Cytotherapy. 2014. DOI: 10.1016/j.jcyt.2013.07.014. PMID: 24095259.\n57. Liu Y, Mao H, Tian Z, Wang X, Bao C, An B, et al. Photosensitive and extracellular matrix-mimicking hydrogels promote the tendon-bone healing in rotator cuff injury. Journal of materials science. Materials in medicine. 2026. DOI: 10.1007/s10856-026-07039-w. PMID: 41974952.\n58. Li Z, Lee SH, Xu L, Santos M, Lu R, Zhang EY, et al. Engineering a Biomimetic Multiphasic Suture Anchor System for Enhanced Rotator Cuff Enthesis Regeneration. bioRxiv : the preprint server for biology. 2025. DOI: 10.1101/2025.10.30.685549. PMID: 41279636.\n59. Kaneda G, Chan JL, Castaneda CM, Papalamprou A, Sheyn J, Shelest O, et al. iPSC-derived tenocytes seeded on microgrooved 3D printed scaffolds for Achilles tendon regeneration. Journal of orthopaedic research : official publication of the Orthopaedic Research Society. 2023. DOI: 10.1002/jor.25554. PMID: 36961351.\n60. Alhaskawi A, Dong Y, Zou X, Zhou W, Ezzi SHA, Goutham Kota V, et al. Advancements in biomaterials and scaffold design for tendon repair and regeneration. Journal of applied biomaterials & functional materials. 2025. DOI: 10.1177/22808000241310684. PMID: 40420476.\n61. Kent RN, Huang AH, Baker BM. Augmentation of Tendon and Ligament Repair with Fiber-Reinforced Hydrogel Composites. Advanced healthcare materials. 2024. DOI: 10.1002/adhm.202400668. PMID: 39135411.\n62. Lin J, Zhou W, Han S, Bunpetch V, Zhao K, Liu C, et al. Cell-material interactions in tendon tissue engineering. Acta biomaterialia. 2018. DOI: 10.1016/j.actbio.2018.01.012. PMID: 29355716.\n63. Zhang C, Jin JL, Zhou CH, Ruan CX, Lei PF, Cai YZ. Magnetic Seeding of SPIO-BMSCs Into a Biphasic Scaffold Can Promote Tendon-Bone Healing After Rotator Cuff Repair. The American journal of sports medicine. 2024. DOI: 10.1177/03635465241247288. PMID: 38702986.\n64. Wang Y, Zhu L, Liu H, Jin S, Wu X, Wu T, et al. Prim-O-Glucosylcimifugin Repairs Diabetic Tendon Injury by Rescuing Tendon Stem/Progenitor Cell Hypofunction Through AMPK Pathway Activation. Advanced healthcare materials. 2025. DOI: 10.1002/adhm.202501239. PMID: 40500937.\n65. Sufian N, Behfar M, Hobbenaghi R, Asri-Rezaei S. Effect of curcumin-loaded polycaprolactone scaffold on Achilles tendon repair in rats. Veterinary research forum : an international quarterly journal. 2024. DOI: 10.30466/vrf.2024.2029563.4286. PMID: 39807394.\n66. Walia B, Huang AH. Tendon stem progenitor cells: Understanding the biology to inform therapeutic strategies for tendon repair. Journal of orthopaedic research : official publication of the Orthopaedic Research Society. 2019. DOI: 10.1002/jor.24156. PMID: 30270569.\n67. Xie X, Xu J, Lin J, Chen L, Ding D, Hu Y, et al. Micro-nano hierarchical scaffold providing temporal-matched biological constraints for tendon reconstruction. Biofabrication. 2023. DOI: 10.1088/1758-5090/ad1608. PMID: 38100814.\n68. Zhang W, Rao Y, Wong SH, Wu Y, Zhang Y, Yang R, et al. Transcriptome-Optimized Hydrogel Design of a Stem Cell Niche for Enhanced Tendon Regeneration. Advanced materials (Deerfield Beach, Fla.). 2025. DOI: 10.1002/adma.202313722. PMID: 39417770.\n69. Lun W, Wang H, Li M, Ma J, Ding Y, Zheng X, et al. Fabrication of MnO2-Modified Decellularized Tendon Membrane for Enhancing Tendon Repair. Advanced healthcare materials. 2025. DOI: 10.1002/adhm.202402584. PMID: 39491818.\n70. Dang R, Chen L, Sefat F, Li X, Liu S, Yuan X, et al. A Natural Hydrogel with Prohealing Properties Enhances Tendon Regeneration. Small (Weinheim an der Bergstrasse, Germany). 2022. DOI: 10.1002/smll.202105255. PMID: 35304821.\n71. Kim W, Kim GE, Attia Abdou M, Kim S, Kim D, Park S, et al. Tendon-Inspired Nanotopographic Scaffold for Tissue Regeneration in Rotator Cuff Injuries. ACS omega. 2020. DOI: 10.1021/acsomega.0c01328. PMID: 32566858.\n72. Li X, Liu Y, Yang Q, Zhang W, Wang H, Zhang W, et al. Injectable Piezoelectric Hydrogel Promotes Tendon-Bone Healing via Reshaping the Electrophysiological Microenvironment and M2 Macrophage Polarization. ACS applied materials & interfaces. 2025. DOI: 10.1021/acsami.4c21011. PMID: 40178926.\n73. Huang M, Li W, Sun Y, Dong J, Li C, Jia H, et al. Janus piezoelectric adhesives regulate macrophage TRPV1/Ca2+/cAMP axis to stimulate tendon-to-bone healing by multi-omics analysis. Bioactive materials. 2025. DOI: 10.1016/j.bioactmat.2025.03.029. PMID: 40242507.\n74. Li Z, Wang H, Liu X, Chang Z, Gao J, Cheng J, et al. A Biomimetic Janus Fibrous Membrane for Scarless Achilles Tendon Regeneration via Synergistic Modulation of an Oxidative-Inflammatory Cascade. ACS applied materials & interfaces. 2025. DOI: 10.1021/acsami.5c05336. PMID: 40600944.\n75. Sheng X, Zhang W, Song S, Zhang F, Zhang B, Tian X, et al. [Molecular mechanism of magnesium alloy promoting macrophage M2 polarization through modulation of PI3K/AKT signaling pathway for tendon-bone healing in rotator cuff injury repair]. Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery. 2025. DOI: 10.7507/1002-1892.202410010. PMID: 39971363.\n76. Chen SH, Lee YW, Kao HK, Yang PC, Chen SH, Liu SW, et al. The Transplantation of 3-Dimensional Spheroids of Adipose-Derived Stem Cells Promotes Achilles Tendon Healing in Rabbits by Enhancing the Proliferation of Tenocytes and Suppressing M1 Macrophages. The American journal of sports medicine. 2024. DOI: 10.1177/03635465231214698. PMID: 38193194.\n77. Chen P, Wang A, Haynes W, Landao-Bassonga E, Lee C, Ruan R, et al. A bio-inductive collagen scaffold that supports human primary tendon-derived cell growth for rotator cuff repair. Journal of orthopaedic translation. 2021. DOI: 10.1016/j.jot.2021.10.006. PMID: 34976729.\n78. Chen J, Sheng D, Ying T, Zhao H, Zhang J, Li Y, et al. MOFs-Based Nitric Oxide Therapy for Tendon Regeneration. Nano-micro letters. 2020. DOI: 10.1007/s40820-020-00542-x. PMID: 34138189.\n79. Holladay C, Abbah SA, O'Dowd C, Pandit A, Zeugolis DI. Preferential tendon stem cell response to growth factor supplementation. Journal of tissue engineering and regenerative medicine. 2016. DOI: 10.1002/term.1852. PMID: 24474722.\n80. Moura J, da Silva L, Cruz MT, Carvalho E. Molecular and cellular mechanisms of bone morphogenetic proteins and activins in the skin: potential benefits for wound healing. Archives of dermatological research. 2013. DOI: 10.1007/s00403-013-1381-2. PMID: 23800970.\n",
+  "passed": false,
+  "removed_items": [
+    {
+      "type": "instruction_leakage",
+      "section": "Translational Challenges and Future Directions",
+      "pattern": "\\bshould\\s+(?:be|remain|include|define|describe|report|follow|avoid|distinguish|synthesize)\\b",
+      "text": "Future tendon biomaterials should be designed around temporal immunomodulation."
+    },
+    {
+      "type": "instruction_leakage",
+      "section": "Translational Challenges and Future Directions",
+      "pattern": "\\bshould\\s+(?:be|remain|include|define|describe|report|follow|avoid|distinguish|synthesize)\\b",
+      "text": "Tenogenesis should be evaluated with molecular markers and tissue-level mechanics rather than marker expression alone."
+    }
+  ],
+  "remaining_issues": [
+    "Citation density outside configured range.",
+    "Conclusion too short.",
+    "Discussion too short.",
+    "Future Directions too short.",
+    "Introduction too short.",
+    "Main Body too short.",
+    "Review article total word count is below hospital acceptance threshold (9000).",
+    "Review subsection too short: Biochemical Cue and Cell Delivery Strategies.",
+    "Review subsection too short: Biological Phases of Tendon Healing.",
+    "Review subsection too short: Biomaterial Strategies for Tendon Regeneration.",
+    "Review subsection too short: Fibroblast–Macrophage Interaction in Tendon Repair.",
+    "Review subsection too short: Inflammation and Macrophage Polarization.",
+    "Review subsection too short: Integrative Evidence Synthesis.",
+    "Review subsection too short: Scaffold Design and Mechanical Cues.",
+    "Review subsection too short: Tendon Structure and Extracellular Matrix Organization.",
+    "Total word count is below requirement.",
+    "conclusion too short after sanitizer.",
+    "discussion too short after sanitizer.",
+    "future_directions too short after sanitizer.",
+    "introduction too short after sanitizer.",
+    "main_body too short after sanitizer."
+  ],
+  "before": {
+    "instruction_leakage": {
+      "passed": false,
+      "count": 2,
+      "matched_patterns": [
+        "\\bshould\\s+(?:be|remain|include|define|describe|report|follow|avoid|distinguish|synthesize)\\b"
+      ],
+      "locations": {
+        "Translational Challenges and Future Directions": [
+          "Future tendon biomaterials should be designed around temporal immunomodulation.",
+          "Tenogenesis should be evaluated with molecular markers and tissue-level mechanics rather than marker expression alone."
+        ]
+      }
+    },
+    "ai_filler": {
+      "passed": true,
+      "matched_patterns": [],
+      "count": 0,
+      "locations": {}
+    },
+    "meta_writing": {
+      "passed": true,
+      "count": 0,
+      "matched_patterns": [],
+      "locations": {}
+    },
+    "duplicate_figure_legends": {
+      "passed": true,
+      "duplicate_numbers": {},
+      "repeated_legend_text": [],
+      "figure_count": 4
+    },
+    "placeholders": {
+      "passed": true,
+      "count": 0,
+      "matched_patterns": [],
+      "locations": {}
+    },
+    "placeholder_count": 0,
+    "incomplete_sections": {
+      "passed": false,
+      "count": 5,
+      "issues": [
+        "conclusion too short after sanitizer.",
+        "discussion too short after sanitizer.",
+        "future_directions too short after sanitizer.",
+        "introduction too short after sanitizer.",
+        "main_body too short after sanitizer."
+      ],
+      "locations": {
+        "introduction": [
+          "369/1000 words"
+        ],
+        "main_body": [
+          "1383/5000 words"
+        ],
+        "discussion": [
+          "150/1200 words"
+        ],
+        "future_directions": [
+          "198/500 words"
+        ],
+        "conclusion": [
+          "137/300 words"
+        ]
+      },
+      "section_word_counts": {
+        "abstract": 828,
+        "introduction": 369,
+        "main_body": 1383,
+        "discussion": 150,
+        "future_directions": 198,
+        "conclusion": 137
+      },
+      "empty_subsections": []
+    }
+  },
+  "after": {
+    "instruction_leakage": {
+      "passed": true,
+      "count": 0,
+      "matched_patterns": [],
+      "locations": {}
+    },
+    "ai_filler": {
+      "passed": true,
+      "matched_patterns": [],
+      "count": 0,
+      "locations": {}
+    },
+    "meta_writing": {
+      "passed": true,
+      "count": 0,
+      "matched_patterns": [],
+      "locations": {}
+    },
+    "duplicate_figure_legends": {
+      "passed": true,
+      "duplicate_numbers": {},
+      "repeated_legend_text": [],
+      "figure_count": 4
+    },
+    "placeholders": {
+      "passed": true,
+      "count": 0,
+      "matched_patterns": [],
+      "locations": {}
+    },
+    "placeholder_count": 0,
+    "incomplete_sections": {
+      "passed": false,
+      "count": 5,
+      "issues": [
+        "conclusion too short after sanitizer.",
+        "discussion too short after sanitizer.",
+        "future_directions too short after sanitizer.",
+        "introduction too short after sanitizer.",
+        "main_body too short after sanitizer."
+      ],
+      "locations": {
+        "introduction": [
+          "369/1000 words"
+        ],
+        "main_body": [
+          "1383/5000 words"
+        ],
+        "discussion": [
+          "150/1200 words"
+        ],
+        "future_directions": [
+          "174/500 words"
+        ],
+        "conclusion": [
+          "137/300 words"
+        ]
+      },
+      "section_word_counts": {
+        "abstract": 828,
+        "introduction": 369,
+        "main_body": 1383,
+        "discussion": 150,
+        "future_directions": 174,
+        "conclusion": 137
+      },
+      "empty_subsections": []
+    }
+  },
+  "validation": {
+    "passed": false,
+    "article_type": "review_article",
+    "total_words": 6092,
+    "required_total_words": [
+      8000,
+      15000
+    ],
+    "section_word_counts": {
+      "abstract": 828,
+      "introduction": 369,
+      "main_body": 1383,
+      "discussion": 150,
+      "future_directions": 174,
+      "conclusion": 137
+    },
+    "required_section_words": {
+      "total_words": [
+        8000,
+        15000
+      ],
+      "abstract_words": [
+        300,
+        500
+      ],
+      "introduction_words": [
+        1000,
+        1500
+      ],
+      "main_body_words": [
+        5000,
+        10000
+      ],
+      "discussion_words": [
+        1200,
+        2500
+      ],
+      "future_directions_words": [
+        500,
+        1000
+      ],
+      "conclusion_words": [
+        300,
+        600
+      ]
+    },
+    "reference_count": 80,
+    "required_references": [
+      60,
+      120
+    ],
+    "in_text_citation_count": 60,
+    "citation_density_words_per_citation": 101.5,
+    "required_citation_density_words_per_citation": [
+      120,
+      180
+    ],
+    "references_without_body_citation": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      17,
+      18,
+      33,
+      34,
+      50,
+      51,
+      55,
+      56,
+      64,
+      65,
+      67,
+      71,
+      72,
+      74
+    ],
+    "body_citations_without_reference": [],
+    "code_completeness": true,
+    "placeholder_check": true,
+    "paragraph_uniqueness": {
+      "paragraph_count": 37,
+      "unique_paragraph_ratio": 1.0,
+      "duplicate_paragraph_count": 0,
+      "near_duplicate_paragraph_pairs": 0,
+      "repeated_sentence_count": 0,
+      "repeated_opening_count": 0,
+      "repeated_ngram_count": 10,
+      "repeated_ratio": 0.0002,
+      "semantic_similarity_ratio": 0.0
+    },
+    "filler_detection": {
+      "passed": true,
+      "filler_hits": [],
+      "meta_writing_hits": [],
+      "ai_filler_report": {
+        "passed": true,
+        "matched_patterns": [],
+        "count": 0,
+        "locations": {}
+      },
+      "instruction_leakage_report": {
+        "passed": true,
+        "count": 0,
+        "matched_patterns": [],
+        "locations": {}
+      }
+    },
+    "duplication_check": {
+      "passed": true,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 37,
+        "unique_paragraph_ratio": 1.0,
+        "duplicate_paragraph_count": 0,
+        "near_duplicate_paragraph_pairs": 0,
+        "repeated_sentence_count": 0,
+        "repeated_opening_count": 0,
+        "repeated_ngram_count": 10,
+        "repeated_ratio": 0.0002,
+        "semantic_similarity_ratio": 0.0
+      },
+      "filler_hits": [],
+      "repeated_filler_hits": [],
+      "meta_writing_hits": []
+    },
+    "repetition_metrics": {
+      "paragraph_count": 37,
+      "sentence_count": 156,
+      "repeated_paragraph_count": 0,
+      "repeated_sentence_count": 0,
+      "repeated_opening_count": 0,
+      "repeated_ngram_count": 46,
+      "near_duplicate_paragraph_pairs": 0,
+      "repeated_paragraph_ratio": 0.0,
+      "repeated_sentence_ratio": 0.0,
+      "repeated_opening_phrase_ratio": 0.0,
+      "repeated_ngram_ratio": 0.0147,
+      "semantic_duplication_ratio": 0.0
+    },
+    "figure_legend_duplication": {
+      "passed": true,
+      "duplicate_numbers": {},
+      "repeated_legend_text": [],
+      "figure_count": 4
+    },
+    "empty_subsections": [],
+    "issues": [
+      "Citation density outside configured range.",
+      "Conclusion too short.",
+      "Discussion too short.",
+      "Future Directions too short.",
+      "Introduction too short.",
+      "Main Body too short.",
+      "Review article total word count is below hospital acceptance threshold (9000).",
+      "Review subsection too short: Biochemical Cue and Cell Delivery Strategies.",
+      "Review subsection too short: Biological Phases of Tendon Healing.",
+      "Review subsection too short: Biomaterial Strategies for Tendon Regeneration.",
+      "Review subsection too short: Fibroblast–Macrophage Interaction in Tendon Repair.",
+      "Review subsection too short: Inflammation and Macrophage Polarization.",
+      "Review subsection too short: Integrative Evidence Synthesis.",
+      "Review subsection too short: Scaffold Design and Mechanical Cues.",
+      "Review subsection too short: Tendon Structure and Extracellular Matrix Organization.",
+      "Total word count is below requirement."
+    ]
+  }
+}

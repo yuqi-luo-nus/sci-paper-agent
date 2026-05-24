@@ -1,0 +1,57 @@
+{
+  "passed": false,
+  "blocking_reasons": [
+    {
+      "gate": "section_word_count",
+      "reason": "Introduction below minimum word count: 858 < 1000"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Materials and Methods below minimum word count: 1354 < 1400"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Results below minimum word count: 630 < 1000"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Discussion below minimum word count: 768 < 1400"
+    },
+    {
+      "gate": "section_word_count",
+      "reason": "Total body words below minimum: 4197 < 8000"
+    },
+    {
+      "gate": "placeholder_phrases",
+      "reason": "Placeholder phrase detected: not detected in the source caption (5)"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results below required range for biomechanical_study: 630 < 1000"
+    },
+    {
+      "gate": "results_quality",
+      "reason": "Results contain unsupported findings/statistics/outcomes: P < .01; collagen organization"
+    },
+    {
+      "gate": "discussion_quality",
+      "reason": "Discussion below required range for biomechanical_study: 768 < 1400"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction below required range: 858 < 1000"
+    },
+    {
+      "gate": "introduction_quality",
+      "reason": "Introduction contains source-unsupported terms: collagen type I"
+    },
+    {
+      "gate": "methods_quality",
+      "reason": "Methods below required range for biomechanical_study: 1354 < 1400"
+    },
+    {
+      "gate": "methods_quality",
+      "reason": "Methods contain unsupported experimental detail(s): 10%; 20°C; °c; μm"
+    }
+  ]
+}

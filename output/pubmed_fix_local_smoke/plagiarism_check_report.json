@@ -1,0 +1,66 @@
+{
+  "disclaimer": "This report is a local originality and similarity risk screen. It does not prove plagiarism or academic misconduct. Formal checks should still be performed with iThenticate, Turnitin, or Crossref Similarity Check when required.",
+  "summary": {
+    "manuscript_source": "temp_demo_input.txt",
+    "paragraphs_checked": 1,
+    "high_risk": 0,
+    "moderate_risk": 0,
+    "low_risk": 1,
+    "pubmed_status": "Failed",
+    "external_pubmed_search": "Failed",
+    "embedding_status": "Failed",
+    "external_similarity_mode": "Local-only estimate",
+    "report_mode": "Local-only estimate",
+    "uploaded_report_entries": 0,
+    "embedding_mode": "local-token-cosine"
+  },
+  "section_summary": [
+    {
+      "section": "Front matter",
+      "paragraphs": 1,
+      "average_final_score": 0.0,
+      "high_risk": 0,
+      "moderate_risk": 0
+    }
+  ],
+  "metadata": {
+    "pubmed_status": "Failed",
+    "embedding_status": "Failed",
+    "external_similarity_mode": "Local-only estimate",
+    "report_mode": "Local-only estimate",
+    "embedding_mode": "local-token-cosine",
+    "embedding_note": "sentence-transformers is not installed; using local token cosine.",
+    "embedding_errors": [
+      "sentence-transformers is not installed; using local token cosine."
+    ],
+    "pubmed_successful_paragraphs": 0,
+    "pubmed_partial_paragraphs": 0,
+    "pubmed_failures": [],
+    "retrieval_logs": []
+  },
+  "risks": [
+    {
+      "index": 1,
+      "section": "Front matter",
+      "text": "本研究采用PCL-PEG纳米颗粒负载雷帕霉素，评估其对大鼠肩袖撕裂后脂肪浸润的抑制效果。目标是提供一个局部递送方案，降低系统毒性并改善修复结果。方法包括体外细胞实验和动物模型评估。",
+      "final_score": 0,
+      "level": "Low",
+      "internal_repetition_score": 0,
+      "external_similarity_score": 0,
+      "sentence_order_score": 0,
+      "ai_style_risk_score": 0,
+      "local_only_estimate": true,
+      "reasons": [
+        "no obvious local lexical/internal risk signal"
+      ],
+      "ai_style_explanation": "No strong AI-style writing signal detected.",
+      "matched_concepts": [],
+      "similarity_evidence_explanation": "External PubMed literature similarity was unavailable; evidence is limited to lexical/internal and AI-style signals.",
+      "suggested_revision_direction": "Review the paragraph against the cited literature manually because external PubMed similarity was unavailable. Reduce internal repetition, shorten overlong sentence chains, and replace generic academic phrasing with study-specific mechanisms, measurements, and conclusions.",
+      "most_similar_literature": [],
+      "matched_sources": [],
+      "report_percent": "",
+      "score": 0
+    }
+  ]
+}

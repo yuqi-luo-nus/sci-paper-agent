@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "42137045",
+    "42134569",
+    "42130859",
+    "42129720",
+    "42119938"
+  ],
+  "records": [
+    {
+      "title": "Partial Articular Supraspinatus Tendon Avulsion (PASTA) Repair: Transtendinous Technique.",
+      "journal": "Video journal of sports medicine",
+      "year": "2026",
+      "pmid": "42137045",
+      "doi": "10.1177/26350254251408069",
+      "abstract": "BACKGROUND: Partial articular supraspinatus tendon avulsion (PASTA) lesions are a common cause of shoulder pain and dysfunction. Transtendinous repair is a surgical technique used to restore tendon integrity while preserving intact tendon and minimizing iatrogenic tendon damage. INDICATIONS: This technique is indicated in patients with symptomatic, partial-thickness rotator cuff tears who have failed conservative management. TECHNIQUE DESCRIPTION: The PASTA transtendinous technique repair is performed in the beach-chair position. The articular-sided tear is visualized, debrided, and 2 suture anchors are placed percutaneously through the tendon into the rotator cuff footprint. The sutures are passed in a boxed mattress configuration, and knot-tying is performed arthroscopically on the bursal side of the cuff, securing the tendon back to its footprint and preserving intact tendon fibers. RESULTS: This construct demonstrates stable fixation of the tendon to its native footprint, with preservation of tendon integrity. Postoperatively, patients undergo a structured rehabilitation protocol. Return to full activity/sport is expected at approximately 4 to 6 months. DISCUSSION/CONCLUSION: Transtendinous repair of PASTA lesions provides a reliable method for restoring native tendon integrity, while preserving intact tendon fibers. This technique minimizes tendon trauma compared with traditional \"take-down\" rotator cuff repair techniques, maintains native anatomy, and facilitates anatomic healing with good functional recovery. PATIENT CONSENT DISCLOSURE STATEMENT: The author(s) attests that consent has been obtained from any patient(s) appearing in this publication. If the individual may be identifiable, the author(s) has included a statement of release or other written form of approval from the patient(s) with this submission for publication.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Impact of Smoking on Structural Failure After Arthroscopic Rotator Cuff Repair: A Systematic Review and Meta-analysis\".",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2026",
+      "pmid": "42134569",
+      "doi": "10.1016/j.jse.2026.04.050",
+      "abstract": "BACKGROUND: Rotator cuff tears cause significant shoulder pain and functional limitation. Arthroscopic rotator cuff repair improves symptoms, yet structural failure rates remain substantial. Smoking may impair tendon-to-bone healing, but clinical studies report mixed findings due to heterogeneous methodology. Therefore, a systematic synthesis of imaging-confirmed outcomes is needed to clarify the association between smoking and structural failure after arthroscopic rotator cuff repair. METHODS: This review followed PRISMA 2020 and was registered in PROSPERO. PubMed, Embase, Scopus, Web of Science, and the Cochrane Library were searched from inception to 12 December 2025. Comparative clinical studies of adults undergoing arthroscopic rotator cuff repair that reported imaging-confirmed structural integrity (magnetic resonance imaging or ultrasonography) at ≥6 months were included. Two reviewers independently screened studies, extracted data, and assessed quality using the Newcastle-Ottawa Scale. The primary outcome (structural failure) was pooled as risk ratios using a random-effects model with the restricted maximum likelihood estimator and Hartung-Knapp adjustment. Secondary continuous outcomes were synthesized using Bayesian random-effects models; subgroup, sensitivity, and meta-regression analyses explored heterogeneity. RESULTS: Ten cohort studies (1,683 shoulders) were included. Smoking was associated with a higher risk of imaging-confirmed structural failure (risk ratio 1.53; 95% confidence interval 1.13-2.08; P = .011) with low heterogeneity (I2 = 24.7%). Subgroup and sensitivity analyses supported robustness, with no evidence of effect modification by region, follow-up duration, tear size, or smoking definition. Meta-regression showed no significant influence of age, smoking prevalence, or diabetes prevalence on the pooled effect. Secondary outcomes (three studies) suggested slightly lower postoperative American Shoulder and Elbow Surgeons scores among smokers, while visual analog scale pain scores and forward flexion showed no clear between-group differences. No publication-bias signals were detected for the primary outcome. CONCLUSION: Smoking is associated with a higher risk of imaging-confirmed structural failure after arthroscopic rotator cuff repair. Functional outcomes were broadly similar between groups, with only a small, likely clinically negligible reduction in American Shoulder and Elbow Surgeons scores among smokers. These findings support careful smoking history assessment and perioperative risk modification, including smoking cessation strategies. LEVEL OF EVIDENCE: Level III, Systematic Review/ Meta-analysis.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Subacromial bursa augmentation in arthroscopic rotator cuff repair: Clinical and doppler ultrasound assessment-A preliminary study.",
+      "journal": "Journal of experimental orthopaedics",
+      "year": "2026",
+      "pmid": "42130859",
+      "doi": "10.1002/jeo2.70714",
+      "abstract": "PURPOSE: To determine whether augmentation with the subacromial bursa influences postoperative tendon healing, particularly regarding morphology and vascularity, after arthroscopic rotator cuff repair. METHODS: In this prospective comparative study (2019-2023), patients with crescent-shaped posterosuperior rotator cuff tears (SSP ± ISP, Lafosse ≤ 1), tendon retraction Patte ≤ 2, and fatty infiltration Goutallier ≤ 2 underwent double-row arthroscopic repair with (Bursa Group) or without (Control Group) bursa augmentation. Postoperative vascularity and tendon integrity were assessed via Doppler ultrasound at 3, 6, 12 and 24 weeks. Secondary outcomes included pain and functional scores. RESULTS: Thirty patients (mean age 60) were analysed: 20 in the Bursa Group and 10 in the Control Group. The Bursa Group showed an initial increase in bursal vascularity at 3 weeks, which declined similarly in both groups thereafter. At 6 weeks, neovascularity at the tendon insertion showed an increase in the Bursa Group, while it significantly decreased in controls (p = 0.032). Pain scores were lower in the Bursa Group, with statistically significant but small differences at 6 weeks at rest (mean VAS 1 ± 1 vs. 3 ± 2, p = 0.013) and at 3 months during activity (mean VAS 3 ± 2 vs. 5 ± 2, p = 0.009), while no significant differences were observed at other time points. Tendon thickness was better preserved in Group B at 3 (p = 0.029) and 6 months (p = 0.007). Functional outcomes were comparable after 6 months. Three retears occurred in Group B, while no retears were observed in Group C. CONCLUSION: Clinical outcomes were similar between bursa-augmented rotator cuff repair and the control group. While bursa augmentation did not enhance neovascularization compared to controls, it was associated with better tendon thickness preservation and reduced pain, although these differences were marginal and limited to selected early follow-up time points. LEVEL OF EVIDENCE: Level III, evidence study.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "The correlation between torn supraspinatus tendon thickness and commonly used radiological predictive factors for repairability in rotator cuff tears.",
+      "journal": "BMC musculoskeletal disorders",
+      "year": "2026",
+      "pmid": "42129720",
+      "doi": "10.1186/s12891-026-09951-2",
+      "abstract": "BACKGROUND: Pre-operative imaging evaluation is critical in determining the correct surgical indication and healing rate of rotator cuff repairs. While factors like supraspinatus (SSP) muscle fatty infiltration (FI), tangent sign, remnant tendon length, and acromiohumeral distance (AHD) are well-recognized to predict the reparability of SSP, a comprehensive understanding of the interplay between various torn tendon characteristics, like remnant tendon thickness, remains limited. STUDY DESIGN: Level III, Retrospective cohort study. METHODS: A retrospective analysis was conducted on 200 patients who underwent rotator cuff-related surgery. Preoperative radiographs and MRI scans were assessed independently by two observers. Patients were classified as either repairable or irreparable based on the extent of SSP FI (reparable is defined as SSP muscle FI of Goutallier stage ≦ 2, while irreparable is defined as SSP muscle FI of Goutallier stage > 2, reflecting common surgical decision-making for procedures beyond standard repair). The study's primary aim was to explore the correlation between pre-operative imaging parameters and the established radiographic definition of irreparable SSP tears (SSP muscle FI of Goutallier > 2), which guides initial surgical planning. The statistical analysis was performed. RESULTS: Out of the 200 cases, 156 were repairable, and 44 were irreparable. Significant differences were observed in remnant SSP tendon length, tear size, and tendon thickness between the two groups. The mean SSP tendon thickness was 4.6 ± 0.7 mm in the repairable group and 3.4 ± 0.8 mm in the irreparable group. Using ROC analysis, a cut-off value of 3.9 mm for irreparable SSP tendon thickness was determined. A significant decrease in SSP tendon thickness was also associated with SSP Goutallier Stage > 2 muscle FI, positive SSP tangent sign, and modified Patte 3 SSP tear. Positive digitation signs were prevalent in 81% of Lafosse type I and II, and 100% in Lafosse type III and IV subscapularis (SSC) tears. SSP remnant tendon thickness significantly decreased when in SSC tear more than Lafosse type I, SSC FI > 1, and a positive digitation sign. CONCLUSIONS: This study highlights the interrelationships between radiographic parameters and their impact on SSP reparability. A remnant SSP tendon thickness of > 3.9 mm appears to be an independent predictor of reparability, demonstrating good sensitivity and specificity in this study.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "An Icariin-Loaded PCL Electrospun Scaffold for Enhanced Tendon-Bone Healing in Rotator Cuff Repair.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2026",
+      "pmid": "42119938",
+      "doi": "10.1016/j.jse.2026.04.046",
+      "abstract": "OBJECTIVE: This study aimed to fabricate an icariin (ICA)-loaded polycaprolactone (PCL) electrospun scaffold and systematically evaluate its effects on tendon-bone healing in a rat rotator cuff injury model, with particular focus on its immunomodulatory, angiogenic, and fibrocartilaginous regeneration capabilities. METHODS: ICA-PCL scaffolds were prepared using electrospinning technology and characterized for microstructure, drug release kinetics, and cytocompatibility. In vitro experiments involved LPS-induced rat bone marrow mesenchymal stem cells (rBMSCs) and brain microvascular endothelial cells to assess anti-inflammatory, antioxidant, and pro-angiogenic effects. In vivo evaluations were conducted in a rat rotator cuff injury model using histological staining, immunofluorescence, western blot, and ELISA to analyze tissue regeneration, macrophage polarization, and safety profiles at 4 and 8 weeks post-implantation. RESULTS: The ICA-PCL scaffold displayed a biphasic release pattern with initial burst release followed by sustained ICA delivery. In vitro, it significantly enhanced rBMSC proliferation, reduced apoptosis and oxidative stress, downregulated pro-inflammatory cytokines (IL-1β, IL-6, TNF-α), and promoted endothelial tube formation. In vivo results demonstrated that the scaffold modulated macrophage polarization toward M2 phenotype, enhanced angiogenesis (increased CD31/EMCN expression), and facilitated fibrocartilaginous interface regeneration with organized collagen architecture and elevated collagen I/II expression. No evident systemic toxicity or organ damage was observed. CONCLUSION: The ICA-PCL electrospun scaffold effectively promotes tendon-bone healing through multi-mechanistic actions, including immunomodulation, angiogenesis promotion, and structured interface regeneration, demonstrating significant potential as a comprehensive therapeutic strategy for rotator cuff repair.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

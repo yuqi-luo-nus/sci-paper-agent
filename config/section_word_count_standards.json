@@ -1,0 +1,114 @@
+{
+  "profiles": {
+    "full_sci_original_profile": {
+      "description": "Article-type-aware SCI section word-count standards used by the main manuscript pipeline.",
+      "total_words": {
+        "min": 7500,
+        "target": 9500,
+        "max": 12000,
+        "include_abstract": true,
+        "include_references": false,
+        "required": true
+      },
+      "article_types": {
+        "original_research": {
+          "total_words": {"min": 7500, "target": 9500, "max": 12000, "include_abstract": true, "include_references": false, "required": true},
+          "abstract": {"min": 300, "target": 350, "max": 400, "required": true},
+          "introduction": {"min": 1000, "target": 1250, "max": 1500, "required": true},
+          "materials_and_methods": {"min": 1800, "target": 2300, "max": 2800, "required": true},
+          "results": {"min": 1400, "target": 1900, "max": 2400, "required": true},
+          "discussion": {"min": 1800, "target": 2500, "max": 3200, "required": true},
+          "conclusion": {"min": 150, "target": 250, "max": 400, "required": true},
+          "references": {"min_count": 40, "target_count": 55, "max_count": 100, "required": true}
+        },
+        "general_original_research": {
+          "total_words": {"min": 7500, "target": 9500, "max": 12000, "include_abstract": true, "include_references": false, "required": true},
+          "abstract": {"min": 300, "target": 350, "max": 400, "required": true},
+          "introduction": {"min": 1000, "target": 1250, "max": 1500, "required": true},
+          "materials_and_methods": {"min": 1800, "target": 2300, "max": 2800, "required": true},
+          "results": {"min": 1400, "target": 1900, "max": 2400, "required": true},
+          "discussion": {"min": 1800, "target": 2500, "max": 3200, "required": true},
+          "conclusion": {"min": 150, "target": 250, "max": 400, "required": true},
+          "references": {"min_count": 40, "target_count": 55, "max_count": 100, "required": true}
+        },
+        "original_animal_study": {
+          "total_words": {"min": 7500, "target": 9500, "max": 12000, "include_abstract": true, "include_references": false, "required": true},
+          "abstract": {"min": 300, "target": 350, "max": 400, "required": true},
+          "introduction": {"min": 1000, "target": 1250, "max": 1500, "required": true},
+          "materials_and_methods": {"min": 1800, "target": 2300, "max": 2800, "required": true},
+          "results": {"min": 1400, "target": 1900, "max": 2400, "required": true},
+          "discussion": {"min": 1800, "target": 2500, "max": 3200, "required": true},
+          "conclusion": {"min": 150, "target": 250, "max": 400, "required": true},
+          "references": {"min_count": 40, "target_count": 55, "max_count": 100, "required": true}
+        },
+        "original_preclinical_study": {
+          "total_words": {"min": 7500, "target": 9500, "max": 12000, "include_abstract": true, "include_references": false, "required": true},
+          "abstract": {"min": 300, "target": 350, "max": 400, "required": true},
+          "introduction": {"min": 1000, "target": 1250, "max": 1500, "required": true},
+          "materials_and_methods": {"min": 1800, "target": 2300, "max": 2800, "required": true},
+          "results": {"min": 1400, "target": 1900, "max": 2400, "required": true},
+          "discussion": {"min": 1800, "target": 2500, "max": 3200, "required": true},
+          "conclusion": {"min": 150, "target": 250, "max": 400, "required": true},
+          "references": {"min_count": 40, "target_count": 55, "max_count": 100, "required": true}
+        },
+        "original_clinical_study": {
+          "total_words": {"min": 7000, "target": 9500, "max": 12000, "include_abstract": true, "include_references": false, "required": true},
+          "abstract": {"min": 300, "target": 350, "max": 400, "required": true},
+          "introduction": {"min": 1000, "target": 1250, "max": 1500, "required": true},
+          "materials_and_methods": {"min": 1600, "target": 2300, "max": 3000, "required": true},
+          "results": {"min": 1400, "target": 2000, "max": 2600, "required": true},
+          "discussion": {"min": 1600, "target": 2300, "max": 3000, "required": true},
+          "conclusion": {"min": 150, "target": 250, "max": 400, "required": true},
+          "references": {"min_count": 40, "target_count": 60, "max_count": 100, "required": true}
+        },
+        "narrative_review": {
+          "total_words": {"min": 6500, "target": 9000, "max": 12000, "include_abstract": true, "include_references": false, "required": true},
+          "abstract": {"min": 250, "target": 325, "max": 400, "required": true},
+          "introduction": {"min": 1000, "target": 1250, "max": 1500, "required": true},
+          "materials_and_methods": {"min": 600, "target": 1000, "max": 1400, "required": true},
+          "results": {"min": 1200, "target": 1700, "max": 2200, "required": true},
+          "discussion": {"min": 1400, "target": 2100, "max": 2800, "required": true},
+          "conclusion": {"min": 200, "target": 400, "max": 600, "required": true},
+          "references": {"min_count": 60, "target_count": 80, "max_count": 150, "required": true}
+        },
+        "systematic_review": {
+          "total_words": {"min": 7000, "target": 10000, "max": 13000, "include_abstract": true, "include_references": false, "required": true},
+          "abstract": {"min": 250, "target": 325, "max": 400, "required": true},
+          "introduction": {"min": 1000, "target": 1300, "max": 1600, "required": true},
+          "materials_and_methods": {"min": 1000, "target": 1600, "max": 2200, "required": true},
+          "results": {"min": 1500, "target": 2500, "max": 3500, "required": true},
+          "discussion": {"min": 1200, "target": 1900, "max": 2600, "required": true},
+          "conclusion": {"min": 200, "target": 400, "max": 600, "required": true},
+          "references": {"min_count": 80, "target_count": 120, "max_count": 250, "required": true}
+        },
+        "imaging_ai_study": {
+          "total_words": {"min": 6500, "target": 9000, "max": 12000, "include_abstract": true, "include_references": false, "required": true},
+          "abstract": {"min": 250, "target": 325, "max": 400, "required": true},
+          "introduction": {"min": 900, "target": 1200, "max": 1500, "required": true},
+          "materials_and_methods": {"min": 1400, "target": 2100, "max": 2800, "required": true},
+          "results": {"min": 1200, "target": 1900, "max": 2600, "required": true},
+          "discussion": {"min": 1400, "target": 2200, "max": 3000, "required": true},
+          "conclusion": {"min": 150, "target": 250, "max": 400, "required": true},
+          "references": {"min_count": 35, "target_count": 50, "max_count": 100, "required": true}
+        }
+      }
+    },
+    "compact_journal_profile": {
+      "description": "Compact journal-specific profile for journals with strict total word limits. Not used by default.",
+      "total_words": {"min": 5000, "target": 6000, "max": 7000, "include_abstract": true, "include_references": false, "required": false},
+      "article_types": {
+        "original_animal_study": {
+          "abstract": {"min": 250, "target": 300, "max": 350, "required": true},
+          "introduction": {"min": 800, "target": 1000, "max": 1300, "required": true},
+          "materials_and_methods": {"min": 1400, "target": 1800, "max": 2400, "required": true},
+          "results": {"min": 1000, "target": 1400, "max": 1800, "required": true},
+          "discussion": {"min": 1200, "target": 1600, "max": 2200, "required": true},
+          "conclusion": {"min": 80, "target": 120, "max": 200, "required": true},
+          "references": {"min_count": 35, "target_count": 45, "max_count": 70, "required": true}
+        }
+      }
+    }
+  },
+  "default_profile": "full_sci_original_profile",
+  "default_article_type": "original_research"
+}

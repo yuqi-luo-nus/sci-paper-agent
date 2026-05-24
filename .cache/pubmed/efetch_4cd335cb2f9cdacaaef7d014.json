@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "pmids": [
+    "41588846",
+    "39930980",
+    "35150831",
+    "32599287",
+    "32282238"
+  ],
+  "records": [
+    {
+      "title": "Electrical Stimulation and Its Role in Offsetting the Detrimental Effects of Immobilization After Rotator Cuff Repair in a Rat Model.",
+      "journal": "The American journal of sports medicine",
+      "year": "2026",
+      "pmid": "41588846",
+      "doi": "10.1177/03635465251411310",
+      "abstract": "BACKGROUND: After rotator cuff repair, immobilization (IM) is routinely employed to limit mechanical loading at the repaired enthesis and reduce the risk of reinjury. However, prolonged IM can lead to stiffness, muscle atrophy, and impaired healing, including fatty degeneration and abnormal matrix remodeling. HYPOTHESIS/PURPOSE: The purpose of this study was to determine whether adjunctive electrical stimulation (ES) during postoperative IM mitigates disuse-related impairments and promotes tendon-to-bone healing and functional recovery after rotator cuff repair in a rat model. ES applied during IM would mitigate IM-related impairments, enhance tendon-bone healing, and accelerate functional recovery. STUDY DESIGN: Controlled laboratory study. METHODS: A total of 45 adult male Sprague-Dawley rats underwent unilateral supraspinatus repair and were randomized to the control, IM, or IM with ES (IM/ES) groups. IM was achieved by forelimb fixation, and the IM/ES group received daily transcutaneous ES. Outcomes at 2 and 4 weeks included histology, magnetic resonance imaging mapping, biomechanical testing, and gait analysis. RESULTS: Rats that underwent IM/ES exhibited a more mature tendon-bone interface with increased proteoglycan deposition and collagen organization compared with the control and IM groups (P < .001). Chondrogenic marker expression was upregulated, whereas fatty infiltration (FABP4) was suppressed. At 4 weeks, the IM/ES group demonstrated lower T2 relaxation times (140.2 ± 24.4 ms) and higher ultimate failure load (27.7 ± 2.1 N) versus the IM (16.6 ± 1.7 N) and control groups (13.9 ± 1.3 N) (P < .0001). Gait analysis confirmed superior functional recovery. CONCLUSION: ES administered during IM improved tendon-bone healing by reducing FABP4 and enhancing fibrocartilaginous remodeling, resulting in superior structural, biomechanical, and functional outcomes. CLINICAL RELEVANCE: These findings suggest that adjunctive ES during the IM after rotator cuff repair may offset the detrimental effects of disuse and promote earlier and stronger tendon-bone healing, supporting its potential translation to postoperative rehabilitation strategies.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Fork in the road: therapeutic and pathological actions for fibro-adipogenic progenitors following musculoskeletal injury.",
+      "journal": "The Journal of physiology",
+      "year": "2025",
+      "pmid": "39930980",
+      "doi": "10.1113/JP286816",
+      "abstract": "Musculoskeletal injuries are a substantial source of global disability through weakness and loss of function, which can be attributable, in part, to deficits in skeletal muscle quality. Poor muscle quality, resulting from fibrotic pathology or fatty infiltration, strongly predicts lower rates of patient recovery following injury and higher rates of re-injury. The cellular sources of fibrosis and fatty infiltration within skeletal muscle are mesenchymal fibro-adipogenic progenitors (FAPs), which are central effectors to support muscle homeostasis, regeneration and growth. However, following acute or chronic musculoskeletal injury, FAPs can promote fibro/fatty pathology within muscle that is likely to limit recovery and repair. Given their indispensable role within skeletal muscle, FAPs have emerged as a compelling cellular target to promote tissue recovery following acute and chronic injury. This review provides insight into the aetiology of FAP activity following various musculoskeletal injuries, in addition to signalling components that effect FAP differentiation. Contrasting pathology with therapeutic potential, insight into disease- and injury-specific FAP activation further cements their role as crucial effectors to improve muscle function and enhance patient outcomes.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Early-stage inflammation changes in supraspinatus muscle after rotator cuff tear.",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2022",
+      "pmid": "35150831",
+      "doi": "10.1016/j.jse.2021.12.046",
+      "abstract": "BACKGROUND: Rotator cuff (RC) tendon tear leads to impaired shoulder function and pain. The supraspinatus (SS) tendon is most often affected, but the biological response of the SS muscle to SS tendon tear is largely unknown. This study aimed to investigate time-dependent muscle inflammation, degeneration, fatty infiltration, and regeneration in experimental SS tear conditions. METHODS: Forty-five C57BL/6 mice were subjected to SS tendon tear and allowed to recover for 1, 3, 5, 7, 14, or 28 days. The extent of muscle damage was examined using histologic, flow cytometric, proteomic, and chemiluminescence analyses. RESULTS: We found that muscle inflammation peaked around day 5 with increased monocyte infiltration and increased cytokine levels in the ipsilateral compared to the contralateral SS muscle. Bioinformatics analysis of proteomics on mice that survived 5 days after RC tendon tear revealed upregulated proteins involved in \"neutrophil activation involved in immune response\" and \"extracellular matrix organization,\" whereas \"skeletal muscle tissue development and contraction\" and \"respiratory electron transport chain\" were among the most downregulated. Histologic analysis of collagen showed increased collagen accumulation and fatty infiltration of the ipsilateral SS over time. Finally, we observed time- and lesion-dependent changes in satellite cell and fibro-adipogenic progenitor populations. CONCLUSION: Altogether, we demonstrate that the SS muscle shows severe signs of acute inflammation, early degeneration, and fatty infiltration, as well as reduced regenerative potential following SS tendon tear.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "β",
+      "journal": "Journal of shoulder and elbow surgery",
+      "year": "2021",
+      "pmid": "32599287",
+      "doi": "10.1016/j.jse.2020.06.006",
+      "abstract": "BACKGROUND: Rotator cuff (RC) muscle atrophy and fatty infiltration (FI) are independent factors correlated with failure of attempted tendon repair in larger RC tears. However, there is no effective treatment for RC muscle atrophy and FI at this time. The recent discovery of beige adipose tissue (BAT) in adults shed light on a new avenue in treating obesity and excessive fat deposition by promoting BAT activity. The goal of this study was to define the role of intramuscular BAT in RC muscle FI and the effect of β3-adrenergic receptor agonists in treating RC muscle FI by promoting BAT activity. MATERIALS AND METHODS: Three-month-old wild-type C57BL/6J, platelet derived growth factor receptor-alpha (PDGFRα) green fluorescent protein (GFP) reporter and uncoupling protein 1 (UCP-1) knockout mice underwent a unilateral RC injury procedure, which included supraspinatus (SS) and infraspinatus tendon resection and suprascapular nerve transection. To stimulate BAT activity, amibegron, a selective β3-adrenergic receptor agonist, was administered to C57BL/6J mice either on the same day as surgery or 6 weeks after surgery through daily intraperitoneal injections. Gait analysis was conducted to measure forelimb function at 6 weeks or 12 weeks (in groups receiving delayed amibegron treatment) after surgery. Animals were killed humanely at 6 weeks (or 12 weeks for delayed amibegron groups) after surgery. SS muscles were harvested and analyzed histologically and biochemically. RESULTS: Histologic analysis of SS muscles from PDGFRα-GFP reporter mice showed that PDGFRα-positive fibroadipogenic progenitors in RC muscle expressed UCP-1, a hallmark of BAT during the development of FI after RC tears. Impairing BAT activity by knocking out UCP-1 resulted in more severe muscle atrophy and FI with inferior forelimb function in UCP-1 knockout mice compared with wild-type mice. Promoting BAT activity with amibegron significantly reduced muscle atrophy and FI after RC tears and improved forelimb function. Delayed treatment with amibegron reversed muscle atrophy and FI in muscle. CONCLUSIONS: Fat accumulated in muscle after RC tears possesses BAT characteristics. Impairing BAT activity results in worse RC muscle atrophy and FI. Amibegron reduces and reverses RC atrophy and FI by promoting BAT activity.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    },
+    {
+      "title": "Intramuscular Brown Fat Activation Decreases Muscle Atrophy and Fatty Infiltration and Improves Gait After Delayed Rotator Cuff Repair in Mice.",
+      "journal": "The American journal of sports medicine",
+      "year": "2020",
+      "pmid": "32282238",
+      "doi": "10.1177/0363546520910421",
+      "abstract": "BACKGROUND: Successful repair of large and massive rotator cuff (RC) tears remains a challenge at least partially because of secondary muscle atrophy and fatty infiltration. β3 Adrenergic agonists are a group of drugs that promote fat resorption through \"white fat browning\" of intramuscular stem cells. PURPOSE: To test the role of a β3 adrenergic receptor agonist, amibegron, in improving muscle quality and forelimb function in a delayed RC repair model via promoting brown/beige adipose tissue activation. STUDY DESIGN: Controlled laboratory study. METHODS: Three-month-old PDGFRα-GFP reporter mice, wild type C57BL/6J mice, and uncoupling protein 1 (UCP-1) knockout mice underwent unilateral supraspinatus tendon transection with a 6-week delayed tendon repair. Animals with sham surgery served as controls. Amibegron was given either immediately after tendon transection or after repair. Gait analysis was conducted to measure forelimb function at 6 weeks after tendon repair. Animals were sacrificed at 6 weeks after repair. Supraspinatus muscles were harvested and analyzed histologically. Reverse transcription polymerase chain reaction was performed to quantify gene expression related to atrophy, fibrosis, and fatty infiltration. RESULTS: Histology of PDGFRα reporter mice showed significantly increased UCP-1 expression, suggesting white fat browning in muscle after RC repair. As administered either immediately after tendon transection or after tendon repair, amibegron significantly reduced muscle atrophy and fatty infiltration and resumed normal upper extremity gait in wild type mice. However, the effect of amibegron was not present in UCP-1 knockout mice, suggesting that the effect of amibegron in treating RC muscle atrophy and fatty infiltration is through a UCP 1-dependent mechanism. CONCLUSION: Amibegron reduced muscle atrophy and fatty infiltration and improved forelimb function after delayed RC repair through a UCP 1-dependent mechanism. This may be an effective clinical treatment strategy for patients to improve muscle quality after RC repair. CLINICAL RELEVANCE: β3 Adrenergic agonists may serve as a new pharmacologic modality to treat RC muscle atrophy and fatty infiltration to improve clinical outcome of RC repair.",
+      "similarity_score": 0,
+      "matched_concepts": [],
+      "evidence_explanation": ""
+    }
+  ]
+}

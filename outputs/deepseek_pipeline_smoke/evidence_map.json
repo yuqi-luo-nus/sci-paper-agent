@@ -1,0 +1,70 @@
+{
+  "paper_type": "translational_biomaterial",
+  "workflow_name": "translational_biomaterial_workflow",
+  "manuscript_type": "translational_biomaterial_study",
+  "word_count_profile": "full_sci_original_profile",
+  "article_type": "original_research",
+  "study_type": "Translational biomaterial study",
+  "reporting_guideline": "Translational biomaterial workflow",
+  "target_journal": "American Journal of Sports Medicine",
+  "core_entities": {
+    "research_topic": "## Uploaded corpus",
+    "disease_or_condition": "rat preclinical model",
+    "population_model": "rat preclinical model",
+    "intervention": "rapamycin-loaded PCL-PEG nanoparticles",
+    "comparator": "[待医生补充]",
+    "outcomes": "[待医生补充]",
+    "timepoints": "[待医生补充]"
+  },
+  "groups": {
+    "intervention": "rapamycin-loaded PCL-PEG nanoparticles",
+    "comparator": "[待医生补充]"
+  },
+  "model": "rat preclinical model",
+  "outcomes": [
+    "[待医生补充]"
+  ],
+  "time_points": [
+    "[待医生补充]"
+  ],
+  "numeric_evidence": [],
+  "mean_sd": [],
+  "p_values": [],
+  "figures": [],
+  "figure_numbers": [],
+  "topic_lock": {
+    "mode": "input_derived",
+    "profile": {
+      "name": "Demo example: rapamycin-loaded nanoparticle strategy for rotator cuff-related healing",
+      "anchors": [
+        "fatty infiltration",
+        "model",
+        "nanoparticle",
+        "nanoparticles",
+        "pcl-peg",
+        "preclinical",
+        "rapamycin",
+        "rapamycin-loaded",
+        "rat",
+        "rotator cuff",
+        "待医生补充"
+      ],
+      "key": "rapamycin_nanoparticle_rotator_cuff"
+    },
+    "legacy_hldr_topic": "HLDR vs KSBR in rabbit acute rotator cuff tear model",
+    "demo_workflow": "rapa_pclpeg_rotator_cuff_demo"
+  },
+  "project_context": {
+    "research_topic": "## Uploaded corpus",
+    "disease_or_condition": "rat preclinical model",
+    "intervention": "rapamycin-loaded PCL-PEG nanoparticles",
+    "comparator": "the comparator or control group",
+    "outcome": "the primary and secondary outcomes",
+    "study_type": "Translational biomaterial study",
+    "target_journal": "American Journal of Sports Medicine",
+    "key_findings": "the verified key findings",
+    "figure_summary": "the figure summary from the input materials"
+  },
+  "missing_info_guardrails": "If key study information is missing, write [TO BE CONFIRMED] instead of inventing details. Do not assume disease type, intervention, sample size, statistical results, mechanism, or clinical conclusion unless explicitly provided in the input materials. Preserve all verified details from the uploaded source materials. Do not introduce rotator cuff, tendon healing, RAPA/PCL-PEG, H-loop, KSBR, macrophage, fibrocartilage, or other demo-specific terms unless they appear in the current input materials.",
+  "manuscript_type_protection": ""
+}

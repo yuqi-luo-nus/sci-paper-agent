@@ -1,0 +1,76 @@
+{
+  "markdown_image_count": 5,
+  "expected_present_count": 5,
+  "figures_expected": 5,
+  "images_found": 5,
+  "mapped_figures": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "rendered_figures": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "missing_files": [],
+  "missing_markdown": [],
+  "missing_images": [],
+  "caption_without_image": [],
+  "broken_paths": [],
+  "table_rows": [
+    {
+      "figure": "Figure 1",
+      "image_path": "figures/figure1.png",
+      "exists": true,
+      "caption_exists": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure 2",
+      "image_path": "figures/figure2.png",
+      "exists": true,
+      "caption_exists": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure 3",
+      "image_path": "figures/figure3.png",
+      "exists": true,
+      "caption_exists": true,
+      "status": "PASS"
+    },
+    {
+      "figure": "Figure 4",
+      "image_path": "figures/figure4.png",
+      "exists": true,
+      "caption_exists": false,
+      "status": "FAIL"
+    },
+    {
+      "figure": "Figure 5",
+      "image_path": "figures/figure5.png",
+      "exists": true,
+      "caption_exists": true,
+      "status": "PASS"
+    }
+  ],
+  "passed": true,
+  "debug_log": [
+    "image detected: 5 markdown image tag(s)",
+    "image mapped: Figure 1 -> figures/figure1.png",
+    "image rendered: Figure 1 markdown tag retained",
+    "image mapped: Figure 2 -> figures/figure2.png",
+    "image rendered: Figure 2 markdown tag retained",
+    "image mapped: Figure 3 -> figures/figure3.png",
+    "image rendered: Figure 3 markdown tag retained",
+    "image mapped: Figure 4 -> figures/figure4.png",
+    "image rendered: Figure 4 markdown tag retained",
+    "image mapped: Figure 5 -> figures/figure5.png",
+    "image rendered: Figure 5 markdown tag retained"
+  ]
+}

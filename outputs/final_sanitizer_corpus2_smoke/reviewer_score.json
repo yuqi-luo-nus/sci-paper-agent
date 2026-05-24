@@ -1,0 +1,116 @@
+{
+  "scores": {
+    "Topic Consistency": 100,
+    "Narrative Review Structure": 100,
+    "Concept-Centered Synthesis": 100,
+    "Cross-Figure Mechanism Chain": 100,
+    "Original Article Module Exclusion": 100,
+    "Human Writing Score": 100,
+    "Figure Completeness Score": 100,
+    "DOCX Figure Extraction Score": 100,
+    "Figure Mapping Validation": 100,
+    "Markdown Image Integrity Check": 100,
+    "Figure Rendering Score": 100,
+    "Renderer Validation": 100,
+    "Prompt Leakage Detection": 100,
+    "References completeness": 100,
+    "Reference Completeness Check": 100,
+    "Reference Candidate Count": 100,
+    "Reference Relevance Check": 100,
+    "Fake Citation Detection": 100,
+    "Forbidden Keyword Check": 100
+  },
+  "overall": 100,
+  "passed": false,
+  "issues": [
+    "No automatic narrative-review issue exceeded the scoring threshold.",
+    "Citation density outside configured range.",
+    "Conclusion too short.",
+    "Discussion too short.",
+    "Future Directions too short.",
+    "Introduction too short.",
+    "Main Body too short.",
+    "Review article total word count is below hospital acceptance threshold (9000).",
+    "Review subsection too short: Biochemical Cue and Cell Delivery Strategies.",
+    "Review subsection too short: Biological Phases of Tendon Healing.",
+    "Review subsection too short: Biomaterial Strategies for Tendon Regeneration.",
+    "Review subsection too short: Fibroblast–Macrophage Interaction in Tendon Repair.",
+    "Review subsection too short: Inflammation and Macrophage Polarization.",
+    "Review subsection too short: Integrative Evidence Synthesis.",
+    "Review subsection too short: Scaffold Design and Mechanical Cues.",
+    "Review subsection too short: Tendon Structure and Extracellular Matrix Organization.",
+    "Total word count is below requirement."
+  ],
+  "suggestions": [
+    "Proceed to author verification, copyediting, and reference formatting.",
+    "Regenerate or repair only the failed sections listed in quality_report.md before final output is released."
+  ],
+  "ai_style_detector": {
+    "AI Style Score": 0,
+    "Human Writing Score": 100,
+    "repetitive_openings": {},
+    "figure_restatement_count": 0,
+    "figure_mention_count": 0,
+    "generic_phrase_hits": [],
+    "template_transition_count": 0
+  },
+  "figure_completeness": {
+    "score": 100,
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "with_images": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing": [],
+    "caption_without_figure": [],
+    "mapping_validation": 100,
+    "docx_extraction_score": 100
+  },
+  "markdown_image_integrity": {
+    "score": 100,
+    "markdown_image_count": 5,
+    "expected_present": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "tag_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing_markdown": [],
+    "path_mismatches": [],
+    "passed": true
+  },
+  "prompt_leakage": {
+    "score": 100,
+    "hits": [],
+    "passed": true
+  },
+  "reference_completeness": {
+    "score": 100,
+    "empty": false,
+    "pending": false,
+    "verified": true,
+    "candidate_count": 0,
+    "real_pubmed_count": 80,
+    "unverified_identifier_count": 0,
+    "fake_citation_hits": [],
+    "forbidden_keywords": [],
+    "message": "Verified references are present."
+  }
+}
